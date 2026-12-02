@@ -1,13 +1,11 @@
 # Oh My Caps (Oh My Chinese-Maps)
 
-本项目是基于 [MCT](https://github.com/iAkariAk/mct) Minecraft地图汉化项目，旨在为Minecraft外语地图提供中文翻译。
+本项目是基于 [MCT](https://github.com/iAkariAk/mct) 的 Minecraft 地图汉化仓库，旨在为外语 Minecraft 地图提供高质量的中文翻译。
 
 ## 声明
 
-出于版权考虑，本存储库直接不储存原始地图与产物地图、只储存MCT所必要的项目文件。若想要构建汉化地图，请clone此存储库并补全原始地图、并使用[MCT](https://github.com/iAkariAk/mct)构建。
+出于版权考虑，本存储库**不直接储存**原始地图与构建后的产物地图，仅储存 MCT 汉化所必需的项目文件。若想要构建汉化地图，请 Clone 此存储库并自行补全原始地图，随后使用 [MCT](https://github.com/iAkariAk/mct) 进行构建。
 
-## 贡献说明
+## 贡献此项目
 
-若您对译文质量不满意、想要帮助我们改善译文、纠正译文错误、或想要分享新的汉化，你可以issue讨论或提供PR提交您的贡献。
-
-只是要注意：MCT不使用翻译键，而是使用原文对译文的键值json表示映射，并且储存的语义单元是[文本组件](https://minecraft.wiki/w/Text_component_format)而非纯文本。因此，在修改、新增翻译条目时，请保证格式一致；若遇到有关MCT本身问题，请再MCT存储库提issue反馈它。
+若你对译文质量不满意、想要帮助我们改善译文、纠正译文错误，或想要分享新的地图汉化，欢迎通过 [Issue](../../issues) 参与讨论，或直接发起 [Pull Request](../../pulls) 提交你的贡献。具体规范请查阅[贡献指南](CONTRIBUTING.md)。
