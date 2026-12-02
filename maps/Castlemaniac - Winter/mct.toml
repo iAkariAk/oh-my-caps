@@ -1,0 +1,48 @@
+name = "Castlemaniac - Winter"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    minecraft_version = "1.21.4"
+    source = "https://www.ctmmaps.com/map/castlemaniac_winter"
+    name = "Castlemaniac: Winter"
+    description = "ImSheol 制作的氛围向短篇 CTM（Strawberry Jam #41）。一个寒冬的城堡山，玩家要在永冻原与城堡山腹地之间寻找热源，靠「热锻炉」延续旅程。叙事是第二人称冷冽独白，作者刻意保留错别字与玩笑，另有大量开发者调试告示牌。"
+    authors = [ "ImSheol" ]
+[ai]
+    api_url = "@api_url"
+    token = "@token"
+    model = "@model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 氛围向短篇 CTM，第二人称冷冽独白写末日寒冬：短句、断行、有诗感（You're cold. / Winter is back.）。
+- 简体中文，冷冽、克制、有画面感；第二人称统一用「你」；叙事文本不加网络梗。
+- 地图名与地名统一：Heat Forge→热锻炉，Castlemountain→城堡山，Permafrost→永冻原，Salty Harbour→咸水港，Moonkissed Keep→月吻堡。
+- 作者刻意留的错别字与玩笑要靠「同样故意写错/谐音」的中文复现，不要修正：Weclome to、Congratlutlattintion ü!、my hommage to fromage、plein de heal。
+- 刷怪笼调试标签（[ID:N ] - ...entity.minecraft.X）整条保留原文，不翻译。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128

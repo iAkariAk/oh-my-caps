@@ -1,0 +1,48 @@
+name = "Conjuring Brings Trouble"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    version = "0.1.2"
+    minecraft_version = "23w51b"
+    source = "https://www.ctmmaps.com/map/conjuring_brings_trouble"
+    name = "Conjuring Brings Trouble"
+    description = "大型高难 CTM（Asometric / Tris / Suso / Gibbs / Suzuna / Eniah 等合作）。文本以装备名、词条属性行、精英生物名为主，含大量自定义字体图标字符（私有使用区 \ue033~\ue067、\uf801 等）。"
+    authors = [ "Asometric", "Tris", "Suso", "Gibbs", "Suzuna", "Eniah" ]
+[ai]
+    api_url = "@api_url"
+    token = "@token"
+    model = "@model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 装备名短促有力、带中二感（Blade of the Usurper→篡位者之刃）；精英生物名要有压迫感。
+- 词条/属性行保持「图标 名称: 数值」的排版，只译名称，图标与数字原样不动。
+- 自定义字体图标字符（\ue033~\ue067、\uf801 等私有使用区字符）逐字保留，位置与数量不得改变。
+- 专名与作者名原样保留；Memento Mori 保留拉丁原文。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128

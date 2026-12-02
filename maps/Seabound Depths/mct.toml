@@ -1,0 +1,46 @@
+name = "Seabound Depths"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    version = "1.2"
+    minecraft_version = "1.13.2"
+    source = "https://www.ctmmaps.com/map/seabound_depths"
+    authors = [ ]
+[ai]
+    api_url = "@api_url"
+    token = "@token"
+    model = "@model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 使用简洁自然的语言，轻小说风格。
+- 保持原文的情感色彩和语气。
+- 不要过度意译，忠实于原文含义。
+- 人名、地名使用目标语言中通行、自然且符合世界观的译名。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128

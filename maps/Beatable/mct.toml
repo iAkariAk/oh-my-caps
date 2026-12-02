@@ -1,0 +1,50 @@
+name = "Beatable"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    minecraft_version = "1.16.3"
+    source = "https://www.ctmmaps.com/map/beatable"
+    name = "Beatable"
+    description = "Gizmo 制作的恶搞向短篇 CTM 地图（Un 系列的梗图），目标是完成「灵魂水晶纪念碑」；地图自称全是一点都不难的挑战，实际塞满自定义生物、自定义战利品与资源包。原文刻意充满语法错误、网络梗和一本正经的胡说八道。"
+    authors = [ "Gizmo" ]
+[ai]
+    api_url = "@api_url"
+    token = "@token"
+    model = "@model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 这是一张「沙雕恶搞向」的梗图 CTM。原文刻意写满低级语法错误、网络梗与一本正经的胡说八道，语气轻松、浮夸、爱嘲讽。
+- 目标：简洁自然、口语化、带吐槽感的简体中文。幽默处可用中文网络用语，但不要本土化到脱离原意。
+- 原文的低级语法错误（Your not / Its / theres / recommened / Maddness 等）所承载的滑稽感必须保留——用口语化措辞、随意断句、错别字式表达体现，不要「修正」成书面语。
+- 怪物台词与旁白保留原文的挑衅、自吹自擂语气（Bedrock Guardians 的嘲讽、Guardian of Maddness 的自夸、作者在书里的故弄玄虚）。
+- 物品与生物名保持短促统一（Bedrock Sword → 基岩剑，Bedrock Warrior → 基岩战士），不要译成啰嗦的长名。
+- 界面与选项文本用扁平的通用说法（Difficulty → 难度，Keep Inventory → 保留物品）。
+- 作者名、玩家 ID、社群名（Gizmo / GavstarB / 14er / CTMC / The Mega Mapping server）原样保留。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128

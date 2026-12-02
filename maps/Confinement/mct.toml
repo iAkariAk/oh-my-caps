@@ -1,0 +1,48 @@
+name = "Confinement"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    version = "1.2"
+    minecraft_version = "1.16.2"
+    source = "https://www.ctmmaps.com/map/confinement"
+    name = "Confinement"
+    description = "Ty 制作的解谜向短篇 CTM。作者风趣爱开玩笑，物品名刻意古怪（Omnieater、Nope、Render's Big Strong Crossbow Except It's Just A Bow）。文本以带 § 颜色码的物品名与多行告示牌说明为主。"
+    authors = [ "Ty" ]
+[ai]
+    api_url = "@api_url"
+    token = "@token"
+    model = "@model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 简洁、干净、带一点俏皮的简体中文。物品名要短；说明告示牌清楚直白。
+- 作者的玩笑要保留（Nope→不行、Omnieater→万物吞噬者、Good for spreading butter!→很适合抹黄油！），但不堆网络梗。
+- § 颜色码原样保留在译文中原位，不得增删或改写。
+- 羊毛名、生物名用 Minecraft 官方简体中文译名；作者名（Ty、Ty_SR、Render）原样保留。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
