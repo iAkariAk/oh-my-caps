@@ -1,0 +1,46 @@
+name = "Whirling Phenomena"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Whirling Phenomena"
+    description = "masterzminer 制作的大型高难开放世界 CTM，区域从幽暗洞穴、开阔海洋、茂密森林延伸到烈焰领域；节奏缓慢、流程极长，适合稳扎稳打的探索玩法。"
+    authors = [ "masterzminer" ]
+    source = "https://www.ctmmaps.com/map/whirling_phenomena"
+    version = "beta 1.2.1"
+    minecraft_version = "1.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 使用简洁自然的探索与生存提示语气，符合长流程开放世界 CTM。
+- 告示牌按行拆分翻译，每行简短；物品名、区域名直译并保持统一。
+- 保留 § 颜色码、占位符与数字。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
