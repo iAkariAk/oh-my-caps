@@ -17,9 +17,9 @@ pretty_json = true
     description = "Gizmo 制作的恶搞向短篇 CTM 地图（Un 系列的梗图），目标是完成「灵魂水晶纪念碑」；地图自称全是一点都不难的挑战，实际塞满自定义生物、自定义战利品与资源包。原文刻意充满语法错误、网络梗和一本正经的胡说八道。"
     authors = [ "Gizmo" ]
 [ai]
-    api_url = "@api_url"
-    token = "@token"
-    model = "@model"
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
     use_stream_api = true
     token_threshold = 20480
     literature_style = """

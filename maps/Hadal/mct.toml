@@ -22,9 +22,9 @@ Hadal is a medium-sized CTM in which you attempt to conquer 16 water-based areas
     source = "https://www.ctmmaps.com/map/hadal"
     minecraft_version = "1.21.11"
 [ai]
-    api_url = "@api_url"
-    token = "@token"
-    model = "@model"
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
     use_stream_api = true
     token_threshold = 20240
     literature_style = """

@@ -22,9 +22,9 @@ This is an Adventure mode map.
     minecraft_version = "1.21.10"
     authors = [ "Geungsi" ]
 [ai]
-    api_url = "@api_url"
-    token = "@token"
-    model = "@model"
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
     use_stream_api = true
     token_threshold = 20480
     literature_style = """
