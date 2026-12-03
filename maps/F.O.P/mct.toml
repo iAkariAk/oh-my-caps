@@ -16,9 +16,9 @@ pretty_json = true
     source = "https://www.ctmmaps.com/map/fop"
     authors = [ ]
 [ai]
-    api_url = "@api_url"
-    token = "@token"
-    model = "@model"
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
     use_stream_api = true
     token_threshold = 20480
     literature_style = """

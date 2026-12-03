@@ -4,7 +4,7 @@
         (
             open -r $p
               | str replace -ra '(?m)^\s*#.*(\r?\n|$)' ''
-              | str replace -ra '(api_url|token|model) = ".*?"' '$1 = "@$1"'
+              | str replace -ra '(api_url|token|model) = ".*?"' '$1 = "@mct_$1"'
               | save $p -f
         )
      }
