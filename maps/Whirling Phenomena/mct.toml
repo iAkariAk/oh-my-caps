@@ -1,0 +1,37 @@
+name = "Whirling Phenomena"
+version = "1"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    version = "1.11"
+    minecraft_version = "1.11"
+    source = "https://www.mediafire.com/file/ga13rbuvbltdolt/Whirling_Phenomena_beta_1.2.1.zip/file"
+    name = "Whirling Phenomena"
+    description = "暂无简介"
+    authors = ["masterzminer"]
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 2048
+    target_language = "简体中文"
+    literature_style = """
+- 简体中文，简洁自然，符合 Minecraft 官方中文译名（生物/下界之星/苦力怕等）
+- 告示牌每行不超过 10 个汉字；书页每页不超过 170 字，总长与原文相当
+- 保留 § 颜色码、%s %d {0} 等占位符、数字与英文标识符，只翻可见文字
+- 专名（人名/地图名）音译或保留英文，前后一致
+- 语气与原文一致：提示文字直说了当，剧情对话口语自然
+"""
+[translation]
+    concurrency = 1
