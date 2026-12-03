@@ -22,7 +22,7 @@ This is an Adventure mode map.
     minecraft_version = "1.21.10"
     authors = [ "Geungsi" ]
 [ai]
-    api_url = "@api_url"
+    api_url = "@mct_api_url"
     token = "@token"
     model = "@model"
     use_stream_api = true

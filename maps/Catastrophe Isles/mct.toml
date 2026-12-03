@@ -18,7 +18,7 @@ pretty_json = true
     description = "Kitten's Revolt 系列第二作（KR2），24 个目标的大型多人协作 CTM，由 Nava / Tala / KVT / Vehudur / Blade933 / Tritogeneia / RockNRed / Omegaslime / Fornan / Blam 等多位作者分区制作（花园、希腊神话、红石、青金石、奥术、永冻等主题区域）。"
     authors = [ "Nava", "Tala", "KVT", "Vehudur", "Blade933", "Tritogeneia", "RockNRed", "Omegaslime", "Fornan", "Blam", "Strad", "Theo" ]
 [ai]
-    api_url = "@api_url"
+    api_url = "@mct_api_url"
     token = "@token"
     model = "@model"
     use_stream_api = true

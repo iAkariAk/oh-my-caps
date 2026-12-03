@@ -16,7 +16,7 @@ pretty_json = true
     source = "https://www.ctmmaps.com/map/festive_aftermath"
     authors = [ ]
 [ai]
-    api_url = "@api_url"
+    api_url = "@mct_api_url"
     token = "@token"
     model = "@model"
     use_stream_api = true

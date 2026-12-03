@@ -17,7 +17,7 @@ pretty_json = true
     description = "ImSheol 制作的氛围向短篇 CTM（Strawberry Jam #41）。一个寒冬的城堡山，玩家要在永冻原与城堡山腹地之间寻找热源，靠「热锻炉」延续旅程。叙事是第二人称冷冽独白，作者刻意保留错别字与玩笑，另有大量开发者调试告示牌。"
     authors = [ "ImSheol" ]
 [ai]
-    api_url = "@api_url"
+    api_url = "@mct_api_url"
     token = "@token"
     model = "@model"
     use_stream_api = true

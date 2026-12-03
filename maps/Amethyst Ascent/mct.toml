@@ -18,7 +18,7 @@ pretty_json = true
     description = "Phoraxe 制作的短篇 CTM 地图，SJ #41 活动的迟交投稿。3 个羊毛目标，作者语气轻松亲切，藏有若干开发者彩蛋（命令方块开发日志墙、怪物图鉴、渐变色标题书页）。"
     authors = [ "Phoraxe" ]
 [ai]
-    api_url = "@api_url"
+    api_url = "@mct_api_url"
     token = "@token"
     model = "@model"
     use_stream_api = true

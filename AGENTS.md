@@ -33,7 +33,7 @@ maps/    # 翻译地图项目（每张地图一个同名子目录）
 
 ## GIT 提交说明
 
-- 有关 ai 翻译的 `api_url`、`token`、`model` 配置要存储在**环境变量** `api_url`、`token`、`model` 中，不得提交到git。
+- 有关 ai 翻译的 `api_url`、`token`、`model` 配置要存储在**环境变量** `mct_api_url`、`mct_token`、`mct_model` 中，不得提交到git。
 - 不要提交原始地图文件、缓存与构建成品（`src/`、`cache/`、`build/`）。
 - 不要提交无关文件（比如自己写的tool脚本）。
 - 不要提交有关破坏项目结构的更改。

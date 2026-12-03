@@ -18,7 +18,7 @@ pretty_json = true
     description = "大型高难 CTM（Asometric / Tris / Suso / Gibbs / Suzuna / Eniah 等合作）。文本以装备名、词条属性行、精英生物名为主，含大量自定义字体图标字符（私有使用区 \ue033~\ue067、\uf801 等）。"
     authors = [ "Asometric", "Tris", "Suso", "Gibbs", "Suzuna", "Eniah" ]
 [ai]
-    api_url = "@api_url"
+    api_url = "@mct_api_url"
     token = "@token"
     model = "@model"
     use_stream_api = true
