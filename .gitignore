@@ -1,3 +1,4 @@
-src\
-build\
-cache\
+src/
+build/
+cache/
+*.mctp
