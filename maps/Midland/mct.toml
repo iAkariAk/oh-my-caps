@@ -1,0 +1,50 @@
+name = "Midland"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ "patterns/mcjson.json" ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ "patterns/cext.json" ]
+[map_info]
+    name = "Midland"
+    description = "Midland is a Story-Driven RPG adventure map where you use Fantasy RPG-style special abilities to experience a squad of Red Cross Knights' tale of fighting creatures from the Other Side. Play through 10 Acts in 7 giant areas of the Mystical World of Mageria: original story, puzzles, mazes, PvE combat, epic boss battles, dungeons, parkour, 50+ spells/skills, custom armor archetypes, 50+ challenges and advancements."
+    authors = [ "JekNJok" ]
+    source = "https://www.minecraftmaps.com/48141-midland"
+    version = "1.5.3"
+    minecraft_version = "1.20.2"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 使用简洁自然、庄重而流畅的简体中文，整体基调为西方史诗奇幻 RPG 冒险叙事。
+- 技能名、称号、地名、组织名采用贴合西方奇幻世界观、自然易读的译名；专有名词优先意译，无语义可意译者采用通行的音译，保持全文一致。
+- 对话保留角色语气与情感色彩；旁白与任务目标文字庄重、有史诗感；系统/UI 提示简洁直白。
+- 不要过度意译，忠实于原文含义；保留原文的装饰符号、颜色、换行与排版结构。
+- 不要翻译资源 ID、命名空间、选择器、计分板目标名、命令与 UUID 等机器标识。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+    name = "Midland-v1.5.3-zh"
+[mct]
+    parallelism = 128

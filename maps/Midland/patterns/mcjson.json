@@ -1,0 +1,11 @@
+[
+  {
+    "type": "regex",
+    "regex": ">#(?:tag|nbt)$",
+    "kind": {
+      "type": "structure",
+      "format": "snbt_str",
+      "patterns": { "type": "inherit_from", "inherit": "nbt" }
+    }
+  }
+]
