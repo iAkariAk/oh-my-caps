@@ -17,14 +17,14 @@ maps/    # 翻译地图项目（每张地图一个同名子目录）
 1. 确保已经 fork 此项目并 clone 至本地磁盘。若没有，则使用`gh repo git@github.com:iAkariAk/oh-my-caps.git --clone`。
 2. 确保 [MCT](https://github.com/iAkariAk/mct/tree/master/mct) 已经可用，并且版本为 CI 构建的最新版本。
 3. 确保 [MCT-SKILL](https://github.com/iAkariAk/mct/tree/master/skills/mct) 已经在 Agent 环境中被加载。
-4. 确保 [Nushell](https://www.nushell.sh/) 在环境中可用，以便执行 `tools/` 目录下的脚本。
+4. 确保 [Nushell](https://www.nushell.sh/) 在环境中可用，执行 `use tools *` 导入项目工具。
 
 ## 新增翻译项目
 
 使用 `mct project init -D <omc_maps_dir> --from <map_path> "<map_name>"` 初始化项目，
 并根据 **MCT-SKILL** 指导填充 `mct.toml` 文件（在 `[map_info]` 中补全 `name`、`description`、`source`、`version`、`minecraft_version`、`authors`），完成地图汉化。
 
-初始化后执行 `nu tools/clarify_toml.nu` 清理注释并脱敏配置。
+初始化后使用 `clarify_toml` 清理注释并脱敏配置。
 
 ## 汉化说明与注意事项
 
