@@ -2,7 +2,11 @@ const concurrency = 8
 
 export def --wrapped mcts [...args] {
     ls maps/* | par-each --threads $concurrency {
-        mct ...$args
+        let path = $in.name
+        do {
+            cd $path
+            mct ...$args
+        }
     }
 }
 
