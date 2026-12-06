@@ -1,0 +1,47 @@
+name = "Pillar-Based Architecture"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Pillar-Based Architecture"
+    description = """
+Short arcade-style map. Features limited healing but otherwise mechanically light.
+
+A very short interior CTM with fast loot, potent attributes and dense spawners; the map was built for 26.3."""
+    authors = [ "safeliquids" ]
+    source = "https://www.ctmmaps.com/map/pillar-based_architecture"
+    minecraft_version = "26.3"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用简洁直白的游戏提示语言，符合快节奏街机式 CTM。
+- 告示牌每行简短，保持原有分行。
+- 属性与物品名直译并保持统一。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 4
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
