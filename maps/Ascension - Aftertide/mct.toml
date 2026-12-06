@@ -1,0 +1,48 @@
+name = "Ascension - Aftertide"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Ascension: Aftertide"
+    description = """
+After dying much too soon, a lone soul finds themself in the deepest depths of the afterlife. With the aid of another, they venture into the fallen city of Lendure, in search of an escape.
+
+Ascension: Aftertide is a fast-paced, run-based pseudo-CTM by Gizmo and CooleyBrekka. Each attempt drops you back into the drowned afterlife; learning enemy patterns, parkour routes and boss fights is the real progression. The map contains two main objectives and 15 bonus advancements, lore books and trinkets that reshape each run."""
+    authors = [ "Gizmo", "CooleyBrekka" ]
+    source = "https://www.ctmmaps.com/map/ascension_aftertide"
+    minecraft_version = "1.21.8"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用沉郁、克制的黑暗奇幻叙事语言，保持原文的史诗感与死亡主题的压迫感。
+- 对话口语化、简短，符合角色在绝境中的语气；旁白与典籍文字偏书面、庄重。
+- 不要过度意译，忠实于原文含义与信息量。
+- 人名、地名使用通行、自然且贴合世界观的译名，全文统一。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.2
+    handle_gradient = true
+    http_logging = false
+    thinking_output = true
+[translation]
+    concurrency = 10
+    concurrent_by_kind = true
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
