@@ -1,0 +1,14 @@
+[
+  {
+    "regex": "nbt=[!]?\\{[^\\]]*?display:\\{Name:(\"(?:[^\"\\\\]|\\\\.)*\")",
+    "groups": {
+      "1": { "syntax": "DoubleQuoteString", "format": "json_str" }
+    }
+  },
+  {
+    "regex": "nbt=[!]?\\{[^\\]]*?display:\\{[^\\]]*?Lore:(\\[(?:[^\\[\\]]|\\[[^\\]]*\\])*\\])",
+    "groups": {
+      "1": { "syntax": "List", "format": "snbt_str" }
+    }
+  }
+]
