@@ -1,0 +1,52 @@
+name = "Diversity 1"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Diversity 1"
+    description = "Diversity 系列首作（Minecraft 1.7.4）。玩家在 Hub 中选择分支，完成 Trivia、Parkour、Labyrinthian、Arena、Dropper、Adventure、Survival、Boss Battle 等挑战，收集各色羊毛完成纪念碑。原文含大量告示牌吐槽、问答与角色对话。"
+    authors = [ "qmagnet" ]
+    source = "https://www.planetminecraft.com/project/diversity-multi-genre-map"
+    version = "1.3.4"
+    minecraft_version = "1.7.4"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 2048
+    literature_style = """
+- 使用轻松、幽默、自然的口语，像熟悉 Minecraft 的主持人在旁边解说和吐槽。
+- 说明、谜题与操作提示必须一眼看懂：短句、动作明确；宁可朴素，不要绕。
+- 保留原文的嘲讽、夸张与角色性格，但不额外添加原文没有的攻击性；脏话用自然中文表达，不生硬直译。
+- 角色口吻要区分：Qwerty 自恋、话痨、爱插广告；Professor Orange 神经质、自视甚高；AdamDJM 像赛场主持；Dr. Zombo 疲惫但一本正经。
+- 作者、玩家、YouTuber 的 ID 保留英文；剧情角色与虚构称号按中文习惯意译或通行音译，并在全文统一。
+- 方块、物品、生物、成就使用 Minecraft 简体中文官方译名；与原文冲突时以官方译名为准。
+- 梗、双关和文字游戏优先做功能等价的中文表达；无法等价时求语义清楚，不硬塞无关网络热词。
+- 告示牌按整块语义先译，再分配到原有行数；每行尽量短，保持分行后仍能读通。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
