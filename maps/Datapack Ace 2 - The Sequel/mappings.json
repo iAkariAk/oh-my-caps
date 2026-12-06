@@ -1,0 +1,14 @@
+{
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"\",\"Orange Wool\",\"\",\"\"]": "[\"\",\"橙色羊毛\",\"\",\"\"]",
+  "[\"\",\"White Wool\",\"\",\"\"]": "[\"\",\"白色羊毛\",\"\",\"\"]",
+  "[\"Welcome to\",\"Datapack ACE:\",\"The Sequel!\",\"\"]": "[\"欢迎来到\",\"数据包王牌：\",\"续作！\",\"\"]",
+  "[\"But... you should\",\"definitely open\",\"up the datapack\",\"and peek inside...\"]": "[\"不过……你最好\",\"打开数据包\",\"往里面\",\"偷看一眼……\"]",
+  "[\"Rules:\",\"No chat commands\",\"Don't edit the\",\"datapack\"]": "[\"规则：\",\"禁用聊天命令\",\"不要修改\",\"数据包\"]",
+  "[\"Then sign and\",\"drop the book to\",\"get the wool!\",\"\"]": "[\"然后签名并\",\"把书丢出来\",\"就能拿到羊毛！\",\"\"]",
+  "[\"To get the white\",\"wool, type your\",\"username into\",\"the book.\"]": "[\"想拿白色羊毛\",\"就把用户名\",\"写进\",\"书里。\"]",
+  "[\"Escalating hints\",\"are available in\",\"the HINTS folder\",\"in the world.\"]": "[\"逐渐升级的提示\",\"就在世界里的\",\"HINTS 文件夹\",\"里面。\"]",
+  "[{text:\"Input successful!\"}]": "[{text:\"输入成功！\"}]",
+  "[{text:\"Congrats! You did it!\",color:\"#53ed58\"}]": "[{text:\"恭喜！你做到了！\",color:\"#53ed58\"}]",
+  "[{\"text\":\"Congratulations! Here's white wool. Orange will be slightly more tricky...\"}]": "[{\"text\":\"恭喜！这是你的白色羊毛。橙色羊毛会稍微棘手一点……\"}]"
+}

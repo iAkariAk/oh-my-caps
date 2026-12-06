@@ -1,0 +1,48 @@
+name = "Datapack Ace 2 - The Sequel"
+data_version = 5023
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Datapack Ace #2: The Sequel"
+    description = """
+Orange wool isn't supposed to be found? Not with that attitude! Step into the datapack mines and break the dubious mechanics wide open.
+
+A short puzzle map by CooleyBrekka. The player must solve a datapack-reading puzzle to earn orange and white wool; escalating hints are provided in the HINTS folder."""
+    authors = [ "CooleyBrekka" ]
+    source = "https://www.ctmmaps.com/map/datapack_ace_-_the_sequel"
+    minecraft_version = "26.3"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用简洁、俏皮的语言，符合解谜地图的轻松口吻。
+- 告示牌每行尽量短，保持四行结构。
+- 技术性内容（命令、数据包结构）保留原文，不翻译。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
