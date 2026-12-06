@@ -1,0 +1,47 @@
+name = "Dungeon 5"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Dungeon 5"
+    description = """
+Find the black wool inside the short linear dungeon! Fight against skeletons, zombies, spiders, and more!
+
+A 15-minute linear CTM built with Axiom, focused on dense mob encounters and one black wool objective."""
+    authors = [ "Ksdimon" ]
+    source = "https://drive.google.com/file/d/1pXSR7DOlNa0MqyWj3R9eyvRZNLCC1iwm/view?usp=sharing"
+    minecraft_version = "26.3"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用简洁直白的游戏提示语言。
+- 告示牌每行简短，保持原有分行。
+- 专名与物品名直译，保持统一。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 4
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
