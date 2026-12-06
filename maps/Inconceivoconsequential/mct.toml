@@ -1,0 +1,45 @@
+name = "Inconceivoconsequential"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Inconceivoconsequential"
+    description = "QuailCakes 制作的 1.12.2 整蛊向 CTM，把各种“不可能”的陷阱、恶意机制与整人设计集于一身，充满恶作剧式提示与幽默文本。"
+    authors = [ "QuailCakes" ]
+    source = "https://www.ctmmaps.com/map/inconceivoconsequential"
+    minecraft_version = "1.12.2"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 使用轻松、带点挖苦和恶作剧感的口语化简体中文，贴合地图的整蛊与黑色幽默。
+- 告示牌按行拆分翻译，每行简短；提示语直说了当，不要过度意译。
+- 专名音译或保留英文，前后一致；保留 § 颜色码、占位符与数字。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
