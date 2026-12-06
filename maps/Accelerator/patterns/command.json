@@ -1,0 +1,11 @@
+[
+  {
+    "command": "function",
+    "pre": { "type": "with_size", "size": 2, "strict": true },
+    "selector": {
+      "type": "non_greedy",
+      "positions": { "2": { "type": "snbt_entire" } }
+    },
+    "post": { "type": "any" }
+  }
+]

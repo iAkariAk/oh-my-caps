@@ -1,0 +1,45 @@
+name = "Accelerator"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ "patterns/command.json" ], has_builtin = true }
+    command_data = { patterns = [ "patterns/command_data.json" ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ "patterns/command_regex.json" ]
+    cext = [ ]
+[map_info]
+    name = "Accelerator"
+    description = """
+Conquer bite-sized levels, earn medals, discover routes and lower your times; includes level rushes and a speedrunning competition."""
+    authors = ["CooleyBrekka", "Cake", "Firestorm"]
+    source = "https://www.ctmmaps.com/map/accelerator"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 简洁、竞技化的街机口吻，符合速通与奖牌玩法。
+- medal / route / rush 等术语统一为“奖牌 / 路线 / 连跑”，全文一致。
+- 提示短、动词开头，避免长句。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"

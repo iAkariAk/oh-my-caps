@@ -1,0 +1,10 @@
+[
+  {
+    "type": "right",
+    "right": "#value"
+  },
+  {
+    "type": "right",
+    "right": "#sob_name"
+  }
+]
