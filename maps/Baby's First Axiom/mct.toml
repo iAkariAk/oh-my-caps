@@ -1,0 +1,45 @@
+name = "Baby's First Axiom"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Baby's First Axiom"
+    description = """
+After making a few maps I've decided to experiment with Axiom world building. I created a challenge sort of like CTM but instead it's to reach the top of a tower and use the diamonds to make a diamond block and place it onto the monument. Fight through witches, strays, illagers, blazes, and more! Should be short-ish and not insanely difficult I hope."""
+    authors = [ "Ksdimon" ]
+    source = "https://drive.google.com/file/d/1GlG8OUKH4m3OsYUn9T6pIIXiCEIHcE1v/view?usp=sharing"
+    minecraft_version = "26.3"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用轻松、直白的口语化提示，贴近作者的随性语气。
+- 告示牌每行简短，保持原有分行。
+- 物品与目标文本统一、清楚。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 4
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
