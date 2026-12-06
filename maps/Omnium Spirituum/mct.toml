@@ -1,0 +1,45 @@
+name = "Omnium Spirituum"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Omnium Spirituum"
+    description = """
+You wash up at the world's edge with a diary, a sick hope, and almost nothing else. Find Divine Honey and Void Brew and feed the monument on a hostile island."""
+    authors = ["Makochishima", "adarknesslight1", "Tealido", "ZM___"]
+    source = "https://www.ctmmaps.com/map/omnium_spirituum"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 克制、孤独的第一人称叙事，日记与内心独白用口语。
+- 生存提示简洁明确；环境描写冷静，避免煽情。
+- 专名（Divine Honey、Void Brew 等）统一意译。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
