@@ -1,0 +1,45 @@
+name = "Biome Block!"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Biome Block!"
+    description = """
+Here's another map I made over the course of a day: Biome Block! A short, easy CTM with two objectives built around custom terrain and a varied dungeon."""
+    authors = [ "Ksdimon" ]
+    source = "https://www.mediafire.com/file/hop8074a8faodv4/Biome_Block%21.zip/file"
+    minecraft_version = "26.3"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用轻松、简洁的口语化说明，符合小体量 CTM 的节奏。
+- 告示牌每行简短，优先保留原有分行。
+- 物品与机制名统一、直白。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 4
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
