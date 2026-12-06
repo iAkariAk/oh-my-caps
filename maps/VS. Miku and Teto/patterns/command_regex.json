@@ -1,0 +1,10 @@
+[
+  {
+    "regex": "^clear @s minecraft:player_head\\[custom_name=\\{[^\\r\\n]*?\"text\":\"([^\"]+)\"",
+    "groups": { "1": null }
+  },
+  {
+    "regex": "^data modify entity @s equipment\\.head set value \\{[^\\r\\n]*?\"minecraft:custom_name\":\\{\"text\":\"([^\"]+)\"[^\\r\\n]*?\"minecraft:lore\":\\[\\{\"text\":\"([^\"]+)\"",
+    "groups": { "1": null, "2": null }
+  }
+]

@@ -1,0 +1,47 @@
+name = "VS. Miku and Teto"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ "patterns/nbt.json" ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ "patterns/command_regex.json" ]
+    cext = [ ]
+[map_info]
+    name = "Vs. Miku and Teto"
+    description = """
+Once, Akita Neru was friends with Hatsune Miku and Kasane Teto. No more. The Eternal Idol and the Chimeric Idol stole her money and have disregarded the "yellow one". Neru picks up her blade and seeks the two idols across a floating city in the clouds, teleporting onto any mob to traverse the city, meeting friendly idols before two epic boss battles.
+
+A short, hard Vocaloid-themed CTM with two objectives and a teleport-ambush mechanic."""
+    authors = [ "SlimeKing77777", "SealedTugboat23" ]
+    source = "https://www.ctmmaps.com/map/vs_miku_and_teto"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用轻快、带偶像感的二次元叙事口吻，对话活泼，战斗提示直接。
+- 专名采用中文圈通行译名（初音未来、重音特特、亚北音留等），全文统一。
+- 保留原文的 ♪、装饰符号与吐槽，不要过度书面化。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
