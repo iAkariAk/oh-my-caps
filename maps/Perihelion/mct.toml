@@ -1,0 +1,45 @@
+name = "Perihelion"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Perihelion"
+    description = """
+Every 1000 years the earthly dreggs of Koth reach perihelion with the red sun. Retrieve the 16 shielding wool blocks from around Koth and place them on the monument."""
+    authors = ["Caecilleus"]
+    source = "https://www.ctmmaps.com/map/perihelion"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 炽热、庄严的末世宗教感，贴合红日、火与轮回的意象。
+- 长句可保留，但避免过度华丽；关键名词（Koth、perihelion 等）统一译名。
+- 说明性文本保持清晰，叙事文本保持压迫感。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
