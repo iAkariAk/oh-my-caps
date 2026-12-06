@@ -1,0 +1,45 @@
+name = "Icarus"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Icarus"
+    description = """
+Every ten years a rift opens between our world and a cosmic realm, between enormous sun-worshipping torches. An ambitious adventurer runs toward the horizon."""
+    authors = ["Xhen_CTM"]
+    source = "https://www.ctmmaps.com/map/icarus"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 明亮而悲壮的史诗口吻，贴合太阳崇拜与伊卡洛斯意象。
+- 段落短促有力；环境描写偏视觉化。
+- 专名采用希腊/太阳语境下自然的译名。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
