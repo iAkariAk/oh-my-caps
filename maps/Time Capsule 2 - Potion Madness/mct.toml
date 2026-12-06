@@ -1,0 +1,48 @@
+name = "Time Capsule 2 - Potion Madness"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Time Capsule #2: Potion Madness"
+    description = """
+Time Capsule is a map series focused on fast-paced potion combat using the old 1.8.9 combat mechanics. Player and mobs fight each other with potions; the map also features Ragecraft 3 and 4 inspired Elite enemies that unleash custom abilities.
+
+Potion Madness is the second entry in the series, with three lengthy areas (Guardian Waters, Frozen Waters, The Fire Kingdom) plus the Colosseum challenge, five keys and a monument to complete."""
+    authors = [ "Pizzadog", "vladi" ]
+    source = "https://www.ctmmaps.com/map/potion_madness"
+    minecraft_version = "1.8.9"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 使用简洁直白、带一点游戏解说感的语言，符合 1.8 PvP/药水战斗地图的节奏。
+- 告示牌与物品说明尽量短，避免超出行宽；战斗提示要直接、可执行。
+- 书籍与教程段落保持清晰的分段与列表结构。
+- 保留原文的幽默、吐槽语气，不要过度书面化。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 4
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
