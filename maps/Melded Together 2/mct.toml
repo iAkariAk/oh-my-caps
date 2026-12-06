@@ -1,0 +1,45 @@
+name = "Melded Together 2"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Melded Together #2"
+    description = """
+Play as the hero in 23 areas created by a dedicated mapmaking community, with an all-star cast, custom items, mobs and dialogue."""
+    authors = ["The CTMC", "SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/melded_together_2"
+    minecraft_version = "26.1.2"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 剧场化、活泼的对话风格，贴合“选角/剧组”的框架。
+- 保留角色语气与吐槽；旁白简洁。
+- 区域名与角色名统一，优先自然音译。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
