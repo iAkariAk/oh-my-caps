@@ -1,0 +1,45 @@
+name = "Apiary"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Apiary"
+    description = """
+A public CTMC 24-Hour Miracle Event map: 28 dungeons spread across a massive void island, built by the community in 24 hours, with a large set of quality-of-life datapacks."""
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/apiary"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 以简洁、准确的机制与物品说明为主；合作图各区域风格不一，统一为中性、直白的游戏提示语。
+- 区域名、Boss 名与自定义物品名使用统一译名，全文一致。
+- 保留原文的幽默与个性，但不要过度发挥。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
