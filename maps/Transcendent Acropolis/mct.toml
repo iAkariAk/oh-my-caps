@@ -1,0 +1,45 @@
+name = "Transcendent Acropolis"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Transcendent Acropolis"
+    description = """
+Colorfire IV: a massive collaboration CTM where each area's color theme reflects its objective, with 16 objectives and strict datapack restrictions."""
+    authors = ["Colorfire Team"]
+    source = "https://www.ctmmaps.com/map/transcendent_acropolis"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 明快、简洁的奇幻冒险口吻，符合 Colorfire 的色彩主题。
+- 区域名按颜色主题直译并统一；机制说明清楚、少修饰。
+- 对话自然，不要过度书面化。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
