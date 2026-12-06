@@ -1,0 +1,45 @@
+name = "Epoch - Celespire"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+[map_info]
+    name = "Epoch: Celespire"
+    description = """
+When the star falls, how will it climb back to the peak? Six exquisite but dangerous regions, painful pasts and delusions, and a climb back to the summit."""
+    authors = ["FX", "CTTZB"]
+    source = "https://www.ctmmaps.com/map/epoch_celespire"
+    minecraft_version = "1.21.11"
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20240
+    literature_style = """
+- 抒情、略带诗意的轻史诗风格，保留星、坠落、巅峰等核心意象。
+- 对话自然口语化，旁白可书面但不过度华丽。
+- 专名统一，优先音译加简洁意译。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
