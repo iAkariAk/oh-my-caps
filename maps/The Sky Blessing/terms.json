@@ -1,0 +1,1097 @@
+[
+  {
+    "source": "AJ",
+    "target": "AJ",
+    "type": "name"
+  },
+  {
+    "source": "lexiel",
+    "target": "莉克西尔",
+    "type": "name"
+  },
+  {
+    "source": "louvert",
+    "target": "卢维尔特",
+    "type": "name"
+  },
+  {
+    "source": "red_knight",
+    "target": "红骑士",
+    "type": "name"
+  },
+  {
+    "source": "月の裁き",
+    "target": "月裁",
+    "type": "term"
+  },
+  {
+    "source": "G....y G..ar....an",
+    "target": "戈尔迪·加登",
+    "type": "name"
+  },
+  {
+    "source": "MP",
+    "target": "MP",
+    "type": "term"
+  },
+  {
+    "source": "マナ",
+    "target": "魔力",
+    "type": "term"
+  },
+  {
+    "source": "結晶化",
+    "target": "结晶化",
+    "type": "term"
+  },
+  {
+    "source": "神器",
+    "target": "神器",
+    "type": "term"
+  },
+  {
+    "source": "lawless",
+    "target": "无法者",
+    "type": "name"
+  },
+  {
+    "source": "アイアンジャイアント",
+    "target": "钢铁巨人",
+    "type": "name"
+  },
+  {
+    "source": "クリスタル",
+    "target": "水晶",
+    "type": "term"
+  },
+  {
+    "source": "ダメージ",
+    "target": "伤害",
+    "type": "term"
+  },
+  {
+    "source": "クールダウン",
+    "target": "冷却时间",
+    "type": "term"
+  },
+  {
+    "source": "AJ",
+    "target": "阿杰",
+    "type": "name"
+  },
+  {
+    "source": "twins_sapphiel",
+    "target": "双子萨菲尔",
+    "type": "name"
+  },
+  {
+    "source": "eclael",
+    "target": "厄凯尔",
+    "type": "name"
+  },
+  {
+    "source": "haruclaire_aj",
+    "target": "春星_aj",
+    "type": "name"
+  },
+  {
+    "source": "ic_capri_aj",
+    "target": "山羊_aj",
+    "type": "name"
+  },
+  {
+    "source": "ic_pisce_aj",
+    "target": "鱼_aj",
+    "type": "name"
+  },
+  {
+    "source": "ic_tau_aj",
+    "target": "公牛_aj",
+    "type": "name"
+  },
+  {
+    "source": "behemoth_aj",
+    "target": "巨兽_aj",
+    "type": "name"
+  },
+  {
+    "source": "Erysus",
+    "target": "艾莉瑟丝",
+    "type": "name"
+  },
+  {
+    "source": "使用可能信仰",
+    "target": "可使用的信仰",
+    "type": "term"
+  },
+  {
+    "source": "天鍵杖",
+    "target": "天气权杖",
+    "type": "name"
+  },
+  {
+    "source": "アイスランド",
+    "target": "冰岛",
+    "type": "name"
+  },
+  {
+    "source": "サム",
+    "target": "萨姆",
+    "type": "name"
+  },
+  {
+    "source": "axia",
+    "target": "阿克希亚",
+    "type": "name"
+  },
+  {
+    "source": "ecual",
+    "target": "艾库亚",
+    "type": "name"
+  },
+  {
+    "source": "labyria",
+    "target": "拉比莉亚",
+    "type": "name"
+  },
+  {
+    "source": "物理攻撃",
+    "target": "物理攻击",
+    "type": "term"
+  },
+  {
+    "source": "Misaki/Gothic",
+    "target": "Misaki/Gothic",
+    "type": "term"
+  },
+  {
+    "source": "TSB",
+    "target": "TSB",
+    "type": "term"
+  },
+  {
+    "source": "フローラ",
+    "target": "芙洛拉",
+    "type": "name"
+  },
+  {
+    "source": "ニャプトフ",
+    "target": "尼亚普托夫",
+    "type": "name"
+  },
+  {
+    "source": "ルーモア",
+    "target": "卢摩亚",
+    "type": "name"
+  },
+  {
+    "source": "ウルバン",
+    "target": "乌尔班",
+    "type": "name"
+  },
+  {
+    "source": "ウィ＝キ",
+    "target": "维＝基",
+    "type": "name"
+  },
+  {
+    "source": "エフェクト",
+    "target": "效果",
+    "type": "term"
+  },
+  {
+    "source": "攻撃",
+    "target": "攻击",
+    "type": "term"
+  },
+  {
+    "source": "耐性",
+    "target": "耐性",
+    "type": "term"
+  },
+  {
+    "source": "付与無し",
+    "target": "无附加效果",
+    "type": "term"
+  },
+  {
+    "source": "その他補正",
+    "target": "其他修正",
+    "type": "term"
+  },
+  {
+    "source": "ブルーハワイ",
+    "target": "蓝色夏威夷",
+    "type": "name"
+  },
+  {
+    "source": "convict",
+    "target": "囚徒",
+    "type": "name"
+  },
+  {
+    "source": "karmic",
+    "target": "卡米克",
+    "type": "name"
+  },
+  {
+    "source": "lawless_iron_doll",
+    "target": "无序铁偶",
+    "type": "name"
+  },
+  {
+    "source": "lexiel",
+    "target": "莱克希尔",
+    "type": "name"
+  },
+  {
+    "source": "サイコロ",
+    "target": "骰子",
+    "type": "term"
+  },
+  {
+    "source": "バレバレのイカサマ",
+    "target": "公然的作弊骰子",
+    "type": "term"
+  },
+  {
+    "source": "オーロラの刃",
+    "target": "极光之刃",
+    "type": "term"
+  },
+  {
+    "source": "True Dragon",
+    "target": "真龙",
+    "type": "name"
+  },
+  {
+    "source": "ミスティカネクター",
+    "target": "秘法项链",
+    "type": "name"
+  },
+  {
+    "source": "グランド・フレイム",
+    "target": "烈焰之魂",
+    "type": "name"
+  },
+  {
+    "source": "アムリタ",
+    "target": "仙酿",
+    "type": "name"
+  },
+  {
+    "source": "ソーマ",
+    "target": "神酒",
+    "type": "name"
+  },
+  {
+    "source": "ハイアムリタ",
+    "target": "高等仙酿",
+    "type": "name"
+  },
+  {
+    "source": "ハイソーマ",
+    "target": "高等神酒",
+    "type": "name"
+  },
+  {
+    "source": "ミスティカアムリタ",
+    "target": "秘法仙酿",
+    "type": "name"
+  },
+  {
+    "source": "ネクター",
+    "target": "神酿",
+    "type": "name"
+  },
+  {
+    "source": "ダル・イ・サリオン",
+    "target": "达尔·伊·萨利昂",
+    "type": "name"
+  },
+  {
+    "source": "アメン・ラーの杖",
+    "target": "阿蒙·拉之杖",
+    "type": "name"
+  },
+  {
+    "source": "オーロラブレード",
+    "target": "极光之刃",
+    "type": "name"
+  },
+  {
+    "source": "対空砲",
+    "target": "防空炮",
+    "type": "term"
+  },
+  {
+    "source": "tultaria",
+    "target": "图尔塔利亚",
+    "type": "name"
+  },
+  {
+    "source": "twins_rubiel",
+    "target": "双子鲁比尔",
+    "type": "name"
+  },
+  {
+    "source": "tutankhamen",
+    "target": "图坦卡蒙",
+    "type": "name"
+  },
+  {
+    "source": "Urban",
+    "target": "厄本",
+    "type": "name"
+  },
+  {
+    "source": "Nyaptov",
+    "target": "尼亚托夫",
+    "type": "name"
+  },
+  {
+    "source": "Wiki",
+    "target": "维基",
+    "type": "name"
+  },
+  {
+    "source": "Rumor",
+    "target": "鲁默",
+    "type": "name"
+  },
+  {
+    "source": "チャージ",
+    "target": "蓄力",
+    "type": "term"
+  },
+  {
+    "source": "斬撃",
+    "target": "斩击",
+    "type": "term"
+  },
+  {
+    "source": "信仰",
+    "target": "信仰",
+    "type": "term"
+  },
+  {
+    "source": "ホットバー",
+    "target": "快捷栏",
+    "type": "term"
+  },
+  {
+    "source": "終夜",
+    "target": "终夜",
+    "type": "term"
+  },
+  {
+    "source": "ダジャレ",
+    "target": "双关语",
+    "type": "term"
+  },
+  {
+    "source": "England expects that every man will do his duty",
+    "target": "英格兰期望每位勇士尽忠职守",
+    "type": "term"
+  },
+  {
+    "source": "クリティカル攻撃",
+    "target": "暴击",
+    "type": "term"
+  },
+  {
+    "source": "メインハンド",
+    "target": "主手",
+    "type": "term"
+  },
+  {
+    "source": "twins_rubiel",
+    "target": "twins_rubiel",
+    "type": "name"
+  },
+  {
+    "source": "twins_sapphiel",
+    "target": "twins_sapphiel",
+    "type": "name"
+  },
+  {
+    "source": "赤い騎士",
+    "target": "红骑士",
+    "type": "name"
+  },
+  {
+    "source": "スーパードラゴン",
+    "target": "超级龙",
+    "type": "name"
+  },
+  {
+    "source": "ダイヤ",
+    "target": "钻石",
+    "type": "term"
+  },
+  {
+    "source": "ネザライト",
+    "target": "下界合金",
+    "type": "term"
+  },
+  {
+    "source": "タンバリン",
+    "target": "铃鼓",
+    "type": "term"
+  },
+  {
+    "source": "Brave Knight",
+    "target": "勇敢骑士",
+    "type": "name"
+  },
+  {
+    "source": "蒼波の剣",
+    "target": "苍波之剑",
+    "type": "term"
+  },
+  {
+    "source": "神の意志宿せし蒼海の剣",
+    "target": "寄宿神意的苍海之剑",
+    "type": "term"
+  },
+  {
+    "source": "時間を封じ込めた薬",
+    "target": "封存时间的药水",
+    "type": "term"
+  },
+  {
+    "source": "異邦の神",
+    "target": "异邦之神",
+    "type": "name"
+  },
+  {
+    "source": "Mob",
+    "target": "生物",
+    "type": "term"
+  },
+  {
+    "source": "ウィ＝キ",
+    "target": "维基",
+    "type": "name"
+  },
+  {
+    "source": "UNI",
+    "target": "UNI",
+    "type": "name"
+  },
+  {
+    "source": "キャノン",
+    "target": "加农炮",
+    "type": "term"
+  },
+  {
+    "source": "コンブ",
+    "target": "海带",
+    "type": "term"
+  },
+  {
+    "source": "スッポン",
+    "target": "苏潘",
+    "type": "name"
+  },
+  {
+    "source": "極悪牛くん",
+    "target": "极恶牛君",
+    "type": "name"
+  },
+  {
+    "source": "極悪牛ちゃん",
+    "target": "极恶牛酱",
+    "type": "name"
+  },
+  {
+    "source": "極悪牛さん",
+    "target": "极恶牛先生",
+    "type": "name"
+  },
+  {
+    "source": "シャード",
+    "target": "碎片",
+    "type": "term"
+  },
+  {
+    "source": "ハイシャード",
+    "target": "高能碎片",
+    "type": "term"
+  },
+  {
+    "source": "アウレシャード",
+    "target": "金色碎片",
+    "type": "term"
+  },
+  {
+    "source": "ミスティカシャード",
+    "target": "秘境碎片",
+    "type": "term"
+  },
+  {
+    "source": "ネクター",
+    "target": "花蜜",
+    "type": "term"
+  },
+  {
+    "source": "アウレネクター",
+    "target": "金色花蜜",
+    "type": "term"
+  },
+  {
+    "source": "ミスティカネクター",
+    "target": "秘境花蜜",
+    "type": "term"
+  },
+  {
+    "source": "ハイネクター",
+    "target": "高能花蜜",
+    "type": "term"
+  },
+  {
+    "source": "ミスティカソーマ",
+    "target": "秘境灵药",
+    "type": "term"
+  },
+  {
+    "source": "コイツ",
+    "target": "这家伙",
+    "type": "term"
+  },
+  {
+    "source": "ソイツ",
+    "target": "那家伙",
+    "type": "term"
+  },
+  {
+    "source": "patriot_launcher",
+    "target": "爱国者发射器",
+    "type": "name"
+  },
+  {
+    "source": "terrible_sonic_bomber",
+    "target": "可怕音波轰炸机",
+    "type": "name"
+  },
+  {
+    "source": "axia",
+    "target": "阿克西亚",
+    "type": "name"
+  },
+  {
+    "source": "rig instance",
+    "target": "骨架实例",
+    "type": "term"
+  },
+  {
+    "source": "Spirit",
+    "target": "灵魂",
+    "type": "name"
+  },
+  {
+    "source": "heiloang_flare_aj",
+    "target": "heiloang_flare_aj",
+    "type": "term"
+  },
+  {
+    "source": "tiamat_aj",
+    "target": "tiamat_aj",
+    "type": "term"
+  },
+  {
+    "source": "karmic",
+    "target": "karmic",
+    "type": "term"
+  },
+  {
+    "source": "AJ",
+    "target": "AJ",
+    "type": "term"
+  },
+  {
+    "source": "frestchika",
+    "target": "弗雷斯特奇卡",
+    "type": "name"
+  },
+  {
+    "source": "haruclaire_aj",
+    "target": "哈鲁克莱尔_AJ",
+    "type": "name"
+  },
+  {
+    "source": "animation",
+    "target": "动画",
+    "type": "term"
+  },
+  {
+    "source": "variant",
+    "target": "变体",
+    "type": "term"
+  },
+  {
+    "source": "rig",
+    "target": "骨架",
+    "type": "term"
+  },
+  {
+    "source": "Erysus",
+    "target": "艾丽萨斯",
+    "type": "name"
+  },
+  {
+    "source": "テレポーター",
+    "target": "传送器",
+    "type": "term"
+  },
+  {
+    "source": "スニーク",
+    "target": "潜行",
+    "type": "term"
+  },
+  {
+    "source": "ジャンプ",
+    "target": "跳跃",
+    "type": "term"
+  },
+  {
+    "source": "テラダブリス",
+    "target": "大地冲击",
+    "type": "name"
+  },
+  {
+    "source": "ファロスダル",
+    "target": "法洛斯达尔",
+    "type": "name"
+  },
+  {
+    "source": "ミアゾルルク",
+    "target": "米阿佐尔鲁克",
+    "type": "name"
+  },
+  {
+    "source": "ミアティアゼンルク",
+    "target": "米阿蒂亚森鲁克",
+    "type": "name"
+  },
+  {
+    "source": "ピジョンブラッド",
+    "target": "鸽血",
+    "type": "name"
+  },
+  {
+    "source": "アロクロマティック",
+    "target": "消色差",
+    "type": "name"
+  },
+  {
+    "source": "彷徨う夢の欠片",
+    "target": "彷徨梦境的碎片",
+    "type": "name"
+  },
+  {
+    "source": "呪いの藁人形",
+    "target": "诅咒草人",
+    "type": "name"
+  },
+  {
+    "source": "神託の刻まれた石板",
+    "target": "刻有神谕的石板",
+    "type": "name"
+  },
+  {
+    "source": "浄藍の紫陽花",
+    "target": "净蓝紫阳花",
+    "type": "name"
+  },
+  {
+    "source": "反物質回転式多銃身機関銃",
+    "target": "反物质旋转式多管机关枪",
+    "type": "name"
+  },
+  {
+    "source": "霧の賢者",
+    "target": "雾之贤者",
+    "type": "name"
+  },
+  {
+    "source": "半分",
+    "target": "半",
+    "type": "term"
+  },
+  {
+    "source": "型",
+    "target": "型",
+    "type": "term"
+  },
+  {
+    "source": "一つ",
+    "target": "一",
+    "type": "term"
+  },
+  {
+    "source": "二つ",
+    "target": "二",
+    "type": "term"
+  },
+  {
+    "source": "三つ",
+    "target": "三",
+    "type": "term"
+  },
+  {
+    "source": "四つ",
+    "target": "四",
+    "type": "term"
+  },
+  {
+    "source": "五つ",
+    "target": "五",
+    "type": "term"
+  },
+  {
+    "source": "シュレディンガーの猫",
+    "target": "薛定谔的猫",
+    "type": "term"
+  },
+  {
+    "source": "天国草",
+    "target": "天堂草",
+    "type": "term"
+  },
+  {
+    "source": "異形の森",
+    "target": "异形森林",
+    "type": "term"
+  },
+  {
+    "source": "奈落",
+    "target": "奈落",
+    "type": "term"
+  },
+  {
+    "source": "ホーリー・バリア",
+    "target": "神圣屏障",
+    "type": "term"
+  },
+  {
+    "source": "猫の夢見枕",
+    "target": "猫之梦枕",
+    "type": "term"
+  },
+  {
+    "source": "ヒール",
+    "target": "治愈术",
+    "type": "term"
+  },
+  {
+    "source": "ホーリーシンボル",
+    "target": "神圣符号",
+    "type": "term"
+  },
+  {
+    "source": "エンジェルレイ",
+    "target": "天使射线",
+    "type": "term"
+  },
+  {
+    "source": "無限食糧",
+    "target": "无限粮食",
+    "type": "term"
+  },
+  {
+    "source": "とんぼがえり",
+    "target": "蜻蜓回旋",
+    "type": "term"
+  },
+  {
+    "source": "すっぱだカーニバル",
+    "target": "裸体嘉年华",
+    "type": "term"
+  },
+  {
+    "source": "起床ラッパ",
+    "target": "起床喇叭",
+    "type": "term"
+  },
+  {
+    "source": "大賢者エリュサスの祈りが込められた帽子",
+    "target": "蕴含大贤者艾丽萨斯祈祷的帽子",
+    "type": "term"
+  },
+  {
+    "source": "この衣服はエリュサスの写し身そのものだ",
+    "target": "这件衣服是艾丽萨斯的分身本身",
+    "type": "term"
+  },
+  {
+    "source": "大賢者のローブ(上)",
+    "target": "大贤者的长袍（上衣）",
+    "type": "term"
+  },
+  {
+    "source": "大賢者のローブ(下)",
+    "target": "大贤者的长袍（下装）",
+    "type": "term"
+  },
+  {
+    "source": "大賢者のブーツ",
+    "target": "大贤者的靴子",
+    "type": "term"
+  },
+  {
+    "source": "ファイナル・プリズム",
+    "target": "终极棱镜",
+    "type": "term"
+  },
+  {
+    "source": "交通標識",
+    "target": "交通标志",
+    "type": "term"
+  },
+  {
+    "source": "ルナフレア",
+    "target": "月华闪耀",
+    "type": "term"
+  },
+  {
+    "source": "コール:フィッシュ",
+    "target": "召唤：鱼",
+    "type": "term"
+  },
+  {
+    "source": "コール:フルストゥーカ",
+    "target": "召唤：风暴鳟鱼",
+    "type": "term"
+  },
+  {
+    "source": "ブルーゼリーの欠片",
+    "target": "蓝色果冻的碎片",
+    "type": "term"
+  },
+  {
+    "source": "フレイムヘルム",
+    "target": "烈焰头盔",
+    "type": "term"
+  },
+  {
+    "source": "フレイムアーマー",
+    "target": "烈焰铠甲",
+    "type": "term"
+  },
+  {
+    "source": "フレイムレギンス",
+    "target": "烈焰护腿",
+    "type": "term"
+  },
+  {
+    "source": "フレイムブーツ",
+    "target": "烈焰靴子",
+    "type": "term"
+  },
+  {
+    "source": "アイスヘルム",
+    "target": "冰霜头盔",
+    "type": "term"
+  },
+  {
+    "source": "アイスアーマー",
+    "target": "冰霜铠甲",
+    "type": "term"
+  },
+  {
+    "source": "アイスレギンス",
+    "target": "冰霜护腿",
+    "type": "term"
+  },
+  {
+    "source": "アイスブーツ",
+    "target": "冰霜靴子",
+    "type": "term"
+  },
+  {
+    "source": "エレキヘルム",
+    "target": "雷电头盔",
+    "type": "term"
+  },
+  {
+    "source": "エレキアーマー",
+    "target": "雷电铠甲",
+    "type": "term"
+  },
+  {
+    "source": "エレキレギンス",
+    "target": "雷电护腿",
+    "type": "term"
+  },
+  {
+    "source": "エレキブーツ",
+    "target": "雷电靴子",
+    "type": "term"
+  },
+  {
+    "source": "精霊の詩衣",
+    "target": "精灵诗衣",
+    "type": "term"
+  },
+  {
+    "source": "雷鳴",
+    "target": "雷鸣",
+    "type": "term"
+  },
+  {
+    "source": "ソーンヘルメット",
+    "target": "荆棘头盔",
+    "type": "term"
+  },
+  {
+    "source": "ソーンアーマー",
+    "target": "荆棘铠甲",
+    "type": "term"
+  },
+  {
+    "source": "ソーンレギンス",
+    "target": "荆棘护腿",
+    "type": "term"
+  },
+  {
+    "source": "ソーンブーツ",
+    "target": "荆棘靴子",
+    "type": "term"
+  },
+  {
+    "source": "魂炎纏",
+    "target": "魂炎缠绕",
+    "type": "term"
+  },
+  {
+    "source": "スチームコア",
+    "target": "蒸汽核心",
+    "type": "term"
+  },
+  {
+    "source": "光照のランプ",
+    "target": "光照之灯",
+    "type": "term"
+  },
+  {
+    "source": "魔法使いの帽子",
+    "target": "魔法师的帽子",
+    "type": "term"
+  },
+  {
+    "source": "魔法使いのローブ(上)",
+    "target": "魔法师的长袍（上衣）",
+    "type": "term"
+  },
+  {
+    "source": "魔法使いのローブ(下)",
+    "target": "魔法师的长袍（下装）",
+    "type": "term"
+  },
+  {
+    "source": "魔法使い",
+    "target": "魔法师",
+    "type": "term"
+  },
+  {
+    "source": "魔導士",
+    "target": "魔导士",
+    "type": "term"
+  },
+  {
+    "source": "世界樹",
+    "target": "世界树",
+    "type": "term"
+  },
+  {
+    "source": "神鳴り",
+    "target": "神鸣",
+    "type": "term"
+  },
+  {
+    "source": "テレーム",
+    "target": "泰雷姆",
+    "type": "term"
+  },
+  {
+    "source": "ガンマ・レイ",
+    "target": "伽马射线",
+    "type": "term"
+  },
+  {
+    "source": "ブラックホール・ミニ",
+    "target": "迷你黑洞",
+    "type": "term"
+  },
+  {
+    "source": "サンダーストーム",
+    "target": "雷暴",
+    "type": "term"
+  },
+  {
+    "source": "アリアドネの糸",
+    "target": "阿里阿德涅之线",
+    "type": "name"
+  },
+  {
+    "source": "イシキリブレード",
+    "target": "石切之刃",
+    "type": "term"
+  },
+  {
+    "source": "えんじぇるうぃんぐ",
+    "target": "天使之翼",
+    "type": "term"
+  },
+  {
+    "source": "サムライ",
+    "target": "武士",
+    "type": "term"
+  },
+  {
+    "source": "イグナイト",
+    "target": "点燃",
+    "type": "term"
+  },
+  {
+    "source": "リアクティブアーマー",
+    "target": "反应装甲",
+    "type": "term"
+  },
+  {
+    "source": "炎を追う狩人",
+    "target": "追逐炎猎人",
+    "type": "term"
+  },
+  {
+    "source": "アンク",
+    "target": "安卡",
+    "type": "term"
+  },
+  {
+    "source": "オートトーチ",
+    "target": "自动火炬",
+    "type": "term"
+  },
+  {
+    "source": "アイディアル",
+    "target": "理想",
+    "type": "term"
+  },
+  {
+    "source": "オリディーム",
+    "target": "奥利迪姆",
+    "type": "name"
+  },
+  {
+    "source": "ウアス",
+    "target": "乌阿斯",
+    "type": "name"
+  },
+  {
+    "source": "オーバーパルス",
+    "target": "超脉冲",
+    "type": "term"
+  }
+]
