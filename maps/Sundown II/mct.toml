@@ -1,0 +1,52 @@
+name = "Sundown II"
+version = "1.2.2"
+description = """
+Sundown II — CTM/adventure map for Minecraft 1.20.1.
+"""
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [  ], has_builtin = true }
+    mcjson = { patterns = [  ], has_builtin = true }
+    command = { patterns = [  ], has_builtin = true }
+    command_data = { patterns = [  ], has_builtin = true }
+    command_component = { patterns = [  ], has_builtin = true }
+    command_regex = [  ]
+    cext = [  ]
+[map_info]
+    name = "Sundown II"
+    description = """
+Sundown II — CTM/adventure map for Minecraft 1.20.1.
+"""
+    version = "1.2.2"
+    minecraft_version = "1.20.1"
+    authors = [  ]
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 史诗奇幻冒险，书籍与剧情文本为主，语气庄重、叙事感强。
+- 长段落用自然流畅的书面中文，保留分段、颜色码与专名。
+- 人名、地名统一音译；战斗提示简短明确。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
