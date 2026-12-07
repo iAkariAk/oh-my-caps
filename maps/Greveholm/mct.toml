@@ -1,0 +1,52 @@
+name = "Greveholm"
+version = "1.1"
+description = """
+Greveholm — a CTM map for Minecraft 1.21.5.
+"""
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [  ], has_builtin = true }
+    mcjson = { patterns = [  ], has_builtin = true }
+    command = { patterns = [  ], has_builtin = true }
+    command_data = { patterns = [  ], has_builtin = true }
+    command_component = { patterns = [  ], has_builtin = true }
+    command_regex = [  ]
+    cext = [  ]
+[map_info]
+    name = "Greveholm"
+    description = """
+Greveholm — a CTM map for Minecraft 1.21.5.
+"""
+    version = "1.1"
+    minecraft_version = "1.21.5"
+    authors = [  ]
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 北欧民俗风格的冒险地图，告示牌与书籍文本为主。
+- 译文自然、略带民间故事口吻；保留颜色码、排版与专名。
+- 操作提示简洁明确。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
