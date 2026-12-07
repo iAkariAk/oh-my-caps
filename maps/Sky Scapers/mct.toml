@@ -1,0 +1,52 @@
+name = "Sky Scapers"
+version = "1.2.2"
+description = """
+Sky Scapers — a CTM/minigame map by Team Scripted for Minecraft 1.17.1.
+"""
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [  ], has_builtin = true }
+    mcjson = { patterns = [  ], has_builtin = true }
+    command = { patterns = [  ], has_builtin = true }
+    command_data = { patterns = [  ], has_builtin = true }
+    command_component = { patterns = [  ], has_builtin = true }
+    command_regex = [  ]
+    cext = [  ]
+[map_info]
+    name = "Sky Scapers"
+    description = """
+Sky Scapers — a CTM/minigame map by Team Scripted for Minecraft 1.17.1.
+"""
+    version = "1.2.2"
+    minecraft_version = "1.17.1"
+    authors = [ "Team Scripted" ]
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 街机风小游戏/CTM，物品说明、提示与制作人员名单。
+- 语气活泼、节奏快；技能与物品名简短有力。
+- 保留玩家名、颜色码、数值和命令；专名统一。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
