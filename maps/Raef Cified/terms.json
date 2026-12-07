@@ -1,0 +1,4527 @@
+[
+  {
+    "source": "Phantom",
+    "target": "幻翼",
+    "type": "term"
+  },
+  {
+    "source": "Charged Creeper",
+    "target": "高压苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Silverfish",
+    "target": "蠹虫",
+    "type": "term"
+  },
+  {
+    "source": "Cave Spider",
+    "target": "洞穴蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Pigman",
+    "target": "僵尸猪灵",
+    "type": "term"
+  },
+  {
+    "source": "Magma Cube",
+    "target": "岩浆怪",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton",
+    "target": "凋灵骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Blaze",
+    "target": "烈焰人",
+    "type": "term"
+  },
+  {
+    "source": "Spider",
+    "target": "蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Creeper",
+    "target": "苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton",
+    "target": "骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Zombie",
+    "target": "僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Rememberence of What Once Was",
+    "target": "追忆往昔",
+    "type": "term"
+  },
+  {
+    "source": "Deific Fear",
+    "target": "神明之惧",
+    "type": "term"
+  },
+  {
+    "source": "Ither",
+    "target": "伊瑟",
+    "type": "name"
+  },
+  {
+    "source": "Calin's Zoo",
+    "target": "卡林的动物园",
+    "type": "term"
+  },
+  {
+    "source": "Dread",
+    "target": "恐惧",
+    "type": "term"
+  },
+  {
+    "source": "Silent Sculk",
+    "target": "寂静幽匿",
+    "type": "term"
+  },
+  {
+    "source": "Guardian",
+    "target": "守卫者",
+    "type": "term"
+  },
+  {
+    "source": "That One Ghast",
+    "target": "那只恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Spawner",
+    "target": "刷怪笼",
+    "type": "term"
+  },
+  {
+    "source": "Agape's Rune",
+    "target": "神爱符文",
+    "type": "term"
+  },
+  {
+    "source": "LB Invis Guardian",
+    "target": "隐身守卫者 (LB)",
+    "type": "term"
+  },
+  {
+    "source": "LB Invis Creeper",
+    "target": "隐身苦力怕 (LB)",
+    "type": "term"
+  },
+  {
+    "source": "Echthra's Rune",
+    "target": "仇敌符文",
+    "type": "term"
+  },
+  {
+    "source": "Magenta DMG",
+    "target": "洋红伤害",
+    "type": "term"
+  },
+  {
+    "source": "Ghost",
+    "target": "幽灵",
+    "type": "term"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "SlimeKing77777",
+    "type": "name"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "史莱姆之王77777",
+    "type": "name"
+  },
+  {
+    "source": "Antimagic Nervoid",
+    "target": "反魔法神经体",
+    "type": "term"
+  },
+  {
+    "source": "Blue C.O.R.E",
+    "target": "蓝色核心体",
+    "type": "term"
+  },
+  {
+    "source": "Depression Death Pot",
+    "target": "抑郁死亡之罐",
+    "type": "term"
+  },
+  {
+    "source": "Anti-Cheat Phantom",
+    "target": "反作弊幻翼",
+    "type": "term"
+  },
+  {
+    "source": "Eyes Looking In",
+    "target": "窥视之眼",
+    "type": "term"
+  },
+  {
+    "source": "Stunoid",
+    "target": "眩光体",
+    "type": "term"
+  },
+  {
+    "source": "hallucanoid",
+    "target": "幻视体",
+    "type": "term"
+  },
+  {
+    "source": "Punch Bastard",
+    "target": "殴打恶徒",
+    "type": "term"
+  },
+  {
+    "source": "Hopelessness",
+    "target": "绝望",
+    "type": "term"
+  },
+  {
+    "source": "KR",
+    "target": "克尔",
+    "type": "term"
+  },
+  {
+    "source": "Wrathful Gummy Bear",
+    "target": "暴怒软糖熊",
+    "type": "term"
+  },
+  {
+    "source": "wrathful",
+    "target": "暴怒的",
+    "type": "term"
+  },
+  {
+    "source": "alexscaves:boundroid",
+    "target": "束缚体",
+    "type": "term"
+  },
+  {
+    "source": "alexscaves:gummy_bear",
+    "target": "软糖熊",
+    "type": "term"
+  },
+  {
+    "source": "Aged Corpse",
+    "target": "古老尸骸",
+    "type": "term"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "黏液王77777",
+    "type": "name"
+  },
+  {
+    "source": "Reality Bender",
+    "target": "现实扭曲者",
+    "type": "term"
+  },
+  {
+    "source": "Murmur",
+    "target": "默语",
+    "type": "term"
+  },
+  {
+    "source": "End Time Spider",
+    "target": "终末之蛛",
+    "type": "term"
+  },
+  {
+    "source": "Crusher of Eons (Rocky Roller)",
+    "target": "万古粉碎者（磐岩滚轮）",
+    "type": "term"
+  },
+  {
+    "source": "Rocky Roller",
+    "target": "磐岩滚轮",
+    "type": "term"
+  },
+  {
+    "source": "Frowzy",
+    "target": "邋遢鬼",
+    "type": "term"
+  },
+  {
+    "source": "Punch Dude",
+    "target": "拳击手",
+    "type": "term"
+  },
+  {
+    "source": "Mistake",
+    "target": "米斯泰克",
+    "type": "term"
+  },
+  {
+    "source": "Closed Mind",
+    "target": "禁锢思想",
+    "type": "term"
+  },
+  {
+    "source": "Cruelty",
+    "target": "暴虐",
+    "type": "term"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "史莱姆国王77777",
+    "type": "name"
+  },
+  {
+    "source": "Yellow C.O.R.E",
+    "target": "黄色核心",
+    "type": "term"
+  },
+  {
+    "source": "Light Blue C.O.R.E",
+    "target": "浅蓝核心",
+    "type": "term"
+  },
+  {
+    "source": "Magenta C.O.R.E",
+    "target": "品红核心",
+    "type": "term"
+  },
+  {
+    "source": "Orange C.O.R.E",
+    "target": "橙色核心",
+    "type": "term"
+  },
+  {
+    "source": "White C.O.R.E",
+    "target": "白色核心",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Walker",
+    "target": "智脑行者",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Shooter",
+    "target": "智脑射手",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Crawler",
+    "target": "智脑爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Archer",
+    "target": "帕库利亚弓箭手",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Tank",
+    "target": "帕库利亚坦克",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Walker",
+    "target": "帕库利亚行者",
+    "type": "term"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "史莱姆王77777",
+    "type": "name"
+  },
+  {
+    "source": "Tank Wither",
+    "target": "坦克凋灵",
+    "type": "term"
+  },
+  {
+    "source": "alexscaves",
+    "target": "亚历克斯洞穴",
+    "type": "term"
+  },
+  {
+    "source": "Entropy Crawler",
+    "target": "熵爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Vulture of Endings",
+    "target": "终焉秃鹫",
+    "type": "term"
+  },
+  {
+    "source": "Soul Vulture",
+    "target": "灵魂秃鹫",
+    "type": "term"
+  },
+  {
+    "source": "End Time Traveler",
+    "target": "终末旅行者",
+    "type": "term"
+  },
+  {
+    "source": "Crusher of Eons (Rocky Roller)",
+    "target": "万古粉碎者（岩石滚筒）",
+    "type": "term"
+  },
+  {
+    "source": "Bathin Cultist",
+    "target": "巴辛信徒",
+    "type": "term"
+  },
+  {
+    "source": "Vanilla Blaze",
+    "target": "原版烈焰人",
+    "type": "term"
+  },
+  {
+    "source": "Bomb Pooper",
+    "target": "炸弹拉屎者",
+    "type": "term"
+  },
+  {
+    "source": "Buer's Watcher",
+    "target": "布尔的守望者",
+    "type": "term"
+  },
+  {
+    "source": "The Nefarious Antimagic Busta",
+    "target": "邪恶的反魔法破坏者",
+    "type": "term"
+  },
+  {
+    "source": "Centipede",
+    "target": "蜈蚣",
+    "type": "term"
+  },
+  {
+    "source": "Checkpoint",
+    "target": "检查点",
+    "type": "term"
+  },
+  {
+    "source": "End Time Swarmer",
+    "target": "末时蜂群",
+    "type": "term"
+  },
+  {
+    "source": "Bathin Cultist",
+    "target": "巴辛邪教徒",
+    "type": "term"
+  },
+  {
+    "source": "Lyney",
+    "target": "林尼",
+    "type": "name"
+  },
+  {
+    "source": "Freminet",
+    "target": "菲米尼",
+    "type": "name"
+  },
+  {
+    "source": "Lynette",
+    "target": "琳妮特",
+    "type": "name"
+  },
+  {
+    "source": "Pillager",
+    "target": "掠夺者",
+    "type": "term"
+  },
+  {
+    "source": "Green C.O.R.E",
+    "target": "绿色核心",
+    "type": "term"
+  },
+  {
+    "source": "Cyan C.O.R.E",
+    "target": "青色核心",
+    "type": "term"
+  },
+  {
+    "source": "Featherfall Combat Boots",
+    "target": "羽落战靴",
+    "type": "term"
+  },
+  {
+    "source": "Wannabe Elder Guardian",
+    "target": "仿生远古守卫者",
+    "type": "term"
+  },
+  {
+    "source": "Magenta DMG Ghost",
+    "target": "品红色伤害幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Spectere",
+    "target": "幽灵",
+    "type": "name"
+  },
+  {
+    "source": "The Monument",
+    "target": "上方的纪念碑",
+    "type": "term"
+  },
+  {
+    "source": "Fire Spider",
+    "target": "火蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Malfunction",
+    "target": "故障",
+    "type": "term"
+  },
+  {
+    "source": "Magenta Speed",
+    "target": "品红色速度",
+    "type": "term"
+  },
+  {
+    "source": "Gum Boomer",
+    "target": "胶姆爆破者",
+    "type": "term"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "史莱姆王者77777",
+    "type": "name"
+  },
+  {
+    "source": "Insane Prisoner",
+    "target": "疯狂囚徒",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Cap",
+    "target": "奇帽",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Pants",
+    "target": "奇裤",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Stone Sword",
+    "target": "永恒石剑",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Tunic",
+    "target": "奇罩衫",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Stone Pickaxe",
+    "target": "永恒石镐",
+    "type": "term"
+  },
+  {
+    "source": "Enflameo",
+    "target": "恩弗拉米奥",
+    "type": "term"
+  },
+  {
+    "source": "Burning Stick",
+    "target": "燃烧之棍",
+    "type": "term"
+  },
+  {
+    "source": "Dread",
+    "target": "恐怖",
+    "type": "term"
+  },
+  {
+    "source": "Silent Sculk Guardian",
+    "target": "沉默的幽匿监守者",
+    "type": "term"
+  },
+  {
+    "source": "LB Ghast",
+    "target": "LB恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Volt",
+    "target": "伏特",
+    "type": "term"
+  },
+  {
+    "source": "Devious Shocker",
+    "target": "狡诈电击者",
+    "type": "term"
+  },
+  {
+    "source": "Lightning Buster",
+    "target": "闪电破坏者",
+    "type": "term"
+  },
+  {
+    "source": "Lightning Bringer",
+    "target": "闪电使者",
+    "type": "term"
+  },
+  {
+    "source": "Salary Zombie",
+    "target": "薪水僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Salary Skeleton",
+    "target": "薪水骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Salary Spider",
+    "target": "薪水蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Tunic",
+    "target": "奇特束腰外衣",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Cap",
+    "target": "奇特帽子",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Archer",
+    "target": "佩丘里安弓箭手",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Walker",
+    "target": "佩丘里安行走者",
+    "type": "term"
+  },
+  {
+    "source": "Wrathful Actual Bear",
+    "target": "暴怒真熊",
+    "type": "term"
+  },
+  {
+    "source": "Caramel Hopper V2.0",
+    "target": "焦糖跳跃者 V2.0",
+    "type": "term"
+  },
+  {
+    "source": "Light Gray C.O.R.E",
+    "target": "浅灰核心",
+    "type": "term"
+  },
+  {
+    "source": "Temple of Buer",
+    "target": "布尔神殿",
+    "type": "term"
+  },
+  {
+    "source": "Watchers",
+    "target": "守望者",
+    "type": "term"
+  },
+  {
+    "source": "Arachnophobia",
+    "target": "蜘蛛恐惧",
+    "type": "term"
+  },
+  {
+    "source": "Failed Sacrifice",
+    "target": "失败的牺牲",
+    "type": "term"
+  },
+  {
+    "source": "Ascendent Sacrifice",
+    "target": "升华的牺牲",
+    "type": "term"
+  },
+  {
+    "source": "Alex's Mobs",
+    "target": "亚历克斯的生物",
+    "type": "term"
+  },
+  {
+    "source": "Alex's Caves",
+    "target": "亚历克斯的洞穴",
+    "type": "term"
+  },
+  {
+    "source": "Candlit Apprentence",
+    "target": "烛光学徒",
+    "type": "term"
+  },
+  {
+    "source": "Candlelit Apprentence",
+    "target": "烛光学徒",
+    "type": "term"
+  },
+  {
+    "source": "Rolling Snail",
+    "target": "滚动蜗牛",
+    "type": "term"
+  },
+  {
+    "source": "Maze Runner Pickaxe",
+    "target": "迷宫跑者镐",
+    "type": "term"
+  },
+  {
+    "source": "Dropbear",
+    "target": "坠熊",
+    "type": "term"
+  },
+  {
+    "source": "Terror",
+    "target": "恐怖",
+    "type": "term"
+  },
+  {
+    "source": "Magenta C.O.R.E",
+    "target": "洋红色核心",
+    "type": "term"
+  },
+  {
+    "source": "Funni Skeleton",
+    "target": "滑稽骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Pants",
+    "target": "奇特裤子",
+    "type": "term"
+  },
+  {
+    "source": "Peculiar Boots",
+    "target": "奇特靴子",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Brute",
+    "target": "猪灵蛮兵",
+    "type": "term"
+  },
+  {
+    "source": "Doomsday Skeleton",
+    "target": "末日骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Ensnaring Fangs",
+    "target": "诱捕尖牙",
+    "type": "term"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "斯莱姆金77777",
+    "type": "name"
+  },
+  {
+    "source": "Featherfall Combat Boots",
+    "target": "缓降战斗靴",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn's Thought Jewel",
+    "target": "林琳的思想宝石",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn",
+    "target": "林琳",
+    "type": "name"
+  },
+  {
+    "source": "Lynyette",
+    "target": "莉尼特",
+    "type": "name"
+  },
+  {
+    "source": "Recording: Mod Denied",
+    "target": "记录：模组被拒",
+    "type": "term"
+  },
+  {
+    "source": "Fremie",
+    "target": "弗蕾米",
+    "type": "name"
+  },
+  {
+    "source": "Aquamirae mod",
+    "target": "阿夸米瑞模组",
+    "type": "term"
+  },
+  {
+    "source": "Contracted Mole",
+    "target": "契约鼹鼠",
+    "type": "term"
+  },
+  {
+    "source": "House",
+    "target": "家族",
+    "type": "term"
+  },
+  {
+    "source": "Spider Swarm",
+    "target": "蛛群",
+    "type": "term"
+  },
+  {
+    "source": "Arachnophobia",
+    "target": "蛛惧",
+    "type": "term"
+  },
+  {
+    "source": "The Spiders",
+    "target": "蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "in the Walls",
+    "target": "在墙壁中",
+    "type": "term"
+  },
+  {
+    "source": "LG Cave Spider",
+    "target": "LG洞穴蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Those Who Answer",
+    "target": "应答者",
+    "type": "term"
+  },
+  {
+    "source": "Hymn of Calling",
+    "target": "召唤颂歌",
+    "type": "term"
+  },
+  {
+    "source": "Area Info Box",
+    "target": "区域信息框",
+    "type": "term"
+  },
+  {
+    "source": "LG Creeper",
+    "target": "LG苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Confusion",
+    "target": "混乱",
+    "type": "term"
+  },
+  {
+    "source": "LG Blaze",
+    "target": "LG烈焰人",
+    "type": "term"
+  },
+  {
+    "source": "Archiver",
+    "target": "档案员",
+    "type": "term"
+  },
+  {
+    "source": "Data Break",
+    "target": "数据破坏",
+    "type": "term"
+  },
+  {
+    "source": "LG Spider",
+    "target": "LG蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Pink Ghast",
+    "target": "粉色恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Electroshock Pillager",
+    "target": "电击掠夺者",
+    "type": "term"
+  },
+  {
+    "source": "Candelit Helper",
+    "target": "烛光助手",
+    "type": "term"
+  },
+  {
+    "source": "Whizz",
+    "target": "威兹",
+    "type": "name"
+  },
+  {
+    "source": "Magic Tutorial",
+    "target": "魔法教程",
+    "type": "term"
+  },
+  {
+    "source": "Uber Guardian",
+    "target": "超级守护者",
+    "type": "term"
+  },
+  {
+    "source": "Madness",
+    "target": "疯狂",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Boots",
+    "target": "永恒锁链靴",
+    "type": "term"
+  },
+  {
+    "source": "Red C.O.R.E",
+    "target": "红色核心",
+    "type": "term"
+  },
+  {
+    "source": "Black Selfishness",
+    "target": "黑色自私",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Wooden Sword",
+    "target": "永恒木剑",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Wooden Pickaxe",
+    "target": "永恒木镐",
+    "type": "term"
+  },
+  {
+    "source": "Red Guardian",
+    "target": "红色守护者",
+    "type": "term"
+  },
+  {
+    "source": "Magenta Speed Ghost",
+    "target": "洋红速度幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Spectere",
+    "target": "斯佩克特",
+    "type": "term"
+  },
+  {
+    "source": "Magenta HP Ghost",
+    "target": "洋红生命值幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Knockback",
+    "target": "击退",
+    "type": "term"
+  },
+  {
+    "source": "Resis Skele",
+    "target": "抵抗骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Orange Thorns Skele",
+    "target": "橙色荆棘骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Thorns",
+    "target": "荆棘",
+    "type": "term"
+  },
+  {
+    "source": "The Tugboat",
+    "target": "拖船",
+    "type": "term"
+  },
+  {
+    "source": "Return to Start",
+    "target": "返回起点",
+    "type": "term"
+  },
+  {
+    "source": "Wrathful Snow Leapord",
+    "target": "愤怒雪豹",
+    "type": "term"
+  },
+  {
+    "source": "Whizz",
+    "target": "威兹",
+    "type": "term"
+  },
+  {
+    "source": "Fremie Guardian",
+    "target": "弗雷米守护者",
+    "type": "term"
+  },
+  {
+    "source": "Wannabe Elder Guardian",
+    "target": "冒牌远古守卫",
+    "type": "term"
+  },
+  {
+    "source": "Licowitch",
+    "target": "利科女巫",
+    "type": "term"
+  },
+  {
+    "source": "Rodents in a Box (Corrodent)",
+    "target": "盒中啮齿动物（腐蚀鼠）",
+    "type": "term"
+  },
+  {
+    "source": "Magic Spectre",
+    "target": "魔法幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Box Rodent",
+    "target": "盒子鼠",
+    "type": "term"
+  },
+  {
+    "source": "The Nefarious Silent Busta",
+    "target": "邪恶沉默破坏者",
+    "type": "term"
+  },
+  {
+    "source": "Featherfall Combat Boots",
+    "target": "羽落战斗靴",
+    "type": "term"
+  },
+  {
+    "source": "Metalphobia",
+    "target": "梅塔尔福比亚",
+    "type": "term"
+  },
+  {
+    "source": "Doombot",
+    "target": "毁灭机器人",
+    "type": "term"
+  },
+  {
+    "source": "Storm Spirit",
+    "target": "风暴之灵",
+    "type": "term"
+  },
+  {
+    "source": "Swirl of Sachmis",
+    "target": "萨赫米斯漩涡",
+    "type": "term"
+  },
+  {
+    "source": "Sweet Dream",
+    "target": "甜梦",
+    "type": "term"
+  },
+  {
+    "source": "Umber Spider",
+    "target": "暗褐蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Villager",
+    "target": "僵尸村民",
+    "type": "term"
+  },
+  {
+    "source": "Archivist of Memory",
+    "target": "记忆档案员",
+    "type": "term"
+  },
+  {
+    "source": "Gummybear",
+    "target": "软糖熊",
+    "type": "term"
+  },
+  {
+    "source": "Gumbeeper",
+    "target": "软糖鸣蜂",
+    "type": "term"
+  },
+  {
+    "source": "Gumball Rusher",
+    "target": "口香糖球冲撞者",
+    "type": "term"
+  },
+  {
+    "source": "Stunoid",
+    "target": "斯图诺伊德",
+    "type": "term"
+  },
+  {
+    "source": "Actual Bear",
+    "target": "真熊",
+    "type": "term"
+  },
+  {
+    "source": "Caramel Hopper",
+    "target": "焦糖跳跃者",
+    "type": "term"
+  },
+  {
+    "source": "Depression KR",
+    "target": "抑郁 KR",
+    "type": "term"
+  },
+  {
+    "source": "Depression",
+    "target": "抑郁",
+    "type": "term"
+  },
+  {
+    "source": "Teletor",
+    "target": "泰勒托",
+    "type": "term"
+  },
+  {
+    "source": "Magicbane Magnetron",
+    "target": "魔法克星磁控管",
+    "type": "term"
+  },
+  {
+    "source": "Lightning Buster + Vex",
+    "target": "雷电破坏者 + 恼鬼",
+    "type": "term"
+  },
+  {
+    "source": "M O I S T Nervoid",
+    "target": "潮湿神经体",
+    "type": "term"
+  },
+  {
+    "source": "Dicer",
+    "target": "戴瑟",
+    "type": "name"
+  },
+  {
+    "source": "Caramel Cube",
+    "target": "焦糖块",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Stone Axe",
+    "target": "永恒石斧",
+    "type": "term"
+  },
+  {
+    "source": "Stone Axe",
+    "target": "石斧",
+    "type": "term"
+  },
+  {
+    "source": "Googly Man",
+    "target": "咕噜怪",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Hat",
+    "target": "永恒贤者帽",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Diamond Sword",
+    "target": "永恒钻石剑",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Robes",
+    "target": "永恒贤者长袍",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Leggings",
+    "target": "永恒贤者护腿",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Bow",
+    "target": "永恒之弓",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Boots",
+    "target": "永恒贤者靴子",
+    "type": "term"
+  },
+  {
+    "source": "Poggerty Gear",
+    "target": "波格蒂装备",
+    "type": "term"
+  },
+  {
+    "source": "Boss Info Box",
+    "target": "首领信息框",
+    "type": "term"
+  },
+  {
+    "source": "Cracked Blaze Spawner",
+    "target": "裂纹烈焰人刷怪笼",
+    "type": "term"
+  },
+  {
+    "source": "Ember",
+    "target": "余烬",
+    "type": "term"
+  },
+  {
+    "source": "Cracked Ghast Spawner",
+    "target": "裂纹恶魂刷怪笼",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Battlemage Helmet",
+    "target": "永恒战斗法师头盔",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Battlemage Boots",
+    "target": "永恒战斗法师靴子",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Battlemage Leggings",
+    "target": "永恒战斗法师护腿",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Battlemage Chestplate",
+    "target": "永恒战斗法师胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Rain World",
+    "target": "雨世界",
+    "type": "term"
+  },
+  {
+    "source": "Metroplis Threat",
+    "target": "大都会威胁",
+    "type": "term"
+  },
+  {
+    "source": "Lovely Arps",
+    "target": "可爱琶音",
+    "type": "term"
+  },
+  {
+    "source": "Upgraded Pillager",
+    "target": "强化掠夺者",
+    "type": "term"
+  },
+  {
+    "source": "Vindicator",
+    "target": "卫道士",
+    "type": "term"
+  },
+  {
+    "source": "Trident Stack",
+    "target": "三叉戟堆",
+    "type": "term"
+  },
+  {
+    "source": "Witch",
+    "target": "女巫",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Helmet",
+    "target": "永恒锁链头盔",
+    "type": "term"
+  },
+  {
+    "source": "Blue C.O.R.E",
+    "target": "蓝色核心",
+    "type": "term"
+  },
+  {
+    "source": "Monument Info Box",
+    "target": "纪念碑信息盒",
+    "type": "term"
+  },
+  {
+    "source": "Brown Courage",
+    "target": "棕色勇气",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Chestplate",
+    "target": "永恒锁链胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Leggings",
+    "target": "永恒锁链护腿",
+    "type": "term"
+  },
+  {
+    "source": "Rememberence of What Once Was",
+    "target": "往昔追忆",
+    "type": "term"
+  },
+  {
+    "source": "Mana Consuming Slug",
+    "target": "噬魔蛞蝓",
+    "type": "term"
+  },
+  {
+    "source": "Circus Raptor",
+    "target": "马戏团迅猛龙",
+    "type": "term"
+  },
+  {
+    "source": "Cliffhanger",
+    "target": "悬疑者",
+    "type": "term"
+  },
+  {
+    "source": "Dropbear",
+    "target": "落熊",
+    "type": "term"
+  },
+  {
+    "source": "Caniac",
+    "target": "卡尼亚克",
+    "type": "term"
+  },
+  {
+    "source": "Vallumraptor",
+    "target": "瓦卢姆迅猛龙",
+    "type": "term"
+  },
+  {
+    "source": "Trembler",
+    "target": "颤栗者",
+    "type": "term"
+  },
+  {
+    "source": "Funny Slug",
+    "target": "趣蛞蝓",
+    "type": "term"
+  },
+  {
+    "source": "Boundroid",
+    "target": "邦德罗伊德",
+    "type": "term"
+  },
+  {
+    "source": "Cliff Hanger",
+    "target": "悬疑者",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth",
+    "target": "影心",
+    "type": "term"
+  },
+  {
+    "source": "The Dark One",
+    "target": "暗主",
+    "type": "name"
+  },
+  {
+    "source": "Watcher",
+    "target": "守望者",
+    "type": "term"
+  },
+  {
+    "source": "Underzealot",
+    "target": "潜狂者",
+    "type": "term"
+  },
+  {
+    "source": "Husk",
+    "target": "尸壳",
+    "type": "term"
+  },
+  {
+    "source": "Failed Sacrifice",
+    "target": "失败的祭品",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth Zealot",
+    "target": "影心狂热者",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth Cruncher",
+    "target": "影心碾碎者",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth Corrodent",
+    "target": "影心腐蚀者",
+    "type": "term"
+  },
+  {
+    "source": "Blind Destroyer",
+    "target": "盲眼毁灭者",
+    "type": "term"
+  },
+  {
+    "source": "Doom Ghoul",
+    "target": "末日食尸鬼",
+    "type": "term"
+  },
+  {
+    "source": "Ascendant Sacrifice",
+    "target": "升格祭品",
+    "type": "term"
+  },
+  {
+    "source": "Purple C.O.R.E",
+    "target": "紫色核心",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth Journal",
+    "target": "影心日志",
+    "type": "term"
+  },
+  {
+    "source": "Antimagic",
+    "target": "反魔法",
+    "type": "term"
+  },
+  {
+    "source": "Nucleeper",
+    "target": "核跃者",
+    "type": "term"
+  },
+  {
+    "source": "Fungal Zombie",
+    "target": "真菌僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Light Gray C.O.R.E",
+    "target": "浅灰色核心",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Crawler",
+    "target": "智识爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Time Cruncher",
+    "target": "时间粉碎者",
+    "type": "term"
+  },
+  {
+    "source": "Snow Leapord",
+    "target": "雪豹",
+    "type": "term"
+  },
+  {
+    "source": "MADNESS",
+    "target": "疯狂",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:spider",
+    "target": "蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:cave_spider",
+    "target": "洞穴蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:skeleton",
+    "target": "骷髅",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:snowball",
+    "target": "雪球",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:guardian",
+    "target": "守卫者",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:ochre_froglight",
+    "target": "赭石蛙明灯",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:bow",
+    "target": "弓",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:tipped_arrow",
+    "target": "药水箭",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:golden_boots",
+    "target": "金靴子",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:golden_leggings",
+    "target": "金护腿",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:golden_chestplate",
+    "target": "金胸甲",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:unbreaking",
+    "target": "耐久",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:power",
+    "target": "力量",
+    "type": "term"
+  },
+  {
+    "source": "minecraft:punch",
+    "target": "击退",
+    "type": "term"
+  },
+  {
+    "source": "generic.movement_speed",
+    "target": "移动速度",
+    "type": "term"
+  },
+  {
+    "source": "Regina's Shorts",
+    "target": "蕾吉娜的短裤",
+    "type": "term"
+  },
+  {
+    "source": "Regina's Boots",
+    "target": "蕾吉娜的靴子",
+    "type": "term"
+  },
+  {
+    "source": "Eternal Leather Pants",
+    "target": "永恒皮裤",
+    "type": "term"
+  },
+  {
+    "source": "Vindictive Chainmail Helmet",
+    "target": "复仇链甲头盔",
+    "type": "term"
+  },
+  {
+    "source": "Vindictive Chainmail Chestplate",
+    "target": "复仇链甲胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Vindictive Chainmail Leggings",
+    "target": "复仇链甲护腿",
+    "type": "term"
+  },
+  {
+    "source": "Vindictive Chainmail Boots",
+    "target": "复仇链甲靴子",
+    "type": "term"
+  },
+  {
+    "source": "Pink C.O.R.E",
+    "target": "粉色核心",
+    "type": "term"
+  },
+  {
+    "source": "Phase Spider",
+    "target": "相位蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Vibin",
+    "target": "利维坦维宾",
+    "type": "name"
+  },
+  {
+    "source": "Regina",
+    "target": "雷吉娜",
+    "type": "name"
+  },
+  {
+    "source": "Cliffhanger",
+    "target": "悬念",
+    "type": "term"
+  },
+  {
+    "source": "Silent Nervoid",
+    "target": "静默神经体",
+    "type": "term"
+  },
+  {
+    "source": "Maze Runner Pickaxe",
+    "target": "迷宫奔跑者镐",
+    "type": "term"
+  },
+  {
+    "source": "Brain Buster",
+    "target": "碎脑者",
+    "type": "term"
+  },
+  {
+    "source": "Parched Nervoid",
+    "target": "干枯神经怪",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Walker",
+    "target": "佩克里安步行者",
+    "type": "term"
+  },
+  {
+    "source": "Gleaming Mite",
+    "target": "闪耀小虫",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Tank",
+    "target": "佩克里安坦克",
+    "type": "term"
+  },
+  {
+    "source": "Candelit Helper",
+    "target": "烛光帮手",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Archer",
+    "target": "佩克里安弓箭手",
+    "type": "term"
+  },
+  {
+    "source": "Zomburh",
+    "target": "赞布尔",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Walker",
+    "target": "智步行者",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Shooter",
+    "target": "智射手",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Helmet",
+    "target": "永恒锁链甲头盔",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Chestplate",
+    "target": "永恒锁链甲胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Leggings",
+    "target": "永恒锁链甲护腿",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Chainmail Boots",
+    "target": "永恒锁链甲靴子",
+    "type": "term"
+  },
+  {
+    "source": "Monument Wool Checker",
+    "target": "纪念碑羊毛检查者",
+    "type": "name"
+  },
+  {
+    "source": "Endermite",
+    "target": "末影螨",
+    "type": "term"
+  },
+  {
+    "source": "Illusioner",
+    "target": "幻术师",
+    "type": "term"
+  },
+  {
+    "source": "Evoker",
+    "target": "唤魔者",
+    "type": "term"
+  },
+  {
+    "source": "Slumbering Deity",
+    "target": "沉睡神祇",
+    "type": "name"
+  },
+  {
+    "source": "Swiftwind Boots",
+    "target": "疾风之靴",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Tunic",
+    "target": "疾风束衣",
+    "type": "term"
+  },
+  {
+    "source": "Impure Spirit",
+    "target": "浊魂",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Cap",
+    "target": "疾风之帽",
+    "type": "term"
+  },
+  {
+    "source": "Corpse Tank",
+    "target": "尸坦克",
+    "type": "term"
+  },
+  {
+    "source": "Corpse Quartermaster",
+    "target": "尸军需官",
+    "type": "term"
+  },
+  {
+    "source": "Winter Survivor",
+    "target": "冬日幸存者",
+    "type": "term"
+  },
+  {
+    "source": "Galena's Minion",
+    "target": "加莱纳的仆从",
+    "type": "term"
+  },
+  {
+    "source": "Flame of Agape",
+    "target": "圣爱之焰",
+    "type": "term"
+  },
+  {
+    "source": "Lime Ghast",
+    "target": "青柠恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Lime C.O.R.E",
+    "target": "青柠核心",
+    "type": "term"
+  },
+  {
+    "source": "Lesser Guardian",
+    "target": "次级守护者",
+    "type": "term"
+  },
+  {
+    "source": "Insane Magus",
+    "target": "狂妄法师",
+    "type": "term"
+  },
+  {
+    "source": "Eye of Echthra",
+    "target": "埃克思拉之眼",
+    "type": "term"
+  },
+  {
+    "source": "Mightshroom",
+    "target": "巨力菇",
+    "type": "term"
+  },
+  {
+    "source": "Spiderstrosity",
+    "target": "蛛形巨怪",
+    "type": "term"
+  },
+  {
+    "source": "Late Ramble",
+    "target": "迟暮漫游",
+    "type": "term"
+  },
+  {
+    "source": "Experiment #67 (Mightshroom)",
+    "target": "实验67号（巨力菇）",
+    "type": "term"
+  },
+  {
+    "source": "Jumbled Ley Line (Ramble)",
+    "target": "混乱灵脉（漫游）",
+    "type": "term"
+  },
+  {
+    "source": "Galena Lunary",
+    "target": "加莱娜·卢纳里",
+    "type": "name"
+  },
+  {
+    "source": "Yoggerty Gear",
+    "target": "约格蒂·吉尔",
+    "type": "name"
+  },
+  {
+    "source": "Bathin",
+    "target": "巴辛",
+    "type": "name"
+  },
+  {
+    "source": "Everlasting Battlemage Chestplate",
+    "target": "永恒的战斗法师胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Hat",
+    "target": "永恒的贤者帽",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Diamond Sword",
+    "target": "永恒的钻石剑",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Bow",
+    "target": "永恒的弓",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Robes",
+    "target": "永恒的贤者长袍",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Leggings",
+    "target": "永恒的贤者护腿",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Sage Boots",
+    "target": "永恒的贤者靴子",
+    "type": "term"
+  },
+  {
+    "source": "ebwizardry:battlemage_chestplate",
+    "target": "埃比巫术:战斗法师胸甲",
+    "type": "term"
+  },
+  {
+    "source": "galenaboss:galenaspawnlunatic",
+    "target": "加莱娜Boss:加莱娜生成狂暴",
+    "type": "term"
+  },
+  {
+    "source": "areainfo:infoblack",
+    "target": "区域信息:信息黑",
+    "type": "term"
+  },
+  {
+    "source": "galenaboss:galenaspawn",
+    "target": "加莱娜Boss:加莱娜生成",
+    "type": "term"
+  },
+  {
+    "source": "galenaboss:galenareset",
+    "target": "加莱娜Boss:加莱娜重置",
+    "type": "term"
+  },
+  {
+    "source": "Vex Slime",
+    "target": "恼鬼史莱姆",
+    "type": "term"
+  },
+  {
+    "source": "[LUNATIC]",
+    "target": "[狂暴]",
+    "type": "term"
+  },
+  {
+    "source": "[NORMAL]",
+    "target": "[普通]",
+    "type": "term"
+  },
+  {
+    "source": "Vindictive Chainmail Leggings",
+    "target": "复仇锁子甲护腿",
+    "type": "term"
+  },
+  {
+    "source": "Vindictive Chainmail Boots",
+    "target": "复仇锁子甲靴子",
+    "type": "term"
+  },
+  {
+    "source": "Eternal Leather Boots",
+    "target": "永恒皮革靴子",
+    "type": "term"
+  },
+  {
+    "source": "Eternal Leather Vest",
+    "target": "永恒皮革背心",
+    "type": "term"
+  },
+  {
+    "source": "Eternal Leather Cap",
+    "target": "永恒皮革帽子",
+    "type": "term"
+  },
+  {
+    "source": "Eternal Leather Pants",
+    "target": "永恒皮革裤子",
+    "type": "term"
+  },
+  {
+    "source": "Winter Survivor",
+    "target": "冬季幸存者",
+    "type": "term"
+  },
+  {
+    "source": "Winter Marksmen",
+    "target": "冬季神枪手",
+    "type": "term"
+  },
+  {
+    "source": "Unfathomable Destiny",
+    "target": "深不可测的命运",
+    "type": "term"
+  },
+  {
+    "source": "Lynyette",
+    "target": "莉奈特",
+    "type": "name"
+  },
+  {
+    "source": "astral_diamond",
+    "target": "星界钻石",
+    "type": "term"
+  },
+  {
+    "source": "ebwizardry",
+    "target": "EB魔法",
+    "type": "term"
+  },
+  {
+    "source": "The Visionary",
+    "target": "远见者",
+    "type": "term"
+  },
+  {
+    "source": "The Immortal",
+    "target": "不朽者",
+    "type": "term"
+  },
+  {
+    "source": "Stormy Canyon",
+    "target": "风暴峡谷",
+    "type": "term"
+  },
+  {
+    "source": "Nuclear Winter",
+    "target": "核冬天",
+    "type": "term"
+  },
+  {
+    "source": "Gloomsea Depths",
+    "target": "幽暗海深渊",
+    "type": "term"
+  },
+  {
+    "source": "Burnt Archives",
+    "target": "焦土档案馆",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Halls",
+    "target": "佩库里安大厅",
+    "type": "term"
+  },
+  {
+    "source": "Chenyu Steps",
+    "target": "陈玉阶梯",
+    "type": "term"
+  },
+  {
+    "source": "Brainy Shooter",
+    "target": "智慧射手",
+    "type": "term"
+  },
+  {
+    "source": "Corpse Captain",
+    "target": "尸骸船长",
+    "type": "term"
+  },
+  {
+    "source": "Corpse Parrot",
+    "target": "尸骸鹦鹉",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Pants",
+    "target": "迅风护腿",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Cap",
+    "target": "迅风帽",
+    "type": "term"
+  },
+  {
+    "source": "Miasimic Shocker",
+    "target": "瘴气电击者",
+    "type": "term"
+  },
+  {
+    "source": "Lakebound Catcher",
+    "target": "湖缚猎手",
+    "type": "term"
+  },
+  {
+    "source": "Disciple of Changsheng",
+    "target": "长生门徒",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Boots",
+    "target": "迅风靴",
+    "type": "term"
+  },
+  {
+    "source": "Divine Protector",
+    "target": "神圣守护者",
+    "type": "term"
+  },
+  {
+    "source": "Agape Manifestation",
+    "target": "神爱显化",
+    "type": "term"
+  },
+  {
+    "source": "Sumerian Baku",
+    "target": "苏美尔貘",
+    "type": "term"
+  },
+  {
+    "source": "Morphing Thought",
+    "target": "变幻思维",
+    "type": "term"
+  },
+  {
+    "source": "Prismatic Block",
+    "target": "棱镜方块",
+    "type": "term"
+  },
+  {
+    "source": "Electroblob's Wizardy Redux",
+    "target": "电球魔法复刻",
+    "type": "term"
+  },
+  {
+    "source": "Pink Block",
+    "target": "粉色方块",
+    "type": "term"
+  },
+  {
+    "source": "Opposing Force",
+    "target": "对立势力",
+    "type": "term"
+  },
+  {
+    "source": "Slimey Yellow Bloc",
+    "target": "粘性黄块",
+    "type": "term"
+  },
+  {
+    "source": "Mapmaker Thoughts",
+    "target": "地图制作者思考",
+    "type": "term"
+  },
+  {
+    "source": "Rules",
+    "target": "规则",
+    "type": "term"
+  },
+  {
+    "source": "Map Intro",
+    "target": "地图介绍",
+    "type": "term"
+  },
+  {
+    "source": "Mod Check",
+    "target": "模组检查",
+    "type": "term"
+  },
+  {
+    "source": "Block with Eye",
+    "target": "带眼方块",
+    "type": "term"
+  },
+  {
+    "source": "More Critters",
+    "target": "更多生物",
+    "type": "term"
+  },
+  {
+    "source": "Blue Moss Block",
+    "target": "蓝色苔藓方块",
+    "type": "term"
+  },
+  {
+    "source": "Species",
+    "target": "物种",
+    "type": "term"
+  },
+  {
+    "source": "Map Credits",
+    "target": "地图制作名单",
+    "type": "term"
+  },
+  {
+    "source": "Start the Map",
+    "target": "启动地图",
+    "type": "term"
+  },
+  {
+    "source": "Pepperment",
+    "target": "薄荷",
+    "type": "term"
+  },
+  {
+    "source": "Balloon Rat",
+    "target": "气球老鼠",
+    "type": "term"
+  },
+  {
+    "source": "Mimic Cube",
+    "target": "模仿方块",
+    "type": "term"
+  },
+  {
+    "source": "Guster",
+    "target": "古斯特",
+    "type": "term"
+  },
+  {
+    "source": "Echthra",
+    "target": "埃克特拉",
+    "type": "name"
+  },
+  {
+    "source": "Vesper + Skeleton",
+    "target": "暮色骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Bathin's Shield",
+    "target": "巴辛之盾",
+    "type": "term"
+  },
+  {
+    "source": "Flame of Agape",
+    "target": "圣爱之火",
+    "type": "term"
+  },
+  {
+    "source": "Deep Sea Slug",
+    "target": "深海蛞蝓",
+    "type": "term"
+  },
+  {
+    "source": "Seabound Master",
+    "target": "海界主宰",
+    "type": "term"
+  },
+  {
+    "source": "Seabound Avian",
+    "target": "海界飞禽",
+    "type": "term"
+  },
+  {
+    "source": "Seabound Brute",
+    "target": "海界蛮兽",
+    "type": "term"
+  },
+  {
+    "source": "Seabound Charger",
+    "target": "海界冲锋者",
+    "type": "term"
+  },
+  {
+    "source": "Seabound Cutlassman",
+    "target": "海界短刀手",
+    "type": "term"
+  },
+  {
+    "source": "Insane Magus",
+    "target": "癫狂术士",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn",
+    "target": "琳琳",
+    "type": "name"
+  },
+  {
+    "source": "Lynyette",
+    "target": "琳妮特",
+    "type": "name"
+  },
+  {
+    "source": "Galena",
+    "target": "加莱娜",
+    "type": "name"
+  },
+  {
+    "source": "Black C.O.R.E",
+    "target": "黑色核心",
+    "type": "term"
+  },
+  {
+    "source": "Fantasia Carnival",
+    "target": "幻梦嘉年华",
+    "type": "term"
+  },
+  {
+    "source": "Doomguardian Tank",
+    "target": "末日守卫坦克",
+    "type": "term"
+  },
+  {
+    "source": "Catwalks of Doom",
+    "target": "末日猫道",
+    "type": "term"
+  },
+  {
+    "source": "Maze of Mystery (of Doom)",
+    "target": "末日神秘迷宫",
+    "type": "term"
+  },
+  {
+    "source": "Magic Crystals",
+    "target": "魔法水晶",
+    "type": "term"
+  },
+  {
+    "source": "Galena Guardian",
+    "target": "加莱娜守卫",
+    "type": "term"
+  },
+  {
+    "source": "Galena Magentron",
+    "target": "加莱娜磁能体",
+    "type": "term"
+  },
+  {
+    "source": "The Persecutor's Blessing",
+    "target": "迫害者的祝福",
+    "type": "term"
+  },
+  {
+    "source": "The Judge's Blessing",
+    "target": "审判者的祝福",
+    "type": "term"
+  },
+  {
+    "source": "The Jailor's Blessing",
+    "target": "狱卒的祝福",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn's Blessing",
+    "target": "琳琳的祝福",
+    "type": "term"
+  },
+  {
+    "source": "Galena Invul Time",
+    "target": "加莱娜无敌时间",
+    "type": "term"
+  },
+  {
+    "source": "Lunatic Galena Trophy",
+    "target": "疯狂加莱娜奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Antimagic Shield",
+    "target": "反魔法护盾",
+    "type": "term"
+  },
+  {
+    "source": "Galenaian Nervoid",
+    "target": "加莱娜神经体",
+    "type": "term"
+  },
+  {
+    "source": "Galenaian Teletor",
+    "target": "加莱娜传送者",
+    "type": "term"
+  },
+  {
+    "source": "Hived Miragefly",
+    "target": "蜂巢幻影蝇",
+    "type": "term"
+  },
+  {
+    "source": "Digital Stunoid",
+    "target": "数字眩晕体",
+    "type": "term"
+  },
+  {
+    "source": "Toxic Zombie",
+    "target": "剧毒僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Unfathomable Destiny (Nucleeper)",
+    "target": "深不可测的命运（核爬行者）",
+    "type": "term"
+  },
+  {
+    "source": "Stray Bomber",
+    "target": "流浪轰炸者",
+    "type": "term"
+  },
+  {
+    "source": "Frigid Crawler",
+    "target": "严寒爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Frigid Hunter",
+    "target": "严寒猎人",
+    "type": "term"
+  },
+  {
+    "source": "Wandering Explosive",
+    "target": "游荡爆破者",
+    "type": "term"
+  },
+  {
+    "source": "Sleet Swarmer",
+    "target": "冰雹群袭者",
+    "type": "term"
+  },
+  {
+    "source": "Winter Marksman",
+    "target": "冬季神枪手",
+    "type": "term"
+  },
+  {
+    "source": "Spooky Spider",
+    "target": "幽灵蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Snowflake Spider",
+    "target": "雪花蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Froststalker",
+    "target": "霜冻潜行者",
+    "type": "term"
+  },
+  {
+    "source": "Vanilla Creeper",
+    "target": "原版苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Ghast",
+    "target": "恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Mole Archivest",
+    "target": "鼹鼠档案员",
+    "type": "term"
+  },
+  {
+    "source": "underzealot",
+    "target": "地下狂热者",
+    "type": "term"
+  },
+  {
+    "source": "corrodent",
+    "target": "腐蚀者",
+    "type": "term"
+  },
+  {
+    "source": "vesper",
+    "target": "维斯帕",
+    "type": "term"
+  },
+  {
+    "source": "Moleian Vest",
+    "target": "鼹鼠背心",
+    "type": "term"
+  },
+  {
+    "source": "Moleian Boots",
+    "target": "鼹鼠靴",
+    "type": "term"
+  },
+  {
+    "source": "Moleian Cap",
+    "target": "鼹鼠帽",
+    "type": "term"
+  },
+  {
+    "source": "Inferno Diggertron",
+    "target": "地狱掘地机",
+    "type": "term"
+  },
+  {
+    "source": "Age Swarmer",
+    "target": "纪元蜂拥者",
+    "type": "term"
+  },
+  {
+    "source": "Claws of Erosion",
+    "target": "侵蚀之爪",
+    "type": "term"
+  },
+  {
+    "source": "Winged Sentry",
+    "target": "翼哨兵",
+    "type": "term"
+  },
+  {
+    "source": "Corpse Mate",
+    "target": "尸偶",
+    "type": "term"
+  },
+  {
+    "source": "Deep Sea Shocker",
+    "target": "深海震击者",
+    "type": "term"
+  },
+  {
+    "source": "Guardian",
+    "target": "守护者",
+    "type": "term"
+  },
+  {
+    "source": "Slug",
+    "target": "蛞蝓",
+    "type": "term"
+  },
+  {
+    "source": "Insane Sorcerer",
+    "target": "疯狂术士",
+    "type": "term"
+  },
+  {
+    "source": "Galena's Minion (Skeleton)",
+    "target": "加莱娜的爪牙（骷髅）",
+    "type": "term"
+  },
+  {
+    "source": "Galena's Minion (Zombie)",
+    "target": "加莱娜的爪牙（僵尸）",
+    "type": "term"
+  },
+  {
+    "source": "Straddler Duo",
+    "target": "斯特拉德勒双人组",
+    "type": "term"
+  },
+  {
+    "source": "Basic Skeleton",
+    "target": "基本骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Basic Zombie",
+    "target": "基本僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Straddler",
+    "target": "斯特拉德勒",
+    "type": "term"
+  },
+  {
+    "source": "Duo",
+    "target": "杜欧",
+    "type": "term"
+  },
+  {
+    "source": "Amy Steelbrain",
+    "target": "艾米·钢脑",
+    "type": "name"
+  },
+  {
+    "source": "Calin",
+    "target": "卡林",
+    "type": "name"
+  },
+  {
+    "source": "Bowriel Strongarm",
+    "target": "鲍瑞尔·强臂",
+    "type": "name"
+  },
+  {
+    "source": "Mr. Svarog",
+    "target": "斯瓦罗格先生",
+    "type": "name"
+  },
+  {
+    "source": "Clara",
+    "target": "克拉拉",
+    "type": "name"
+  },
+  {
+    "source": "The Moles",
+    "target": "鼹鼠帮",
+    "type": "term"
+  },
+  {
+    "source": "Edsel",
+    "target": "埃德塞尔",
+    "type": "name"
+  },
+  {
+    "source": "Cimim",
+    "target": "奇米姆",
+    "type": "name"
+  },
+  {
+    "source": "Retsopmi",
+    "target": "瑞特索普米",
+    "type": "name"
+  },
+  {
+    "source": "Dark Pit",
+    "target": "暗渊",
+    "type": "name"
+  },
+  {
+    "source": "Mr. Grumpy Pants",
+    "target": "暴躁裤先生",
+    "type": "name"
+  },
+  {
+    "source": "Moleian Vest",
+    "target": "鼹鼠式背心",
+    "type": "term"
+  },
+  {
+    "source": "Umber Watcher",
+    "target": "幽影守望者",
+    "type": "term"
+  },
+  {
+    "source": "Cirno",
+    "target": "琪露诺",
+    "type": "name"
+  },
+  {
+    "source": "Cirno's Wings",
+    "target": "琪露诺之翼",
+    "type": "term"
+  },
+  {
+    "source": "Kokomi",
+    "target": "珊瑚宫心海",
+    "type": "name"
+  },
+  {
+    "source": "Gorou",
+    "target": "五郎",
+    "type": "name"
+  },
+  {
+    "source": "Yellow C.O.R.E",
+    "target": "黄色C.O.R.E",
+    "type": "term"
+  },
+  {
+    "source": "Punchy Punchy",
+    "target": "重击手",
+    "type": "term"
+  },
+  {
+    "source": "Natasha",
+    "target": "娜塔莎",
+    "type": "name"
+  },
+  {
+    "source": "Moleian Vest",
+    "target": "鼹鼠人背心",
+    "type": "term"
+  },
+  {
+    "source": "Moleian Pants",
+    "target": "鼹鼠人裤子",
+    "type": "term"
+  },
+  {
+    "source": "Belobog",
+    "target": "贝洛伯格",
+    "type": "name"
+  },
+  {
+    "source": "geomarrow",
+    "target": "地髓",
+    "type": "term"
+  },
+  {
+    "source": "Jumbled Ley Line",
+    "target": "纷乱地脉",
+    "type": "term"
+  },
+  {
+    "source": "Ramble",
+    "target": "漫游",
+    "type": "term"
+  },
+  {
+    "source": "Prototype Bathin",
+    "target": "原型巴辛",
+    "type": "term"
+  },
+  {
+    "source": "Quake",
+    "target": "震颤",
+    "type": "term"
+  },
+  {
+    "source": "Vesper",
+    "target": "维斯帕",
+    "type": "term"
+  },
+  {
+    "source": "Silent Nervoid",
+    "target": "寂声神经体",
+    "type": "term"
+  },
+  {
+    "source": "Mungus",
+    "target": "蒙格斯",
+    "type": "term"
+  },
+  {
+    "source": "Umber Ransacker",
+    "target": "赭石掠夺者",
+    "type": "term"
+  },
+  {
+    "source": "Galena's Mungus",
+    "target": "加莱娜的蒙格斯",
+    "type": "term"
+  },
+  {
+    "source": "Swiftstrike Tengu Feather",
+    "target": "迅击天狗羽",
+    "type": "term"
+  },
+  {
+    "source": "Lunatic Bathin Trophy",
+    "target": "狂人巴辛奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Freed Ladybug",
+    "target": "自由瓢虫",
+    "type": "term"
+  },
+  {
+    "source": "Freed Frost Raptor",
+    "target": "冰霜猛禽",
+    "type": "term"
+  },
+  {
+    "source": "Magic Consuming Hunter",
+    "target": "魔法吞噬猎人",
+    "type": "term"
+  },
+  {
+    "source": "Miragefly",
+    "target": "幻影蝇",
+    "type": "term"
+  },
+  {
+    "source": "Roaming Zombie",
+    "target": "游荡僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Miragehive Zombie",
+    "target": "幻影蜂巢僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Bonecrusher Zombie",
+    "target": "碎骨僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Spell Card: Hax Sign ~ Spam Bullets",
+    "target": "符卡：Hax符号 ~ 弹幕轰炸",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Virus",
+    "target": "僵尸病毒",
+    "type": "term"
+  },
+  {
+    "source": "Touhou Project",
+    "target": "东方Project",
+    "type": "term"
+  },
+  {
+    "source": "Ten Desires",
+    "target": "东方神灵庙",
+    "type": "term"
+  },
+  {
+    "source": "1CC",
+    "target": "一次通关",
+    "type": "term"
+  },
+  {
+    "source": "Agape",
+    "target": "阿加佩",
+    "type": "name"
+  },
+  {
+    "source": "Nuclear Projectiles",
+    "target": "核弹头",
+    "type": "term"
+  },
+  {
+    "source": "Miragefly Eggs",
+    "target": "幻影蝇卵",
+    "type": "term"
+  },
+  {
+    "source": "Firefly",
+    "target": "萤火虫",
+    "type": "term"
+  },
+  {
+    "source": "Circus Entrence",
+    "target": "马戏团入口",
+    "type": "term"
+  },
+  {
+    "source": "Monument Wool Checker",
+    "target": "纪念碑羊毛检查器",
+    "type": "term"
+  },
+  {
+    "source": "Shadowed Star",
+    "target": "暗影之星",
+    "type": "term"
+  },
+  {
+    "source": "Googly Summon Sigil",
+    "target": "古利召唤印记",
+    "type": "term"
+  },
+  {
+    "source": "Galena Summon Sigil",
+    "target": "加莱娜召唤印记",
+    "type": "term"
+  },
+  {
+    "source": "Galena Mob Thought",
+    "target": "加莱娜生物思想",
+    "type": "term"
+  },
+  {
+    "source": "Galena Guardian Point",
+    "target": "加莱娜守护点",
+    "type": "term"
+  },
+  {
+    "source": "Nuclear Hole",
+    "target": "核洞",
+    "type": "term"
+  },
+  {
+    "source": "Googly Summon Brain",
+    "target": "古利召唤大脑",
+    "type": "term"
+  },
+  {
+    "source": "Googly Brain",
+    "target": "古利大脑",
+    "type": "term"
+  },
+  {
+    "source": "Bo",
+    "target": "博",
+    "type": "name"
+  },
+  {
+    "source": "Joe",
+    "target": "乔",
+    "type": "name"
+  },
+  {
+    "source": "Dough",
+    "target": "多",
+    "type": "name"
+  },
+  {
+    "source": "Emergence Point",
+    "target": "出现点",
+    "type": "term"
+  },
+  {
+    "source": "Brain of The Ancient Clanker",
+    "target": "古代克兰克的大脑",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Sigil",
+    "target": "僵尸印记",
+    "type": "term"
+  },
+  {
+    "source": "Eldritch Sigil",
+    "target": "怪诞印记",
+    "type": "term"
+  },
+  {
+    "source": "Dragon Mouth",
+    "target": "龙口",
+    "type": "term"
+  },
+  {
+    "source": "Research Machine",
+    "target": "研究机器",
+    "type": "term"
+  },
+  {
+    "source": "Silver Wolf",
+    "target": "银狼",
+    "type": "term"
+  },
+  {
+    "source": "Blade",
+    "target": "刃",
+    "type": "term"
+  },
+  {
+    "source": "Kafka",
+    "target": "卡夫卡",
+    "type": "name"
+  },
+  {
+    "source": "Fremie's Thought Jewel",
+    "target": "弗蕾米的思想宝石",
+    "type": "term"
+  },
+  {
+    "source": "Circus Checker",
+    "target": "马戏团检查器",
+    "type": "term"
+  },
+  {
+    "source": "Lynyette's Thought Jewel",
+    "target": "莱尼特的思想宝石",
+    "type": "term"
+  },
+  {
+    "source": "Recording: Mod Denied",
+    "target": "模组拒绝记录",
+    "type": "term"
+  },
+  {
+    "source": "Potion of Resistance",
+    "target": "抗性药水",
+    "type": "term"
+  },
+  {
+    "source": "Calin \"Bowriel\" Erosol",
+    "target": "卡林 \"鲍里尔\" 埃罗索尔",
+    "type": "name"
+  },
+  {
+    "source": "Galena Security",
+    "target": "加莱娜安全",
+    "type": "term"
+  },
+  {
+    "source": "Cyan Courage",
+    "target": "青色勇气",
+    "type": "term"
+  },
+  {
+    "source": "Fishie Vibin",
+    "target": "鱼儿律动",
+    "type": "term"
+  },
+  {
+    "source": "Focalors",
+    "target": "福卡洛斯",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Vibin",
+    "target": "利维坦律动",
+    "type": "term"
+  },
+  {
+    "source": "Egeria",
+    "target": "厄革里亚",
+    "type": "term"
+  },
+  {
+    "source": "Mystery Maze Checker",
+    "target": "神秘迷宫检查器",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn's Thought Jewel",
+    "target": "林林的思想宝石",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn",
+    "target": "林林",
+    "type": "name"
+  },
+  {
+    "source": "Fuwina",
+    "target": "芙薇娜",
+    "type": "name"
+  },
+  {
+    "source": "Brain Buster",
+    "target": "大脑破坏者",
+    "type": "term"
+  },
+  {
+    "source": "Generative Domes",
+    "target": "生成穹顶",
+    "type": "term"
+  },
+  {
+    "source": "Tower of Sweets",
+    "target": "甜蜜塔",
+    "type": "term"
+  },
+  {
+    "source": "The End Times",
+    "target": "末日时分",
+    "type": "term"
+  },
+  {
+    "source": "The Shadow Star",
+    "target": "暗影之星",
+    "type": "term"
+  },
+  {
+    "source": "Gray Hope",
+    "target": "灰色希望",
+    "type": "term"
+  },
+  {
+    "source": "Temple to Buer",
+    "target": "布尔神庙",
+    "type": "term"
+  },
+  {
+    "source": "Burrowing in the Walls",
+    "target": "墙中潜行",
+    "type": "term"
+  },
+  {
+    "source": "Hook's Watcher",
+    "target": "霍克的守望者",
+    "type": "term"
+  },
+  {
+    "source": "Flying Pooper",
+    "target": "飞翔粪虫",
+    "type": "term"
+  },
+  {
+    "source": "Candy Spellcaster",
+    "target": "糖果咒术师",
+    "type": "term"
+  },
+  {
+    "source": "Peppermint's Revenge",
+    "target": "薄荷的复仇",
+    "type": "term"
+  },
+  {
+    "source": "Teletor",
+    "target": "电视者",
+    "type": "term"
+  },
+  {
+    "source": "Doombot",
+    "target": "厄运机器人",
+    "type": "term"
+  },
+  {
+    "source": "Fantasia Carnival",
+    "target": "幻想嘉年华",
+    "type": "term"
+  },
+  {
+    "source": "Lime C.O.R.E",
+    "target": "酸橙核心",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Tunic",
+    "target": "疾风束腰外衣",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Boots",
+    "target": "疾风靴",
+    "type": "term"
+  },
+  {
+    "source": "Archive Spider",
+    "target": "档案蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Book Biter",
+    "target": "噬书者",
+    "type": "term"
+  },
+  {
+    "source": "The Sinner",
+    "target": "罪者",
+    "type": "term"
+  },
+  {
+    "source": "AdieCraft",
+    "target": "阿迪克拉夫特",
+    "type": "term"
+  },
+  {
+    "source": "Flickering Flame",
+    "target": "闪烁之焰",
+    "type": "term"
+  },
+  {
+    "source": "Dropping Devil",
+    "target": "坠落恶魔",
+    "type": "term"
+  },
+  {
+    "source": "Glutton of Knowledge",
+    "target": "知识饕餮",
+    "type": "term"
+  },
+  {
+    "source": "Candlelit Spitter",
+    "target": "烛光喷吐者",
+    "type": "term"
+  },
+  {
+    "source": "Devouring Sentinel",
+    "target": "吞噬哨兵",
+    "type": "term"
+  },
+  {
+    "source": "Light Blue C.O.R.E",
+    "target": "浅蓝色核心",
+    "type": "term"
+  },
+  {
+    "source": "Moleian Pants",
+    "target": "鼹鼠裤",
+    "type": "term"
+  },
+  {
+    "source": "The Heart",
+    "target": "心核",
+    "type": "term"
+  },
+  {
+    "source": "The Googly Man",
+    "target": "古利人",
+    "type": "term"
+  },
+  {
+    "source": "Star Bat",
+    "target": "星蝠",
+    "type": "term"
+  },
+  {
+    "source": "Heart of the Googly Man",
+    "target": "古利之心",
+    "type": "term"
+  },
+  {
+    "source": "Shadowed Nervoid",
+    "target": "暗影神经体",
+    "type": "term"
+  },
+  {
+    "source": "Shadowed Star Walker",
+    "target": "暗影星行者",
+    "type": "term"
+  },
+  {
+    "source": "Shadowed Star Spectre",
+    "target": "暗影星幽",
+    "type": "term"
+  },
+  {
+    "source": "Supernova Busta",
+    "target": "超新星爆破者",
+    "type": "term"
+  },
+  {
+    "source": "Delusionfly?",
+    "target": "幻惑蝇？",
+    "type": "term"
+  },
+  {
+    "source": "Mirage Creeper",
+    "target": "幻影苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Mirage Ramchu",
+    "target": "幻影拉姆丘",
+    "type": "term"
+  },
+  {
+    "source": "Mirage Gravedigger",
+    "target": "幻影掘墓人",
+    "type": "term"
+  },
+  {
+    "source": "Shadowfish Mirage",
+    "target": "影鱼幻影",
+    "type": "term"
+  },
+  {
+    "source": "Stray Nightmare",
+    "target": "流浪噩梦",
+    "type": "term"
+  },
+  {
+    "source": "Ephemeral Avian",
+    "target": "瞬羽鸟",
+    "type": "term"
+  },
+  {
+    "source": "Umber Spider",
+    "target": "棕蛛",
+    "type": "term"
+  },
+  {
+    "source": "Moon Fragment",
+    "target": "月之碎片",
+    "type": "term"
+  },
+  {
+    "source": "Big Bang Busta",
+    "target": "星爆破坏者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Zombie",
+    "target": "数码僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Digital Spider",
+    "target": "数码蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Digital Creeper",
+    "target": "数码苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Digital Spectre",
+    "target": "数码幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Digital Straddler",
+    "target": "数码跨骑者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Snow Leopard",
+    "target": "数码雪豹",
+    "type": "term"
+  },
+  {
+    "source": "Digital Grizzly Bear",
+    "target": "数码灰熊",
+    "type": "term"
+  },
+  {
+    "source": "Digital Froststalker",
+    "target": "数码霜行者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Guster",
+    "target": "数码风袭者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Rocky Roller",
+    "target": "数码岩滚者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Anaconda",
+    "target": "数码蟒蛇",
+    "type": "term"
+  },
+  {
+    "source": "Digital Dicer",
+    "target": "数码骰子怪",
+    "type": "term"
+  },
+  {
+    "source": "Digital Ladybug",
+    "target": "数码瓢虫",
+    "type": "term"
+  },
+  {
+    "source": "Digital Rambler",
+    "target": "数码漫游者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Slug",
+    "target": "数码蛞蝓",
+    "type": "term"
+  },
+  {
+    "source": "Digital Trembler",
+    "target": "数码颤抖者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Volt",
+    "target": "数码伏特",
+    "type": "term"
+  },
+  {
+    "source": "Digital Underzealot",
+    "target": "数码地底狂热者",
+    "type": "term"
+  },
+  {
+    "source": "NyxTheshield",
+    "target": "尼克斯盾",
+    "type": "name"
+  },
+  {
+    "source": "Mario and Luigi Bowser's Inside Story",
+    "target": "马力欧与路易吉的库巴内部故事",
+    "type": "term"
+  },
+  {
+    "source": "Anti-Cheat Ghast",
+    "target": "反作弊恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Magenta HP Ghost",
+    "target": "洋红生命幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Magenta DMG Ghost",
+    "target": "洋红伤害幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Metalphobia KR",
+    "target": "金属恐惧症KR",
+    "type": "term"
+  },
+  {
+    "source": "Cracked Blaze Spawner",
+    "target": "裂纹烈焰刷怪笼",
+    "type": "term"
+  },
+  {
+    "source": "Red Ghast",
+    "target": "红色恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Echthra's Echo",
+    "target": "埃克特拉的回声",
+    "type": "term"
+  },
+  {
+    "source": "Wither",
+    "target": "凋灵",
+    "type": "term"
+  },
+  {
+    "source": "Beyond the Warped Fear",
+    "target": "超越扭曲恐惧",
+    "type": "term"
+  },
+  {
+    "source": "Dawn",
+    "target": "黎明",
+    "type": "term"
+  },
+  {
+    "source": "Accpetence",
+    "target": "接受",
+    "type": "term"
+  },
+  {
+    "source": "Hope",
+    "target": "希望",
+    "type": "term"
+  },
+  {
+    "source": "Unburdened",
+    "target": "无负担",
+    "type": "term"
+  },
+  {
+    "source": "???",
+    "target": "???",
+    "type": "term"
+  },
+  {
+    "source": "Neuvi's Blessing",
+    "target": "纽维的祝福",
+    "type": "term"
+  },
+  {
+    "source": "Lynryn's Blessing",
+    "target": "林瑞恩的祝福",
+    "type": "term"
+  },
+  {
+    "source": "Wisely's Blessing",
+    "target": "威斯利的祝福",
+    "type": "term"
+  },
+  {
+    "source": "Fuwina's Blessing",
+    "target": "富维娜的祝福",
+    "type": "term"
+  },
+  {
+    "source": "Regina's Vest",
+    "target": "雷吉娜的背心",
+    "type": "term"
+  },
+  {
+    "source": "Regina's Boots",
+    "target": "雷吉娜的靴子",
+    "type": "term"
+  },
+  {
+    "source": "Regina's Cap",
+    "target": "雷吉娜的帽子",
+    "type": "term"
+  },
+  {
+    "source": "Regina's Shorts",
+    "target": "雷吉娜的短裤",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwind Pants",
+    "target": "迅风裤",
+    "type": "term"
+  },
+  {
+    "source": "Doomfish",
+    "target": "厄运鱼",
+    "type": "term"
+  },
+  {
+    "source": "Circusfreaks",
+    "target": "马戏团怪胎",
+    "type": "term"
+  },
+  {
+    "source": "Mystery Maze Checker",
+    "target": "神秘迷宫检查者",
+    "type": "term"
+  },
+  {
+    "source": "Moleian Boots",
+    "target": "鼹人靴",
+    "type": "term"
+  },
+  {
+    "source": "Cimim",
+    "target": "西米姆",
+    "type": "name"
+  },
+  {
+    "source": "Retsopmi",
+    "target": "雷佐普米",
+    "type": "name"
+  },
+  {
+    "source": "SlimeKing77777",
+    "target": "史莱姆王77777",
+    "type": "term"
+  },
+  {
+    "source": "Fremie",
+    "target": "弗雷米",
+    "type": "name"
+  },
+  {
+    "source": "Lynyette",
+    "target": "林内特",
+    "type": "name"
+  },
+  {
+    "source": "Bathin the Immortal",
+    "target": "不朽者巴辛",
+    "type": "name"
+  },
+  {
+    "source": "Doomguardian Tank",
+    "target": "毁灭守护者坦克",
+    "type": "term"
+  },
+  {
+    "source": "Maze of Mystery",
+    "target": "神秘迷宫",
+    "type": "term"
+  },
+  {
+    "source": "Catwalks of Doom",
+    "target": "毁灭猫道",
+    "type": "term"
+  },
+  {
+    "source": "The End Times (Tower)",
+    "target": "末日之塔",
+    "type": "term"
+  },
+  {
+    "source": "The End Times (Fortress)",
+    "target": "末日堡垒",
+    "type": "term"
+  },
+  {
+    "source": "Delusionflies",
+    "target": "幻惑虫",
+    "type": "term"
+  },
+  {
+    "source": "Homing Spark",
+    "target": "追踪火花",
+    "type": "term"
+  },
+  {
+    "source": "Googly Man, The Shadow Star",
+    "target": "瞪眼人，暗影之星",
+    "type": "term"
+  },
+  {
+    "source": "Unconscious",
+    "target": "无意识",
+    "type": "term"
+  },
+  {
+    "source": "Dulcet",
+    "target": "甜美的",
+    "type": "term"
+  },
+  {
+    "source": "GUARDIAN",
+    "target": "守护者",
+    "type": "term"
+  },
+  {
+    "source": "Rondeau des fleurs et des rapieres",
+    "target": "花与剑之回旋曲",
+    "type": "term"
+  },
+  {
+    "source": "Magick Without Tears",
+    "target": "无泪的魔法",
+    "type": "term"
+  },
+  {
+    "source": "Fading Dawn",
+    "target": "消逝的黎明",
+    "type": "term"
+  },
+  {
+    "source": "Threat: Heavy Industrial",
+    "target": "威胁：重工业",
+    "type": "term"
+  },
+  {
+    "source": "Sector 7 is in Ruins",
+    "target": "第七区已成废墟",
+    "type": "term"
+  },
+  {
+    "source": "Avalanche's Theme",
+    "target": "雪崩主题",
+    "type": "term"
+  },
+  {
+    "source": "Digital Whizz",
+    "target": "数码奇才",
+    "type": "term"
+  },
+  {
+    "source": "Digital Gummy Bear",
+    "target": "数码小熊软糖",
+    "type": "term"
+  },
+  {
+    "source": "Digital Caniac",
+    "target": "数码狂热者",
+    "type": "term"
+  },
+  {
+    "source": "Digital Bewereager",
+    "target": "数码比维里格",
+    "type": "term"
+  },
+  {
+    "source": "Digital Wicked",
+    "target": "数码邪魔",
+    "type": "term"
+  },
+  {
+    "source": "Digital Vallumraptor",
+    "target": "数码墙猛禽",
+    "type": "term"
+  },
+  {
+    "source": "Digital Nervoid",
+    "target": "数码神经体",
+    "type": "term"
+  },
+  {
+    "source": "Digital Corpse Mate",
+    "target": "数码尸伴",
+    "type": "term"
+  },
+  {
+    "source": "Digital Dropbear",
+    "target": "数码落熊",
+    "type": "term"
+  },
+  {
+    "source": "galenayap",
+    "target": "盖莱纳雅普",
+    "type": "term"
+  },
+  {
+    "source": "yapper",
+    "target": "喋喋不休者",
+    "type": "term"
+  },
+  {
+    "source": "Toe of the Googly Man",
+    "target": "凸眼怪之趾",
+    "type": "term"
+  },
+  {
+    "source": "Eye of the Googly Man",
+    "target": "凸眼怪之眼",
+    "type": "term"
+  },
+  {
+    "source": "Mouth of the Googly Man",
+    "target": "凸眼怪之口",
+    "type": "term"
+  },
+  {
+    "source": "Brown C.O.R.E",
+    "target": "棕色核心",
+    "type": "term"
+  },
+  {
+    "source": "Wand Mending Upgrade",
+    "target": "魔杖修复升级",
+    "type": "term"
+  },
+  {
+    "source": "Wand Siphon Upgrade",
+    "target": "魔杖虹吸升级",
+    "type": "term"
+  },
+  {
+    "source": "Lunatic Googly Man Trophy",
+    "target": "疯狂凸眼怪奖杯",
+    "type": "term"
+  },
+  {
+    "source": "The Googly Man",
+    "target": "凸眼怪",
+    "type": "term"
+  },
+  {
+    "source": "The Heart",
+    "target": "心脏",
+    "type": "term"
+  },
+  {
+    "source": "ENEMYALLY",
+    "target": "敌盟",
+    "type": "term"
+  },
+  {
+    "source": "Burnt Archives",
+    "target": "焦灼档案库",
+    "type": "term"
+  },
+  {
+    "source": "Temple to Buer",
+    "target": "布尔神殿",
+    "type": "term"
+  },
+  {
+    "source": "The Monument",
+    "target": "纪念碑",
+    "type": "term"
+  },
+  {
+    "source": "Chenyu Steps",
+    "target": "尘玉之阶",
+    "type": "term"
+  },
+  {
+    "source": "Burrowing in the Walls",
+    "target": "墙中掘穴",
+    "type": "term"
+  },
+  {
+    "source": "Cranium Caves",
+    "target": "颅骨洞穴",
+    "type": "term"
+  },
+  {
+    "source": "Gloomsea Depths",
+    "target": "幽海深渊",
+    "type": "term"
+  },
+  {
+    "source": "Buer",
+    "target": "布尔",
+    "type": "name"
+  },
+  {
+    "source": "Bathin",
+    "target": "巴钦",
+    "type": "name"
+  },
+  {
+    "source": "Bilewater",
+    "target": "苦水",
+    "type": "term"
+  },
+  {
+    "source": "Traceless Drift",
+    "target": "无痕漂流",
+    "type": "term"
+  },
+  {
+    "source": "Benevolence Bequeathed",
+    "target": "恩泽传承",
+    "type": "term"
+  },
+  {
+    "source": "Solioquy of the Star",
+    "target": "星辰独白",
+    "type": "term"
+  },
+  {
+    "source": "Empty Memories",
+    "target": "空虚记忆",
+    "type": "term"
+  },
+  {
+    "source": "Guhua's Legacy",
+    "target": "孤花传承",
+    "type": "term"
+  },
+  {
+    "source": "Threat: Stormy Coast (Rainy Mix)",
+    "target": "威胁：风暴海岸（雨天混音）",
+    "type": "term"
+  },
+  {
+    "source": "Arid Reverie",
+    "target": "干旱幻想",
+    "type": "term"
+  },
+  {
+    "source": "Against All Odds",
+    "target": "逆境求生",
+    "type": "term"
+  },
+  {
+    "source": "Aboard Divine Beast Ruta",
+    "target": "乘上神兽鲁塔",
+    "type": "term"
+  },
+  {
+    "source": "Through the Abyss",
+    "target": "穿越深渊",
+    "type": "term"
+  },
+  {
+    "source": "Acid Rockball",
+    "target": "酸岩石球",
+    "type": "term"
+  },
+  {
+    "source": "Gray C.O.R.E",
+    "target": "灰核",
+    "type": "term"
+  },
+  {
+    "source": "Everlasting Oni Club",
+    "target": "永恒鬼棒",
+    "type": "term"
+  },
+  {
+    "source": "Gensokyo",
+    "target": "幻想乡",
+    "type": "term"
+  },
+  {
+    "source": "Honkai: Star Rail",
+    "target": "崩坏：星穹铁道",
+    "type": "term"
+  },
+  {
+    "source": "Genshin Impact",
+    "target": "原神",
+    "type": "term"
+  },
+  {
+    "source": "Hollow Knight: Silksong",
+    "target": "空洞骑士：丝之歌",
+    "type": "term"
+  },
+  {
+    "source": "Octopath Traveler 2",
+    "target": "八方旅人2",
+    "type": "term"
+  },
+  {
+    "source": "The Legend of Zelda: Breath of the Wild",
+    "target": "塞尔达传说：旷野之息",
+    "type": "term"
+  },
+  {
+    "source": "Hytale",
+    "target": "海塔勒",
+    "type": "term"
+  },
+  {
+    "source": "Alexs Caves",
+    "target": "亚历克斯洞穴",
+    "type": "term"
+  },
+  {
+    "source": "Rain World Stormy Coast Mod",
+    "target": "雨世界风暴海岸模组",
+    "type": "term"
+  },
+  {
+    "source": "Gepard",
+    "target": "杰帕德",
+    "type": "name"
+  },
+  {
+    "source": "Sampo",
+    "target": "桑波",
+    "type": "name"
+  },
+  {
+    "source": "Stelle",
+    "target": "斯特尔",
+    "type": "name"
+  },
+  {
+    "source": "Dan Heng",
+    "target": "丹恒",
+    "type": "name"
+  },
+  {
+    "source": "SealedTugBoat23",
+    "target": "封印拖船23",
+    "type": "name"
+  },
+  {
+    "source": "Burrowing in the Walls",
+    "target": "掘壁穿行",
+    "type": "term"
+  },
+  {
+    "source": "Tower of Sweets",
+    "target": "糖果塔",
+    "type": "term"
+  },
+  {
+    "source": "C.O.R.E",
+    "target": "科瑞",
+    "type": "term"
+  },
+  {
+    "source": "Mungus On Strike",
+    "target": "蘑菇罢工",
+    "type": "term"
+  },
+  {
+    "source": "Chenyu Steps",
+    "target": "沉鱼步",
+    "type": "term"
+  },
+  {
+    "source": "Gloomsea Depths",
+    "target": "幽暗深海",
+    "type": "term"
+  },
+  {
+    "source": "Lesser Vesper",
+    "target": "次级暮星",
+    "type": "term"
+  },
+  {
+    "source": "Glowing Guardians",
+    "target": "发光守卫",
+    "type": "term"
+  },
+  {
+    "source": "Blind One",
+    "target": "无目者",
+    "type": "term"
+  },
+  {
+    "source": "Hook's Volt",
+    "target": "霍克之电",
+    "type": "term"
+  },
+  {
+    "source": "Love God's Blessing",
+    "target": "爱神祝福",
+    "type": "term"
+  },
+  {
+    "source": "Hate God's Blessing",
+    "target": "恨神祝福",
+    "type": "term"
+  },
+  {
+    "source": "Fear God's Blessing",
+    "target": "惧神祝福",
+    "type": "term"
+  },
+  {
+    "source": "Red C.O.R.E",
+    "target": "红色科瑞",
+    "type": "term"
+  },
+  {
+    "source": "Raef Cified",
+    "target": "雷夫化",
+    "type": "term"
+  },
+  {
+    "source": "WorldEdit Mod",
+    "target": "世界编辑模组",
+    "type": "term"
+  },
+  {
+    "source": "alexsmobs",
+    "target": "亚历克斯生物",
+    "type": "term"
+  },
+  {
+    "source": "citadel",
+    "target": "堡垒",
+    "type": "term"
+  },
+  {
+    "source": "electroblobs-wizardry-redux",
+    "target": "电球巫术重制版",
+    "type": "term"
+  },
+  {
+    "source": "geckolib-forge",
+    "target": "壁虎库锻造",
+    "type": "term"
+  },
+  {
+    "source": "More Critters",
+    "target": "更多小动物",
+    "type": "term"
+  },
+  {
+    "source": "Opposing-Force",
+    "target": "对立力量",
+    "type": "term"
+  },
+  {
+    "source": "species",
+    "target": "物种",
+    "type": "term"
+  },
+  {
+    "source": "Roaming Doom Bot",
+    "target": "漫游末日机器人",
+    "type": "term"
+  },
+  {
+    "source": "Roaming Crushroid",
+    "target": "漫游碎岩怪",
+    "type": "term"
+  },
+  {
+    "source": "Crushing Fangs",
+    "target": "碾压之牙",
+    "type": "term"
+  },
+  {
+    "source": "Roaming Dripling",
+    "target": "漫游滴落兽",
+    "type": "term"
+  },
+  {
+    "source": "Roaming Feral Dropbear",
+    "target": "漫游野性落熊",
+    "type": "term"
+  },
+  {
+    "source": "Roaming Straddler",
+    "target": "漫游跨骑者",
+    "type": "term"
+  },
+  {
+    "source": "Changsheng",
+    "target": "长生",
+    "type": "name"
+  },
+  {
+    "source": "Bonedinner",
+    "target": "博恩丁纳",
+    "type": "term"
+  },
+  {
+    "source": "Dinnerbone",
+    "target": "迪纳博恩",
+    "type": "term"
+  },
+  {
+    "source": "Straddler Duo",
+    "target": "骑跨者二人组",
+    "type": "term"
+  },
+  {
+    "source": "Wizard Worker",
+    "target": "法师工人",
+    "type": "term"
+  },
+  {
+    "source": "Evil Wizard",
+    "target": "邪恶法师",
+    "type": "term"
+  },
+  {
+    "source": "Flickering Flame",
+    "target": "闪烁火焰",
+    "type": "term"
+  },
+  {
+    "source": "Miasimic Shocker",
+    "target": "毒气震击者",
+    "type": "term"
+  },
+  {
+    "source": "Galena's Minion (Zombie)",
+    "target": "加莱娜的奴仆（僵尸）",
+    "type": "term"
+  },
+  {
+    "source": "Spiderstrosity",
+    "target": "蜘蛛憎恶",
+    "type": "term"
+  },
+  {
+    "source": "Insane Magus",
+    "target": "疯狂法师",
+    "type": "term"
+  },
+  {
+    "source": "Galena's Minion (Skeleton)",
+    "target": "加莱娜的奴仆（骷髅）",
+    "type": "term"
+  },
+  {
+    "source": "Jumbled Ley Line (Ramble)",
+    "target": "混乱灵脉（漫步）",
+    "type": "term"
+  },
+  {
+    "source": "Experiment #67 (Mightshroom)",
+    "target": "实验67号（力蘑菇）",
+    "type": "term"
+  },
+  {
+    "source": "Unfathomable Inevtibility",
+    "target": "深不可测的必然性",
+    "type": "term"
+  },
+  {
+    "source": "Eye of Echthra",
+    "target": "埃克特拉之眼",
+    "type": "term"
+  },
+  {
+    "source": "Spectere",
+    "target": "幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Hymn of Calling",
+    "target": "召唤圣歌",
+    "type": "term"
+  },
+  {
+    "source": "Metalphobia",
+    "target": "金属恐惧症",
+    "type": "term"
+  },
+  {
+    "source": "Bowy",
+    "target": "博伊",
+    "type": "name"
+  },
+  {
+    "source": "Amybaby",
+    "target": "艾米宝贝",
+    "type": "name"
+  },
+  {
+    "source": "Navia",
+    "target": "娜维娅",
+    "type": "name"
+  },
+  {
+    "source": "Clorinde",
+    "target": "克洛琳德",
+    "type": "name"
+  },
+  {
+    "source": "Viridi",
+    "target": "维丽迪",
+    "type": "name"
+  },
+  {
+    "source": "Father of the Hearth",
+    "target": "炉心之父",
+    "type": "name"
+  },
+  {
+    "source": "Boothill",
+    "target": "布斯希尔",
+    "type": "name"
+  },
+  {
+    "source": "Chen",
+    "target": "陈",
+    "type": "name"
+  },
+  {
+    "source": "Ran",
+    "target": "兰",
+    "type": "name"
+  },
+  {
+    "source": "Robin",
+    "target": "罗宾",
+    "type": "name"
+  },
+  {
+    "source": "The Wanderer",
+    "target": "流浪者",
+    "type": "name"
+  },
+  {
+    "source": "Durin",
+    "target": "杜林",
+    "type": "name"
+  },
+  {
+    "source": "March 7th",
+    "target": "三月七",
+    "type": "name"
+  },
+  {
+    "source": "Sparkle",
+    "target": "花火",
+    "type": "name"
+  },
+  {
+    "source": "Gaming",
+    "target": "嘉明",
+    "type": "name"
+  },
+  {
+    "source": "Sunday",
+    "target": "星期日",
+    "type": "name"
+  },
+  {
+    "source": "Raef Cified",
+    "target": "雷夫·塞菲德",
+    "type": "name"
+  },
+  {
+    "source": "Arcane Workbench",
+    "target": "奥术工作台",
+    "type": "term"
+  },
+  {
+    "source": "Spell Book",
+    "target": "法术书",
+    "type": "term"
+  },
+  {
+    "source": "Wizard Armor",
+    "target": "巫师盔甲",
+    "type": "term"
+  },
+  {
+    "source": "The Visionary [Black]",
+    "target": "先知 [黑色]",
+    "type": "term"
+  },
+  {
+    "source": "The Shadow Star [Brown]",
+    "target": "暗影星 [棕色]",
+    "type": "term"
+  },
+  {
+    "source": "The Immortal [Gray]",
+    "target": "不朽者 [灰色]",
+    "type": "term"
+  },
+  {
+    "source": "Tower of Sweets [Blue]",
+    "target": "甜点塔 [蓝色]",
+    "type": "term"
+  },
+  {
+    "source": "The End Times [Green]",
+    "target": "末日时刻 [绿色]",
+    "type": "term"
+  },
+  {
+    "source": "Fantasia Carnival [Cyan]",
+    "target": "幻想嘉年华 [青色]",
+    "type": "term"
+  },
+  {
+    "source": "Burrowing in the Walls [Purple]",
+    "target": "墙中掘进 [紫色]",
+    "type": "term"
+  },
+  {
+    "source": "Generative Domes [Red]",
+    "target": "生成穹顶 [红色]",
+    "type": "term"
+  },
+  {
+    "source": "Burnt Archives [Light Blue]",
+    "target": "焦焚档案馆 [浅蓝色]",
+    "type": "term"
+  },
+  {
+    "source": "Gloomsea Depths [Yellow]",
+    "target": "幽暗海深渊 [黄色]",
+    "type": "term"
+  },
+  {
+    "source": "Nuclear Winter [Lime]",
+    "target": "核冬天 [青柠色]",
+    "type": "term"
+  },
+  {
+    "source": "Stormy Canyon [Pink]",
+    "target": "暴风雨峡谷 [粉色]",
+    "type": "term"
+  },
+  {
+    "source": "Chenyu Steps [Orange]",
+    "target": "尘玉阶梯 [橙色]",
+    "type": "term"
+  },
+  {
+    "source": "Pecurian Halls [Magenta]",
+    "target": "佩库里安大厅 [品红色]",
+    "type": "term"
+  },
+  {
+    "source": "C.O.R.E.",
+    "target": "核心",
+    "type": "term"
+  },
+  {
+    "source": "AI conquest",
+    "target": "人工智能征服",
+    "type": "term"
+  },
+  {
+    "source": "mole cult",
+    "target": "鼹鼠邪教",
+    "type": "term"
+  },
+  {
+    "source": "Building design",
+    "target": "建筑设计",
+    "type": "term"
+  },
+  {
+    "source": "AdieCraft",
+    "target": "阿迪克拉夫特",
+    "type": "name"
+  },
+  {
+    "source": "Archivist of Memory",
+    "target": "记忆档案员",
+    "type": "name"
+  },
+  {
+    "source": "Staff uses a different attack while sneaking!",
+    "target": "潜行时法杖使用另一种攻击！",
+    "type": "term"
+  },
+  {
+    "source": "Stunoid",
+    "target": "斯图诺伊德",
+    "type": "name"
+  },
+  {
+    "source": "Depression",
+    "target": "抑郁",
+    "type": "name"
+  },
+  {
+    "source": "Poverty Gear",
+    "target": "贫穷装备",
+    "type": "name"
+  },
+  {
+    "source": "Gustervoker",
+    "target": "古斯特沃克",
+    "type": "name"
+  },
+  {
+    "source": "Aino",
+    "target": "艾诺",
+    "type": "name"
+  },
+  {
+    "source": "Here sits \"Father\"",
+    "target": "\"父亲\"在此",
+    "type": "term"
+  },
+  {
+    "source": "Elite Husk",
+    "target": "精英尸壳",
+    "type": "name"
+  },
+  {
+    "source": "Attraction Info Box",
+    "target": "景点信息盒",
+    "type": "term"
+  },
+  {
+    "source": "Blackmail: Dark Pit",
+    "target": "勒索：暗渊",
+    "type": "term"
+  },
+  {
+    "source": "Information: Yap",
+    "target": "信息：喋喋不休",
+    "type": "term"
+  },
+  {
+    "source": "Personal Thoughts: Who Am I?",
+    "target": "个人思绪：我是谁？",
+    "type": "term"
+  },
+  {
+    "source": "Personal Thoughts: The Past",
+    "target": "个人思绪：过去",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth Journal 1/2 (Translated)",
+    "target": "影心日志 1/2（已翻译）",
+    "type": "term"
+  },
+  {
+    "source": "Shadowhearth Journal 2/2 (Translated)",
+    "target": "影心日志 2/2（已翻译）",
+    "type": "term"
+  },
+  {
+    "source": "furless one",
+    "target": "无毛者",
+    "type": "term"
+  },
+  {
+    "source": "Wicked",
+    "target": "邪魔",
+    "type": "name"
+  },
+  {
+    "source": "Failures",
+    "target": "失败者",
+    "type": "term"
+  },
+  {
+    "source": "Even Stronger",
+    "target": "更强",
+    "type": "term"
+  },
+  {
+    "source": "Magenta DMG Ghost",
+    "target": "品红色伤害幽灵",
+    "type": "name"
+  },
+  {
+    "source": "Magenta Speed Ghost",
+    "target": "洋红速度幽灵",
+    "type": "name"
+  },
+  {
+    "source": "The Monument above",
+    "target": "上方的纪念碑",
+    "type": "term"
+  },
+  {
+    "source": "Digital Dropbear",
+    "target": "数码落熊",
+    "type": "name"
+  },
+  {
+    "source": "Toe of the Googly Man",
+    "target": "凸眼怪之趾",
+    "type": "name"
+  },
+  {
+    "source": "Eye of the Googly Man",
+    "target": "凸眼怪之眼",
+    "type": "name"
+  },
+  {
+    "source": "Mouth of the Googly Man",
+    "target": "凸眼怪之口",
+    "type": "name"
+  },
+  {
+    "source": "Heart of the Googly Man",
+    "target": "凸眼怪之心",
+    "type": "name"
+  },
+  {
+    "source": "Cranium Caves",
+    "target": "颅骨洞穴",
+    "type": "name"
+  },
+  {
+    "source": "Acid Rockball",
+    "target": "酸性岩石球",
+    "type": "term"
+  },
+  {
+    "source": "Gray C.O.R.E",
+    "target": "灰色核心",
+    "type": "term"
+  },
+  {
+    "source": "Freed Frost Raptor",
+    "target": "自由冰霜猛禽",
+    "type": "term"
+  },
+  {
+    "source": "Ten Desires",
+    "target": "十大欲望",
+    "type": "term"
+  },
+  {
+    "source": "Stray Bomber",
+    "target": "流浪轰炸者",
+    "type": "name"
+  },
+  {
+    "source": "Big Bang Busta",
+    "target": "星爆破坏者",
+    "type": "name"
+  },
+  {
+    "source": "Miasmic Shocker",
+    "target": "瘴气电击者",
+    "type": "term"
+  },
+  {
+    "source": "Unconscience",
+    "target": "无意识",
+    "type": "term"
+  },
+  {
+    "source": "Doomstrips",
+    "target": "末日赛道",
+    "type": "term"
+  },
+  {
+    "source": "Doom Bot",
+    "target": "厄运机器人",
+    "type": "term"
+  },
+  {
+    "source": "Delusionfly",
+    "target": "幻惑蝇",
+    "type": "term"
+  },
+  {
+    "source": "Crusher of Eons",
+    "target": "万古粉碎者",
+    "type": "term"
+  },
+  {
+    "source": "Candlelit Helper",
+    "target": "烛光助手",
+    "type": "term"
+  },
+  {
+    "source": "Eerie Eye",
+    "target": "诡异之眼",
+    "type": "term"
+  },
+  {
+    "source": "LB Invis Guardian Zombie",
+    "target": "LB隐形守卫者僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Keeper",
+    "target": "看守者",
+    "type": "term"
+  },
+  {
+    "source": "LB Invis Creeper Zombie",
+    "target": "LB隐形苦力怕僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Orange KR Skele",
+    "target": "橙色 KR 骷髅",
+    "type": "term"
+  },
+  {
+    "source": "Thrown Zombruh North",
+    "target": "投掷的祖姆布鲁·北",
+    "type": "term"
+  },
+  {
+    "source": "Thrown Zombruh South",
+    "target": "投掷的祖姆布鲁·南",
+    "type": "term"
+  },
+  {
+    "source": "Thrown Zombruh West",
+    "target": "投掷的祖姆布鲁·西",
+    "type": "term"
+  },
+  {
+    "source": "Thrown Zombruh East",
+    "target": "投掷的祖姆布鲁·东",
+    "type": "term"
+  },
+  {
+    "source": "Unfathomable Destiniy",
+    "target": "深不可测的命运",
+    "type": "term"
+  },
+  {
+    "source": "Deaf to All But the Song",
+    "target": "唯闻其歌",
+    "type": "term"
+  },
+  {
+    "source": "Hearing All But the Song",
+    "target": "唯不闻其歌",
+    "type": "term"
+  },
+  {
+    "source": "☆ Experiment #67 ☆",
+    "target": "☆ 实验体 #67 ☆",
+    "type": "term"
+  },
+  {
+    "source": "Hook",
+    "target": "霍克",
+    "type": "name"
+  },
+  {
+    "source": "Mr. Sampo",
+    "target": "桑波先生",
+    "type": "name"
+  },
+  {
+    "source": "Pitch Dark Hook the Great",
+    "target": "伟大的漆黑霍克",
+    "type": "name"
+  },
+  {
+    "source": "Svarog",
+    "target": "斯瓦罗格",
+    "type": "name"
+  },
+  {
+    "source": "Googly Men",
+    "target": "咕噜怪",
+    "type": "term"
+  },
+  {
+    "source": "Citadel of Phobias",
+    "target": "恐惧堡垒",
+    "type": "term"
+  }
+]
