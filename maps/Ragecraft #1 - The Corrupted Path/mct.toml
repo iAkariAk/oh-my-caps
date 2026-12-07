@@ -1,0 +1,53 @@
+name = "Ragecraft #1 - The Corrupted Path"
+version = "1.5.2"
+description = """
+Face one of the hardest CTM maps ever created. Discover gigantic and astonishing areas, fight the toughest custom mobs and craziest mechanics you can imagine while your abilities are pushed to the limits.
+"""
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [  ], has_builtin = true }
+    mcjson = { patterns = [  ], has_builtin = true }
+    command = { patterns = [  ], has_builtin = true }
+    command_data = { patterns = [  ], has_builtin = true }
+    command_component = { patterns = [  ], has_builtin = true }
+    command_regex = [  ]
+    cext = [  ]
+[map_info]
+    name = "Ragecraft #1 - The Corrupted Path"
+    description = """
+Face one of the hardest CTM maps ever created. Discover gigantic and astonishing areas, fight the toughest custom mobs and craziest mechanics you can imagine while your abilities are pushed to the limits.
+"""
+    source = "https://www.ctmmaps.com/map/the_corrupted_path"
+    version = "1.5.2"
+    minecraft_version = "1.5.2"
+    authors = [ "heliceo" ]
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 硬核老派 CTM 规则书与告示牌语气：直接、警告性强、略带压迫感。
+- 保留章节编号、列表符号、颜色码与原文的威吓口吻，不要柔化。
+- 专名与作者名采用通行音译，规则条款要一眼能读懂。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
