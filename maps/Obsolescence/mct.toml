@@ -1,0 +1,53 @@
+name = "Obsolescence"
+version = "1.2"
+description = """
+The goal: bring together the pieces of an ancient rite to complete the magic ritual and restore natural balance in this strange world.
+"""
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [  ], has_builtin = true }
+    mcjson = { patterns = [  ], has_builtin = true }
+    command = { patterns = [  ], has_builtin = true }
+    command_data = { patterns = [  ], has_builtin = true }
+    command_component = { patterns = [  ], has_builtin = true }
+    command_regex = [  ]
+    cext = [  ]
+[map_info]
+    name = "Obsolescence"
+    description = """
+The goal: bring together the pieces of an ancient rite to complete the magic ritual and restore natural balance in this strange world.
+"""
+    source = "https://www.ctmmaps.com/map/obsolescence"
+    version = "1.2"
+    minecraft_version = "1.17.1"
+    authors = [ "Gamemode 4", "Djones", "BluePsychoRanger", "ToffeeMax", "Modulorium", "Bloo___", "TheEpyonProjects", "Kyrkis", "JP12_", "miraku_memo", "Kruthers" ]
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 神秘、荒凉世界的笔记与仪式文本，语气古朴、克制、带悬念。
+- 书籍与告示牌用自然书面中文，保留颜色码、换行与专名。
+- 术语统一，不要添加原文没有的解释。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
