@@ -1,0 +1,4857 @@
+[
+  {
+    "source": "Shine Token",
+    "target": "耀符",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburgian Knight",
+    "target": "赫姆堡骑士",
+    "type": "name"
+  },
+  {
+    "source": "Magmina",
+    "target": "熔浆晶",
+    "type": "name"
+  },
+  {
+    "source": "Swetren",
+    "target": "甜腻灵",
+    "type": "name"
+  },
+  {
+    "source": "Sephroblade",
+    "target": "神锋刃",
+    "type": "term"
+  },
+  {
+    "source": "Moirai",
+    "target": "莫伊拉",
+    "type": "name"
+  },
+  {
+    "source": "Shiva",
+    "target": "湿婆",
+    "type": "name"
+  },
+  {
+    "source": "Sheepuff",
+    "target": "绵噗",
+    "type": "name"
+  },
+  {
+    "source": "Jol",
+    "target": "佐尔",
+    "type": "name"
+  },
+  {
+    "source": "Stackable",
+    "target": "可叠",
+    "type": "term"
+  },
+  {
+    "source": "Health Boost",
+    "target": "健体",
+    "type": "term"
+  },
+  {
+    "source": "Potion",
+    "target": "药剂",
+    "type": "term"
+  },
+  {
+    "source": "Malformed Blaze",
+    "target": "畸變烈焰",
+    "type": "name"
+  },
+  {
+    "source": "Ghastvoker",
+    "target": "幽魂喚者",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Blademaster",
+    "target": "疣豬劍御者",
+    "type": "name"
+  },
+  {
+    "source": "The Kicker",
+    "target": "踏風者",
+    "type": "name"
+  },
+  {
+    "source": "Hoglin Mother",
+    "target": "恐豬母",
+    "type": "name"
+  },
+  {
+    "source": "Piglin",
+    "target": "猪灵",
+    "type": "term"
+  },
+  {
+    "source": "Tempter",
+    "target": "诱惑者",
+    "type": "term"
+  },
+  {
+    "source": "Crimson",
+    "target": "绯红",
+    "type": "term"
+  },
+  {
+    "source": "Warped",
+    "target": "扭曲",
+    "type": "term"
+  },
+  {
+    "source": "Blaze",
+    "target": "烈焰人",
+    "type": "term"
+  },
+  {
+    "source": "Ghast",
+    "target": "恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Magma Cube",
+    "target": "岩浆怪",
+    "type": "term"
+  },
+  {
+    "source": "Nether",
+    "target": "下界",
+    "type": "term"
+  },
+  {
+    "source": "Overworld",
+    "target": "主界",
+    "type": "term"
+  },
+  {
+    "source": "Respawn",
+    "target": "复生",
+    "type": "term"
+  },
+  {
+    "source": "Bloody Mother",
+    "target": "血腥母神",
+    "type": "term"
+  },
+  {
+    "source": "Formless Mother",
+    "target": "无形母神",
+    "type": "term"
+  },
+  {
+    "source": "Outer God",
+    "target": "古神",
+    "type": "term"
+  },
+  {
+    "source": "Baleful Lamb",
+    "target": "凶羔",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Assistant",
+    "target": "骸骨助手",
+    "type": "term"
+  },
+  {
+    "source": "Foreign Wind",
+    "target": "異域之風",
+    "type": "term"
+  },
+  {
+    "source": "Ghast Guardian",
+    "target": "惡魂守衛",
+    "type": "term"
+  },
+  {
+    "source": "Spectral Eyes",
+    "target": "幽明之瞳",
+    "type": "term"
+  },
+  {
+    "source": "Tulip of Hope",
+    "target": "希冀之郁",
+    "type": "term"
+  },
+  {
+    "source": "Earthwater Bloom",
+    "target": "地水之華",
+    "type": "term"
+  },
+  {
+    "source": "Airflame Bloom",
+    "target": "風炎之華",
+    "type": "term"
+  },
+  {
+    "source": "Tulip of Flameborn Memory",
+    "target": "炎生憶之郁",
+    "type": "term"
+  },
+  {
+    "source": "Wattery Pitcher",
+    "target": "水精提壺",
+    "type": "term"
+  },
+  {
+    "source": "Eyeblossom of The Illness",
+    "target": "病疫之眼",
+    "type": "term"
+  },
+  {
+    "source": "Flower of Deception",
+    "target": "詐偽之花",
+    "type": "term"
+  },
+  {
+    "source": "Lily of Misplaced Faith",
+    "target": "失信之百合",
+    "type": "term"
+  },
+  {
+    "source": "Verdon",
+    "target": "維爾頓",
+    "type": "name"
+  },
+  {
+    "source": "Veeron",
+    "target": "維隆",
+    "type": "name"
+  },
+  {
+    "source": "Enya",
+    "target": "恩雅",
+    "type": "name"
+  },
+  {
+    "source": "Fyrus",
+    "target": "菲魯斯",
+    "type": "name"
+  },
+  {
+    "source": "Alquamea",
+    "target": "阿爾奎婭",
+    "type": "name"
+  },
+  {
+    "source": "Wattery",
+    "target": "水精",
+    "type": "name"
+  },
+  {
+    "source": "Crimnz",
+    "target": "克里姆茲",
+    "type": "name"
+  },
+  {
+    "source": "Warpro",
+    "target": "沃普羅",
+    "type": "name"
+  },
+  {
+    "source": "Airen",
+    "target": "艾倫",
+    "type": "name"
+  },
+  {
+    "source": "Tempest",
+    "target": "風暴",
+    "type": "name"
+  },
+  {
+    "source": "Aether",
+    "target": "以太界",
+    "type": "term"
+  },
+  {
+    "source": "Skylands",
+    "target": "天境",
+    "type": "term"
+  },
+  {
+    "source": "Ghastchemist",
+    "target": "幽墟炼师",
+    "type": "name"
+  },
+  {
+    "source": "Ghastvoker",
+    "target": "幽墟唤灵师",
+    "type": "name"
+  },
+  {
+    "source": "Foreign Wind",
+    "target": "异域之风",
+    "type": "name"
+  },
+  {
+    "source": "Ghast Guardian",
+    "target": "幽墟守护者",
+    "type": "name"
+  },
+  {
+    "source": "Spectral Eyes",
+    "target": "幽灵之眸",
+    "type": "name"
+  },
+  {
+    "source": "Baleful Lamb",
+    "target": "凶戾之羔",
+    "type": "name"
+  },
+  {
+    "source": "Gorged Vex",
+    "target": "饱食怨灵",
+    "type": "name"
+  },
+  {
+    "source": "Hrrmburg Leather Boots",
+    "target": "赫姆堡革履",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburg Icon",
+    "target": "赫姆堡徽记",
+    "type": "term"
+  },
+  {
+    "source": "Skyscourge Bow",
+    "target": "天戮之弓",
+    "type": "term"
+  },
+  {
+    "source": "Calamity Caller",
+    "target": "灾厄召者",
+    "type": "term"
+  },
+  {
+    "source": "Calamity Releaser",
+    "target": "灾厄释者",
+    "type": "term"
+  },
+  {
+    "source": "Explosive Troll",
+    "target": "爆裂巨魔",
+    "type": "term"
+  },
+  {
+    "source": "Hollow Knight",
+    "target": "虚空骑士",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton Tourist",
+    "target": "凋零骷髅游客",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Hopper",
+    "target": "玄武岩跳跳",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Terraformer",
+    "target": "玄武岩塑地者",
+    "type": "term"
+  },
+  {
+    "source": "Magma Scout",
+    "target": "熔岩斥候",
+    "type": "name"
+  },
+  {
+    "source": "Blood Cult Vex",
+    "target": "血祭怨灵",
+    "type": "name"
+  },
+  {
+    "source": "Enflamed Blaze",
+    "target": "炎燃烈焰",
+    "type": "name"
+  },
+  {
+    "source": "Hostile Striderling",
+    "target": "敌意炽足幼崽",
+    "type": "name"
+  },
+  {
+    "source": "Hollow Knight",
+    "target": "幽邃骑士",
+    "type": "term"
+  },
+  {
+    "source": "Flamerainer",
+    "target": "焰雨者",
+    "type": "term"
+  },
+  {
+    "source": "commands.give.success.single",
+    "target": "赐汝单物",
+    "type": "term"
+  },
+  {
+    "source": "Trickwhammer",
+    "target": "诡锤",
+    "type": "name"
+  },
+  {
+    "source": "Dreambound Katana",
+    "target": "梦缚太刀",
+    "type": "name"
+  },
+  {
+    "source": "Sword of Valor",
+    "target": "勇魄之刃",
+    "type": "name"
+  },
+  {
+    "source": "All Aim",
+    "target": "万矢之枢",
+    "type": "name"
+  },
+  {
+    "source": "Dreambound Pounder",
+    "target": "梦缚重锤",
+    "type": "name"
+  },
+  {
+    "source": "Hammer of Valor",
+    "target": "不争之锤",
+    "type": "term"
+  },
+  {
+    "source": "Skyscourge Bow",
+    "target": "天谴之弓",
+    "type": "term"
+  },
+  {
+    "source": "Wind Blade",
+    "target": "风刃",
+    "type": "term"
+  },
+  {
+    "source": "Sky Sweeper",
+    "target": "天穹扫帚",
+    "type": "term"
+  },
+  {
+    "source": "Cupid Bow",
+    "target": "爱神之弓",
+    "type": "term"
+  },
+  {
+    "source": "Windfury Hammer",
+    "target": "风怒之锤",
+    "type": "term"
+  },
+  {
+    "source": "Attack Damage",
+    "target": "攻之伤",
+    "type": "term"
+  },
+  {
+    "source": "Attack Speed",
+    "target": "攻之速",
+    "type": "term"
+  },
+  {
+    "source": "Armor",
+    "target": "护甲",
+    "type": "term"
+  },
+  {
+    "source": "Speed",
+    "target": "速",
+    "type": "term"
+  },
+  {
+    "source": "Polar Silverfish",
+    "target": "寒原蛀",
+    "type": "term"
+  },
+  {
+    "source": "Ancient Zombie",
+    "target": "古僵",
+    "type": "name"
+  },
+  {
+    "source": "Destiny Aim",
+    "target": "天命之矢",
+    "type": "term"
+  },
+  {
+    "source": "Verfrog Warrior",
+    "target": "蛙战士",
+    "type": "term"
+  },
+  {
+    "source": "Verfrog Magus",
+    "target": "蛙法师",
+    "type": "term"
+  },
+  {
+    "source": "Tower Maid",
+    "target": "塔姬",
+    "type": "name"
+  },
+  {
+    "source": "Betrayer Scout",
+    "target": "叛义斥候",
+    "type": "name"
+  },
+  {
+    "source": "Pure Verfrog",
+    "target": "純蛙",
+    "type": "name"
+  },
+  {
+    "source": "Basalt Tempter",
+    "target": "玄武诱惑者",
+    "type": "name"
+  },
+  {
+    "source": "Irate Enderman",
+    "target": "怒嗔終界人",
+    "type": "name"
+  },
+  {
+    "source": "Spiritrider Dryad",
+    "target": "魂驭精魄",
+    "type": "name"
+  },
+  {
+    "source": "Primal Troll",
+    "target": "太古巨魔",
+    "type": "name"
+  },
+  {
+    "source": "Enlarged Spirit",
+    "target": "膨脹之魂",
+    "type": "name"
+  },
+  {
+    "source": "Blueflame Hammer",
+    "target": "藍焰錘",
+    "type": "term"
+  },
+  {
+    "source": "Mischievous Dark Blade",
+    "target": "戲黯刃",
+    "type": "term"
+  },
+  {
+    "source": "Trusty Netherite Sword",
+    "target": "忠實獄晶劍",
+    "type": "term"
+  },
+  {
+    "source": "Ultra Whamma Hammer",
+    "target": "至猛錘",
+    "type": "term"
+  },
+  {
+    "source": "Sun God Bow",
+    "target": "日神弓",
+    "type": "term"
+  },
+  {
+    "source": "Trusty Netherite Hammer",
+    "target": "忠實獄晶錘",
+    "type": "term"
+  },
+  {
+    "source": "Calamity Caller",
+    "target": "召災者",
+    "type": "term"
+  },
+  {
+    "source": "Calamity Releaser",
+    "target": "釋災者",
+    "type": "term"
+  },
+  {
+    "source": "Trickwhammer",
+    "target": "詐錘",
+    "type": "term"
+  },
+  {
+    "source": "Dreambound Katana",
+    "target": "夢縛武士刀",
+    "type": "term"
+  },
+  {
+    "source": "Dreambound Pounder",
+    "target": "夢縛搗器",
+    "type": "term"
+  },
+  {
+    "source": "Sword of Valor",
+    "target": "勇武劍",
+    "type": "term"
+  },
+  {
+    "source": "All Aim",
+    "target": "萬瞄",
+    "type": "term"
+  },
+  {
+    "source": "Wind Blade",
+    "target": "風刃",
+    "type": "term"
+  },
+  {
+    "source": "Skyscourge Bow",
+    "target": "天災弓",
+    "type": "term"
+  },
+  {
+    "source": "Hammer of Valor",
+    "target": "勇武錘",
+    "type": "term"
+  },
+  {
+    "source": "Windfury Hammer",
+    "target": "風怒錘",
+    "type": "term"
+  },
+  {
+    "source": "Sky Sweeper",
+    "target": "掃天者",
+    "type": "term"
+  },
+  {
+    "source": "Cupid Bow",
+    "target": "愛神弓",
+    "type": "term"
+  },
+  {
+    "source": "Unwanted Dweller",
+    "target": "厭居者",
+    "type": "term"
+  },
+  {
+    "source": "Blessed Challenger's Tunic",
+    "target": "祝福挑戰者之衫",
+    "type": "term"
+  },
+  {
+    "source": "Writings of the Valkyrie",
+    "target": "武陵神典",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrie Boots",
+    "target": "武陵足履",
+    "type": "term"
+  },
+  {
+    "source": "Old Hrrmburg Leather Tunic",
+    "target": "舊赫姆堡革衫",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrie Leggings",
+    "target": "武陵腿甲",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrie Chestplate",
+    "target": "武陵胸鎧",
+    "type": "term"
+  },
+  {
+    "source": "Earthborne Spider",
+    "target": "地行蛛",
+    "type": "term"
+  },
+  {
+    "source": "Otherworldy Humpback",
+    "target": "他界駝蛛",
+    "type": "term"
+  },
+  {
+    "source": "Cagecreator Dryad",
+    "target": "笼生树灵",
+    "type": "name"
+  },
+  {
+    "source": "Bouldering Zombie",
+    "target": "攀岩尸",
+    "type": "name"
+  },
+  {
+    "source": "Hauntstray Fractured",
+    "target": "遊魂碎影",
+    "type": "name"
+  },
+  {
+    "source": "Spawn of The Illness",
+    "target": "病疫之誕",
+    "type": "name"
+  },
+  {
+    "source": "Frostweave Spider",
+    "target": "霜織蛛",
+    "type": "name"
+  },
+  {
+    "source": "Frigid Creeper",
+    "target": "寒冽苦力怕",
+    "type": "name"
+  },
+  {
+    "source": "Painted Blaze",
+    "target": "彩繪烈焰人",
+    "type": "name"
+  },
+  {
+    "source": "Painted Creaking",
+    "target": "彩繪喀響者",
+    "type": "name"
+  },
+  {
+    "source": "Painted Hauntstray Warrior",
+    "target": "彩繪縈魂士",
+    "type": "name"
+  },
+  {
+    "source": "Painted Wind Spider (Half Painted)",
+    "target": "彩繪風蛛（半彩）",
+    "type": "name"
+  },
+  {
+    "source": "Painted Oozing Verfrog",
+    "target": "彩繪黏蛙",
+    "type": "name"
+  },
+  {
+    "source": "Painted Paincast Apprentice",
+    "target": "彩繪苦痛使徒",
+    "type": "name"
+  },
+  {
+    "source": "Airen's Lost Bow",
+    "target": "艾倫失落之弓",
+    "type": "name"
+  },
+  {
+    "source": "Everage Netherite Axe",
+    "target": "凡鐵下界斧",
+    "type": "name"
+  },
+  {
+    "source": "Wart Picker",
+    "target": "采疣者",
+    "type": "term"
+  },
+  {
+    "source": "Ghastchemist",
+    "target": "恶魂炼师",
+    "type": "term"
+  },
+  {
+    "source": "Enslaved Blaze",
+    "target": "役焰人",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburg Leather Tunic",
+    "target": "赫姆堡皮甲",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburg Leather Pants",
+    "target": "赫姆堡皮裤",
+    "type": "term"
+  },
+  {
+    "source": "Elder Witch",
+    "target": "長老女巫",
+    "type": "name"
+  },
+  {
+    "source": "Paincast Apprentice",
+    "target": "苦痛施咒徒",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Swarmer",
+    "target": "豬靈蜂起",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Whelp",
+    "target": "豬靈稚子",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Blademaster",
+    "target": "豬靈刃師",
+    "type": "term"
+  },
+  {
+    "source": "Flamerainer",
+    "target": "焰雨降者",
+    "type": "term"
+  },
+  {
+    "source": "Zephyr Bow",
+    "target": "清風弓",
+    "type": "term"
+  },
+  {
+    "source": "Archvalkyrie Emissary",
+    "target": "羽化神使",
+    "type": "name"
+  },
+  {
+    "source": "The Nefarious Vanilla Witch",
+    "target": "祸秽草灵",
+    "type": "name"
+  },
+  {
+    "source": "Giga Zombie Butler",
+    "target": "巨僵侍从",
+    "type": "name"
+  },
+  {
+    "source": "Bewitched Pufferfish",
+    "target": "咒附河豚",
+    "type": "name"
+  },
+  {
+    "source": "Circle Zombie",
+    "target": "环印僵尸",
+    "type": "name"
+  },
+  {
+    "source": "Blazewrath Rod",
+    "target": "怒炎之杖",
+    "type": "term"
+  },
+  {
+    "source": "Warped Body Wrappings",
+    "target": "扭曲身衣",
+    "type": "term"
+  },
+  {
+    "source": "Soulwrath Tear",
+    "target": "魂怒之泪",
+    "type": "term"
+  },
+  {
+    "source": "Blazewrath Boots",
+    "target": "怒炎之靴",
+    "type": "term"
+  },
+  {
+    "source": "Tuxedo Pants",
+    "target": "礼服之裤",
+    "type": "term"
+  },
+  {
+    "source": "Tuxedo Vest",
+    "target": "礼服之衣",
+    "type": "term"
+  },
+  {
+    "source": "Blazewrath Leggings",
+    "target": "怒炎护腿",
+    "type": "term"
+  },
+  {
+    "source": "Soulwrath Boots",
+    "target": "魂怒之靴",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburgian Major Icon",
+    "target": "赫姆堡主徽",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburgian Knight Boots",
+    "target": "赫姆堡骑士之靴",
+    "type": "term"
+  },
+  {
+    "source": "Soulwrath Pants",
+    "target": "魂怒之裤",
+    "type": "term"
+  },
+  {
+    "source": "Blazewrath Chestplate",
+    "target": "怒炎胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburgian Knight Leggings",
+    "target": "赫姆堡骑士护腿",
+    "type": "term"
+  },
+  {
+    "source": "Soulwrath Tunic",
+    "target": "魂怒束衣",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburgian Knight Chestplate",
+    "target": "赫姆堡骑士胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Warped Legs Wrappings",
+    "target": "扭曲腿衣",
+    "type": "term"
+  },
+  {
+    "source": "Warped Bait",
+    "target": "扭曲之饵",
+    "type": "term"
+  },
+  {
+    "source": "Feathered Creeper",
+    "target": "羽化苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Iry Lightbringer",
+    "target": "伊芮·炬明",
+    "type": "name"
+  },
+  {
+    "source": "Iry's Cure Wounds",
+    "target": "伊芮疗伤术",
+    "type": "term"
+  },
+  {
+    "source": "Albern's Bow",
+    "target": "阿尔伯恩之弓",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Digger",
+    "target": "利维坦掘器",
+    "type": "term"
+  },
+  {
+    "source": "Eroding Waves",
+    "target": "蚀浪",
+    "type": "term"
+  },
+  {
+    "source": "Albern Swiftbones",
+    "target": "阿尔伯恩·捷骨",
+    "type": "name"
+  },
+  {
+    "source": "Albern's Swiftness",
+    "target": "阿尔伯恩之迅",
+    "type": "term"
+  },
+  {
+    "source": "Core of Earthwater",
+    "target": "地水之核",
+    "type": "term"
+  },
+  {
+    "source": "Enya",
+    "target": "伊涅雅",
+    "type": "name"
+  },
+  {
+    "source": "Core of Airflame",
+    "target": "风火之核",
+    "type": "term"
+  },
+  {
+    "source": "Core of Fire",
+    "target": "烈火之核",
+    "type": "term"
+  },
+  {
+    "source": "Core of Water",
+    "target": "水流之核",
+    "type": "term"
+  },
+  {
+    "source": "Wattery",
+    "target": "华特莉",
+    "type": "name"
+  },
+  {
+    "source": "Core of Earth",
+    "target": "厚土之核",
+    "type": "term"
+  },
+  {
+    "source": "Earthly",
+    "target": "厚土",
+    "type": "name"
+  },
+  {
+    "source": "Artifact of Valkyrie Tears",
+    "target": "英灵泪之器",
+    "type": "term"
+  },
+  {
+    "source": "Core of Air",
+    "target": "天风之核",
+    "type": "term"
+  },
+  {
+    "source": "Airen",
+    "target": "艾伦",
+    "type": "name"
+  },
+  {
+    "source": "Nightmare Rose",
+    "target": "梦魇之蔷薇",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Action (Armor, Nether)",
+    "target": "演武（甲冑，下界）",
+    "type": "term"
+  },
+  {
+    "source": "Zombie of Action",
+    "target": "行伍之殭",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Villager of Action",
+    "target": "行伍之殭村民",
+    "type": "term"
+  },
+  {
+    "source": "Vindicator of Action",
+    "target": "行伍之掠奪者",
+    "type": "term"
+  },
+  {
+    "source": "Shield Zombie of Action",
+    "target": "行伍之持盾殭",
+    "type": "term"
+  },
+  {
+    "source": "Mini Ravager of Action",
+    "target": "行伍之小劫毀獸",
+    "type": "term"
+  },
+  {
+    "source": "Moobloomtaur of Action",
+    "target": "行伍之牡丹牛",
+    "type": "term"
+  },
+  {
+    "source": "Enya Tower Normal Mobs",
+    "target": "恩雅塔常獸",
+    "type": "term"
+  },
+  {
+    "source": "Painted Zombie",
+    "target": "繪殭",
+    "type": "term"
+  },
+  {
+    "source": "Painted Skeleton",
+    "target": "繪骸",
+    "type": "term"
+  },
+  {
+    "source": "Painted Slime",
+    "target": "繪黏",
+    "type": "term"
+  },
+  {
+    "source": "Painted Zombie Villager",
+    "target": "繪殭民",
+    "type": "term"
+  },
+  {
+    "source": "Painted Breeze (Half Painted)",
+    "target": "繪風（半繪）",
+    "type": "term"
+  },
+  {
+    "source": "Painted Silverfish",
+    "target": "繪蠹",
+    "type": "term"
+  },
+  {
+    "source": "Painted Blaze",
+    "target": "繪焰",
+    "type": "term"
+  },
+  {
+    "source": "Painted Wither Skeleton",
+    "target": "繪枯骸",
+    "type": "term"
+  },
+  {
+    "source": "Painted Magma Cube",
+    "target": "繪熔塊",
+    "type": "term"
+  },
+  {
+    "source": "Painted Vindicator",
+    "target": "繪衛",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Action (Armor, Skylands)",
+    "target": "行之試煉（天甲）",
+    "type": "term"
+  },
+  {
+    "source": "Zombie of Action",
+    "target": "行殭",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Villager of Action",
+    "target": "行村殭",
+    "type": "term"
+  },
+  {
+    "source": "Vindicator of Action",
+    "target": "行刄者",
+    "type": "term"
+  },
+  {
+    "source": "Shield Zombie of Action",
+    "target": "持盾行殭",
+    "type": "term"
+  },
+  {
+    "source": "Mini Ravager of Action",
+    "target": "行戾獸（小）",
+    "type": "term"
+  },
+  {
+    "source": "Moobloomtaur of Action",
+    "target": "行花漾牛身人",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Foresight",
+    "target": "先知试炼",
+    "type": "term"
+  },
+  {
+    "source": "Trial Spawner",
+    "target": "试炼生成器",
+    "type": "term"
+  },
+  {
+    "source": "Windsilk Spider",
+    "target": "御风蛛",
+    "type": "name"
+  },
+  {
+    "source": "Weavesilk Spider",
+    "target": "织网蛛",
+    "type": "name"
+  },
+  {
+    "source": "Silverfish",
+    "target": "蛀虫",
+    "type": "term"
+  },
+  {
+    "source": "Bogged",
+    "target": "沼骷",
+    "type": "name"
+  },
+  {
+    "source": "Creaking",
+    "target": "嘎吱灵",
+    "type": "name"
+  },
+  {
+    "source": "Sheep of Foresight",
+    "target": "先知之羊",
+    "type": "name"
+  },
+  {
+    "source": "Trial of Foresight (Weapon, Nether)",
+    "target": "前瞻试炼（兵器·下界）",
+    "type": "term"
+  },
+  {
+    "source": "Windsilk Spider of Foresight",
+    "target": "前瞻之风丝蛛",
+    "type": "term"
+  },
+  {
+    "source": "Weavesilk Spider of Foresight",
+    "target": "前瞻之织丝蛛",
+    "type": "term"
+  },
+  {
+    "source": "Silverfish of Foresight",
+    "target": "前瞻之蠹",
+    "type": "term"
+  },
+  {
+    "source": "Bogged of Foresight",
+    "target": "前瞻之泥沼尸",
+    "type": "term"
+  },
+  {
+    "source": "Creaking of Foresight",
+    "target": "前瞻之喀响者",
+    "type": "term"
+  },
+  {
+    "source": "Sheep of Foresight",
+    "target": "前瞻之羊",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Iciclerise",
+    "target": "幽离冰柱",
+    "type": "name"
+  },
+  {
+    "source": "Huntmaster Specter",
+    "target": "猎魂幽影",
+    "type": "name"
+  },
+  {
+    "source": "Spirit of Winter",
+    "target": "冬之灵",
+    "type": "name"
+  },
+  {
+    "source": "Frigid Troll",
+    "target": "寒顽巨魔",
+    "type": "name"
+  },
+  {
+    "source": "Hauntstray Commander",
+    "target": "幽离指挥",
+    "type": "name"
+  },
+  {
+    "source": "Otherworldly Humpback",
+    "target": "异域驼兽",
+    "type": "name"
+  },
+  {
+    "source": "Swiftwater Creeper",
+    "target": "迅水爬行者",
+    "type": "name"
+  },
+  {
+    "source": "Trial of Knowledge (Armor, Nether)",
+    "target": "智識試煉（甲冑，下界）",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Warrior of Knowledge",
+    "target": "知識之骸骨戰士",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Archer of Knowledge",
+    "target": "知識之骸骨弓手",
+    "type": "term"
+  },
+  {
+    "source": "Vex of Knowledge",
+    "target": "知識之怨靈",
+    "type": "term"
+  },
+  {
+    "source": "Phantom of Knowledge",
+    "target": "知識之幻翼",
+    "type": "term"
+  },
+  {
+    "source": "Pillager of Knowledge",
+    "target": "知識之掠奪者",
+    "type": "term"
+  },
+  {
+    "source": "Chicken of Knowledge",
+    "target": "知識之雞",
+    "type": "term"
+  },
+  {
+    "source": "Animated Plague Potion",
+    "target": "瘟疫動劑",
+    "type": "term"
+  },
+  {
+    "source": "The Nefarious Vanilla Witch",
+    "target": "邪惡原版女巫",
+    "type": "term"
+  },
+  {
+    "source": "Guardian Dominator",
+    "target": "守衛支配者",
+    "type": "term"
+  },
+  {
+    "source": "Dominated Brute",
+    "target": "受制蠻夫",
+    "type": "term"
+  },
+  {
+    "source": "Bewitched Pufferfish",
+    "target": "咒魨",
+    "type": "term"
+  },
+  {
+    "source": "Elder Witch",
+    "target": "老巫",
+    "type": "term"
+  },
+  {
+    "source": "Divine Troll",
+    "target": "神聖巨魔",
+    "type": "term"
+  },
+  {
+    "source": "Moon Ritualist Slime",
+    "target": "月祭司史萊姆",
+    "type": "term"
+  },
+  {
+    "source": "Pruner of Accidents",
+    "target": "災厄剪者",
+    "type": "term"
+  },
+  {
+    "source": "Flower Checker",
+    "target": "花之察者",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner Boots",
+    "target": "玄武岩矿夫履",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner Pants",
+    "target": "玄武岩矿夫裤",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner Chestplate",
+    "target": "玄武岩矿夫胸铠",
+    "type": "term"
+  },
+  {
+    "source": "Hardened Basalt",
+    "target": "坚凝玄武岩",
+    "type": "term"
+  },
+  {
+    "source": "Gaiaguard Chestplate",
+    "target": "盖亚守胸铠",
+    "type": "term"
+  },
+  {
+    "source": "Gaiaguard Leggings",
+    "target": "盖亚守护腿",
+    "type": "term"
+  },
+  {
+    "source": "Gaiaguard Boots",
+    "target": "盖亚守护履",
+    "type": "term"
+  },
+  {
+    "source": "Gaia's Blood",
+    "target": "盖亚之血",
+    "type": "term"
+  },
+  {
+    "source": "Tuxedo Icon",
+    "target": "礼服之徽",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner's Fallen Pickaxe",
+    "target": "玄武岩矿夫之落镐",
+    "type": "term"
+  },
+  {
+    "source": "Approaching Doom",
+    "target": "厄临",
+    "type": "name"
+  },
+  {
+    "source": "Thus Show Beings...",
+    "target": "是故显众生...",
+    "type": "name"
+  },
+  {
+    "source": "Warped Feet Wrappings",
+    "target": "扭曲足裹",
+    "type": "term"
+  },
+  {
+    "source": "Romantic Flower",
+    "target": "情韵花",
+    "type": "term"
+  },
+  {
+    "source": "Warped Legs Wrappings",
+    "target": "扭曲腿裹",
+    "type": "term"
+  },
+  {
+    "source": "Tuxedo Boots",
+    "target": "燕尾靴",
+    "type": "term"
+  },
+  {
+    "source": "Blazewrath Rod",
+    "target": "烈焰怒杖",
+    "type": "term"
+  },
+  {
+    "source": "Tuxedo Pants",
+    "target": "燕尾裤",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer",
+    "target": "幽光",
+    "type": "term"
+  },
+  {
+    "source": "Oracle",
+    "target": "神谕",
+    "type": "term"
+  },
+  {
+    "source": "Cloudy Tuxedo Vest",
+    "target": "霧靄禮服之衣",
+    "type": "term"
+  },
+  {
+    "source": "Cloudy Tuxedo Pants",
+    "target": "霧靄禮服之褲",
+    "type": "term"
+  },
+  {
+    "source": "Oracle Boots",
+    "target": "先知之履",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Tunic",
+    "target": "沼主束衣",
+    "type": "term"
+  },
+  {
+    "source": "Cloudy Tuxedo Boots",
+    "target": "霧靄禮服之履",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike Tunic",
+    "target": "霜擊之衣",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Boots",
+    "target": "焰風之履",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Sigil",
+    "target": "澤主之印",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike Pants",
+    "target": "霜擊之褲",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Feather",
+    "target": "焰風之翎",
+    "type": "term"
+  },
+  {
+    "source": "Approaching Doom",
+    "target": "厄運將至",
+    "type": "term"
+  },
+  {
+    "source": "Ephemeral Wind Charge",
+    "target": "一瞬之風",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Wrangler",
+    "target": "遊魂驯者",
+    "type": "term"
+  },
+  {
+    "source": "Isolated Ravager",
+    "target": "獨行劫毀獸",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Thinking",
+    "target": "利維坦之思",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Tunic",
+    "target": "炎风束衣",
+    "type": "term"
+  },
+  {
+    "source": "Oracle Amethyst",
+    "target": "预言紫晶",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Pants",
+    "target": "沼主之裤",
+    "type": "term"
+  },
+  {
+    "source": "Enrapturing Flower",
+    "target": "摄魂之花",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Pants",
+    "target": "炎风之裤",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Boots",
+    "target": "沼主之履",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Thinking",
+    "target": "利維坦思",
+    "type": "name"
+  },
+  {
+    "source": "Oracle Robe",
+    "target": "神諭之袍",
+    "type": "term"
+  },
+  {
+    "source": "Cloudy Tuxedo Vest",
+    "target": "雲紋禮服之衣",
+    "type": "term"
+  },
+  {
+    "source": "Oracle Pants",
+    "target": "神諭之褲",
+    "type": "term"
+  },
+  {
+    "source": "Cloudy Tuxedo Pants",
+    "target": "雲紋禮服之褲",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Tunic",
+    "target": "沼主之衣",
+    "type": "term"
+  },
+  {
+    "source": "Oracle Boots",
+    "target": "神諭之靴",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Tunic",
+    "target": "焰風之衣",
+    "type": "term"
+  },
+  {
+    "source": "Cloudy Tuxedo Boots",
+    "target": "雲紋禮服之靴",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Pants",
+    "target": "沼主之褲",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Pants",
+    "target": "焰風之褲",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Knowledge (Weapon, Skylands)",
+    "target": "知識試煉（天境之兵）",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Warrior of Knowledge",
+    "target": "骸骨知識戰士",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Archer of Knowledge",
+    "target": "骸骨知識弓者",
+    "type": "term"
+  },
+  {
+    "source": "Vex of Knowledge",
+    "target": "知識怨靈",
+    "type": "term"
+  },
+  {
+    "source": "Phantom of Knowledge",
+    "target": "知識幻影",
+    "type": "term"
+  },
+  {
+    "source": "Pillager of Knowledge",
+    "target": "知識掠奪者",
+    "type": "term"
+  },
+  {
+    "source": "Earthguard",
+    "target": "地衛",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike",
+    "target": "霜擊",
+    "type": "term"
+  },
+  {
+    "source": "Dazzling Hammer",
+    "target": "耀符",
+    "type": "term"
+  },
+  {
+    "source": "Lamenting Blade",
+    "target": "神鋒刃",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton's Lost Bow",
+    "target": "凋零骷髏失落之弓",
+    "type": "term"
+  },
+  {
+    "source": "Mischevious Shining Sword",
+    "target": "戲謔光劍",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton Hammer",
+    "target": "凋零骷髏之錘",
+    "type": "term"
+  },
+  {
+    "source": "Bow of Decimation",
+    "target": "殲滅之弓",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton Stone Sword",
+    "target": "凋零骷髏石劍",
+    "type": "term"
+  },
+  {
+    "source": "Lamenting Hammer",
+    "target": "悲嘆之錘",
+    "type": "term"
+  },
+  {
+    "source": "Demotivating Blade",
+    "target": "挫志鋒刃",
+    "type": "term"
+  },
+  {
+    "source": "When in Main Hand:",
+    "target": "持於主手:",
+    "type": "term"
+  },
+  {
+    "source": "Attack Damage",
+    "target": "攻之傷",
+    "type": "term"
+  },
+  {
+    "source": "Zombie of Action",
+    "target": "行僵",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Villager of Action",
+    "target": "僵邨之民",
+    "type": "term"
+  },
+  {
+    "source": "Vindicator of Action",
+    "target": "衛行者",
+    "type": "term"
+  },
+  {
+    "source": "Shield Zombie of Action",
+    "target": "持盾之僵",
+    "type": "term"
+  },
+  {
+    "source": "Mini Ravager of Action",
+    "target": "幼掠者",
+    "type": "term"
+  },
+  {
+    "source": "Moobloomtaur of Action",
+    "target": "花牛獸",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Action (Weapon, Nether)",
+    "target": "下界兵行之試煉",
+    "type": "term"
+  },
+  {
+    "source": "Long Branch",
+    "target": "長枝",
+    "type": "name"
+  },
+  {
+    "source": "Trusty Iron Hammer",
+    "target": "忠鐵重錘",
+    "type": "name"
+  },
+  {
+    "source": "Whamma Hammer",
+    "target": "猛錘",
+    "type": "name"
+  },
+  {
+    "source": "Throughshot Bow",
+    "target": "透矢弓",
+    "type": "name"
+  },
+  {
+    "source": "Mischevious Bow",
+    "target": "戲弓",
+    "type": "name"
+  },
+  {
+    "source": "Enrapturing Flower",
+    "target": "惑心花",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike Tunic",
+    "target": "霜襲衣",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Boots",
+    "target": "澤主履",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Boots",
+    "target": "炎風靴",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike Pants",
+    "target": "霜襲裤",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord Sigil",
+    "target": "澤主印",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike Boots",
+    "target": "霜襲靴",
+    "type": "term"
+  },
+  {
+    "source": "Earthguard Chestplate",
+    "target": "地守胸鎧",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind Feather",
+    "target": "炎風羽",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer Chestplate",
+    "target": "深輝胸鎧",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike Shard",
+    "target": "霜襲碎",
+    "type": "term"
+  },
+  {
+    "source": "Earthguard Leggings",
+    "target": "地守腿甲",
+    "type": "term"
+  },
+  {
+    "source": "Earthguard Boots",
+    "target": "地守靴",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer Leggings",
+    "target": "深輝腿甲",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer Boots",
+    "target": "深輝靴",
+    "type": "term"
+  },
+  {
+    "source": "Everearth Sapling",
+    "target": "永土苗",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer Crystals",
+    "target": "深輝晶",
+    "type": "term"
+  },
+  {
+    "source": "Chillax Potion",
+    "target": "靜逸劑",
+    "type": "term"
+  },
+  {
+    "source": "commands.function.scheduled.single",
+    "target": "程式已定時行單事",
+    "type": "term"
+  },
+  {
+    "source": "commands.setblock.success",
+    "target": "方塊已置成",
+    "type": "term"
+  },
+  {
+    "source": "argument.entity.notfound.entity",
+    "target": "實體未見",
+    "type": "term"
+  },
+  {
+    "source": "commands.summon.success",
+    "target": "召喚已成",
+    "type": "term"
+  },
+  {
+    "source": "commands.playsound.success.single",
+    "target": "奏音已成單事",
+    "type": "term"
+  },
+  {
+    "source": "effect.minecraft.levitation",
+    "target": "漂浮之效",
+    "type": "term"
+  },
+  {
+    "source": "commands.effect.give.success.single",
+    "target": "賜汝單物之效",
+    "type": "term"
+  },
+  {
+    "source": "Reaping Wind",
+    "target": "刈風",
+    "type": "name"
+  },
+  {
+    "source": "Soulwind",
+    "target": "魂風",
+    "type": "name"
+  },
+  {
+    "source": "Soultrapping Wind",
+    "target": "縛魂風",
+    "type": "name"
+  },
+  {
+    "source": "Silent Ash Valkyrie Warrior",
+    "target": "寂灰武陵戰士",
+    "type": "name"
+  },
+  {
+    "source": "Nascent Stormcreeper",
+    "target": "初生風暴苦力怕",
+    "type": "name"
+  },
+  {
+    "source": "Long Hammer",
+    "target": "長錘",
+    "type": "term"
+  },
+  {
+    "source": "Long Branch",
+    "target": "長枝",
+    "type": "term"
+  },
+  {
+    "source": "Trusty Iron Hammer",
+    "target": "忠實鐵錘",
+    "type": "term"
+  },
+  {
+    "source": "Throughshot Bow",
+    "target": "透射弓",
+    "type": "term"
+  },
+  {
+    "source": "Mischevious Bow",
+    "target": "戲謔之弓",
+    "type": "term"
+  },
+  {
+    "source": "Whamma Hammer",
+    "target": "猛擊錘",
+    "type": "term"
+  },
+  {
+    "source": "Trusty Iron Sword",
+    "target": "忠實鐵劍",
+    "type": "term"
+  },
+  {
+    "source": "Lavacast Miner's Old Pickaxe",
+    "target": "熔鑄礦夫之舊鎬",
+    "type": "term"
+  },
+  {
+    "source": "4-Tick Repeater",
+    "target": "四節中繼器",
+    "type": "term"
+  },
+  {
+    "source": "Mischevious Shining Sword",
+    "target": "戲熠之刃",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton Hammer",
+    "target": "凋零骷錘",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton's Lost Bow",
+    "target": "凋零骷之遺弓",
+    "type": "term"
+  },
+  {
+    "source": "Bow of Decimation",
+    "target": "毀滅之弓",
+    "type": "term"
+  },
+  {
+    "source": "Wither Skeleton Stone Sword",
+    "target": "凋零骷石劍",
+    "type": "term"
+  },
+  {
+    "source": "Lamenting Hammer",
+    "target": "悲鳴之錘",
+    "type": "term"
+  },
+  {
+    "source": "Rusted Iron Sword",
+    "target": "锈铁之刃",
+    "type": "term"
+  },
+  {
+    "source": "Scarred Leather Pants",
+    "target": "伤皮之裤",
+    "type": "term"
+  },
+  {
+    "source": "Iry",
+    "target": "伊芮",
+    "type": "name"
+  },
+  {
+    "source": "Scarred Leather Tunic",
+    "target": "伤皮之衣",
+    "type": "term"
+  },
+  {
+    "source": "Scarred Leather Boots",
+    "target": "伤皮之履",
+    "type": "term"
+  },
+  {
+    "source": "Time to Plant",
+    "target": "播种时至",
+    "type": "term"
+  },
+  {
+    "source": "Master of Netherite",
+    "target": "獄晶大師",
+    "type": "term"
+  },
+  {
+    "source": "Thirsty Boi",
+    "target": "渴灵",
+    "type": "term"
+  },
+  {
+    "source": "Zombie Butler",
+    "target": "殭侍",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwater Cave Spider",
+    "target": "迅水洞窟蛛",
+    "type": "name"
+  },
+  {
+    "source": "Hauntstray Warrior",
+    "target": "遊魂戰士",
+    "type": "name"
+  },
+  {
+    "source": "Hauntstray Commander",
+    "target": "遊魂指揮",
+    "type": "name"
+  },
+  {
+    "source": "Frigid Troll",
+    "target": "寒頑巨魔",
+    "type": "name"
+  },
+  {
+    "source": "Hauntstray Iciclerise",
+    "target": "遊魂冰柱",
+    "type": "name"
+  },
+  {
+    "source": "Tower Butler",
+    "target": "塔阁侍者",
+    "type": "name"
+  },
+  {
+    "source": "Verfrog Immovable",
+    "target": "蛙凝止",
+    "type": "term"
+  },
+  {
+    "source": "Polar Silverfish",
+    "target": "寒原蠹",
+    "type": "term"
+  },
+  {
+    "source": "Oozing Verfrog",
+    "target": "黏稠蛙",
+    "type": "term"
+  },
+  {
+    "source": "Verfrog Crossbower",
+    "target": "蛙弩手",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwater Cave Spider",
+    "target": "迅水洞蛛",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwater Creeper",
+    "target": "迅水爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Windborne Phantom",
+    "target": "御風幻翼",
+    "type": "term"
+  },
+  {
+    "source": "Spirit of Winter",
+    "target": "冬之靈",
+    "type": "term"
+  },
+  {
+    "source": "Venom Provider",
+    "target": "毒之予者",
+    "type": "term"
+  },
+  {
+    "source": "Animate Harming",
+    "target": "動痛之役",
+    "type": "term"
+  },
+  {
+    "source": "Gorged Vex",
+    "target": "饱食怨灵",
+    "type": "term"
+  },
+  {
+    "source": "Cult Enforcer",
+    "target": "邪教執法者",
+    "type": "name"
+  },
+  {
+    "source": "Fatigue Bearer",
+    "target": "疲憊之承者",
+    "type": "name"
+  },
+  {
+    "source": "Hollow Knight",
+    "target": "幽邃骑士",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Bowlearner",
+    "target": "習弓豬靈",
+    "type": "name"
+  },
+  {
+    "source": "Baby Hoglin",
+    "target": "幼恐豬",
+    "type": "name"
+  },
+  {
+    "source": "Everage",
+    "target": "凡鐵",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton's Lost Bow",
+    "target": "骸骨失落之弓",
+    "type": "term"
+  },
+  {
+    "source": "Blessed Challenger's Icon",
+    "target": "祝福挑戰者之徽",
+    "type": "term"
+  },
+  {
+    "source": "Blessed Challenger's Boots",
+    "target": "祝福挑戰者之履",
+    "type": "term"
+  },
+  {
+    "source": "Blessed Challenger's Pants",
+    "target": "祝福挑戰者之裤",
+    "type": "term"
+  },
+  {
+    "source": "Chilling Valkyrie",
+    "target": "凜武陵",
+    "type": "term"
+  },
+  {
+    "source": "Judgement Mirror",
+    "target": "地之判鏡",
+    "type": "term"
+  },
+  {
+    "source": "Skywarden Tempest",
+    "target": "天穹守風暴",
+    "type": "term"
+  },
+  {
+    "source": "Artist Totem",
+    "target": "藝師靈像",
+    "type": "term"
+  },
+  {
+    "source": "Summon Sigil",
+    "target": "召喚之印",
+    "type": "term"
+  },
+  {
+    "source": "Yap Checker",
+    "target": "語檢者",
+    "type": "term"
+  },
+  {
+    "source": "Rune of Summoning",
+    "target": "召喚之符",
+    "type": "term"
+  },
+  {
+    "source": "Rune of Attack",
+    "target": "攻伐之符",
+    "type": "term"
+  },
+  {
+    "source": "Sales Pitch",
+    "target": "販言之辭",
+    "type": "term"
+  },
+  {
+    "source": "Blood Bullet Spawner",
+    "target": "血彈生成器",
+    "type": "term"
+  },
+  {
+    "source": "Hail the Formless Mother",
+    "target": "禮讚無形母神",
+    "type": "term"
+  },
+  {
+    "source": "Summon Wall of Death",
+    "target": "召喚死亡之壁",
+    "type": "term"
+  },
+  {
+    "source": "Too Arms",
+    "target": "持械戒備",
+    "type": "term"
+  },
+  {
+    "source": "Bonus Enter",
+    "target": "額外之賜",
+    "type": "term"
+  },
+  {
+    "source": "Infernal Point",
+    "target": "燼點",
+    "type": "term"
+  },
+  {
+    "source": "Infernal Sigil",
+    "target": "燼印",
+    "type": "term"
+  },
+  {
+    "source": "Blood Bullet",
+    "target": "血彈",
+    "type": "term"
+  },
+  {
+    "source": "All Consuming Shadow",
+    "target": "萬影吞噬",
+    "type": "term"
+  },
+  {
+    "source": "All Consuming Maw",
+    "target": "萬物噬口",
+    "type": "term"
+  },
+  {
+    "source": "Ice is Nice",
+    "target": "冰之為善",
+    "type": "term"
+  },
+  {
+    "source": "Prison Point",
+    "target": "囚點",
+    "type": "term"
+  },
+  {
+    "source": "Bar Remover",
+    "target": "柱除者",
+    "type": "term"
+  },
+  {
+    "source": "Doggy Think",
+    "target": "犬之思",
+    "type": "term"
+  },
+  {
+    "source": "Potential Terror",
+    "target": "潛伏之怖",
+    "type": "term"
+  },
+  {
+    "source": "Earthly Grip",
+    "target": "地之握",
+    "type": "term"
+  },
+  {
+    "source": "Earthdoom",
+    "target": "地滅",
+    "type": "term"
+  },
+  {
+    "source": "Arch Chairman, Mr. Fusspot",
+    "target": "總裁椅，煩先生",
+    "type": "term"
+  },
+  {
+    "source": "Cimim",
+    "target": "西米姆",
+    "type": "name"
+  },
+  {
+    "source": "Retsopmi",
+    "target": "普斯佩特",
+    "type": "name"
+  },
+  {
+    "source": "Innocent Baby Magma Cube",
+    "target": "無辜幼年熔岩怪",
+    "type": "term"
+  },
+  {
+    "source": "Frustrated Cultist",
+    "target": "挫邪教徒",
+    "type": "term"
+  },
+  {
+    "source": "Swayed Knight",
+    "target": "搖擺騎士",
+    "type": "term"
+  },
+  {
+    "source": "Jean",
+    "target": "珍",
+    "type": "name"
+  },
+  {
+    "source": "Warped Spot",
+    "target": "扭曲之點",
+    "type": "term"
+  },
+  {
+    "source": "Tempter Think",
+    "target": "誘者之思",
+    "type": "term"
+  },
+  {
+    "source": "Relaxing Maid",
+    "target": "逸樂之婢",
+    "type": "term"
+  },
+  {
+    "source": "Crimson Spot",
+    "target": "緋紅之點",
+    "type": "term"
+  },
+  {
+    "source": "Tower Checker",
+    "target": "塔之察者",
+    "type": "term"
+  },
+  {
+    "source": "Demon Chick",
+    "target": "魔雛",
+    "type": "term"
+  },
+  {
+    "source": "Male Honeymooner",
+    "target": "男新婚者",
+    "type": "term"
+  },
+  {
+    "source": "Female Honeymooner",
+    "target": "女新婚者",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Alchemist",
+    "target": "骸骨鍊金士",
+    "type": "term"
+  },
+  {
+    "source": "Gaming",
+    "target": "遊戲",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Watchman",
+    "target": "骸骨守望者",
+    "type": "term"
+  },
+  {
+    "source": "Dormantportal",
+    "target": "靜默傳送門",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Wizard",
+    "target": "豬靈法師",
+    "type": "term"
+  },
+  {
+    "source": "Shy Butler",
+    "target": "羞怯侍從",
+    "type": "term"
+  },
+  {
+    "source": "Nostalgic Butler",
+    "target": "懷舊侍從",
+    "type": "term"
+  },
+  {
+    "source": "Prophetic Cultist",
+    "target": "預言邪教徒",
+    "type": "term"
+  },
+  {
+    "source": "Insane Cultist",
+    "target": "癲狂邪教徒",
+    "type": "term"
+  },
+  {
+    "source": "Holy Statue",
+    "target": "神聖雕像",
+    "type": "term"
+  },
+  {
+    "source": "Heartbroken Witch",
+    "target": "心碎女巫",
+    "type": "term"
+  },
+  {
+    "source": "Slime Seer",
+    "target": "史萊姆先知",
+    "type": "term"
+  },
+  {
+    "source": "Hydro Portal",
+    "target": "水之門",
+    "type": "term"
+  },
+  {
+    "source": "Hydro Font",
+    "target": "水源",
+    "type": "term"
+  },
+  {
+    "source": "Blessing Checker",
+    "target": "祝福察者",
+    "type": "term"
+  },
+  {
+    "source": "Stormcharge",
+    "target": "風雷充",
+    "type": "term"
+  },
+  {
+    "source": "Warpro's Mind",
+    "target": "沃普羅之心",
+    "type": "term"
+  },
+  {
+    "source": "Witch Point",
+    "target": "咒點",
+    "type": "term"
+  },
+  {
+    "source": "Hex Point",
+    "target": "咒符之點",
+    "type": "term"
+  },
+  {
+    "source": "Guardian Point",
+    "target": "守衛之點",
+    "type": "term"
+  },
+  {
+    "source": "why do you need",
+    "target": "爾等何需",
+    "type": "term"
+  },
+  {
+    "source": "to make them look",
+    "target": "令其形貌",
+    "type": "term"
+  },
+  {
+    "source": "old and ruined?",
+    "target": "衰朽破敗？",
+    "type": "term"
+  },
+  {
+    "source": "ruined pillars",
+    "target": "頹圮之柱",
+    "type": "term"
+  },
+  {
+    "source": "need more",
+    "target": "須添",
+    "type": "term"
+  },
+  {
+    "source": "cracked stones",
+    "target": "龜裂之石",
+    "type": "term"
+  },
+  {
+    "source": "new dangerous",
+    "target": "新險",
+    "type": "term"
+  },
+  {
+    "source": "dungeon for",
+    "target": "地牢為",
+    "type": "term"
+  },
+  {
+    "source": "the slider",
+    "target": "滑者備",
+    "type": "term"
+  },
+  {
+    "source": "your magesty.",
+    "target": "吾皇陛下。",
+    "type": "term"
+  },
+  {
+    "source": "What great city",
+    "target": "何等偉城",
+    "type": "term"
+  },
+  {
+    "source": "isnt built next to",
+    "target": "不建於",
+    "type": "term"
+  },
+  {
+    "source": "crumbling ruins?",
+    "target": "傾頹殘垣之側？",
+    "type": "term"
+  },
+  {
+    "source": "Valkyree new ruin",
+    "target": "武陵新墟",
+    "type": "term"
+  },
+  {
+    "source": "construction",
+    "target": "建造",
+    "type": "term"
+  },
+  {
+    "source": "agenda",
+    "target": "議程",
+    "type": "term"
+  },
+  {
+    "source": "Feathered Creep",
+    "target": "羽化爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Everage Stone Sword",
+    "target": "凡鐵石劍",
+    "type": "term"
+  },
+  {
+    "source": "Strength",
+    "target": "力量",
+    "type": "term"
+  },
+  {
+    "source": "Extra Health",
+    "target": "健体",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Action",
+    "target": "行之试炼",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Knowledge",
+    "target": "知识试炼",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Foresight",
+    "target": "前瞻试炼",
+    "type": "term"
+  },
+  {
+    "source": "Custom abils",
+    "target": "异能",
+    "type": "term"
+  },
+  {
+    "source": "Speedy",
+    "target": "迅捷",
+    "type": "term"
+  },
+  {
+    "source": "Flying + Ranged",
+    "target": "御空＋远程",
+    "type": "term"
+  },
+  {
+    "source": "+ Movement",
+    "target": "＋移速",
+    "type": "term"
+  },
+  {
+    "source": "Circle Zombie",
+    "target": "環印殭屍",
+    "type": "term"
+  },
+  {
+    "source": "Circle Bogged",
+    "target": "環印沼骷",
+    "type": "term"
+  },
+  {
+    "source": "Waterborne Guardian",
+    "target": "水生守衛",
+    "type": "term"
+  },
+  {
+    "source": "Five Pebbles",
+    "target": "五砾",
+    "type": "name"
+  },
+  {
+    "source": "One Pebble",
+    "target": "一砾",
+    "type": "name"
+  },
+  {
+    "source": "Primordial Weaver",
+    "target": "太初織者",
+    "type": "name"
+  },
+  {
+    "source": "Waterborne Guardian",
+    "target": "水生守衛",
+    "type": "name"
+  },
+  {
+    "source": "Speedcast Apprentice",
+    "target": "疾咒學徒",
+    "type": "name"
+  },
+  {
+    "source": "Silent Ash Valkyrie Scribe",
+    "target": "寂灰武陵戰士",
+    "type": "name"
+  },
+  {
+    "source": "Ransacking Vindicator",
+    "target": "劫掠衛護者",
+    "type": "name"
+  },
+  {
+    "source": "The Nefarious",
+    "target": "禍穢",
+    "type": "term"
+  },
+  {
+    "source": "Vanilla Witch",
+    "target": "草靈",
+    "type": "term"
+  },
+  {
+    "source": "Giga Butler",
+    "target": "巨僵",
+    "type": "term"
+  },
+  {
+    "source": "Bewitched",
+    "target": "咒附",
+    "type": "term"
+  },
+  {
+    "source": "Pufferfish",
+    "target": "河豚",
+    "type": "term"
+  },
+  {
+    "source": "Dominator",
+    "target": "支配者",
+    "type": "term"
+  },
+  {
+    "source": "Gaia's Blood",
+    "target": "蓋亞之血",
+    "type": "name"
+  },
+  {
+    "source": "Gaiaguard Boots",
+    "target": "蓋亞守護履",
+    "type": "name"
+  },
+  {
+    "source": "Deepshimmer Boots",
+    "target": "深輝靴",
+    "type": "name"
+  },
+  {
+    "source": "Gaiaguard Leggings",
+    "target": "蓋亞守護腿",
+    "type": "name"
+  },
+  {
+    "source": "Warped Bait",
+    "target": "扭曲之餌",
+    "type": "term"
+  },
+  {
+    "source": "Ransacking Pillager",
+    "target": "劫掠的掠奪者",
+    "type": "term"
+  },
+  {
+    "source": "Ascended Feathered Creeper",
+    "target": "飛升的羽化苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Accursed Phyg",
+    "target": "受咒的飛豬",
+    "type": "term"
+  },
+  {
+    "source": "Ransacker Evoker",
+    "target": "劫掠的喚靈師",
+    "type": "term"
+  },
+  {
+    "source": "Ransacker Illusioner",
+    "target": "劫掠的幻術師",
+    "type": "term"
+  },
+  {
+    "source": "Ransacker Ravager",
+    "target": "劫掠的劫毀獸",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner's Fallen Pickaxe",
+    "target": "玄武岩礦夫之落鎬",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner Boots",
+    "target": "玄武岩礦夫履",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner Pants",
+    "target": "玄武岩礦夫裤",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner Chestplate",
+    "target": "玄武岩礦夫胸鎧",
+    "type": "term"
+  },
+  {
+    "source": "Hall of",
+    "target": "傳送之廳",
+    "type": "term"
+  },
+  {
+    "source": "Teleportation",
+    "target": "傳送之門",
+    "type": "term"
+  },
+  {
+    "source": "REMINDER",
+    "target": "戒示",
+    "type": "term"
+  },
+  {
+    "source": "Do not place",
+    "target": "毋置",
+    "type": "term"
+  },
+  {
+    "source": "anything on",
+    "target": "凡物",
+    "type": "term"
+  },
+  {
+    "source": "Bedrock.",
+    "target": "於基岩之上。",
+    "type": "term"
+  },
+  {
+    "source": "Cirno",
+    "target": "琪露諾",
+    "type": "name"
+  },
+  {
+    "source": "Froststrike Boots",
+    "target": "霜擊之靴",
+    "type": "term"
+  },
+  {
+    "source": "Lazy Spider",
+    "target": "惰蛛",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburg Resident",
+    "target": "赫姆堡之民",
+    "type": "term"
+  },
+  {
+    "source": "Young Girl",
+    "target": "少女",
+    "type": "term"
+  },
+  {
+    "source": "Iry: (I swear, I have had it with this child! The next time she asks me that, someone is going to die...)",
+    "target": "伊芮：（吾誓，吾已不堪此稚子矣！彼再問，必有人殁...）",
+    "type": "term"
+  },
+  {
+    "source": "Young Girl: Oh hello Mr. Iry! Please do tell me, are you still... maidenless?",
+    "target": "少女：噢，伊芮大人安好！請問，君尚... 鰥乎？",
+    "type": "term"
+  },
+  {
+    "source": "Remove Death",
+    "target": "除殁",
+    "type": "term"
+  },
+  {
+    "source": "Count in List",
+    "target": "清點名錄",
+    "type": "term"
+  },
+  {
+    "source": "(Default)",
+    "target": "（初制）",
+    "type": "term"
+  },
+  {
+    "source": "Display Death",
+    "target": "顯殁",
+    "type": "term"
+  },
+  {
+    "source": "Shrine of Grace",
+    "target": "恩澤之祠",
+    "type": "term"
+  },
+  {
+    "source": "Set spawnpoint",
+    "target": "設復生之印",
+    "type": "term"
+  },
+  {
+    "source": "for all",
+    "target": "為萬眾",
+    "type": "term"
+  },
+  {
+    "source": "Spawnpoint Set!",
+    "target": "復生之印已設！",
+    "type": "term"
+  },
+  {
+    "source": "The lavacasts were made to protect the kingdom.",
+    "target": "熔鑄本以衛國。",
+    "type": "term"
+  },
+  {
+    "source": "However, it trapped the people within, a suffocating space.",
+    "target": "然反囚民於其內，空間窒息。",
+    "type": "term"
+  },
+  {
+    "source": "Thus, those who fled had only one option of escape...",
+    "target": "故，逃者唯有一途可脫...",
+    "type": "term"
+  },
+  {
+    "source": "Free food for",
+    "target": "無償食予",
+    "type": "term"
+  },
+  {
+    "source": "Nether invaders!",
+    "target": "下界來犯者！",
+    "type": "term"
+  },
+  {
+    "source": "Pls don't kill us~",
+    "target": "祈勿害吾等~",
+    "type": "term"
+  },
+  {
+    "source": "UwU",
+    "target": "烏烏",
+    "type": "term"
+  },
+  {
+    "source": "Farmer Shion: YES! We must prepare for when they come back and finish us off... FOR GOOD!!!",
+    "target": "農夫獅昂：然！吾等須備彼等復返，行一擊必殺之謀...永絕後患！！！",
+    "type": "term"
+  },
+  {
+    "source": "Iry: Oh, Farmer Shion. Are you still going about your sacrifices to The Nether?",
+    "target": "伊芮：噢，農夫獅昂。君猶行獻祭於下界之事乎？",
+    "type": "term"
+  },
+  {
+    "source": "Farmer Shion",
+    "target": "農夫獅昂",
+    "type": "name"
+  },
+  {
+    "source": "Queen Speak",
+    "target": "女王言",
+    "type": "term"
+  },
+  {
+    "source": "Queen Thaum: ",
+    "target": "泰巫女王： ",
+    "type": "name"
+  },
+  {
+    "source": "King Speak",
+    "target": "國王言",
+    "type": "term"
+  },
+  {
+    "source": "King Hrrm VI: ",
+    "target": "赫姆六世王： ",
+    "type": "name"
+  },
+  {
+    "source": "Iry Speak",
+    "target": "伊芮言",
+    "type": "term"
+  },
+  {
+    "source": "Iry: ",
+    "target": "伊芮： ",
+    "type": "name"
+  },
+  {
+    "source": "Iry: Greetings my lord, I have come to ask you something important.",
+    "target": "伊芮：陛下安好，臣有要事禀告。",
+    "type": "term"
+  },
+  {
+    "source": "King Hrrm VI: What is the matter, Iry?",
+    "target": "赫姆六世王：何事，伊芮？",
+    "type": "term"
+  },
+  {
+    "source": "Queen Thaum: Iry, I know what you seek. The Tears of Beauty, yes? Very well, I permit you to travel to The Nether.",
+    "target": "泰巫女王：伊芮，吾知汝欲何求。美貌之淚，然否？善，吾允汝往下行界。",
+    "type": "term"
+  },
+  {
+    "source": "King Hrrm VI: HRRM!?! Your allowing him to leave? Our last knight!?!",
+    "target": "赫姆六世王：赫！！！汝竟允其離去？吾等最後之騎士！？",
+    "type": "term"
+  },
+  {
+    "source": "King Hrrm VI: Hrrm! I knew this day would come! When even you would betray me!!!",
+    "target": "赫姆六世王：赫！吾早知有此日！連汝亦將背吾！！！",
+    "type": "term"
+  },
+  {
+    "source": "Iry: I wish to leave the walls of the kingdom, in order to enter the depths of The Nether.",
+    "target": "伊芮：臣欲離王國之垣，深入下界之淵。",
+    "type": "term"
+  },
+  {
+    "source": "Queen Thaum: Dear. Let's be honest. The war is done, there is no need for knights anymore.",
+    "target": "泰巫女王：親愛的。實言相告。戰事已終，騎士已無需。",
+    "type": "term"
+  },
+  {
+    "source": "Queen Thaum: Don't be ridiculous. He has stood with us for many years. This isn't a betryal you dumb oaf.",
+    "target": "泰巫女王：莫作妄語。彼與吾等同立多年。此非背棄，汝這愚夫。",
+    "type": "term"
+  },
+  {
+    "source": "Map Intro",
+    "target": "地圖緒言",
+    "type": "term"
+  },
+  {
+    "source": "Start the Map",
+    "target": "啟程此圖",
+    "type": "term"
+  },
+  {
+    "source": "(Be sure to read",
+    "target": "（務必先閱",
+    "type": "term"
+  },
+  {
+    "source": "the rules and",
+    "target": "規則與",
+    "type": "term"
+  },
+  {
+    "source": "credits first!)",
+    "target": "致謝！）",
+    "type": "term"
+  },
+  {
+    "source": "Map Maker's",
+    "target": "地圖製者",
+    "type": "term"
+  },
+  {
+    "source": "Thoughts",
+    "target": "思緒",
+    "type": "term"
+  },
+  {
+    "source": "Map Credits",
+    "target": "地圖致謝",
+    "type": "term"
+  },
+  {
+    "source": "Map Rules",
+    "target": "地圖規則",
+    "type": "term"
+  },
+  {
+    "source": "The Librarian",
+    "target": "藏書者",
+    "type": "term"
+  },
+  {
+    "source": "Iry Head",
+    "target": "伊芮之首",
+    "type": "term"
+  },
+  {
+    "source": "Sir Iry's House",
+    "target": "伊芮爵士宅邸",
+    "type": "term"
+  },
+  {
+    "source": "(The y is silent,",
+    "target": "（其「芮」無音，",
+    "type": "term"
+  },
+  {
+    "source": "got that!?!)",
+    "target": "知乎！？）",
+    "type": "term"
+  },
+  {
+    "source": "Queen Thaum",
+    "target": "泰巫女王",
+    "type": "name"
+  },
+  {
+    "source": "King Hrrm VI",
+    "target": "赫姆六世王",
+    "type": "name"
+  },
+  {
+    "source": "Waverider",
+    "target": "駭浪騎士",
+    "type": "term"
+  },
+  {
+    "source": "Cartographer",
+    "target": "繪圖師",
+    "type": "term"
+  },
+  {
+    "source": "Sealed's-QOL datapack",
+    "target": "封印之良質資料卷",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Warrior",
+    "target": "幽離戰士",
+    "type": "term"
+  },
+  {
+    "source": "Waterwalk",
+    "target": "水行",
+    "type": "term"
+  },
+  {
+    "source": "Crossbower",
+    "target": "弩手",
+    "type": "term"
+  },
+  {
+    "source": "Immovable",
+    "target": "不移",
+    "type": "term"
+  },
+  {
+    "source": "Cave Spider",
+    "target": "洞穴蛛",
+    "type": "term"
+  },
+  {
+    "source": "Windborne",
+    "target": "御風",
+    "type": "term"
+  },
+  {
+    "source": "Phantom",
+    "target": "幻翼",
+    "type": "term"
+  },
+  {
+    "source": "Commander",
+    "target": "指揮",
+    "type": "term"
+  },
+  {
+    "source": "Iciclerise",
+    "target": "冰柱",
+    "type": "term"
+  },
+  {
+    "source": "Huntmaster",
+    "target": "獵魂",
+    "type": "term"
+  },
+  {
+    "source": "Specter",
+    "target": "幽影",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Knowledge (Weapon, Nether)",
+    "target": "知識試煉（兵器·下界）",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Foresight (Armor, Nether)",
+    "target": "前瞻試煉（甲冑，下界）",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Knowledge (Armor, Skylands)",
+    "target": "知識試煉（天甲）",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Foresight (Armor, Skylands)",
+    "target": "前瞻試煉（天甲）",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Foresight (Weapon, Nether)",
+    "target": "前瞻試煉（兵器·下界）",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Action (Weapon, Skylands)",
+    "target": "天境兵行之試煉",
+    "type": "term"
+  },
+  {
+    "source": "Trial of Foresight (Weapon, Skylands)",
+    "target": "前瞻試煉（天境之兵）",
+    "type": "term"
+  },
+  {
+    "source": "Soulwind",
+    "target": "魂風",
+    "type": "term"
+  },
+  {
+    "source": "Reaping Wind",
+    "target": "刈風",
+    "type": "term"
+  },
+  {
+    "source": "Soultrapping Wind",
+    "target": "縛魂風",
+    "type": "term"
+  },
+  {
+    "source": "Nascent",
+    "target": "初生",
+    "type": "term"
+  },
+  {
+    "source": "Stormcreeper",
+    "target": "風暴苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrie Warrior",
+    "target": "武陵戰士",
+    "type": "term"
+  },
+  {
+    "source": "Pure Knight",
+    "target": "純騎士",
+    "type": "term"
+  },
+  {
+    "source": "Windweave Spider",
+    "target": "風織蛛",
+    "type": "term"
+  },
+  {
+    "source": "Ascended Feathe",
+    "target": "羽化之翎",
+    "type": "term"
+  },
+  {
+    "source": "Pillager",
+    "target": "掠奪者",
+    "type": "term"
+  },
+  {
+    "source": "Accursed",
+    "target": "受咒者",
+    "type": "term"
+  },
+  {
+    "source": "Phyg",
+    "target": "飛豬",
+    "type": "term"
+  },
+  {
+    "source": "Evoker",
+    "target": "喚魔者",
+    "type": "term"
+  },
+  {
+    "source": "Illusioner",
+    "target": "幻術師",
+    "type": "term"
+  },
+  {
+    "source": "Ravager",
+    "target": "劫毀獸",
+    "type": "term"
+  },
+  {
+    "source": "angel",
+    "target": "天人",
+    "type": "term"
+  },
+  {
+    "source": "Celestialfire",
+    "target": "天火",
+    "type": "term"
+  },
+  {
+    "source": "Wind of Death",
+    "target": "死亡之風",
+    "type": "term"
+  },
+  {
+    "source": "Wind of Change",
+    "target": "易風之符",
+    "type": "term"
+  },
+  {
+    "source": "Wind of War",
+    "target": "戰風",
+    "type": "term"
+  },
+  {
+    "source": "Wind of Peace",
+    "target": "和風",
+    "type": "term"
+  },
+  {
+    "source": "Final Judgement",
+    "target": "終審之刃",
+    "type": "term"
+  },
+  {
+    "source": "Archvalkyrie of Wind and War",
+    "target": "風與戰之羽化神使",
+    "type": "term"
+  },
+  {
+    "source": "Ruined City of the Valkyrie",
+    "target": "武陵廢都",
+    "type": "term"
+  },
+  {
+    "source": "Destroyed Skyworld",
+    "target": "毀天滅地",
+    "type": "term"
+  },
+  {
+    "source": "Kid Icarus: Uprising",
+    "target": "光神伊卡洛斯：覺醒",
+    "type": "term"
+  },
+  {
+    "source": "Two Planets Approach the Roche Limit",
+    "target": "雙星趨臨洛希極限",
+    "type": "term"
+  },
+  {
+    "source": "Kirby and the Forgotten Land",
+    "target": "星之卡比：探索發現",
+    "type": "term"
+  },
+  {
+    "source": "Levi Tlin",
+    "target": "利維·特林",
+    "type": "name"
+  },
+  {
+    "source": "Albern Swiftbones",
+    "target": "阿爾伯恩·捷骨",
+    "type": "name"
+  },
+  {
+    "source": "Fyre",
+    "target": "菲魯斯",
+    "type": "name"
+  },
+  {
+    "source": "Area Name",
+    "target": "域名",
+    "type": "term"
+  },
+  {
+    "source": "Lore",
+    "target": "傳說",
+    "type": "term"
+  },
+  {
+    "source": "BGM",
+    "target": "樂曲",
+    "type": "term"
+  },
+  {
+    "source": "Boss",
+    "target": "魔王",
+    "type": "term"
+  },
+  {
+    "source": "Helpful Hint",
+    "target": "要旨",
+    "type": "term"
+  },
+  {
+    "source": "Area Info box",
+    "target": "域情之示",
+    "type": "term"
+  },
+  {
+    "source": "Levi Tlin",
+    "target": "利維坦",
+    "type": "name"
+  },
+  {
+    "source": "Wattery",
+    "target": "華特莉",
+    "type": "name"
+  },
+  {
+    "source": "Idealized Leviathan",
+    "target": "理想之利維坦",
+    "type": "name"
+  },
+  {
+    "source": "The Illager Duo",
+    "target": "二災厄者",
+    "type": "name"
+  },
+  {
+    "source": "Medea",
+    "target": "美狄亞",
+    "type": "name"
+  },
+  {
+    "source": "Guardian Wolf",
+    "target": "守衛之狼",
+    "type": "name"
+  },
+  {
+    "source": "Rubedo",
+    "target": "瑞必度",
+    "type": "name"
+  },
+  {
+    "source": "Earthly",
+    "target": "厚土",
+    "type": "term"
+  },
+  {
+    "source": "Mind of the Land",
+    "target": "地之靈",
+    "type": "term"
+  },
+  {
+    "source": "Lil Guy",
+    "target": "稚子",
+    "type": "term"
+  },
+  {
+    "source": "Drainflower",
+    "target": "吸花",
+    "type": "term"
+  },
+  {
+    "source": "Earthly's Aid",
+    "target": "厚土之助",
+    "type": "term"
+  },
+  {
+    "source": "The Illness",
+    "target": "病疫",
+    "type": "term"
+  },
+  {
+    "source": "Levi Tlin",
+    "target": "列維·特林",
+    "type": "name"
+  },
+  {
+    "source": "Ashleap",
+    "target": "阿斯利普",
+    "type": "name"
+  },
+  {
+    "source": "Balash",
+    "target": "巴拉什",
+    "type": "name"
+  },
+  {
+    "source": "Broken Basalt Isles",
+    "target": "碎裂玄武群島",
+    "type": "term"
+  },
+  {
+    "source": "Tower of Art",
+    "target": "藝術之塔",
+    "type": "term"
+  },
+  {
+    "source": "Chambers of Blood",
+    "target": "血之寢殿",
+    "type": "term"
+  },
+  {
+    "source": "Crimson Island of Snout and Flame",
+    "target": "豬吻與焰之緋紅島",
+    "type": "term"
+  },
+  {
+    "source": "The Eldertree",
+    "target": "古樹之境",
+    "type": "term"
+  },
+  {
+    "source": "Mindscape of an Ailing God",
+    "target": "患神之心景",
+    "type": "term"
+  },
+  {
+    "source": "Earthly's Illness Manifest",
+    "target": "厚土之疾現形",
+    "type": "term"
+  },
+  {
+    "source": "Pillaged Axe",
+    "target": "掠劫之斧",
+    "type": "term"
+  },
+  {
+    "source": "Dark Oak Staff",
+    "target": "幽木之杖",
+    "type": "term"
+  },
+  {
+    "source": "Vindicator Illusion",
+    "target": "幻象衛護者",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan",
+    "target": "利維坦",
+    "type": "name"
+  },
+  {
+    "source": "Bubble Bomb Creeper",
+    "target": "泡彈苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Shocking Phenomenon",
+    "target": "震世奇象",
+    "type": "term"
+  },
+  {
+    "source": "Collapsing Wave",
+    "target": "崩瀾",
+    "type": "term"
+  },
+  {
+    "source": "Portal Fragment",
+    "target": "传送門殘片",
+    "type": "term"
+  },
+  {
+    "source": "Bitterfyre Flower",
+    "target": "怨火之華",
+    "type": "term"
+  },
+  {
+    "source": "Flameborn Creeper",
+    "target": "炎生爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Dominated Immortal Blaze",
+    "target": "受制不朽烈焰",
+    "type": "term"
+  },
+  {
+    "source": "Levi Tlin",
+    "target": "利维",
+    "type": "name"
+  },
+  {
+    "source": "Hrrmburg",
+    "target": "赫姆堡",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrie Host",
+    "target": "武陵军团",
+    "type": "term"
+  },
+  {
+    "source": "Aquacious Circle",
+    "target": "水之环",
+    "type": "term"
+  },
+  {
+    "source": "Forlorn Fortress",
+    "target": "孤寂堡垒",
+    "type": "term"
+  },
+  {
+    "source": "Verdon",
+    "target": "维尔顿",
+    "type": "term"
+  },
+  {
+    "source": "Foresight",
+    "target": "前瞻",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrie",
+    "target": "武陵",
+    "type": "term"
+  },
+  {
+    "source": "Fortune X Quartz",
+    "target": "运十石英",
+    "type": "term"
+  },
+  {
+    "source": "Vaults",
+    "target": "宝库",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Miner",
+    "target": "玄武岩矿夫",
+    "type": "term"
+  },
+  {
+    "source": "Blazewrath",
+    "target": "怒炎",
+    "type": "term"
+  },
+  {
+    "source": "Tempters",
+    "target": "诱者",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburgian Knight",
+    "target": "赫姆堡骑士",
+    "type": "term"
+  },
+  {
+    "source": "Dominated Immortal Blaze",
+    "target": "受制永焰",
+    "type": "term"
+  },
+  {
+    "source": "Levi Tlin",
+    "target": "維爾頓",
+    "type": "name"
+  },
+  {
+    "source": "Ashen Packmate",
+    "target": "灰燼之伴",
+    "type": "term"
+  },
+  {
+    "source": "Faux Foolish Wolf",
+    "target": "伪愚狼",
+    "type": "term"
+  },
+  {
+    "source": "Faux Magician Wolf",
+    "target": "伪法师狼",
+    "type": "term"
+  },
+  {
+    "source": "Faux Priestess Wolf",
+    "target": "伪祭司狼",
+    "type": "term"
+  },
+  {
+    "source": "Faux Hierophant Wolf",
+    "target": "伪圣师狼",
+    "type": "term"
+  },
+  {
+    "source": "Madea",
+    "target": "美狄亚",
+    "type": "name"
+  },
+  {
+    "source": "Crimsonterror",
+    "target": "绯红怖战",
+    "type": "term"
+  },
+  {
+    "source": "Ghast Seers",
+    "target": "恶魂先知",
+    "type": "term"
+  },
+  {
+    "source": "Sharpness II",
+    "target": "銳利 II",
+    "type": "term"
+  },
+  {
+    "source": "Wither Aspect II",
+    "target": "凋零之相 II",
+    "type": "term"
+  },
+  {
+    "source": "Pyri the Blaze",
+    "target": "炽焰之珀莉",
+    "type": "name"
+  },
+  {
+    "source": "Soultender",
+    "target": "灵抚者",
+    "type": "name"
+  },
+  {
+    "source": "Rubedo",
+    "target": "赤丸多",
+    "type": "name"
+  },
+  {
+    "source": "Orney",
+    "target": "奥妮",
+    "type": "name"
+  },
+  {
+    "source": "Gildrick",
+    "target": "吉尔德里克",
+    "type": "name"
+  },
+  {
+    "source": "The Nether",
+    "target": "下界",
+    "type": "term"
+  },
+  {
+    "source": "The Overworld",
+    "target": "主界",
+    "type": "term"
+  },
+  {
+    "source": "Crimsonterror",
+    "target": "绯红恐怖",
+    "type": "name"
+  },
+  {
+    "source": "Biome Beauty",
+    "target": "境之佳人",
+    "type": "term"
+  },
+  {
+    "source": "Crimson Forests",
+    "target": "绯红林",
+    "type": "term"
+  },
+  {
+    "source": "Warped Forests",
+    "target": "扭曲林",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Council of Six",
+    "target": "骸骨六老会",
+    "type": "name"
+  },
+  {
+    "source": "Ghast Seers",
+    "target": "幽墟炼师",
+    "type": "term"
+  },
+  {
+    "source": "The Tears of Beauty",
+    "target": "佳人之泪",
+    "type": "term"
+  },
+  {
+    "source": "King Hrrm I",
+    "target": "赫姆王一世",
+    "type": "name"
+  },
+  {
+    "source": "King Hrrm VI",
+    "target": "赫姆王六世",
+    "type": "name"
+  },
+  {
+    "source": "Kingdom of Hrrmburg",
+    "target": "赫姆堡王国",
+    "type": "term"
+  },
+  {
+    "source": "Battle of Crimsonterror",
+    "target": "绯红恐怖之战",
+    "type": "name"
+  },
+  {
+    "source": "The Crimson Biome Beauty",
+    "target": "绯红境之佳人",
+    "type": "term"
+  },
+  {
+    "source": "The Warped Biome Beauty",
+    "target": "扭曲境之佳人",
+    "type": "term"
+  },
+  {
+    "source": "piglin",
+    "target": "猪灵",
+    "type": "term"
+  },
+  {
+    "source": "blaze",
+    "target": "炽焰",
+    "type": "term"
+  },
+  {
+    "source": "ghast",
+    "target": "恶魂",
+    "type": "term"
+  },
+  {
+    "source": "soul sand",
+    "target": "灵沙",
+    "type": "term"
+  },
+  {
+    "source": "enderman",
+    "target": "终界人",
+    "type": "term"
+  },
+  {
+    "source": "Nether portal",
+    "target": "下界传送门",
+    "type": "term"
+  },
+  {
+    "source": "savanna biome",
+    "target": "草原之境",
+    "type": "term"
+  },
+  {
+    "source": "school",
+    "target": "学校",
+    "type": "term"
+  },
+  {
+    "source": "Hrrmburg",
+    "target": "赫姆堡",
+    "type": "name"
+  },
+  {
+    "source": "Netherite",
+    "target": "狱晶",
+    "type": "term"
+  },
+  {
+    "source": "Gaiaguard",
+    "target": "盖亚守护",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer",
+    "target": "深辉",
+    "type": "term"
+  },
+  {
+    "source": "Marshlord",
+    "target": "沼主",
+    "type": "term"
+  },
+  {
+    "source": "Froststrike",
+    "target": "霜击",
+    "type": "term"
+  },
+  {
+    "source": "Flamewind",
+    "target": "焰风",
+    "type": "term"
+  },
+  {
+    "source": "Tuxedo",
+    "target": "礼服",
+    "type": "term"
+  },
+  {
+    "source": "Circle Zombie",
+    "target": "环印僵尸",
+    "type": "term"
+  },
+  {
+    "source": "Circle Bogged",
+    "target": "环印沼骷",
+    "type": "term"
+  },
+  {
+    "source": "Waterborne Guardian",
+    "target": "水生守卫",
+    "type": "term"
+  },
+  {
+    "source": "Five Pebbles",
+    "target": "五砾",
+    "type": "term"
+  },
+  {
+    "source": "One Pebble",
+    "target": "一砾",
+    "type": "term"
+  },
+  {
+    "source": "Primordial Weaver",
+    "target": "太初织者",
+    "type": "term"
+  },
+  {
+    "source": "Speedcast Apprentice",
+    "target": "疾咒学徒",
+    "type": "term"
+  },
+  {
+    "source": "Silent Ash Valkyrie",
+    "target": "寂灰武陵",
+    "type": "term"
+  },
+  {
+    "source": "Ransacking Vindicator",
+    "target": "劫掠卫护者",
+    "type": "term"
+  },
+  {
+    "source": "The Nefarious",
+    "target": "祸秽",
+    "type": "term"
+  },
+  {
+    "source": "Vanilla Witch",
+    "target": "草灵",
+    "type": "term"
+  },
+  {
+    "source": "Deepshimmer Boots",
+    "target": "深辉靴",
+    "type": "term"
+  },
+  {
+    "source": "Crimson Biome Beauty",
+    "target": "绯红境佳人",
+    "type": "term"
+  },
+  {
+    "source": "Warped Biome Beauty",
+    "target": "扭曲境佳人",
+    "type": "term"
+  },
+  {
+    "source": "Groggy Kraken",
+    "target": "昏睡巨妖",
+    "type": "name"
+  },
+  {
+    "source": "Ephemeral Knight",
+    "target": "瞬騎士",
+    "type": "name"
+  },
+  {
+    "source": "Judgement Trident",
+    "target": "審判之戟",
+    "type": "name"
+  },
+  {
+    "source": "From the Depths!",
+    "target": "自深淵來！",
+    "type": "term"
+  },
+  {
+    "source": "Heroic Cleave!",
+    "target": "英武裂斬！",
+    "type": "term"
+  },
+  {
+    "source": "Hurricane Rainfall!",
+    "target": "颶風驟雨！",
+    "type": "term"
+  },
+  {
+    "source": "Knights of the Cube Table!",
+    "target": "方陣騎士，現！",
+    "type": "term"
+  },
+  {
+    "source": "Vile Witch",
+    "target": "邪惡女巫",
+    "type": "name"
+  },
+  {
+    "source": "Omen of Endings",
+    "target": "終焉之兆",
+    "type": "name"
+  },
+  {
+    "source": "Floodfounder",
+    "target": "洪源開拓者",
+    "type": "name"
+  },
+  {
+    "source": "Mermeros",
+    "target": "美狄亞之子",
+    "type": "name"
+  },
+  {
+    "source": "Pheres",
+    "target": "美狄亞之女",
+    "type": "name"
+  },
+  {
+    "source": "Golden Fleece Ram",
+    "target": "金羊毛之牡",
+    "type": "term"
+  },
+  {
+    "source": "Gold Sheep Breath",
+    "target": "金羊之息",
+    "type": "term"
+  },
+  {
+    "source": "Ephemeral Stone Sword",
+    "target": "須臾石劍",
+    "type": "term"
+  },
+  {
+    "source": "Green Portal Fragment",
+    "target": "碧port之碎片",
+    "type": "term"
+  },
+  {
+    "source": "Flower from a Foreign Land",
+    "target": "異域之花",
+    "type": "term"
+  },
+  {
+    "source": "Mermeros",
+    "target": "梅梅羅斯",
+    "type": "name"
+  },
+  {
+    "source": "Pheres",
+    "target": "裴瑞斯",
+    "type": "name"
+  },
+  {
+    "source": "Basalt Tempter",
+    "target": "玄武誘者",
+    "type": "term"
+  },
+  {
+    "source": "Dormant Skeleton Warrior",
+    "target": "靜默骸骨戰士",
+    "type": "term"
+  },
+  {
+    "source": "Ghast Point",
+    "target": "惡魂之點",
+    "type": "term"
+  },
+  {
+    "source": "Magmaling",
+    "target": "熔漿靈",
+    "type": "term"
+  },
+  {
+    "source": "Mass Destructon",
+    "target": "滅世炎爆",
+    "type": "term"
+  },
+  {
+    "source": "Breaking Body",
+    "target": "碎裂之軀",
+    "type": "term"
+  },
+  {
+    "source": "Whirlwinter Spirit",
+    "target": "旋冬之靈",
+    "type": "term"
+  },
+  {
+    "source": "Cracking Hauntstray Iciclerise",
+    "target": "綻裂之遊魂冰柱",
+    "type": "term"
+  },
+  {
+    "source": "Terraformer's Helping Hand",
+    "target": "塑地者之助",
+    "type": "term"
+  },
+  {
+    "source": "Ephemeral Creeper",
+    "target": "瞬逝之爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Ephemeral Creeperling",
+    "target": "瞬逝之稚爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Troll Vestige",
+    "target": "巨魔殘影",
+    "type": "term"
+  },
+  {
+    "source": "Watching Fate",
+    "target": "观命者",
+    "type": "name"
+  },
+  {
+    "source": "Troll Vestige",
+    "target": "巨魔遗骸",
+    "type": "term"
+  },
+  {
+    "source": "Naughty Feathered Creeper",
+    "target": "顽羽化苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Freed Slime",
+    "target": "释缚史莱姆",
+    "type": "term"
+  },
+  {
+    "source": "Reincarnated Weaver",
+    "target": "转生之织者",
+    "type": "term"
+  },
+  {
+    "source": "<Watching Fate>",
+    "target": "<观命者>",
+    "type": "name"
+  },
+  {
+    "source": "<Moirai>",
+    "target": "<莫伊拉>",
+    "type": "name"
+  },
+  {
+    "source": "<Levi Tlin>",
+    "target": "<利维坦>",
+    "type": "name"
+  },
+  {
+    "source": "Idealized Leviathan",
+    "target": "理型利維坦",
+    "type": "name"
+  },
+  {
+    "source": "Blade of Nostalgia",
+    "target": "懷舊之刃",
+    "type": "term"
+  },
+  {
+    "source": "Blood Believer",
+    "target": "血信徒",
+    "type": "term"
+  },
+  {
+    "source": "Blood Beserker",
+    "target": "血狂者",
+    "type": "term"
+  },
+  {
+    "source": "Stone Scythe",
+    "target": "石鐮",
+    "type": "term"
+  },
+  {
+    "source": "Vengeful Spirit",
+    "target": "怨靈",
+    "type": "term"
+  },
+  {
+    "source": "Valkyrian Skies",
+    "target": "武陵天境",
+    "type": "term"
+  },
+  {
+    "source": "Portal Fragments",
+    "target": "傳送門殘片",
+    "type": "term"
+  },
+  {
+    "source": "Vault of the Piglins",
+    "target": "豬靈之寶庫",
+    "type": "term"
+  },
+  {
+    "source": "Magmina",
+    "target": "熔浆晶",
+    "type": "term"
+  },
+  {
+    "source": "Swetren",
+    "target": "甜腻灵",
+    "type": "term"
+  },
+  {
+    "source": "Sheepuff",
+    "target": "绵噗",
+    "type": "term"
+  },
+  {
+    "source": "Malformed Blaze",
+    "target": "畸變烈焰",
+    "type": "term"
+  },
+  {
+    "source": "Ghastvoker",
+    "target": "幽魂喚者",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Blademaster",
+    "target": "疣豬劍御者",
+    "type": "term"
+  },
+  {
+    "source": "The Kicker",
+    "target": "踏風者",
+    "type": "term"
+  },
+  {
+    "source": "Hoglin Mother",
+    "target": "恐豬母",
+    "type": "term"
+  },
+  {
+    "source": "Wattery",
+    "target": "水精",
+    "type": "term"
+  },
+  {
+    "source": "Tempest",
+    "target": "风暴",
+    "type": "term"
+  },
+  {
+    "source": "Ghastchemist",
+    "target": "幽墟炼师",
+    "type": "term"
+  },
+  {
+    "source": "Ghastvoker",
+    "target": "幽墟唤灵师",
+    "type": "term"
+  },
+  {
+    "source": "Foreign Wind",
+    "target": "异域之风",
+    "type": "term"
+  },
+  {
+    "source": "Ghast Guardian",
+    "target": "幽墟守护者",
+    "type": "term"
+  },
+  {
+    "source": "Spectral Eyes",
+    "target": "幽灵之眸",
+    "type": "term"
+  },
+  {
+    "source": "Baleful Lamb",
+    "target": "凶戾之羔",
+    "type": "term"
+  },
+  {
+    "source": "Magma Scout",
+    "target": "熔岩斥候",
+    "type": "term"
+  },
+  {
+    "source": "Blood Cult Vex",
+    "target": "血祭怨灵",
+    "type": "term"
+  },
+  {
+    "source": "Enflamed Blaze",
+    "target": "炎燃烈焰",
+    "type": "term"
+  },
+  {
+    "source": "Hostile Striderling",
+    "target": "敌意炽足幼崽",
+    "type": "term"
+  },
+  {
+    "source": "Trickwhammer",
+    "target": "诡锤",
+    "type": "term"
+  },
+  {
+    "source": "Dreambound Katana",
+    "target": "梦缚太刀",
+    "type": "term"
+  },
+  {
+    "source": "Sword of Valor",
+    "target": "勇魄之刃",
+    "type": "term"
+  },
+  {
+    "source": "All Aim",
+    "target": "万矢之枢",
+    "type": "term"
+  },
+  {
+    "source": "Dreambound Pounder",
+    "target": "梦缚重锤",
+    "type": "term"
+  },
+  {
+    "source": "Ancient Zombie",
+    "target": "古僵",
+    "type": "term"
+  },
+  {
+    "source": "Tower Maid",
+    "target": "塔姬",
+    "type": "term"
+  },
+  {
+    "source": "Betrayer Scout",
+    "target": "叛义斥候",
+    "type": "term"
+  },
+  {
+    "source": "Pure Verfrog",
+    "target": "純蛙",
+    "type": "term"
+  },
+  {
+    "source": "Basalt Tempter",
+    "target": "玄武诱惑者",
+    "type": "term"
+  },
+  {
+    "source": "Irate Enderman",
+    "target": "怒嗔終界人",
+    "type": "term"
+  },
+  {
+    "source": "Spiritrider Dryad",
+    "target": "魂驭精魄",
+    "type": "term"
+  },
+  {
+    "source": "Primal Troll",
+    "target": "太古巨魔",
+    "type": "term"
+  },
+  {
+    "source": "Enlarged Spirit",
+    "target": "膨脹之魂",
+    "type": "term"
+  },
+  {
+    "source": "Cagecreator Dryad",
+    "target": "笼生树灵",
+    "type": "term"
+  },
+  {
+    "source": "Bouldering Zombie",
+    "target": "攀岩尸",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Fractured",
+    "target": "遊魂碎影",
+    "type": "term"
+  },
+  {
+    "source": "Spawn of The Illness",
+    "target": "病疫之誕",
+    "type": "term"
+  },
+  {
+    "source": "Frostweave Spider",
+    "target": "霜織蛛",
+    "type": "term"
+  },
+  {
+    "source": "Frigid Creeper",
+    "target": "寒冽苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Painted Blaze",
+    "target": "彩繪烈焰人",
+    "type": "term"
+  },
+  {
+    "source": "Painted Creaking",
+    "target": "彩繪喀響者",
+    "type": "term"
+  },
+  {
+    "source": "Painted Hauntstray Warrior",
+    "target": "彩繪縈魂士",
+    "type": "term"
+  },
+  {
+    "source": "Painted Wind Spider (Half Painted)",
+    "target": "彩繪風蛛（半彩）",
+    "type": "term"
+  },
+  {
+    "source": "Painted Oozing Verfrog",
+    "target": "彩繪黏蛙",
+    "type": "term"
+  },
+  {
+    "source": "Painted Paincast Apprentice",
+    "target": "彩繪苦痛使徒",
+    "type": "term"
+  },
+  {
+    "source": "Airen's Lost Bow",
+    "target": "艾倫失落之弓",
+    "type": "term"
+  },
+  {
+    "source": "Everage Netherite Axe",
+    "target": "凡鐵下界斧",
+    "type": "term"
+  },
+  {
+    "source": "Elder Witch",
+    "target": "長老女巫",
+    "type": "term"
+  },
+  {
+    "source": "Paincast Apprentice",
+    "target": "苦痛施咒徒",
+    "type": "term"
+  },
+  {
+    "source": "Archvalkyrie Emissary",
+    "target": "羽化神使",
+    "type": "term"
+  },
+  {
+    "source": "The Nefarious Vanilla Witch",
+    "target": "祸秽草灵",
+    "type": "term"
+  },
+  {
+    "source": "Giga Zombie Butler",
+    "target": "巨僵侍从",
+    "type": "term"
+  },
+  {
+    "source": "Bewitched Pufferfish",
+    "target": "咒附河豚",
+    "type": "term"
+  },
+  {
+    "source": "Windsilk Spider",
+    "target": "御风蛛",
+    "type": "term"
+  },
+  {
+    "source": "Weavesilk Spider",
+    "target": "织网蛛",
+    "type": "term"
+  },
+  {
+    "source": "Bogged",
+    "target": "沼骷",
+    "type": "term"
+  },
+  {
+    "source": "Creaking",
+    "target": "嘎吱灵",
+    "type": "term"
+  },
+  {
+    "source": "Sheep of Foresight",
+    "target": "先知之羊",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Iciclerise",
+    "target": "幽离冰柱",
+    "type": "term"
+  },
+  {
+    "source": "Huntmaster Specter",
+    "target": "猎魂幽影",
+    "type": "term"
+  },
+  {
+    "source": "Spirit of Winter",
+    "target": "冬之灵",
+    "type": "term"
+  },
+  {
+    "source": "Frigid Troll",
+    "target": "寒顽巨魔",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Commander",
+    "target": "幽离指挥",
+    "type": "term"
+  },
+  {
+    "source": "Otherworldly Humpback",
+    "target": "异域驼兽",
+    "type": "term"
+  },
+  {
+    "source": "Approaching Doom",
+    "target": "厄临",
+    "type": "term"
+  },
+  {
+    "source": "Thus Show Beings...",
+    "target": "是故显众生...",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Thinking",
+    "target": "利維坦思",
+    "type": "term"
+  },
+  {
+    "source": "Trusty Iron Hammer",
+    "target": "忠鐵重錘",
+    "type": "term"
+  },
+  {
+    "source": "Whamma Hammer",
+    "target": "猛錘",
+    "type": "term"
+  },
+  {
+    "source": "Throughshot Bow",
+    "target": "透矢弓",
+    "type": "term"
+  },
+  {
+    "source": "Mischevious Bow",
+    "target": "戲弓",
+    "type": "term"
+  },
+  {
+    "source": "Silent Ash Valkyrie Warrior",
+    "target": "寂灰武陵戰士",
+    "type": "term"
+  },
+  {
+    "source": "Nascent Stormcreeper",
+    "target": "初生風暴苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Swiftwater Cave Spider",
+    "target": "迅水洞窟蛛",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Warrior",
+    "target": "遊魂戰士",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Commander",
+    "target": "遊魂指揮",
+    "type": "term"
+  },
+  {
+    "source": "Frigid Troll",
+    "target": "寒頑巨魔",
+    "type": "term"
+  },
+  {
+    "source": "Hauntstray Iciclerise",
+    "target": "遊魂冰柱",
+    "type": "term"
+  },
+  {
+    "source": "Tower Butler",
+    "target": "塔阁侍者",
+    "type": "term"
+  },
+  {
+    "source": "Cult Enforcer",
+    "target": "邪教執法者",
+    "type": "term"
+  },
+  {
+    "source": "Fatigue Bearer",
+    "target": "疲憊之承者",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Bowlearner",
+    "target": "習弓豬靈",
+    "type": "term"
+  },
+  {
+    "source": "Baby Hoglin",
+    "target": "幼恐豬",
+    "type": "term"
+  },
+  {
+    "source": "Primordial Weaver",
+    "target": "太初織者",
+    "type": "term"
+  },
+  {
+    "source": "Speedcast Apprentice",
+    "target": "疾咒學徒",
+    "type": "term"
+  },
+  {
+    "source": "Silent Ash Valkyrie Scribe",
+    "target": "寂灰武陵戰士",
+    "type": "term"
+  },
+  {
+    "source": "Ransacking Vindicator",
+    "target": "劫掠衛護者",
+    "type": "term"
+  },
+  {
+    "source": "Gaia's Blood",
+    "target": "蓋亞之血",
+    "type": "term"
+  },
+  {
+    "source": "Gaiaguard Boots",
+    "target": "蓋亞守護履",
+    "type": "term"
+  },
+  {
+    "source": "Gaiaguard Leggings",
+    "target": "蓋亞守護腿",
+    "type": "term"
+  },
+  {
+    "source": "Painted Emissary of Flame",
+    "target": "繪焰之使",
+    "type": "name"
+  },
+  {
+    "source": "Painted Emissary of Water",
+    "target": "繪水之使",
+    "type": "name"
+  },
+  {
+    "source": "Painted Emissary of Earth",
+    "target": "繪地之使",
+    "type": "name"
+  },
+  {
+    "source": "Painted Emissary of Air",
+    "target": "繪風之使",
+    "type": "name"
+  },
+  {
+    "source": "Decaying Branch",
+    "target": "朽枝",
+    "type": "term"
+  },
+  {
+    "source": "Destined Wind",
+    "target": "宿風",
+    "type": "term"
+  },
+  {
+    "source": "Dominated Immortal Blaze",
+    "target": "受制永生烈焰",
+    "type": "name"
+  },
+  {
+    "source": "Painted Bogged",
+    "target": "繪沼骷",
+    "type": "name"
+  },
+  {
+    "source": "Painted Husk",
+    "target": "繪旱屍",
+    "type": "name"
+  },
+  {
+    "source": "Painted Stray",
+    "target": "繪遊骸",
+    "type": "name"
+  },
+  {
+    "source": "Painted Spider",
+    "target": "繪蛛",
+    "type": "name"
+  },
+  {
+    "source": "Painted Breeze",
+    "target": "繪風",
+    "type": "name"
+  },
+  {
+    "source": "Fyre",
+    "target": "菲爾",
+    "type": "name"
+  },
+  {
+    "source": "Tormenter Servitor",
+    "target": "苦痛侍者",
+    "type": "term"
+  },
+  {
+    "source": "Deadly Warped Spore",
+    "target": "獰誕孢子",
+    "type": "term"
+  },
+  {
+    "source": "Vengeful Spirit",
+    "target": "怨魂",
+    "type": "term"
+  },
+  {
+    "source": "All Consuming Shadow",
+    "target": "萬影噬身",
+    "type": "term"
+  },
+  {
+    "source": "Nightmare Rose",
+    "target": "夢魘薔薇",
+    "type": "term"
+  },
+  {
+    "source": "Nightmare Nuke",
+    "target": "夢魘核爆",
+    "type": "term"
+  },
+  {
+    "source": "Raging Piglin Invader",
+    "target": "狂怒豬靈入侵者",
+    "type": "term"
+  },
+  {
+    "source": "Nightmare Axe",
+    "target": "夢魘斧",
+    "type": "term"
+  },
+  {
+    "source": "Raging Ruthless Mercenary",
+    "target": "狂怒無情傭兵",
+    "type": "term"
+  },
+  {
+    "source": "Raging Skeleton Betrayer",
+    "target": "狂怒骸骨叛徒",
+    "type": "term"
+  },
+  {
+    "source": "Nightmare Bow",
+    "target": "夢魘弓",
+    "type": "term"
+  },
+  {
+    "source": "Raging Crimson Death",
+    "target": "狂怒緋紅死神",
+    "type": "term"
+  },
+  {
+    "source": "Crimson",
+    "target": "緋紅",
+    "type": "term"
+  },
+  {
+    "source": "Tears of Beauty",
+    "target": "佳人之淚",
+    "type": "term"
+  },
+  {
+    "source": "Swetren",
+    "target": "甜膩靈",
+    "type": "name"
+  },
+  {
+    "source": "Verdontick",
+    "target": "維爾頓之刻",
+    "type": "term"
+  },
+  {
+    "source": "Wooden Hammer",
+    "target": "木錘",
+    "type": "term"
+  },
+  {
+    "source": "Crimson Tempter",
+    "target": "緋紅誘者",
+    "type": "term"
+  },
+  {
+    "source": "Warped Tempter",
+    "target": "扭曲誘者",
+    "type": "term"
+  },
+  {
+    "source": "Piglin Seer Jol",
+    "target": "豬靈先知佐爾",
+    "type": "name"
+  },
+  {
+    "source": "Mini Fireball",
+    "target": "微火彈",
+    "type": "term"
+  },
+  {
+    "source": "Lovestruck Maid",
+    "target": "戀慕侍女",
+    "type": "name"
+  },
+  {
+    "source": "Diligent Maid",
+    "target": "勤謹侍女",
+    "type": "name"
+  },
+  {
+    "source": "The Imposter From Out of Space",
+    "target": "域外偽者",
+    "type": "name"
+  },
+  {
+    "source": "Curious Frog",
+    "target": "好奇之蛙",
+    "type": "name"
+  },
+  {
+    "source": "Ill-Tempered Frog",
+    "target": "暴躁之蛙",
+    "type": "name"
+  },
+  {
+    "source": "Dealer Frog",
+    "target": "販蛙",
+    "type": "name"
+  },
+  {
+    "source": "Valkyrie Banker",
+    "target": "武陵行商",
+    "type": "name"
+  },
+  {
+    "source": "Valkyrie Librarian",
+    "target": "武陵藏書者",
+    "type": "name"
+  },
+  {
+    "source": "Male Mimic",
+    "target": "雄擬箱",
+    "type": "name"
+  },
+  {
+    "source": "Tempter",
+    "target": "誘者",
+    "type": "term"
+  },
+  {
+    "source": "warped fungi",
+    "target": "扭曲菌",
+    "type": "term"
+  },
+  {
+    "source": "Raging Warped Death",
+    "target": "扭曲怒殁",
+    "type": "name"
+  },
+  {
+    "source": "Raging Tormenter Comet",
+    "target": "怒折磨彗",
+    "type": "name"
+  },
+  {
+    "source": "Raging Tormenter Construct",
+    "target": "怒折磨構",
+    "type": "name"
+  },
+  {
+    "source": "Raging Xenophobic Villager",
+    "target": "怒排外邨民",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Invader",
+    "target": "豬靈侵者",
+    "type": "name"
+  },
+  {
+    "source": "Ruthless Mercenary",
+    "target": "殘傭兵",
+    "type": "name"
+  },
+  {
+    "source": "Skeleton Betrayer",
+    "target": "骷骨叛者",
+    "type": "name"
+  },
+  {
+    "source": "Crimson Death",
+    "target": "緋紅殁",
+    "type": "name"
+  }
+]
