@@ -1,0 +1,10 @@
+{
+  "opt_in": [
+    {
+      "type": "level_dat"
+    },
+    {
+      "type": "player_dat"
+    }
+  ]
+}
