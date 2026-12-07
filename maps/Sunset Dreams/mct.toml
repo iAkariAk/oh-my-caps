@@ -1,0 +1,56 @@
+name = "Sunset Dreams"
+version = "1.2.8"
+description = """
+You've gotten stuck in the dream world and there's a tremendous mess going on. Your only help will be the wise Walter, who will guide you to put an end to the nightmares.
+"""
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+[patterns]
+    nbt = { patterns = [ "patterns/nbt.json" ], has_builtin = true }
+    mcjson = { patterns = [  ], has_builtin = true }
+    command = { patterns = [ "patterns/command.json" ], has_builtin = true }
+    command_data = { patterns = [ "patterns/nbt.json" ], has_builtin = true }
+    command_component = { patterns = [  ], has_builtin = true }
+    command_regex = [ "patterns/command_regex.json" ]
+    cext = [ "patterns/cext.json" ]
+[map_info]
+    name = "Sunset Dreams"
+    description = """
+You've gotten stuck in the dream world and there's a tremendous mess going on. Your only help will be the wise Walter, who will guide you to put an end to the nightmares.
+"""
+    source = "https://www.ctmmaps.com/map/sunset_dreams"
+    version = "1.2.8"
+    minecraft_version = "1.12.2"
+    authors = [ "ElRichMC" ]
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = """
+- 使用简洁自然的中文，奇幻冒险、轻小说风格。
+- 保持原文的情感色彩和语气；惊叹、紧张、幽默都要保留。
+- 不要过度意译，忠实于原文含义，不添加原文没有的信息。
+- 人名、地名、称号意译优先、音译兜底：有明确语义的称号意译（如 Dreameater→噬梦者），人名音译（如 Walter→沃尔特）。
+- Minecraft 术语采用简体中文官方译名。
+- 原文中全角字符（如 Ａｕｍｅｎｔａ）是有意的观感设计，译文按同等宽度排版即可，不必逐字符对齐。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+[translation]
+    concurrency = 2
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+
+        [translation.engine.value]
+[patch]
+    kind = "immediate"
+[mct]
+    parallelism = 128
