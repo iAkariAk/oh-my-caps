@@ -1,0 +1,67 @@
+[
+  {
+    "source": "Citadel of the Fog",
+    "target": "迷雾堡垒",
+    "type": "name"
+  },
+  {
+    "source": "Werewolf",
+    "target": "狼人",
+    "type": "term"
+  },
+  {
+    "source": "Pursuer",
+    "target": "追猎者",
+    "type": "term"
+  },
+  {
+    "source": "Tarantula",
+    "target": "捕鸟蛛",
+    "type": "term"
+  },
+  {
+    "source": "Spawner",
+    "target": "刷怪笼",
+    "type": "term"
+  },
+  {
+    "source": "Collectible",
+    "target": "收藏品",
+    "type": "term"
+  },
+  {
+    "source": "Ultimate Challenge",
+    "target": "终极挑战",
+    "type": "name"
+  },
+  {
+    "source": "The new old school",
+    "target": "复古新风",
+    "type": "name"
+  },
+  {
+    "source": "Old sword",
+    "target": "古剑",
+    "type": "term"
+  },
+  {
+    "source": "Hunter's Chestplate",
+    "target": "猎人胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Hunter's Boots",
+    "target": "猎人靴子",
+    "type": "term"
+  },
+  {
+    "source": "Hunter's Leggings",
+    "target": "猎人护腿",
+    "type": "term"
+  },
+  {
+    "source": "Pure blood flask",
+    "target": "纯净血瓶",
+    "type": "term"
+  }
+]
