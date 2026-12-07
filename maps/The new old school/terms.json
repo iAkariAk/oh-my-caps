@@ -1,0 +1,252 @@
+[
+    {
+        "source": "Blaze",
+        "target": "烈焰人",
+        "type": "name"
+    },
+    {
+        "source": "Inferno Spider",
+        "target": "炼狱蜘蛛",
+        "type": "name"
+    },
+    {
+        "source": "Inferno spider",
+        "target": "炼狱蜘蛛",
+        "type": "name"
+    },
+    {
+        "source": "Satanic Archer",
+        "target": "撒旦弓箭手",
+        "type": "name"
+    },
+    {
+        "source": "Sand Beetle",
+        "target": "沙甲虫",
+        "type": "name"
+    },
+    {
+        "source": "Sand beetle",
+        "target": "沙甲虫",
+        "type": "name"
+    },
+    {
+        "source": "Living Cactus",
+        "target": "活体仙人掌",
+        "type": "name"
+    },
+    {
+        "source": "Sand Monster",
+        "target": "沙怪",
+        "type": "name"
+    },
+    {
+        "source": "Charged Creeper",
+        "target": "高压苦力怕",
+        "type": "name"
+    },
+    {
+        "source": "Electric Creeper",
+        "target": "雷电苦力怕",
+        "type": "name"
+    },
+    {
+        "source": "Ghast",
+        "target": "恶魂",
+        "type": "name"
+    },
+    {
+        "source": "Demon",
+        "target": "恶魔",
+        "type": "name"
+    },
+    {
+        "source": "Victory monument",
+        "target": "胜利纪念碑",
+        "type": "term"
+    },
+    {
+        "source": "Bonus monument",
+        "target": "奖励纪念碑",
+        "type": "term"
+    },
+    {
+        "source": "New Old School",
+        "target": "新复古",
+        "type": "term"
+    },
+    {
+        "source": "The new old school",
+        "target": "新复古",
+        "type": "term"
+    },
+    {
+        "source": "Ultimate Challenge",
+        "target": "终极挑战",
+        "type": "name"
+    },
+    {
+        "source": "Xekaj",
+        "target": "泽卡伊",
+        "type": "name"
+    },
+    {
+        "source": "AlejandroBek",
+        "target": "AlejandroBek",
+        "type": "name"
+    },
+    {
+        "source": "Sodium",
+        "target": "Sodium",
+        "type": "term"
+    },
+    {
+        "source": "Lime",
+        "target": "黄绿色",
+        "type": "term"
+    },
+    {
+        "source": "Red",
+        "target": "红色",
+        "type": "term"
+    },
+    {
+        "source": "Coin",
+        "target": "硬币",
+        "type": "term"
+    },
+    {
+        "source": "Right Coin",
+        "target": "右侧硬币",
+        "type": "term"
+    },
+    {
+        "source": "Middle Coin",
+        "target": "中间硬币",
+        "type": "term"
+    },
+    {
+        "source": "Left Coin",
+        "target": "左侧硬币",
+        "type": "term"
+    },
+    {
+        "source": "Lime Objective",
+        "target": "黄绿色目标",
+        "type": "term"
+    },
+    {
+        "source": "Red Objective",
+        "target": "红色目标",
+        "type": "term"
+    },
+    {
+        "source": "Old School",
+        "target": "老派",
+        "type": "term"
+    },
+    {
+        "source": "Old School Axe",
+        "target": "老派斧",
+        "type": "term"
+    },
+    {
+        "source": "New Old School Boots",
+        "target": "新复古靴子",
+        "type": "term"
+    },
+    {
+        "source": "New Old School Chestplate",
+        "target": "新复古胸甲",
+        "type": "term"
+    },
+    {
+        "source": "Brand New Trident",
+        "target": "全新的三叉戟",
+        "type": "term"
+    },
+    {
+        "source": "Trident",
+        "target": "三叉戟",
+        "type": "term"
+    },
+    {
+        "source": "Crossbow",
+        "target": "弩",
+        "type": "term"
+    },
+    {
+        "source": "cross",
+        "target": "弩",
+        "type": "term"
+    },
+    {
+        "source": "Chestplate",
+        "target": "胸甲",
+        "type": "term"
+    },
+    {
+        "source": "Boots",
+        "target": "靴子",
+        "type": "term"
+    },
+    {
+        "source": "Healing",
+        "target": "治疗",
+        "type": "term"
+    },
+    {
+        "source": "Health up!",
+        "target": "生命提升！",
+        "type": "term"
+    },
+    {
+        "source": "Medicine",
+        "target": "药物",
+        "type": "term"
+    },
+    {
+        "source": "Saturation",
+        "target": "饱和",
+        "type": "term"
+    },
+    {
+        "source": "damage",
+        "target": "伤害",
+        "type": "term"
+    },
+    {
+        "source": "Optional Objectives",
+        "target": "可选目标",
+        "type": "term"
+    },
+    {
+        "source": "Spawner",
+        "target": "刷怪笼",
+        "type": "term"
+    },
+    {
+        "source": "Chest",
+        "target": "箱子",
+        "type": "term"
+    },
+    {
+        "source": "BOOM!",
+        "target": "轰隆！",
+        "type": "term"
+    },
+    {
+        "source": "resourcepack",
+        "target": "资源包",
+        "type": "term"
+    },
+    {
+        "source": "furstation",
+        "target": "挫折",
+        "type": "term"
+    },
+    {
+        "source": "Peace",
+        "target": "和平",
+        "type": "term"
+    }
+]
