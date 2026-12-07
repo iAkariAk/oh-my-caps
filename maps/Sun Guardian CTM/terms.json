@@ -1,0 +1,2997 @@
+[
+  {
+    "source": "Crackpot Archmage",
+    "target": "疯狂大法师",
+    "type": "name"
+  },
+  {
+    "source": "Nazgul",
+    "target": "纳兹古尔",
+    "type": "name"
+  },
+  {
+    "source": "Gorath",
+    "target": "戈拉斯",
+    "type": "name"
+  },
+  {
+    "source": "Master Oogway",
+    "target": "乌龟大师",
+    "type": "name"
+  },
+  {
+    "source": "Dongalong",
+    "target": "东嘎隆",
+    "type": "name"
+  },
+  {
+    "source": "For the kind hearted.",
+    "target": "献给善良之人。",
+    "type": "term"
+  },
+  {
+    "source": "Head Hunter",
+    "target": "猎头者",
+    "type": "name"
+  },
+  {
+    "source": "Forged Shield",
+    "target": "锻造盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Knight",
+    "target": "骷髅骑士",
+    "type": "term"
+  },
+  {
+    "source": "Fire Abomination",
+    "target": "火焰憎恶",
+    "type": "term"
+  },
+  {
+    "source": "The Bulldozer",
+    "target": "推土机",
+    "type": "name"
+  },
+  {
+    "source": "Marauder's Chestpiece",
+    "target": "掠夺者胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Marauder's Sword",
+    "target": "掠夺者之剑",
+    "type": "term"
+  },
+  {
+    "source": "Marauder's Bow",
+    "target": "掠夺者之弓",
+    "type": "term"
+  },
+  {
+    "source": "Bolin",
+    "target": "博林",
+    "type": "name"
+  },
+  {
+    "source": "Bulky Longshot",
+    "target": "笨重远射",
+    "type": "term"
+  },
+  {
+    "source": "Guide: Skyforge Fortress",
+    "target": "指南：天铸要塞",
+    "type": "term"
+  },
+  {
+    "source": "Lorekeeper",
+    "target": "知识守护者",
+    "type": "name"
+  },
+  {
+    "source": "Bearson",
+    "target": "贝尔森",
+    "type": "name"
+  },
+  {
+    "source": "When will you learn",
+    "target": "你何时才能明白",
+    "type": "term"
+  },
+  {
+    "source": "that your actions have consequences!",
+    "target": "你的行为会有后果！",
+    "type": "term"
+  },
+  {
+    "source": "The Butcher",
+    "target": "屠夫",
+    "type": "name"
+  },
+  {
+    "source": "Leviathan",
+    "target": "利维坦",
+    "type": "name"
+  },
+  {
+    "source": "Lazarus",
+    "target": "拉撒路",
+    "type": "name"
+  },
+  {
+    "source": "Lucifer",
+    "target": "路西法",
+    "type": "name"
+  },
+  {
+    "source": "Alpha Phantom",
+    "target": "阿尔法幻影",
+    "type": "name"
+  },
+  {
+    "source": "Moon Cultist Slayer",
+    "target": "月教徒杀手",
+    "type": "name"
+  },
+  {
+    "source": "Moon Cultist Elite",
+    "target": "月教徒精英",
+    "type": "name"
+  },
+  {
+    "source": "Bulldozer Trophy",
+    "target": "推土机奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Archbishop's Bow",
+    "target": "大主教之弓",
+    "type": "term"
+  },
+  {
+    "source": "Lightning Attack",
+    "target": "闪电攻击",
+    "type": "term"
+  },
+  {
+    "source": "The Incinerator",
+    "target": "焚化者",
+    "type": "term"
+  },
+  {
+    "source": "Buckweed",
+    "target": "巴可威德",
+    "type": "name"
+  },
+  {
+    "source": "Ultimate Barbaric Axe",
+    "target": "终极野蛮之斧",
+    "type": "term"
+  },
+  {
+    "source": "Blessings",
+    "target": "祝福",
+    "type": "term"
+  },
+  {
+    "source": "Kit",
+    "target": "套装",
+    "type": "term"
+  },
+  {
+    "source": "Misc. Stuff",
+    "target": "杂项",
+    "type": "term"
+  },
+  {
+    "source": "Karma Shop",
+    "target": "业力商店",
+    "type": "term"
+  },
+  {
+    "source": "Dog Treat",
+    "target": "狗狗零食",
+    "type": "term"
+  },
+  {
+    "source": "Horse Whistle",
+    "target": "马哨",
+    "type": "term"
+  },
+  {
+    "source": "Solgard",
+    "target": "索尔加德",
+    "type": "name"
+  },
+  {
+    "source": "Quartermaster",
+    "target": "军需官",
+    "type": "name"
+  },
+  {
+    "source": "Keffle's outpost",
+    "target": "凯弗尔哨站",
+    "type": "term"
+  },
+  {
+    "source": "Crackpot Wizard",
+    "target": "古怪巫师",
+    "type": "name"
+  },
+  {
+    "source": "General Custard",
+    "target": "卡斯塔德将军",
+    "type": "name"
+  },
+  {
+    "source": "Gate Guard",
+    "target": "城门守卫",
+    "type": "name"
+  },
+  {
+    "source": "Barbaric Axe",
+    "target": "野蛮之斧",
+    "type": "term"
+  },
+  {
+    "source": "Dusty Sword",
+    "target": "尘封之剑",
+    "type": "term"
+  },
+  {
+    "source": "The Dusty Chest",
+    "target": "尘封之箱",
+    "type": "term"
+  },
+  {
+    "source": "Dog Treat",
+    "target": "狗零食",
+    "type": "term"
+  },
+  {
+    "source": "Ultra Rare Artifact",
+    "target": "超稀有神器",
+    "type": "term"
+  },
+  {
+    "source": "Magic Textbook",
+    "target": "魔法教科书",
+    "type": "term"
+  },
+  {
+    "source": "Henry",
+    "target": "亨利",
+    "type": "name"
+  },
+  {
+    "source": "Solstice Hall",
+    "target": "至日大厅",
+    "type": "term"
+  },
+  {
+    "source": "general",
+    "target": "将军",
+    "type": "term"
+  },
+  {
+    "source": "Fire Boots",
+    "target": "火焰靴子",
+    "type": "term"
+  },
+  {
+    "source": "Drill",
+    "target": "钻头",
+    "type": "term"
+  },
+  {
+    "source": "Flamer",
+    "target": "火焰喷射器",
+    "type": "term"
+  },
+  {
+    "source": "Flame Helm",
+    "target": "火焰头盔",
+    "type": "term"
+  },
+  {
+    "source": "Tomb Sniper",
+    "target": "墓穴狙击者",
+    "type": "term"
+  },
+  {
+    "source": "Fire Pants",
+    "target": "火焰裤子",
+    "type": "term"
+  },
+  {
+    "source": "Diving Helmet",
+    "target": "潜水头盔",
+    "type": "term"
+  },
+  {
+    "source": "Stalwart Trident",
+    "target": "坚固三叉戟",
+    "type": "term"
+  },
+  {
+    "source": "Hateful Soul",
+    "target": "憎恨之魂",
+    "type": "term"
+  },
+  {
+    "source": "Corrupted Emerald",
+    "target": "腐化绿宝石",
+    "type": "term"
+  },
+  {
+    "source": "Enchanted Fries",
+    "target": "附魔薯条",
+    "type": "term"
+  },
+  {
+    "source": "Fries",
+    "target": "薯条",
+    "type": "term"
+  },
+  {
+    "source": "Burger",
+    "target": "汉堡",
+    "type": "term"
+  },
+  {
+    "source": "THERE'S A WARDEN IN THE AUDIENCE!",
+    "target": "观众席里有一只循声守卫！",
+    "type": "term"
+  },
+  {
+    "source": "Thick Pants",
+    "target": "厚裤子",
+    "type": "term"
+  },
+  {
+    "source": "Veteran's Bow",
+    "target": "老兵之弓",
+    "type": "term"
+  },
+  {
+    "source": "Hermes",
+    "target": "赫尔墨斯",
+    "type": "name"
+  },
+  {
+    "source": "End Crystal",
+    "target": "末地水晶",
+    "type": "term"
+  },
+  {
+    "source": "Warhead",
+    "target": "弹头",
+    "type": "name"
+  },
+  {
+    "source": "Trogolodyte Trophy",
+    "target": "穴居巨魔战利品",
+    "type": "term"
+  },
+  {
+    "source": "Relic",
+    "target": "遗物",
+    "type": "term"
+  },
+  {
+    "source": "Dravok",
+    "target": "德拉沃克",
+    "type": "name"
+  },
+  {
+    "source": "Azriel",
+    "target": "阿兹瑞尔",
+    "type": "name"
+  },
+  {
+    "source": "Warshot",
+    "target": "战射",
+    "type": "term"
+  },
+  {
+    "source": "The Smiter",
+    "target": "惩戒者",
+    "type": "term"
+  },
+  {
+    "source": "Heavy Metal Plate",
+    "target": "重金属板",
+    "type": "term"
+  },
+  {
+    "source": "Journal",
+    "target": "日志",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Trident",
+    "target": "诅咒三叉戟",
+    "type": "term"
+  },
+  {
+    "source": "Death Axe",
+    "target": "死亡之斧",
+    "type": "term"
+  },
+  {
+    "source": "Beast Sword",
+    "target": "野兽之剑",
+    "type": "term"
+  },
+  {
+    "source": "War Bow",
+    "target": "战争之弓",
+    "type": "term"
+  },
+  {
+    "source": "Death Deliverer",
+    "target": "死亡使者",
+    "type": "term"
+  },
+  {
+    "source": "Solar Nexus",
+    "target": "太阳枢纽",
+    "type": "term"
+  },
+  {
+    "source": "Dragon Egg",
+    "target": "龙蛋",
+    "type": "term"
+  },
+  {
+    "source": "Tomb Pharoah",
+    "target": "陵墓法老",
+    "type": "name"
+  },
+  {
+    "source": "Puzzle",
+    "target": "谜题",
+    "type": "term"
+  },
+  {
+    "source": "Light Shield",
+    "target": "轻盾",
+    "type": "term"
+  },
+  {
+    "source": "Diving Suit",
+    "target": "潜水服",
+    "type": "term"
+  },
+  {
+    "source": "Diving Flippers",
+    "target": "潜水脚蹼",
+    "type": "term"
+  },
+  {
+    "source": "Diving Leggings",
+    "target": "潜水护腿",
+    "type": "term"
+  },
+  {
+    "source": "Infused Blade",
+    "target": "灌注之刃",
+    "type": "term"
+  },
+  {
+    "source": "Note",
+    "target": "音符",
+    "type": "term"
+  },
+  {
+    "source": "Pooper Scooper",
+    "target": "拾便器",
+    "type": "term"
+  },
+  {
+    "source": "Spirit Tower Isle",
+    "target": "灵魂塔岛",
+    "type": "name"
+  },
+  {
+    "source": "Cursed Immortal",
+    "target": "诅咒不朽者",
+    "type": "name"
+  },
+  {
+    "source": "Light Feather",
+    "target": "轻羽",
+    "type": "term"
+  },
+  {
+    "source": "Demon",
+    "target": "恶魔",
+    "type": "term"
+  },
+  {
+    "source": "Warden",
+    "target": "守卫",
+    "type": "term"
+  },
+  {
+    "source": "Soulstorm Mountain",
+    "target": "魂暴山",
+    "type": "name"
+  },
+  {
+    "source": "Devourer of Souls",
+    "target": "灵魂吞噬者",
+    "type": "term"
+  },
+  {
+    "source": "Golden Axe of Knockback",
+    "target": "击退金斧",
+    "type": "term"
+  },
+  {
+    "source": "Sun Relic 11",
+    "target": "太阳遗物11",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Helmet",
+    "target": "诅咒头盔",
+    "type": "term"
+  },
+  {
+    "source": "Ankh Shield",
+    "target": "安卡盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Tomb Skeleton",
+    "target": "墓穴骷髅",
+    "type": "term"
+  },
+  {
+    "source": "End Crystal",
+    "target": "末影水晶",
+    "type": "term"
+  },
+  {
+    "source": "Blast-Proof Helm",
+    "target": "防爆头盔",
+    "type": "term"
+  },
+  {
+    "source": "Bayonet Bow",
+    "target": "刺刀弓",
+    "type": "term"
+  },
+  {
+    "source": "Soldier",
+    "target": "士兵",
+    "type": "term"
+  },
+  {
+    "source": "Golem Soldier",
+    "target": "傀儡士兵",
+    "type": "term"
+  },
+  {
+    "source": "Savage Dog",
+    "target": "野狗",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist Icon",
+    "target": "月亮邪教圣像",
+    "type": "term"
+  },
+  {
+    "source": "Shotbow",
+    "target": "射击弓",
+    "type": "term"
+  },
+  {
+    "source": "Flameburst",
+    "target": "火焰爆发",
+    "type": "term"
+  },
+  {
+    "source": "Flame Essence",
+    "target": "火焰精华",
+    "type": "term"
+  },
+  {
+    "source": "Rune of Fire",
+    "target": "火焰符文",
+    "type": "term"
+  },
+  {
+    "source": "Quiver",
+    "target": "箭袋",
+    "type": "term"
+  },
+  {
+    "source": "Feral Golem",
+    "target": "野性傀儡",
+    "type": "term"
+  },
+  {
+    "source": "Spirit Trials",
+    "target": "灵魂试炼",
+    "type": "term"
+  },
+  {
+    "source": "Nitsud the Hermit",
+    "target": "隐士尼特苏德",
+    "type": "name"
+  },
+  {
+    "source": "Mystic Sword",
+    "target": "神秘之剑",
+    "type": "term"
+  },
+  {
+    "source": "Ectoplasm",
+    "target": "灵质",
+    "type": "term"
+  },
+  {
+    "source": "Mystic Pickaxe",
+    "target": "神秘镐",
+    "type": "term"
+  },
+  {
+    "source": "Vortex Shield",
+    "target": "漩涡盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Ghastly Bow",
+    "target": "可怕之弓",
+    "type": "term"
+  },
+  {
+    "source": "Portal Key",
+    "target": "传送门钥匙",
+    "type": "term"
+  },
+  {
+    "source": "Jericho",
+    "target": "杰里科",
+    "type": "name"
+  },
+  {
+    "source": "Sturdy Shield",
+    "target": "坚固盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Rune of Breaking",
+    "target": "破坏符文",
+    "type": "term"
+  },
+  {
+    "source": "Rune of Explosions",
+    "target": "爆炸符文",
+    "type": "term"
+  },
+  {
+    "source": "Buckweed",
+    "target": "巴克威德",
+    "type": "name"
+  },
+  {
+    "source": "Buckweed's Sword",
+    "target": "巴克威德之剑",
+    "type": "term"
+  },
+  {
+    "source": "Buckweed's Shield",
+    "target": "巴克威德之盾",
+    "type": "term"
+  },
+  {
+    "source": "Master Leggings",
+    "target": "大师护腿",
+    "type": "term"
+  },
+  {
+    "source": "Master Rune",
+    "target": "大师符文",
+    "type": "term"
+  },
+  {
+    "source": "Boomshot",
+    "target": "爆裂射击",
+    "type": "term"
+  },
+  {
+    "source": "Composite Rune I",
+    "target": "复合符文 I",
+    "type": "term"
+  },
+  {
+    "source": "Minigunner Trophy",
+    "target": "迷你枪手奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Death Sniper Trophy",
+    "target": "死亡狙击手奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Death Deliverer Trophy",
+    "target": "死亡使者奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Arrow x20 [35]",
+    "target": "箭矢 x20 [35]",
+    "type": "term"
+  },
+  {
+    "source": "Recovery Compass [50]",
+    "target": "恢复指南针 [50]",
+    "type": "term"
+  },
+  {
+    "source": "Horse Whistle [50]",
+    "target": "马哨 [50]",
+    "type": "term"
+  },
+  {
+    "source": "Dog Treat [30]",
+    "target": "狗粮 [30]",
+    "type": "term"
+  },
+  {
+    "source": "Bread x5 [15]",
+    "target": "面包 x5 [15]",
+    "type": "term"
+  },
+  {
+    "source": "Golden Apple [30]",
+    "target": "金苹果 [30]",
+    "type": "term"
+  },
+  {
+    "source": "Wolf [50]",
+    "target": "狼 [50]",
+    "type": "term"
+  },
+  {
+    "source": "Totem [200]",
+    "target": "图腾 [200]",
+    "type": "term"
+  },
+  {
+    "source": "Sulley",
+    "target": "萨利",
+    "type": "name"
+  },
+  {
+    "source": "Titan Essence",
+    "target": "泰坦精华",
+    "type": "term"
+  },
+  {
+    "source": "Warped Essence",
+    "target": "扭曲精华",
+    "type": "term"
+  },
+  {
+    "source": "Berserker Essence",
+    "target": "狂战士精华",
+    "type": "term"
+  },
+  {
+    "source": "Berserker Spectre Eye",
+    "target": "狂战士幽灵之眼",
+    "type": "term"
+  },
+  {
+    "source": "Warped Spectre Eye",
+    "target": "扭曲幽灵之眼",
+    "type": "term"
+  },
+  {
+    "source": "Titan Spectre Eye",
+    "target": "泰坦幽灵之眼",
+    "type": "term"
+  },
+  {
+    "source": "Fletcher",
+    "target": "制箭师",
+    "type": "term"
+  },
+  {
+    "source": "Flinger",
+    "target": "投掷者",
+    "type": "term"
+  },
+  {
+    "source": "Flak Vest",
+    "target": "防弹背心",
+    "type": "term"
+  },
+  {
+    "source": "Boris",
+    "target": "鲍里斯",
+    "type": "name"
+  },
+  {
+    "source": "Diamond Encrusted Blade",
+    "target": "镶钻刀剑",
+    "type": "term"
+  },
+  {
+    "source": "Blast-Proof Plate",
+    "target": "防爆胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Blast-Proof Leggings",
+    "target": "防爆护腿",
+    "type": "term"
+  },
+  {
+    "source": "Obsidian Shield",
+    "target": "黑曜石盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Giga Drill",
+    "target": "巨型钻头",
+    "type": "term"
+  },
+  {
+    "source": "Krisgar",
+    "target": "克里斯格尔",
+    "type": "name"
+  },
+  {
+    "source": "Exit Dungeon",
+    "target": "离开地牢",
+    "type": "term"
+  },
+  {
+    "source": "Pirates Grotto",
+    "target": "海盗洞穴",
+    "type": "term"
+  },
+  {
+    "source": "Ranged",
+    "target": "远程",
+    "type": "term"
+  },
+  {
+    "source": "Pickaxe of the Miner",
+    "target": "矿工之镐",
+    "type": "term"
+  },
+  {
+    "source": "Loot Liberator",
+    "target": "战利品解放者",
+    "type": "term"
+  },
+  {
+    "source": "Guide: Base Construction",
+    "target": "指南：基础建筑",
+    "type": "term"
+  },
+  {
+    "source": "Garbage Can",
+    "target": "垃圾桶",
+    "type": "term"
+  },
+  {
+    "source": "Hint",
+    "target": "提示",
+    "type": "term"
+  },
+  {
+    "source": "Totem",
+    "target": "图腾",
+    "type": "term"
+  },
+  {
+    "source": "Golden Apple",
+    "target": "金苹果",
+    "type": "term"
+  },
+  {
+    "source": "Wolf Buddy",
+    "target": "狼伙伴",
+    "type": "term"
+  },
+  {
+    "source": "Bread",
+    "target": "面包",
+    "type": "term"
+  },
+  {
+    "source": "Compass",
+    "target": "指南针",
+    "type": "term"
+  },
+  {
+    "source": "Disturbing Ghost",
+    "target": "惊扰幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Ghost Tunic",
+    "target": "幽灵上衣",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist Base",
+    "target": "月亮邪教徒基地",
+    "type": "term"
+  },
+  {
+    "source": "Orders",
+    "target": "任务",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist Captain",
+    "target": "月亮邪教徒队长",
+    "type": "term"
+  },
+  {
+    "source": "Ancients",
+    "target": "远古者",
+    "type": "term"
+  },
+  {
+    "source": "Note",
+    "target": "笔记",
+    "type": "term"
+  },
+  {
+    "source": "Blaze Sniper",
+    "target": "烈焰狙击手",
+    "type": "term"
+  },
+  {
+    "source": "Cruel Ghost",
+    "target": "残酷幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Ghost",
+    "target": "被诅咒的幽灵",
+    "type": "term"
+  },
+  {
+    "source": "Dark Spirit",
+    "target": "黑暗之灵",
+    "type": "term"
+  },
+  {
+    "source": "Of Ghosts and Ghouls",
+    "target": "关于鬼魂与食尸鬼",
+    "type": "term"
+  },
+  {
+    "source": "Guide: Glitter-Rock Mines",
+    "target": "指南：闪光岩矿洞",
+    "type": "term"
+  },
+  {
+    "source": "Doomsday Creeper",
+    "target": "末日爬行者",
+    "type": "term"
+  },
+  {
+    "source": "Cultist Orders",
+    "target": "邪教命令",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist Elite",
+    "target": "月亮邪教精英",
+    "type": "term"
+  },
+  {
+    "source": "Better Chest",
+    "target": "更好的箱子",
+    "type": "term"
+  },
+  {
+    "source": "Hunter's Trident",
+    "target": "猎人的三叉戟",
+    "type": "term"
+  },
+  {
+    "source": "Cult Orders",
+    "target": "邪教命令",
+    "type": "term"
+  },
+  {
+    "source": "Legendary Chest",
+    "target": "传说宝箱",
+    "type": "term"
+  },
+  {
+    "source": "Ice Knight",
+    "target": "冰霜骑士",
+    "type": "term"
+  },
+  {
+    "source": "Berserker",
+    "target": "狂战士",
+    "type": "term"
+  },
+  {
+    "source": "Enlightened Spectre Eye",
+    "target": "开明幽灵之眼",
+    "type": "term"
+  },
+  {
+    "source": "Tank Knight",
+    "target": "坦克骑士",
+    "type": "term"
+  },
+  {
+    "source": "Dragon Ghast",
+    "target": "龙之恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Death Sniper's Longshot",
+    "target": "死亡狙击手的远射",
+    "type": "term"
+  },
+  {
+    "source": "The Plunderer",
+    "target": "掠夺者",
+    "type": "term"
+  },
+  {
+    "source": "Ice Golem",
+    "target": "冰霜傀儡",
+    "type": "term"
+  },
+  {
+    "source": "Jericho",
+    "target": "Jericho",
+    "type": "name"
+  },
+  {
+    "source": "Alpha Hordelet",
+    "target": "Alpha Hordelet",
+    "type": "term"
+  },
+  {
+    "source": "Hell Bones",
+    "target": "地狱骸骨",
+    "type": "name"
+  },
+  {
+    "source": "Hell Bones' Phantom",
+    "target": "地狱骸骨的幻影",
+    "type": "name"
+  },
+  {
+    "source": "Stomper",
+    "target": "践踏者",
+    "type": "name"
+  },
+  {
+    "source": "Hell Bones Trophy",
+    "target": "地狱骸骨奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Ultimate Doomsday",
+    "target": "终极末日",
+    "type": "term"
+  },
+  {
+    "source": "cursed",
+    "target": "诅咒",
+    "type": "term"
+  },
+  {
+    "source": "Elysium Sword",
+    "target": "极乐之剑",
+    "type": "name"
+  },
+  {
+    "source": "Lesser Marauder's Sword",
+    "target": "次级掠夺者之剑",
+    "type": "name"
+  },
+  {
+    "source": "Lesser Marauder's Bow",
+    "target": "次级掠夺者之弓",
+    "type": "name"
+  },
+  {
+    "source": "Marauder's Leggings",
+    "target": "掠夺者护腿",
+    "type": "name"
+  },
+  {
+    "source": "test",
+    "target": "测试",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton",
+    "target": "骷髅",
+    "type": "term"
+  },
+  {
+    "source": "zombie",
+    "target": "僵尸",
+    "type": "term"
+  },
+  {
+    "source": "spider",
+    "target": "蜘蛛",
+    "type": "term"
+  },
+  {
+    "source": "Richard Penuckle",
+    "target": "理查德·佩纳克尔",
+    "type": "name"
+  },
+  {
+    "source": "Dufflo",
+    "target": "达夫洛",
+    "type": "name"
+  },
+  {
+    "source": "Forgotten Note",
+    "target": "遗忘的便条",
+    "type": "term"
+  },
+  {
+    "source": "Guide: Pearl Castle",
+    "target": "指南：珍珠城堡",
+    "type": "term"
+  },
+  {
+    "source": "Conjurer's Magical Dagger",
+    "target": "召唤师的魔法匕首",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Boots",
+    "target": "诅咒之靴",
+    "type": "term"
+  },
+  {
+    "source": "Flame Bringer",
+    "target": "火焰使者",
+    "type": "term"
+  },
+  {
+    "source": "Head Hunter",
+    "target": "猎头者",
+    "type": "term"
+  },
+  {
+    "source": "Bookkeeper",
+    "target": "图书管理员",
+    "type": "term"
+  },
+  {
+    "source": "Cliffside",
+    "target": "悬崖边",
+    "type": "term"
+  },
+  {
+    "source": "Imperial city",
+    "target": "帝国城",
+    "type": "term"
+  },
+  {
+    "source": "Northern gate",
+    "target": "北门",
+    "type": "term"
+  },
+  {
+    "source": "Quasimodo",
+    "target": "卡西莫多",
+    "type": "name"
+  },
+  {
+    "source": "Sun Shield",
+    "target": "太阳盾",
+    "type": "term"
+  },
+  {
+    "source": "Solgard the Sun Scholar",
+    "target": "索尔加德，太阳学者",
+    "type": "name"
+  },
+  {
+    "source": "Golem Protector",
+    "target": "傀儡守护者",
+    "type": "term"
+  },
+  {
+    "source": "Diseased Villager Trophy",
+    "target": "染病村民奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Jim Reaper Trophy",
+    "target": "吉姆·收割者奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Trogolodyte Trophy",
+    "target": "穴居怪奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Butcher Trophy",
+    "target": "屠夫奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Hell Bones Trophy",
+    "target": "地狱骨奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Quartermaster",
+    "target": "军需官",
+    "type": "term"
+  },
+  {
+    "source": "General Custard's Shotbow",
+    "target": "卡斯塔德将军的射击弓",
+    "type": "term"
+  },
+  {
+    "source": "Captain Goodburger",
+    "target": "古德伯格船长",
+    "type": "name"
+  },
+  {
+    "source": "Crackpot Wizard",
+    "target": "怪咖巫师",
+    "type": "term"
+  },
+  {
+    "source": "Larry",
+    "target": "拉里",
+    "type": "name"
+  },
+  {
+    "source": "Gate Guard",
+    "target": "门卫",
+    "type": "term"
+  },
+  {
+    "source": "Berserker Horn",
+    "target": "狂战士之角",
+    "type": "term"
+  },
+  {
+    "source": "Nudist Horn",
+    "target": "裸体者之角",
+    "type": "term"
+  },
+  {
+    "source": "Lunatic's Horn",
+    "target": "疯子之角",
+    "type": "term"
+  },
+  {
+    "source": "Diamond Ore",
+    "target": "钻石矿石",
+    "type": "term"
+  },
+  {
+    "source": "Slippin' Jimmy",
+    "target": "滑溜吉米",
+    "type": "name"
+  },
+  {
+    "source": "Doofus Roofus",
+    "target": "笨蛋鲁弗斯",
+    "type": "name"
+  },
+  {
+    "source": "Repeater",
+    "target": "中继器",
+    "type": "term"
+  },
+  {
+    "source": "Start Map",
+    "target": "开始地图",
+    "type": "term"
+  },
+  {
+    "source": "Book Seller",
+    "target": "书商",
+    "type": "term"
+  },
+  {
+    "source": "Butcher",
+    "target": "屠夫",
+    "type": "term"
+  },
+  {
+    "source": "Wood Butterknife",
+    "target": "木制黄油刀",
+    "type": "term"
+  },
+  {
+    "source": "Enhanced Wooden Sword",
+    "target": "增强木剑",
+    "type": "term"
+  },
+  {
+    "source": "Plain Shield",
+    "target": "朴素盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Bug-repel",
+    "target": "驱虫剂",
+    "type": "term"
+  },
+  {
+    "source": "Tank's Shield",
+    "target": "坦克之盾",
+    "type": "term"
+  },
+  {
+    "source": "Moon Shield",
+    "target": "月之盾",
+    "type": "term"
+  },
+  {
+    "source": "Store-bought Iron Sword",
+    "target": "商店买的铁剑",
+    "type": "term"
+  },
+  {
+    "source": "Weaponsmith",
+    "target": "武器匠",
+    "type": "term"
+  },
+  {
+    "source": "Gossiper",
+    "target": "八卦者",
+    "type": "term"
+  },
+  {
+    "source": "Sponge Sword",
+    "target": "海绵剑",
+    "type": "term"
+  },
+  {
+    "source": "Wierd Sponge Guy",
+    "target": "古怪海绵人",
+    "type": "term"
+  },
+  {
+    "source": "Longshot",
+    "target": "长射",
+    "type": "term"
+  },
+  {
+    "source": "Wesley",
+    "target": "韦斯利",
+    "type": "name"
+  },
+  {
+    "source": "Tom",
+    "target": "汤姆",
+    "type": "name"
+  },
+  {
+    "source": "General Store",
+    "target": "杂货店",
+    "type": "term"
+  },
+  {
+    "source": "Medkit",
+    "target": "医疗包",
+    "type": "term"
+  },
+  {
+    "source": "Wither B' Gone",
+    "target": "凋零消失",
+    "type": "term"
+  },
+  {
+    "source": "Barkeep",
+    "target": "酒保",
+    "type": "term"
+  },
+  {
+    "source": "Golem Slacker",
+    "target": "懒散傀儡",
+    "type": "term"
+  },
+  {
+    "source": "Banker",
+    "target": "银行家",
+    "type": "term"
+  },
+  {
+    "source": "Hunter's Bow",
+    "target": "猎人弓",
+    "type": "term"
+  },
+  {
+    "source": "Power Bow",
+    "target": "力量弓",
+    "type": "term"
+  },
+  {
+    "source": "Slap-stick Bow",
+    "target": "打闹弓",
+    "type": "term"
+  },
+  {
+    "source": "Huntman's Vest",
+    "target": "猎人背心",
+    "type": "term"
+  },
+  {
+    "source": "Fletcher Shop",
+    "target": "箭矢商店",
+    "type": "term"
+  },
+  {
+    "source": "Reinforced-Chainmail",
+    "target": "强化锁链甲",
+    "type": "term"
+  },
+  {
+    "source": "Magic Gold Armor",
+    "target": "魔法金盔甲",
+    "type": "term"
+  },
+  {
+    "source": "Heavy Iron Chestplate",
+    "target": "重铁胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Elite Helmet",
+    "target": "精英头盔",
+    "type": "term"
+  },
+  {
+    "source": "Armorer",
+    "target": "盔甲匠",
+    "type": "term"
+  },
+  {
+    "source": "Enhanced Stone Pickaxe",
+    "target": "增强石镐",
+    "type": "term"
+  },
+  {
+    "source": "Solid Stone Pickaxe",
+    "target": "坚固石镐",
+    "type": "term"
+  },
+  {
+    "source": "Spawner Buster",
+    "target": "刷怪笼破坏者",
+    "type": "term"
+  },
+  {
+    "source": "Tim the Tool Man",
+    "target": "工具人蒂姆",
+    "type": "name"
+  },
+  {
+    "source": "Richard Penuckle's Horse",
+    "target": "理查德·佩纳克尔的马",
+    "type": "term"
+  },
+  {
+    "source": "Bookkeeper",
+    "target": "记账员",
+    "type": "term"
+  },
+  {
+    "source": "Rod of the Puzzle Solver",
+    "target": "解谜者之杖",
+    "type": "term"
+  },
+  {
+    "source": "Warhead Trophy",
+    "target": "弹头奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Dufflo",
+    "target": "达弗洛",
+    "type": "name"
+  },
+  {
+    "source": "Ol' Faithful",
+    "target": "老忠实",
+    "type": "term"
+  },
+  {
+    "source": "Minigunner's Repeater",
+    "target": "机枪手的连发弩",
+    "type": "term"
+  },
+  {
+    "source": "Guide: Old Empire",
+    "target": "指南：旧帝国",
+    "type": "term"
+  },
+  {
+    "source": "The Slayer",
+    "target": "屠戮者",
+    "type": "term"
+  },
+  {
+    "source": "Ultra Rare Chest",
+    "target": "超稀有宝箱",
+    "type": "term"
+  },
+  {
+    "source": "Wendy",
+    "target": "温迪",
+    "type": "name"
+  },
+  {
+    "source": "Best Chest",
+    "target": "最佳宝箱",
+    "type": "term"
+  },
+  {
+    "source": "Captains Trident",
+    "target": "船长的三叉戟",
+    "type": "term"
+  },
+  {
+    "source": "Lunar Commandments",
+    "target": "月之诫命",
+    "type": "term"
+  },
+  {
+    "source": "Death Deliverer's Boomshot",
+    "target": "死亡使者的爆裂枪",
+    "type": "term"
+  },
+  {
+    "source": "Death Deliverer's Longshot",
+    "target": "死亡使者的长射枪",
+    "type": "term"
+  },
+  {
+    "source": "Elysium Sword",
+    "target": "极乐之剑",
+    "type": "term"
+  },
+  {
+    "source": "Dawnguard: The Unbreakable",
+    "target": "黎明守卫：坚不可摧",
+    "type": "term"
+  },
+  {
+    "source": "Shotgun Creeper",
+    "target": "霰弹枪苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Ancient",
+    "target": "远古",
+    "type": "term"
+  },
+  {
+    "source": "Dravok the Ancient",
+    "target": "远古者德拉沃克",
+    "type": "name"
+  },
+  {
+    "source": "Ultimate Weapon",
+    "target": "终极武器",
+    "type": "term"
+  },
+  {
+    "source": "Frozen Bomb",
+    "target": "冰冻炸弹",
+    "type": "term"
+  },
+  {
+    "source": "Sun Shield II",
+    "target": "太阳之盾 II",
+    "type": "term"
+  },
+  {
+    "source": "Creeper Soul Shield",
+    "target": "苦力怕灵魂之盾",
+    "type": "term"
+  },
+  {
+    "source": "Unbreakable Shield",
+    "target": "不破之盾",
+    "type": "term"
+  },
+  {
+    "source": "Fury Shield",
+    "target": "狂怒之盾",
+    "type": "term"
+  },
+  {
+    "source": "Skeleton Horse",
+    "target": "骷髅马",
+    "type": "term"
+  },
+  {
+    "source": "Monk",
+    "target": "僧侣",
+    "type": "term"
+  },
+  {
+    "source": "Crackpot Archmage",
+    "target": "疯狂大法师",
+    "type": "term"
+  },
+  {
+    "source": "Scroll of Ultimate Doomsday",
+    "target": "终极末日卷轴",
+    "type": "term"
+  },
+  {
+    "source": "Spectre Shield",
+    "target": "幽灵之盾",
+    "type": "term"
+  },
+  {
+    "source": "Golem Villager",
+    "target": "铁傀儡村民",
+    "type": "term"
+  },
+  {
+    "source": "Golem Shield",
+    "target": "傀儡之盾",
+    "type": "term"
+  },
+  {
+    "source": "Boots of the Void-Walker",
+    "target": "虚空行者之靴",
+    "type": "term"
+  },
+  {
+    "source": "Sweeper",
+    "target": "清扫者",
+    "type": "term"
+  },
+  {
+    "source": "Master Chestplate",
+    "target": "大师胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Ultra-Rune of Breaking",
+    "target": "超·破灭符文",
+    "type": "term"
+  },
+  {
+    "source": "Destroyer of Worlds",
+    "target": "世界毁灭者",
+    "type": "term"
+  },
+  {
+    "source": "Colonel Maximus Barry",
+    "target": "马克西穆斯·巴里上校",
+    "type": "name"
+  },
+  {
+    "source": "Lazarus Trophy",
+    "target": "拉撒路奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Lucifer Trophy",
+    "target": "路西法奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan Trophy",
+    "target": "利维坦奖杯",
+    "type": "term"
+  },
+  {
+    "source": "The Lonely Chest",
+    "target": "孤独之箱",
+    "type": "term"
+  },
+  {
+    "source": "Chainsaw",
+    "target": "链锯",
+    "type": "term"
+  },
+  {
+    "source": "Infested Husk",
+    "target": "寄生尸壳",
+    "type": "term"
+  },
+  {
+    "source": "Sun Relic 3",
+    "target": "太阳遗物 3",
+    "type": "term"
+  },
+  {
+    "source": "Stone Slicer",
+    "target": "切石刀",
+    "type": "term"
+  },
+  {
+    "source": "Numbskull",
+    "target": "笨蛋",
+    "type": "term"
+  },
+  {
+    "source": "Swarmling",
+    "target": "蜂群幼体",
+    "type": "term"
+  },
+  {
+    "source": "Enhanced Ghast",
+    "target": "增强恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Rare Chest",
+    "target": "稀有宝箱",
+    "type": "term"
+  },
+  {
+    "source": "Cloud Essence",
+    "target": "云之精华",
+    "type": "term"
+  },
+  {
+    "source": "Anti-Gravity Boots",
+    "target": "反重力靴",
+    "type": "term"
+  },
+  {
+    "source": "Common Chest",
+    "target": "普通宝箱",
+    "type": "term"
+  },
+  {
+    "source": "Nuclear Creeper",
+    "target": "核能苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Heavy Sun Shield",
+    "target": "重型太阳之盾",
+    "type": "term"
+  },
+  {
+    "source": "Creeper Matriarch",
+    "target": "苦力怕女王",
+    "type": "term"
+  },
+  {
+    "source": "Enhanced Barbaric Axe",
+    "target": "增强野蛮之斧",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Shovel",
+    "target": "诅咒之锹",
+    "type": "term"
+  },
+  {
+    "source": "Guide: North Point Temple",
+    "target": "指南：北角神殿",
+    "type": "term"
+  },
+  {
+    "source": "Lost Villager",
+    "target": "迷失村民",
+    "type": "term"
+  },
+  {
+    "source": "Punchy's Bow",
+    "target": "潘奇之弓",
+    "type": "term"
+  },
+  {
+    "source": "Diseased Boots",
+    "target": "疾病之靴",
+    "type": "term"
+  },
+  {
+    "source": "Spider Queen",
+    "target": "蜘蛛女王",
+    "type": "term"
+  },
+  {
+    "source": "Unmarked Grave",
+    "target": "无名坟墓",
+    "type": "term"
+  },
+  {
+    "source": "Bone Pest",
+    "target": "骨虫",
+    "type": "term"
+  },
+  {
+    "source": "Bone Pest Anvil",
+    "target": "骨虫之砧",
+    "type": "term"
+  },
+  {
+    "source": "Hellfire Ghast",
+    "target": "地狱火恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Adept Barbaric Axe",
+    "target": "专家野蛮之斧",
+    "type": "term"
+  },
+  {
+    "source": "Stone Golem",
+    "target": "石傀儡",
+    "type": "term"
+  },
+  {
+    "source": "Press to Reset",
+    "target": "按此重置",
+    "type": "term"
+  },
+  {
+    "source": "Butcher",
+    "target": "屠夫",
+    "type": "name"
+  },
+  {
+    "source": "Banker",
+    "target": "银行家",
+    "type": "name"
+  },
+  {
+    "source": "Tutorial Jumpy Boots",
+    "target": "教程跳跃靴",
+    "type": "term"
+  },
+  {
+    "source": "Noblemans' Sword",
+    "target": "贵族之剑",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Bomb",
+    "target": "诅咒炸弹",
+    "type": "term"
+  },
+  {
+    "source": "Tree Sword",
+    "target": "树之剑",
+    "type": "term"
+  },
+  {
+    "source": "Legendary Sword",
+    "target": "传说之剑",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cult Lore",
+    "target": "月之教派传说",
+    "type": "term"
+  },
+  {
+    "source": "Guide",
+    "target": "指南",
+    "type": "term"
+  },
+  {
+    "source": "Ancient Gems",
+    "target": "古代宝石",
+    "type": "term"
+  },
+  {
+    "source": "Feral Golem",
+    "target": "野性魔像",
+    "type": "name"
+  },
+  {
+    "source": "Soul Reaper Bow",
+    "target": "灵魂收割之弓",
+    "type": "term"
+  },
+  {
+    "source": "Finite Destruction",
+    "target": "有限毁灭",
+    "type": "term"
+  },
+  {
+    "source": "Dogging Bow",
+    "target": "追猎弓",
+    "type": "term"
+  },
+  {
+    "source": "Stomper",
+    "target": "践踏者",
+    "type": "term"
+  },
+  {
+    "source": "Miner's Journal",
+    "target": "矿工日志",
+    "type": "term"
+  },
+  {
+    "source": "Cultist Miner",
+    "target": "邪教徒矿工",
+    "type": "term"
+  },
+  {
+    "source": "Vermin Slayer",
+    "target": "害虫杀手",
+    "type": "term"
+  },
+  {
+    "source": "Diseased Ghast",
+    "target": "患病的恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Forged Blade",
+    "target": "锻造之刃",
+    "type": "term"
+  },
+  {
+    "source": "Ghost Chestplate",
+    "target": "幽灵胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Ethereal Chestplate",
+    "target": "飘渺胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Booster Shield",
+    "target": "助推盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Dem Leggings",
+    "target": "恶魔护腿",
+    "type": "term"
+  },
+  {
+    "source": "Quick Iron Boots",
+    "target": "快速铁靴",
+    "type": "term"
+  },
+  {
+    "source": "Sun Relic 6",
+    "target": "太阳遗物6",
+    "type": "term"
+  },
+  {
+    "source": "Ethereal Leggings",
+    "target": "飘渺护腿",
+    "type": "term"
+  },
+  {
+    "source": "Fletcher",
+    "target": "弗莱彻",
+    "type": "name"
+  },
+  {
+    "source": "Krisgar",
+    "target": "克里斯加",
+    "type": "name"
+  },
+  {
+    "source": "World History: 12th Edition",
+    "target": "世界历史：第12版",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist Icons",
+    "target": "月亮邪教徒图标",
+    "type": "term"
+  },
+  {
+    "source": "Iron Golem",
+    "target": "铁傀儡",
+    "type": "term"
+  },
+  {
+    "source": "frigid wasteland",
+    "target": "冰霜荒原",
+    "type": "term"
+  },
+  {
+    "source": "Warhead",
+    "target": "沃黑德",
+    "type": "name"
+  },
+  {
+    "source": "Creeper",
+    "target": "苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Heavy blessing",
+    "target": "重装祝福",
+    "type": "term"
+  },
+  {
+    "source": "Nimble blessing",
+    "target": "敏捷祝福",
+    "type": "term"
+  },
+  {
+    "source": "Ranged blessing",
+    "target": "远程祝福",
+    "type": "term"
+  },
+  {
+    "source": "Tutorial Easter Egg",
+    "target": "教程彩蛋",
+    "type": "term"
+  },
+  {
+    "source": "Butcher's Boots",
+    "target": "屠夫之靴",
+    "type": "term"
+  },
+  {
+    "source": "The Butcher's Fork",
+    "target": "屠夫之叉",
+    "type": "term"
+  },
+  {
+    "source": "Arena",
+    "target": "竞技场",
+    "type": "term"
+  },
+  {
+    "source": "Final Round",
+    "target": "最后一轮",
+    "type": "term"
+  },
+  {
+    "source": "Roofus",
+    "target": "鲁弗斯",
+    "type": "name"
+  },
+  {
+    "source": "Savage Dog",
+    "target": "野蛮狗",
+    "type": "term"
+  },
+  {
+    "source": "Shotgun Creeper",
+    "target": "散弹苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Doomsday Ghast",
+    "target": "末日恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Diseased Ghast",
+    "target": "病态恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Dragon Ghast",
+    "target": "龙恶魂",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist Hunter",
+    "target": "月亮教团猎手",
+    "type": "term"
+  },
+  {
+    "source": "Vile Sorceress",
+    "target": "邪恶女巫",
+    "type": "term"
+  },
+  {
+    "source": "Revolting Witch",
+    "target": "反叛女巫",
+    "type": "term"
+  },
+  {
+    "source": "Savage Villager",
+    "target": "野蛮村民",
+    "type": "term"
+  },
+  {
+    "source": "Jim Reaper",
+    "target": "收割者吉姆",
+    "type": "term"
+  },
+  {
+    "source": "Hatchling",
+    "target": "幼龙",
+    "type": "term"
+  },
+  {
+    "source": "Savage Bow",
+    "target": "野蛮之弓",
+    "type": "term"
+  },
+  {
+    "source": "boomshot",
+    "target": "爆破弩",
+    "type": "term"
+  },
+  {
+    "source": "longshot",
+    "target": "远程射击",
+    "type": "term"
+  },
+  {
+    "source": "Gate Guard",
+    "target": "城门守卫",
+    "type": "term"
+  },
+  {
+    "source": "Doofus Roofus",
+    "target": "杜夫斯·鲁夫斯",
+    "type": "name"
+  },
+  {
+    "source": "Roofus",
+    "target": "鲁夫斯",
+    "type": "name"
+  },
+  {
+    "source": "Keffle",
+    "target": "凯弗尔",
+    "type": "name"
+  },
+  {
+    "source": "Cliffside",
+    "target": "崖边镇",
+    "type": "name"
+  },
+  {
+    "source": "Weaponsmith",
+    "target": "武器匠",
+    "type": "name"
+  },
+  {
+    "source": "Barkeep",
+    "target": "酒保",
+    "type": "name"
+  },
+  {
+    "source": "Golem Slacker",
+    "target": "偷懒傀儡",
+    "type": "name"
+  },
+  {
+    "source": "Gossiper",
+    "target": "八卦精",
+    "type": "name"
+  },
+  {
+    "source": "Fletcher",
+    "target": "制箭师",
+    "type": "name"
+  },
+  {
+    "source": "Wierd Sponge Guy",
+    "target": "奇怪海绵男",
+    "type": "name"
+  },
+  {
+    "source": "Tim the Tool Man",
+    "target": "工具人提姆",
+    "type": "name"
+  },
+  {
+    "source": "Forest Path",
+    "target": "森林小径",
+    "type": "name"
+  },
+  {
+    "source": "Crazy Sponge Guy",
+    "target": "疯狂海绵男",
+    "type": "name"
+  },
+  {
+    "source": "Moon Cultist Icons",
+    "target": "月神教徒图标",
+    "type": "term"
+  },
+  {
+    "source": "Lunar Cultists",
+    "target": "月神教徒",
+    "type": "term"
+  },
+  {
+    "source": "Repeater",
+    "target": "连发弩",
+    "type": "term"
+  },
+  {
+    "source": "Shotbow",
+    "target": "霰弹弓",
+    "type": "term"
+  },
+  {
+    "source": "Longshot",
+    "target": "远射弓",
+    "type": "term"
+  },
+  {
+    "source": "drowned",
+    "target": "溺尸",
+    "type": "term"
+  },
+  {
+    "source": "Beer Golem",
+    "target": "啤酒傀儡",
+    "type": "term"
+  },
+  {
+    "source": "dripstone",
+    "target": "滴水石",
+    "type": "term"
+  },
+  {
+    "source": "Machine bows",
+    "target": "机械弓",
+    "type": "term"
+  },
+  {
+    "source": "Machine crossbows",
+    "target": "机械弩",
+    "type": "term"
+  },
+  {
+    "source": "Sun Relic",
+    "target": "太阳遗物",
+    "type": "term"
+  },
+  {
+    "source": "Sun Relics",
+    "target": "太阳遗物",
+    "type": "term"
+  },
+  {
+    "source": "Sun Guardian",
+    "target": "太阳守护者",
+    "type": "name"
+  },
+  {
+    "source": "Skylands",
+    "target": "天空群岛",
+    "type": "term"
+  },
+  {
+    "source": "Solar Nation",
+    "target": "太阳国",
+    "type": "term"
+  },
+  {
+    "source": "Solar City",
+    "target": "太阳城",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cult",
+    "target": "月之教派",
+    "type": "name"
+  },
+  {
+    "source": "Moon Cultists",
+    "target": "月亮邪教徒",
+    "type": "term"
+  },
+  {
+    "source": "Moon Cultist",
+    "target": "月亮邪教徒",
+    "type": "term"
+  },
+  {
+    "source": "Moon Dominion",
+    "target": "月亮统治会",
+    "type": "term"
+  },
+  {
+    "source": "Lunar Empire",
+    "target": "月之帝国",
+    "type": "term"
+  },
+  {
+    "source": "Lunacity",
+    "target": "月之城",
+    "type": "name"
+  },
+  {
+    "source": "Sun Scholars",
+    "target": "太阳学者",
+    "type": "term"
+  },
+  {
+    "source": "Sun Scholar",
+    "target": "太阳学者",
+    "type": "term"
+  },
+  {
+    "source": "Sun Scholar Society",
+    "target": "太阳学者协会",
+    "type": "name"
+  },
+  {
+    "source": "Sun Scholar Monastery",
+    "target": "太阳学者修道院",
+    "type": "name"
+  },
+  {
+    "source": "Moon Scholar",
+    "target": "月之学者",
+    "type": "name"
+  },
+  {
+    "source": "Sun God",
+    "target": "太阳神",
+    "type": "name"
+  },
+  {
+    "source": "Moon God",
+    "target": "月神",
+    "type": "name"
+  },
+  {
+    "source": "Old Empire",
+    "target": "旧帝国",
+    "type": "name"
+  },
+  {
+    "source": "Iron Wars",
+    "target": "铁器战争",
+    "type": "term"
+  },
+  {
+    "source": "The Dark One",
+    "target": "黑暗之主",
+    "type": "name"
+  },
+  {
+    "source": "Dark One",
+    "target": "黑暗之主",
+    "type": "name"
+  },
+  {
+    "source": "Archbishop",
+    "target": "大主教",
+    "type": "term"
+  },
+  {
+    "source": "High Bishop Vohlikar",
+    "target": "高阶主教沃利卡尔",
+    "type": "name"
+  },
+  {
+    "source": "Archbishop Volhikar",
+    "target": "大主教沃利卡尔",
+    "type": "name"
+  },
+  {
+    "source": "Volhikar",
+    "target": "沃利卡尔",
+    "type": "name"
+  },
+  {
+    "source": "Karma",
+    "target": "业力",
+    "type": "term"
+  },
+  {
+    "source": "Ancient Gem",
+    "target": "远古宝石",
+    "type": "term"
+  },
+  {
+    "source": "Hub",
+    "target": "枢纽",
+    "type": "term"
+  },
+  {
+    "source": "Sun Guardian Hub",
+    "target": "太阳守护者枢纽",
+    "type": "name"
+  },
+  {
+    "source": "Void",
+    "target": "虚空",
+    "type": "term"
+  },
+  {
+    "source": "Void-Walkers",
+    "target": "虚空行者",
+    "type": "name"
+  },
+  {
+    "source": "Spectre Eye",
+    "target": "幽灵之眼",
+    "type": "term"
+  },
+  {
+    "source": "Spectre Eyes",
+    "target": "幽灵之眼",
+    "type": "term"
+  },
+  {
+    "source": "Hyper dash",
+    "target": "超冲刺",
+    "type": "term"
+  },
+  {
+    "source": "Cursed Realms",
+    "target": "诅咒领域",
+    "type": "term"
+  },
+  {
+    "source": "Tomb of the Dead",
+    "target": "死者之墓",
+    "type": "name"
+  },
+  {
+    "source": "Pearl Castle",
+    "target": "珍珠城堡",
+    "type": "name"
+  },
+  {
+    "source": "North Point Temple",
+    "target": "北角神殿",
+    "type": "name"
+  },
+  {
+    "source": "Glitter-Rock Mines",
+    "target": "闪光岩矿",
+    "type": "name"
+  },
+  {
+    "source": "Skyforge Fortress",
+    "target": "天铸要塞",
+    "type": "name"
+  },
+  {
+    "source": "Shattered Forest",
+    "target": "破碎森林",
+    "type": "name"
+  },
+  {
+    "source": "Sanctuary of Rock and Fire",
+    "target": "岩石与火焰圣所",
+    "type": "name"
+  },
+  {
+    "source": "Heart of Chaos",
+    "target": "混沌之心",
+    "type": "term"
+  },
+  {
+    "source": "Pickaxe of Fortitude",
+    "target": "坚韧之镐",
+    "type": "term"
+  },
+  {
+    "source": "Tome of Breaking",
+    "target": "破拆之书",
+    "type": "term"
+  },
+  {
+    "source": "Tome of Wealth",
+    "target": "财富之书",
+    "type": "term"
+  },
+  {
+    "source": "Recovery Compass",
+    "target": "恢复指南针",
+    "type": "term"
+  },
+  {
+    "source": "Scroll of Lightning",
+    "target": "闪电卷轴",
+    "type": "term"
+  },
+  {
+    "source": "Scroll of Fireball",
+    "target": "火球卷轴",
+    "type": "term"
+  },
+  {
+    "source": "Magical Dagger",
+    "target": "魔法匕首",
+    "type": "term"
+  },
+  {
+    "source": "Radical Ron",
+    "target": "激进罗恩",
+    "type": "name"
+  },
+  {
+    "source": "Rutherford 'Radical Ron' Stone",
+    "target": "卢瑟福·“激进罗恩”·斯通",
+    "type": "name"
+  },
+  {
+    "source": "Bolaff",
+    "target": "波拉夫",
+    "type": "name"
+  },
+  {
+    "source": "Bolaff the Sun Scholar",
+    "target": "太阳学者波拉夫",
+    "type": "name"
+  },
+  {
+    "source": "Geralt",
+    "target": "杰洛特",
+    "type": "name"
+  },
+  {
+    "source": "Geralt the Sun Scholar",
+    "target": "太阳学者杰洛特",
+    "type": "name"
+  },
+  {
+    "source": "Gerald",
+    "target": "杰拉德",
+    "type": "name"
+  },
+  {
+    "source": "Archibald Beavis",
+    "target": "阿奇博尔德·比维斯",
+    "type": "name"
+  },
+  {
+    "source": "Tolus",
+    "target": "托卢斯",
+    "type": "name"
+  },
+  {
+    "source": "Rudeus",
+    "target": "鲁迪乌斯",
+    "type": "name"
+  },
+  {
+    "source": "Gremald",
+    "target": "格雷莫德",
+    "type": "name"
+  },
+  {
+    "source": "Legolas",
+    "target": "莱戈拉斯",
+    "type": "name"
+  },
+  {
+    "source": "Ysalda",
+    "target": "伊萨尔达",
+    "type": "name"
+  },
+  {
+    "source": "The Cleaver",
+    "target": "巨刃",
+    "type": "name"
+  },
+  {
+    "source": "The Savior",
+    "target": "救世主",
+    "type": "name"
+  },
+  {
+    "source": "Devilsrinn",
+    "target": "德维尔斯林",
+    "type": "name"
+  },
+  {
+    "source": "The Lunar Curtain",
+    "target": "月之帷幕",
+    "type": "term"
+  },
+  {
+    "source": "Of The World Beyond",
+    "target": "论世界之外",
+    "type": "term"
+  },
+  {
+    "source": "Other-Worldly",
+    "target": "异世界",
+    "type": "term"
+  },
+  {
+    "source": "World History",
+    "target": "世界史",
+    "type": "term"
+  },
+  {
+    "source": "Stolen Shield",
+    "target": "偷来的盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Wololo",
+    "target": "沃洛洛",
+    "type": "term"
+  },
+  {
+    "source": "Marauder",
+    "target": "掠夺者",
+    "type": "name"
+  },
+  {
+    "source": "Conjurer",
+    "target": "召唤师",
+    "type": "term"
+  },
+  {
+    "source": "Hordelet",
+    "target": "小兽",
+    "type": "term"
+  },
+  {
+    "source": "Vile Husk",
+    "target": "邪恶尸壳",
+    "type": "term"
+  },
+  {
+    "source": "Vile Drowned",
+    "target": "邪恶溺尸",
+    "type": "term"
+  },
+  {
+    "source": "Vile Stray",
+    "target": "邪恶流浪者",
+    "type": "term"
+  },
+  {
+    "source": "Diseased Villager",
+    "target": "病态村民",
+    "type": "term"
+  },
+  {
+    "source": "Zombified Piglin Elite",
+    "target": "僵尸化猪灵精英",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Elite",
+    "target": "猪灵精英",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Deathlord",
+    "target": "猪灵死亡领主",
+    "type": "name"
+  },
+  {
+    "source": "Piglin Warmaster",
+    "target": "猪灵战争领主",
+    "type": "name"
+  },
+  {
+    "source": "Theatre Warden",
+    "target": "剧场守卫",
+    "type": "name"
+  },
+  {
+    "source": "Aorta Warden",
+    "target": "主动脉守卫",
+    "type": "name"
+  },
+  {
+    "source": "Soul Rider",
+    "target": "灵魂骑士",
+    "type": "name"
+  },
+  {
+    "source": "Creeper Jr.",
+    "target": "小苦力怕",
+    "type": "term"
+  },
+  {
+    "source": "Beast Master",
+    "target": "兽王",
+    "type": "term"
+  },
+  {
+    "source": "Savage Hoe",
+    "target": "野蛮之锄",
+    "type": "term"
+  },
+  {
+    "source": "Warpig",
+    "target": "战争野猪",
+    "type": "name"
+  },
+  {
+    "source": "Warpig's Boots",
+    "target": "战争野猪之靴",
+    "type": "term"
+  },
+  {
+    "source": "Warpig's Pants",
+    "target": "战争野猪之裤",
+    "type": "term"
+  },
+  {
+    "source": "Warpig's Chestpiece",
+    "target": "战争野猪之胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Warpig's Helm",
+    "target": "战争野猪之头盔",
+    "type": "term"
+  },
+  {
+    "source": "Leviathan's Shield",
+    "target": "利维坦的盾牌",
+    "type": "term"
+  },
+  {
+    "source": "Stomper's Explosion",
+    "target": "践踏者的爆炸",
+    "type": "term"
+  },
+  {
+    "source": "The Trogolodyte",
+    "target": "穴居巨魔",
+    "type": "name"
+  },
+  {
+    "source": "Trogolodyte Boots",
+    "target": "穴居巨魔靴",
+    "type": "term"
+  },
+  {
+    "source": "Trogolodyte Tunic",
+    "target": "穴居巨魔衣",
+    "type": "term"
+  },
+  {
+    "source": "Hell Bone's Trophy",
+    "target": "地狱骸骨的战利品",
+    "type": "term"
+  },
+  {
+    "source": "Hell Bone's Chestplate",
+    "target": "地狱骸骨的胸甲",
+    "type": "term"
+  },
+  {
+    "source": "Hell Bone's Creeper Summon",
+    "target": "地狱骸骨的苦力怕召唤",
+    "type": "term"
+  },
+  {
+    "source": "Elysium Spirit",
+    "target": "极乐之灵",
+    "type": "name"
+  },
+  {
+    "source": "Elysium Warrior",
+    "target": "极乐战士",
+    "type": "name"
+  },
+  {
+    "source": "Pharoah Trophy",
+    "target": "法老奖杯",
+    "type": "term"
+  },
+  {
+    "source": "Ancient Dragon",
+    "target": "远古巨龙",
+    "type": "name"
+  },
+  {
+    "source": "Keep Inventory",
+    "target": "保留物品",
+    "type": "term"
+  },
+  {
+    "source": "Flame Abomination",
+    "target": "烈焰憎恶",
+    "type": "name"
+  },
+  {
+    "source": "Abomination",
+    "target": "憎恶",
+    "type": "name"
+  },
+  {
+    "source": "Cursed Drowned",
+    "target": "诅咒溺尸",
+    "type": "name"
+  },
+  {
+    "source": "Terrifying Ghost",
+    "target": "恐怖幽灵",
+    "type": "name"
+  },
+  {
+    "source": "Phantom Rider",
+    "target": "幻影骑士",
+    "type": "name"
+  },
+  {
+    "source": "Polar Jockey",
+    "target": "极地骑手",
+    "type": "name"
+  },
+  {
+    "source": "Ravager Jockey",
+    "target": "劫掠兽骑手",
+    "type": "name"
+  },
+  {
+    "source": "Mounted Skeleton Knight",
+    "target": "骷髅骑士",
+    "type": "name"
+  },
+  {
+    "source": "Minigunner",
+    "target": "机枪手",
+    "type": "name"
+  },
+  {
+    "source": "Burning Bones",
+    "target": "燃烧骸骨",
+    "type": "name"
+  },
+  {
+    "source": "Slaughterer",
+    "target": "屠戮者",
+    "type": "name"
+  },
+  {
+    "source": "Zombie Death Rider",
+    "target": "僵尸死亡骑手",
+    "type": "name"
+  },
+  {
+    "source": "Death Hog",
+    "target": "死亡野猪",
+    "type": "name"
+  },
+  {
+    "source": "Crazed Deathfist",
+    "target": "疯狂死亡之拳",
+    "type": "name"
+  },
+  {
+    "source": "Vengeful Soul",
+    "target": "复仇之魂",
+    "type": "name"
+  },
+  {
+    "source": "Corrupted Soul",
+    "target": "腐化之魂",
+    "type": "name"
+  },
+  {
+    "source": "Enslaved Soul",
+    "target": "被奴役之魂",
+    "type": "name"
+  },
+  {
+    "source": "Ice Sniper",
+    "target": "冰霜狙击手",
+    "type": "name"
+  },
+  {
+    "source": "Death Sniper",
+    "target": "死亡狙击手",
+    "type": "name"
+  },
+  {
+    "source": "Bucko",
+    "target": "巴克",
+    "type": "name"
+  },
+  {
+    "source": "Life Charm",
+    "target": "生命护符",
+    "type": "term"
+  },
+  {
+    "source": "Life Chestplate",
+    "target": "生命胸甲",
+    "type": "term"
+  },
+  {
+    "source": "High Moon Bow",
+    "target": "高阶月之弓",
+    "type": "term"
+  },
+  {
+    "source": "*Dat Bow",
+    "target": "*那把弓",
+    "type": "term"
+  },
+  {
+    "source": "Barbarism",
+    "target": "野蛮",
+    "type": "term"
+  },
+  {
+    "source": "Savagery",
+    "target": "凶暴",
+    "type": "term"
+  },
+  {
+    "source": "Spreading",
+    "target": "蔓延",
+    "type": "term"
+  },
+  {
+    "source": "Feeding",
+    "target": "进食",
+    "type": "term"
+  },
+  {
+    "source": "Dust",
+    "target": "尘击",
+    "type": "term"
+  },
+  {
+    "source": "War Crimes",
+    "target": "战争罪行",
+    "type": "term"
+  },
+  {
+    "source": "Heavy Melee",
+    "target": "重装近战",
+    "type": "term"
+  },
+  {
+    "source": "Nimble Melee",
+    "target": "敏捷近战",
+    "type": "term"
+  },
+  {
+    "source": "Starter Kits",
+    "target": "起始套装",
+    "type": "term"
+  },
+  {
+    "source": "Diving Set",
+    "target": "潜水套装",
+    "type": "term"
+  },
+  {
+    "source": "Cave Axe",
+    "target": "洞穴之斧",
+    "type": "term"
+  },
+  {
+    "source": "Cave Bow",
+    "target": "洞穴之弓",
+    "type": "term"
+  },
+  {
+    "source": "Monument",
+    "target": "纪念碑",
+    "type": "term"
+  },
+  {
+    "source": "Sun Relic Monument",
+    "target": "太阳遗物纪念碑",
+    "type": "name"
+  }
+]
