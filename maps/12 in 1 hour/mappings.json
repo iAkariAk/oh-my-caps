@@ -1,0 +1,16 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"v\"}": "{\"text\":\"v\"}",
+  "{\"text\":\"|\"}": null,
+  "{\"text\":\"off\"}": "{\"text\":\"关\"}",
+  "{\"text\":\"on\"}": "{\"text\":\"开\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"good luck\"}": "{\"text\":\"祝你好运\"}",
+  "{\"text\":\"no rules\"}": "{\"text\":\"没有规则\"}",
+  "{\"text\":\"hour so\"}": "{\"text\":\"小时左右\"}",
+  "{\"text\":\"made in 1\"}": "{\"text\":\"用1小时做成\"}",
+  "{\"text\":\"this map was\"}": "{\"text\":\"这张地图是\"}",
+  "{\"text\":\"keep invuetor?\"}": "{\"text\":\"保留发明者？\"}",
+  "{\"text\":\"start map\"}": "{\"text\":\"开始地图\"}",
+  "{\"text\":\"sofa monument\"}": "{\"text\":\"沙发纪念碑\"}"
+}
