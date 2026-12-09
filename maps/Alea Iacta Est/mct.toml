@@ -1,0 +1,63 @@
+name = "Alea Iacta Est"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Alea Iacta Est"
+    description = '''
+一座巨型赌场矗立在一望无际的荒漠中央。
+踏进门的那一刻，赌局便已开局，而所有人都听过同一个传言：进来的人要么一夜暴富，要么就此埋骨黄沙。
+骰子已经掷出，握紧你手中决定命运的力量吧。
+
+作为 CTMC 的东方对应组织（当然这只是我们自吹的说法 /j），我们一直想像 CTMC 那样举办联动活动、发布活动地图，如今终于等到了这一天！
+这张地图原本是为 SJ34: The Gamble 准备的，开发途中遇到瓶颈，前后拖了远超预期的时间，但能顺利发布，我们都很满足。祝玩得开心！
+'''
+    authors = ["CCTMC"]
+    source = "https://www.ctmmaps.com/map/alea_iacta_est"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，面向玩家的第二人称"你"，句子短、口语自然，杜绝翻译腔。
+- 物品名、附魔名、状态名、界面标签全篇统一（见 terms.json）；名称前后的 ★ ✦ 【】 🛡 ⚔ 🏹 等图标与空格原样保留。
+- 物品 lore 保留原文的调侃、自语与玩梗语气（吐槽、反问、"？？"、感叹号连写），赌场、赌神、醉酒、盗贼等梗意译成中文玩家看得懂的说法。
+- 系统说明（附魔、状态、技能、设置项）用说明书体："当……时，……"、"使……"；数值、百分比、秒数、罗马数字等级原样保留，等级写作"III 级"。
+- 书籍页与告示牌逐行译，中文每行 10–12 字，注意行宽与分页；不合并、不拆分原有的行结构。
+- 原文中的繁体中文一律转为简体，并沿用既有译法（生怪磚→刷怪笼、菁英→精英、殭屍→僵尸）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；命令、资源 ID、NBT、玩家账号名不译。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
