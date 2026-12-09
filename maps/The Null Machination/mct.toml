@@ -1,0 +1,57 @@
+name = "The Null Machination"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Null Machination"
+    description = '''
+
+'''
+    authors = ["BSM"]
+    source = "https://www.ctmmaps.com/map/the_null_machination"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，冷峻中带黑色幽默，贴合恐怖主题 CTM；书籍与旁白用第二人称“你”，对话口语化。
+- 告示牌与提示语用短句，每条不超过 10 个全角字，不用书面连接词。
+- 怪物图鉴采用“外观/生命＋弱点＋对策”的紧凑说明体，句子短，不堆修辞。
+- 物品名统一为“品质或属性＋物品”（基础、尚可、精良、破烂、全能），Tier 统一译作“阶”。
+- 专名统一：Rift 裂隙、Void 虚空、Null 虚无、Core 核心、Fragment 碎片；作者名、模组名、频道名与玩家 ID 保留原文。
+- 战利品调侃与死亡告示保留原文的讽刺俏皮感，用中文口语表达，不逐字直译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
