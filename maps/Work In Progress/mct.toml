@@ -1,0 +1,57 @@
+name = "Work In Progress"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Work In Progress"
+    description = '''
+
+'''
+    authors = ["DetectiveNoir"]
+    source = "https://www.ctmmaps.com/map/work_in_progress"
+    minecraft_version = "1.7.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 体裁：恶搞向 CTM 地图，全文是开发者写在告示牌与笔记里的第一人称独白，自称「我」，称玩家「你」，语气自嘲、嘴硬又无奈。
+- 冷幽默直给短句，不解释笑点、不加语气词凑趣；保留原文的星号强调、破折号、省略号与问号连用，笑点靠反差而不是夸张。
+- 告示牌文本按整句合译后重排，每行不超过 10 个全角字，宁可留空行也不硬凑；「1) 2)」等编号保持半角数字与半角括号。
+- 元游戏笑话（预算、纪念碑、跑酷、奖励方块、bug、代码烂）照字面译出，保留其荒诞感，不要改成正经说明。
+- 数学与彩蛋内容（C^2、A^2+B^2=、2sin(x)cos(x)、Ae^-[E(a)]/RT、1492）保留原样不译。
+- 专名从简音译，能玩的梗（毛茸茸、土拨鼠、克林贡）按中文习惯落地；Minecraft 词汇用社区通译（羊毛、命令方块、冒险模式、极限模式、史蒂夫）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
