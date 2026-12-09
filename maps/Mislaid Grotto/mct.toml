@@ -1,0 +1,58 @@
+name = "Mislaid Grotto"
+data_version = 512
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Mislaid Grotto"
+    description = '''
+
+'''
+    authors = ["Gunter"]
+    source = "https://www.ctmmaps.com/map/mislaid_grotto"
+    minecraft_version = "1.10.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 作品基调：1.10.2 的 CTM 盲跑竞速图，提示语短促直接，Boss 台词嚣张，物品名走奇幻装备风。
+- 物品命名：属性+装备，四到六字为宜；稀有度用“普通/精良/稀有/传奇/隐藏物品”，套装前缀统一（Mithril→秘银、Fiery→烈焰、Aqua→碧水、Rainy→沐雨、Darkwater→黑水）。
+- 专名：区域名意译（Soothing Lake→静谧之湖、Witchy Labs→女巫实验室、Infernal Complex→炼狱建筑群）；玩家名与命令选择器内的名字保留英文，物品名写作“X 的 Y”。
+- 告示牌：按原行切分、每行独立成句，保留方括号、箭头与装饰符号，单行不超过约 12 个汉字。
+- 书页：保留原有换行与条目编号；规则用书面语，目标说明简洁明确。
+- 不得改动 § 颜色代码数量、JSON 结构、命令关键字与资源 ID。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
