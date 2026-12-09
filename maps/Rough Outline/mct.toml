@@ -1,0 +1,68 @@
+name = "Rough Outline"
+data_version = 3839
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Rough Outline"
+    description = '''
+Step into a world where three areas from past (& unreleased) maps have been warped into chaotic new forms. Do not trust your memories, for these twisted reflections of the originals are both grander in scope and more challenging than before...
+
+Featuring some of the latest features introduced in 1.20:
+- Entity Size Changes
+- Player Reach Modifiers
+- Stackable Potions
+
+The original areas used - along with their new themes, as chosen by RNG from a list of submitted suggestions:
+From An Unreleased Map - The Seized Battlefield - Originally By Jakkaboi - New Theme: Analogue Horror
+QF 23 -Night of the Living Quickfire - Originally By safeliquids - New Theme: The Garden of Gaia
+QF 23 -Traps, Trolls, & April Fools - Originally By Gizmo - New Theme: Aquatic Factory
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/rough_outline"
+    minecraft_version = "1.20.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材混合：SCP 收容档案式科幻（MTF、D级、Site-418）、荒诞整活告示牌、奇幻主题区域；档案与日志冷峻克制，告示牌短促口语，物品说明沿用原版物品栏风格。
+- 人称：面向玩家统一用第二人称“你/你的”，士兵日志用第一人称“我/我们”，全文不出现“您”。
+- 告示牌每行独立成句，尽量 6–8 字；书页逐行对应，不合并、不拆分、不省略空行与首尾空格。
+- 玩梗句（Get wrecked lul.、Woo Yeah Hidden Text! 等）译出痞气与荒诞感，不解释、不加注。
+- 专名全文统一：Rough Outline=粗略轮廓、Sketchbook=速写本、Analogue Horror=模拟恐怖、Aquatic Factory=水下工厂、Gardens of Gaia=盖亚花园、MTF=机动特遣队、D-Class=D级。
+- 现实时间、版本号、OSHA、SCP 编号、站点编号、物品 ID、URL、玩家名原样保留；数字、百分号、§ 与颜色字段数量不变。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
