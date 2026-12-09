@@ -1,0 +1,57 @@
+name = "Spook"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Spook"
+    description = '''
+
+'''
+    authors = ["coolfool88"]
+    source = "https://www.ctmmaps.com/map/spook"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、轻快调侃；题材是吸血鬼与亡灵的恐怖 CTM，但原作满是玩笑口吻，不要写成阴森书面语。
+- 告示牌与物品说明短促直白，保留原作的抖机灵和颜文字（:D、:P、:) 原样保留）。
+- 进度提示用 CTM 玩家熟悉的说法：检查点已到达／区域已攻破／X幽灵已放置。
+- 区域名固定意译：吸血鬼遗迹、焦黑墓地、幽魂尖啸；Spook 系列藏品译作灰幽灵／黑幽灵／橙幽灵，地图名 Spook 保留原文。
+- 人名与玩家账号名保留原文；Hilda／Aurabolt 音译为希尔达／奥拉博尔特。
+- 书籍译文平实说明，规则条目短句分行；作者自嘲的玩笑照译，不改写成严肃语气。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
