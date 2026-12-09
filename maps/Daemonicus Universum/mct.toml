@@ -1,0 +1,58 @@
+name = "Daemonicus Universum"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Daemonicus Universum"
+    description = '''
+You are a very talented exorcist who was sent to purificate the most cursed lands on earth : the parishioners like to call it "Daemonicus Universum". Explore some horrific areas and fight your way to the 3 Holy Gems of Faith, which must be placed on the Divine Altar. But Satan and his army won't let themselves be pushed around...
+'''
+    authors = ["ZeyD_"]
+    source = "https://www.ctmmaps.com/map/daemonicus_universum"
+    minecraft_version = "1.16.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为黑暗奇幻驱魔 CTM（1.16.3，单人），基调阴沉肃杀，但作者常在书页与告示牌里自嘲吐槽，须保留这种"阴森 + 俏皮"的反差；括号吐槽、"(or does it ?)" 一类调侃按中文口语还原，不要抹平。
+- 人称：叙述与提示对玩家统一用"你"，不用"您"；撒旦称玩家"凡人""驱魔师"，自称"我"，语气傲慢、句子短促带感叹号。
+- 文体分层：成书正文用简练书面语，一句一意，不长句套长句；告示牌与物品说明用短句、提示口吻；物品描述保留原文分行，每行 8–12 字，读起来是一句连贯的话。
+- 专名统一：Satan→撒旦、The Frozen Hawk→冰霜之鹰、Gem of Faith→信仰宝石、Genesis/Apocalypse/Ascension→创世/天启/升天、Divine Altar→神圣祭坛、Monument→纪念碑、Limbo→灵薄狱、Decaying Necropolis→腐朽墓城、Arachno-void Catacombs→蛛界虚空墓穴、Inferno's Lair→炼狱巢穴、Monoliths of Sorrow→悲恸方尖碑、fleecy box→羊毛箱、Monster Soul→怪物之魂、Gemstone of Power→力量宝石。
+- 物品名按"修饰语 + 材质/部位"组合，如 Soulbound Warplate→缚魂战甲、Blood-forged Greatplate→血铸重铠、Frozen Longbow→霜冻长弓；稀有度标签：Common/Rare/Uncommon/Legendary Item→普通/稀有/罕见/传说物品。
+- 保留不译：ZeyD_、jtpb、orian34、Skiipper33、Orian34、Vechs、Dinnerbone、Roy Jones、CTM/CTMC、版本号与难度开关的英文代号；中文标点全角，`→`、`>>`、`/!\`、分隔线等排版符号原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
