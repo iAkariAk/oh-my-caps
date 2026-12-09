@@ -1,0 +1,58 @@
+name = "Bones of the Oracle"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Bones of the Oracle"
+    description = '''
+Venture deep into a cursed land, find 4 hidden wools and achieve inner peace. This map wasn't beta-tested so expect an unbalanced experience. Any feedback is appreciated. hope you enjoy!
+'''
+    authors = ["Mermaz"]
+    source = "https://www.ctmmaps.com/map/bones_of_the_oracle"
+    minecraft_version = ""
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体基调：黑暗奇幻 CTM 地图。区域标题、预言诗与碑文用凝练书面语，短句成行，不加口语赘词。
+- 装备与物品名：采用「材质+形制」结构（Steel→钢制、Ashen→灰烬、Charred→焦黑、Blood Crystal→血晶、Wolfhide→狼皮），与稀有度标签（普通/精良/稀有/恐怖物品）全图统一。
+- 告示牌：先合并整句再重排，每行不超过 10 个全角字；预言诗一行一意，句末标点完整，禁止行首标点。
+- 开发者彩蛋与吐槽（英文俚语、希伯来语垃圾话）：译成口语化、略带痞气的中文，保留调侃语气，不美化、不添加脏字。
+- 人称：NPC 对玩家一律称「你」，不用「您」；规则与指引用祈使句。
+- 专名：区域/魔物名意译并全图一致（Rabid Woods→狂狼林地、Wretch→恶徒、Gravedigger→掘墓人），人名与地名音译（Rawi→拉维、Dabur→达布尔）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
