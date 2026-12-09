@@ -1,0 +1,57 @@
+name = "Return to Brown Corp"
+data_version = 510
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Return to Brown Corp"
+    description = '''
+
+'''
+    authors = ["Browneye"]
+    source = "https://www.ctmmaps.com/map/return_to_brown_corp"
+    minecraft_version = "1.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，以冷幽默、吐槽和玩笑为主：句子短、节奏快，保留原文的自嘲与恶搞语气。
+- 告示牌和墓志铭用第一/第二人称直呼玩家，语气随意；墓志铭统一以「长眠于此……」开头。
+- 区域名、物品名、书籍标题简短醒目，不加华丽修饰；公司名统一为「布朗公司」。
+- 专名从简：玩家昵称（Kaladun、chip、fang、coolfool88 等）与作者名 Browneye 保留原文；地名与机制名按 terms.json。
+- 命令、资源 ID、数字坐标不译；符号梗（<3、:v、=D、箭头）原样保留；标点用全角。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
