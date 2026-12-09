@@ -1,0 +1,59 @@
+name = "Starlit Neon Skies"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Starlit Neon Skies"
+    description = '''
+Explore a modern day styled city in the sky, braving tall towers filled with strange and unique inhabitants in order to collect… Ticket Scraps? From the members of a boy band? Aside from that, experience a small scale CTM using the newest version of PearUhDox’s Cartographer datapack!
+
+This map features many custom features using Cartographer, including special loot chests, surprising traps, and even unique boss encounters!
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/starlit_neon_skies"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，现代都市奇幻喜剧基调：对话口语化、节奏短促，保留原文的夸张、吐槽与黑色幽默，避免翻译腔。
+- 角色台词按人设区分：推特自恋张扬、诺拉克偶像腔、达雷特粗鲁直白、胡桃俏皮阴森、星星眼粉丝热情单纯。
+- 物品、技能、附魔名用短促意译（Rally III→鼓舞 III）；Cartographer 教程与物品说明用清晰的说明书式书面语。
+- 逐行翻译按原文行宽大致对齐，句子不跨行错位、不拆词；中文全角标点，CJK 之间不留空格。
+- 保留专名与作品名原文：Cartographer、CH4NGE、Pigstep、CTM、mobGriefing 等；作者名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
