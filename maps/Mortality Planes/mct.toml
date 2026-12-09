@@ -1,0 +1,66 @@
+name = "Mortality Planes"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Mortality Planes"
+    description = '''
+A 3-goal CTM Map by Edam_Cheese
+
+Difficulty: Easy Map Version: 1.8.8
+
+After humanity destroyed itself, the Gods appeared.
+You have been chosen to represent humanity and prove that your world should be saved...
+
+Download
+
+Note: This map is backwards. You must take from the monument and fill the shrines in each area.
+'''
+    authors = ["Edam_Cheese"]
+    source = "https://www.ctmmaps.com/map/mortality_planes"
+    minecraft_version = "1.8.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，末世奇幻冒险基调，带一点轻幽默与童话戏仿，始终以第二人称「你」直接对玩家说话。
+- 大厅控制面板、按钮与告示牌用简短祈使句或名词短语，不加句号；点按后的聊天反馈用自然口语短句（如「时间已设为 6000。」）。
+- 成书与剧情页保留文学性与史诗感，多用短句与分行，避免长定语；线索类书籍语气平实、像侦探笔记。
+- 游戏规则 ID（doTileDrops 等）、队伍选项名、命令关键字、坐标、资源 ID、版本号一律保留原文。
+- Minecraft 官方中文译名优先（僵尸猪人、史莱姆、酿造台、睡莲、末影箱、生存/创造/冒险/旁观模式、和平/简单/普通/困难、生命恢复、立即治疗、迅捷、缓慢、力量、虚弱）。
+- 专名全文统一，读音与角色气质相称，不机械音译（见 terms.json）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
