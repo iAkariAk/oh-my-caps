@@ -1,0 +1,59 @@
+name = "Lights of Darkness"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Lights of Darkness"
+    description = '''
+Welcome to my first map release for jam map with custom mobs and terrain hope you enjoy it.
+Not too sure that this map is balanced.
+'''
+    authors = ["BattleCraft"]
+    source = "https://www.ctmmaps.com/map/lights_of_darkness"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，说明文用短句与主动语态，读起来像中文技术文档，避免「被」字句堆叠与直译腔。
+- 机制条目统一称 mob 为「生物」、the enemy 为「敌人」、玩家为「你」；数值、百分比、秒数、格数照原文保留阿拉伯数字。
+- 技能与特性名取 2–4 字意译（Ambush→伏击、Barrage→弹幕、Morbids→亡语），同名词条全文一致。
+- 选项、菜单、按钮等短标签用简短直给的词，原文无句末标点则不加标点。
+- 书名与专名意译并成体系：Cartographer→制图师、Lexica Cartographia→绘图法典、Beastiary→怪物图鉴；作者名、玩家名与库名（PearUhDox、Link2012 等）保留原文。
+- 死亡消息保持「玩家 + 短句 + 凶手」的可拼接结构；原文拼写错误（missle、Beastiary、Venemous）按正确词义翻译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；原文拼写错误按正确含义翻译，专有名词按中文习惯处理。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
