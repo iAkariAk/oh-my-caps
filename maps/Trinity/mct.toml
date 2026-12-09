@@ -1,0 +1,57 @@
+name = "Trinity"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Trinity"
+    description = '''
+
+'''
+    authors = ["Sketch"]
+    source = "https://www.ctmmaps.com/map/trinity"
+    minecraft_version = "1.7.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 2014 年 CTM 解谜图：告示牌为指令式短句，每行约 9 个全角字，用第二人称「你」。
+- 三位反派口吻分明：欺瞒者傲慢讥讽，诡计者戏谑轻佻，幻术师阴冷挑衅；保留感叹号、省略号与重复标点的情绪。
+- 成书前言以作者第一人称随和介绍活动、致谢与规则；规则条目用「1) 2)」编号。
+- 装备名统一为「品质词＋材质＋类型」，如 Lucky Stone Sword→幸运石剑；阶数写作「一阶/二阶」，如 Tier 2 Potion→二阶药水。
+- 专名沿用 terms.json：Trinity→三位一体、Deceiver→欺瞒者、Trickster→诡计者、Illusionist→幻术师、Basin→盆地、Deadlands→死地、Knot→结、Skywalk→天桥、Obelisk of Deicide→弑神方尖碑。
+- 保留 § 颜色码、-、=、---> 等装饰符号；命令关键字、玩家名与资源 ID 不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
