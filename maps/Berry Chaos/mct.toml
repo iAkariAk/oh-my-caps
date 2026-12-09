@@ -1,0 +1,59 @@
+name = "Berry Chaos"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Berry Chaos"
+    description = '''
+Berry Chaos is made following the theme “-REBIRTH- ” all the mobs can send you to rebirth if you did not be careful of them. The map is designed to have a unique mechanic in gameplay in each area. The level must play with a before plan, else you will end up in pain.
+The maps are short and tough. The length is round 2 hours up tp 3 hours. It's chaotic.
+'''
+    authors = ["Zucth"]
+    source = "https://www.ctmmaps.com/map/berry_chaos"
+    minecraft_version = "1.16.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，保留原作的荒诞黑色幽默与邪教狂热腔调，不书面化、不美化。
+- 邪教与宗教套语（believe/faith/prayer/rebirth/sacrifice）用庄重而狂热的措辞；玩家吐槽、命令与警告用短句口语（「快跑！」「别碰！」）。
+- 物品名与称号简洁有气势，意译优先：Holly→冬青、Mistletoe→槲寄生、Dew Berry→露莓、Sunberry→阳莓、Galacberry→星莓；同系列后缀（Ace→王牌、Prototype→原型、Wool→羊毛）保持一致。
+- 人名与神名从简音译（Hriot→赫里奥特、Loshvand→洛什万德、Caecille→凯茜尔），地名与称号意译。
+- 颜色、加粗、斜体字段与 § 控制码原样保留，只替换可见文字；数值、命令、资源 ID、玩家账号名不译。
+- 告示牌先合并整块再按 4 行重排，书页按页翻译并控制在 12 字×14 行内；保留 -=…=-、-REBIRTH- 等装饰符。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
