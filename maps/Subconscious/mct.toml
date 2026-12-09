@@ -1,0 +1,67 @@
+name = "Subconscious"
+data_version = 2865
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Subconscious"
+    description = '''
+Subconscious is a sci-fi themed Complete the Monument adventure map. So, a regular day at work takes a strange turn after you and the intern, Steven, find a mysterious contraption in your storage area. The machine transports you deep within Steven’s mind. But the machine malfunctions and traps you within! You’ll have to find the three wools to repair the machine and escape Steven’s cerebral confinement!
+--
+[DISCLAMERS and Remarks]
+1.IF YOU ARE PLAYING MULTIPLAYER: All players should be online for difficulty selection and teleportation. Players that join late will have to be manually teleported to their group and have their spawnpoint set. All players should be online during teleportation between stages for the same reasons.
+2.IF YOU ARE PLAYING SINGLEPLAYER: I’m not your parents, but I suggest playing Easy difficulty.
+3.Never set difficulty to peaceful, it could result in unintended behavior or “soft-locks.”
+
+4.Avoid relogging during boss fights. This could result in unintended behavior. 5.Stage two may have chunk loading and unloading issues that may be related to the new vertical biomes, but the stage has large lag spikes when on low render distances. I would recommend using a render distance 16+ chunks if you are having issues.
+Sorry about this ☹
+6.Certain boss fights are multi-staged and may require you to read chat to know what to do (I know reading is scary).
+7.All “portals” and teleportations will teleport all players, this is intended behavior done to avoid player exploits or “soft-locks.”
+'''
+    authors = ["Pineappleman83"]
+    source = "https://www.ctmmaps.com/map/subconscious"
+    minecraft_version = "1.18.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
