@@ -1,0 +1,58 @@
+name = "Estival Landscapes"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Estival Landscapes"
+    description = '''
+在一座热带岛屿上，探访古老的度假胜地、烟花庆典与如画的风景。这里沉睡着一股古老的力量，它曾定义了一个名为“夏蛰”的梦幻时节。但要小心——你的到来已被躁动的土著察觉，他们来自荒野，隐没在深邃自然的繁茂之中……
+'''
+    authors = ["SrTorvic"]
+    source = "https://www.ctmmaps.com/map/estival_landscapes"
+    minecraft_version = "1.16.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 全图气质：热带海岛、古老祭仪与度假废墟交织；书页便条用平实温和的口吻称玩家为“朋友”，句末常用省略号制造停顿，不用文言行文。
+- Boss“焚焰魔”台词狂躁、常以大写嘶吼：中文用短句、感叹号与重复来强化情绪，不照搬大写形式。
+- 开发者笔记（[SPAWN] 标记）用工程说明口吻，直白易懂；函数名、计分板名、门与烟花的内部标识不译。
+- 物品名控制在 2–6 字；属性行写作“N 点护甲 / N 点攻击伤害”，附魔沿用官方译名（锋利、抗性提升、凋零、缓慢）。
+- 书页保持原有换行与 § 颜色码数量，标题用空格居中，标点用全角。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
