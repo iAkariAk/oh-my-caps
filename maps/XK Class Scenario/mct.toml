@@ -1,0 +1,59 @@
+name = "XK Class Scenario"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "XK Class Scenario"
+    description = '''
+Explore the desolate wasteland populated by mysterious automatons. Retrieve four data blocks in order to uncover the mystery of a long dead realm.
+Features 7 distinct classes with different play styles, each with unique loot and abilities.
+'''
+    authors = ["GalacticAC"]
+    source = "https://www.ctmmaps.com/map/xk_class_scenario"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为末日废土＋自动机械的七职业 CTM 地图；机制说明用简洁说明体，成就/附魔条目用研究笔记口吻，剧情与修理站吐槽用轻松幽默的口语。
+- 物品与附魔名意译为主、控制在 2–4 字（Bleeding→流血、Second Wind→复苏之风、Vulnerability→易伤）；同名实体全图统一。
+- 机制描述用平行句式开头：持有或穿戴时 / 命中时 / 击杀生物后 / 敌人死亡时，句子短促、信息优先，不复述原文的啰嗦从句。
+- 数值照抄原文，只补中文量词：生命与伤害用「点」，距离用「格」，等级与经验消耗用「级」（lvl cost→消耗 N 级经验）。
+- 玩家提示与聊天信息用第二人称「你」，指代生物时用「敌人」或「生物」，不用敬语；感叹号与原文情绪对齐。
+- 专名：Bot→机兵、Drone→无人机、Droid→机械体、Android→仿生体、Datablock→数据块、Loot Chest→战利品箱；Cartographer 等工具名保留英文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；物品名、成就名等专有名词按中文习惯意译，不得无故保留英文；书页与告示牌按中文宽度重新断行。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
