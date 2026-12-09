@@ -1,0 +1,60 @@
+name = "Fall the Spire"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fall the Spire"
+    description = '''
+Battle your way through down this randomly generating roguelike!
+Building a killstreak and demolishing your foes.
+Utilize 90+ custom items (most featuring custom textures!), including the custom effects some provide, as well as Cartographer mechanics to boot! Including Trinkets, new and unique equipable items alongside armor.
+'''
+    authors = ["RockNRed"]
+    source = "https://www.ctmmaps.com/map/fall_the_spire"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文、第二人称、口语化；物品描述与提示语用短句，保留原文的冷幽默与自嘲（如“只比光着身子强一点”）。
+- 数值描述保持原文格式与单位顺序：“10 Attack Damage”→“10 攻击伤害”，“(0:20) (+3)”“50%/66%/75%”原样保留。
+- 附魔/状态等级统一用罗马数字（如力量 I、速度 II），状态名与附魔名全文一致，不用不同译法。
+- 界面标签短促直接（Return→返回、Settings→设置、ENABLED→已启用），不加语气词与句末标点。
+- 告示牌按整句重排为 4 行，标语与彩蛋保持原行数与梗感（“<=> <=>”“---->”原样）。
+- 专名统一：Cartographer→制图师、Inkwell→墨水瓶、Lexica Cartographia→《制图学词典》、Spire→尖塔、Trinket→饰品；作者名与玩家账号原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
