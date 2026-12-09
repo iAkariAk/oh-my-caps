@@ -1,0 +1,63 @@
+name = "Cult Awakening"
+data_version = 2584
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cult Awakening"
+    description = '''
+Opening your eyes for the first time in centuries, you realize that there is a interfering force siphoning your power. Claw your way through dangerous areas to reclaim it.
+
+This map features a alternate healing system and the removal of the hunger system. As such, it is very unpolished and most likely has bugs, as well as balancing, progression and continuity issues. This ""jam"" map is a proof of concept for several mechanics and is the first map made by Forite. (He wont blink if someone sets keepInventory on.)
+
+This map might not run very well on low end computers.
+The mobs seem fun though!
+'''
+    authors = ["Forite"]
+    source = "https://www.ctmmaps.com/map/cult_awakening"
+    minecraft_version = "1.16.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为暗黑奇幻 CTM：教团、血印、苏醒与夺回力量；叙述克制阴冷，偶有作者式吐槽与黑色幽默（如「喂，混蛋……」「出了事别找我」），译文保留这股贫嘴劲儿，不要正经化。
+- 面向玩家统一用「你」，不用「我们」；告示牌与提示用短祈使句，去掉英文式的解释性长句。
+- 术语：教团势力统一「秘会」，法术名为「疾风 / 痛击 / 冰霜 / 烈焰 / 治疗 / 神圣新生 / 永冻长存」加罗马数字；物品名沿用「X 的 Y」结构（狂信者的誓刃、狂战士的决意）。
+- 告示牌固定 4 行，每行不超过 9 个全角字，先合并成整句再按语义断行，箭头、/\\、>>> 等装饰符原位保留。
+- 颜色品质标签 =Rare= / =Legendary= 译作 =稀有= / =传说=；刷怪笼统一「XXX刷怪笼」。
+- 台词与旁白用书面语，但玩笑、跑题吐槽用口语；不添加原文没有的梗。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
