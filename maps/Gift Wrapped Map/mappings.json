@@ -1,0 +1,12 @@
+{
+    "{\"text\":\"\"}": null,
+    "{\"text\":\"Blue gift\"}": "{\"text\":\"蓝色礼物\"}",
+    "{\"text\":\"Yellow gift\"}": "{\"text\":\"黄色礼物\"}",
+    "{\"text\":\"Red gift\"}": "{\"text\":\"红色礼物\"}",
+    "{\"text\":\"You're winner!\",\"color\":\"#0FD93C\"}": "{\"text\":\"你赢了！\",\"color\":\"#0FD93C\"}",
+    "{\"text\":\"Map complete!\",\"color\":\"#0FD93C\"}": "{\"text\":\"地图完成！\",\"color\":\"#0FD93C\"}",
+    "monument pack initialised": "纪念碑包已初始化",
+    "{\"text\":\"Blue Wool Placed\",\"color\":\"dark_blue\"}": "{\"text\":\"已放置蓝色羊毛\",\"color\":\"dark_blue\"}",
+    "{\"text\":\"Red Wool Placed\",\"color\":\"dark_red\"}": "{\"text\":\"已放置红色羊毛\",\"color\":\"dark_red\"}",
+    "{\"text\":\"Yellow Wool Placed\",\"color\":\"yellow\"}": "{\"text\":\"已放置黄色羊毛\",\"color\":\"yellow\"}"
+}
