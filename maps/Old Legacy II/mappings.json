@@ -1,0 +1,9 @@
+{
+  "{\"text\":\"Antidote\"}": "{\"text\":\"解毒剂\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"\"}": null,
+  "{\"bold\":true,\"text\":\"Tainted water.\"}": "{\"bold\":true,\"text\":\"污水。\"}",
+  "{\"bold\":true,\"color\":\"dark_red\",\"text\":\"WARNING\"}": "{\"bold\":true,\"color\":\"dark_red\",\"text\":\"警告\"}",
+  "{\"text\":\"Explorer Shovel\"}": "{\"text\":\"探险家之铲\"}",
+  "{\"text\":\"Explorer Suit\"}": "{\"text\":\"探险家套装\"}"
+}
