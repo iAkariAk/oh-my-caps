@@ -1,0 +1,59 @@
+name = "Machinized"
+data_version = 510
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Machinized"
+    description = '''
+
+'''
+    authors = ["BSM"]
+    source = "https://www.ctmmaps.com/map/machinized"
+    minecraft_version = "1.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材：机器人占领城市的科幻 CTM；旁白是幸存者的第一人称探险手记，语气冷幽默、略毒舌，别写成公文或说明书。
+- 旁白用短句、口语，保留省略号与破折号的停顿感；Hmmm.../Yikes./So what? 一类语气词译成「唔……」「呃啊」「所以呢？」等自然口语。
+- 安娜的台词腼腆、絮叨、带点结巴（"Oh, um, Hi!"→"哦，呃，你好！"），不用敬语腔。
+- 物品名统一「形容词＋材质＋器物」结构（尚可的锁链头盔、拼凑护腿、质朴之斧）；品阶标签统一为「[N 级]」，保留 § 颜色码。
+- 告示牌逐行翻译，单行控制在十几字内；允许调整跨行语序，但要保证整块告示牌连读通顺。
+- 专名固定：Mechanized→机械化、Monument→纪念碑、EMP device→电磁脉冲装置、Void Terror→虚空恐魔、Neon Creeper→霓虹苦力怕；玩家名与作者名（dash10138、CoolFool、BSM）保留原文。
+- 不堆网络流行语，保持 2016 年前后 CTM 汉化的朴实感与幽默感。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
