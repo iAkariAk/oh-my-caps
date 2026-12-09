@@ -1,0 +1,20 @@
+{
+  "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": null,
+  "[\"{\\\"text\\\":\\\" \\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": null,
+  "{\"text\":\"Empty Barrel\"}": "{\"text\":\"空桶\"}",
+  "{\"text\":\"Blue Wool\",\"color\":\"dark_blue\",\"bold\":true}": "{\"text\":\"蓝色羊毛\",\"color\":\"dark_blue\",\"bold\":true}",
+  "[\"{\\\"text\\\":\\\"  = Haunted Chills =\\\\n\\\\n* By: Sandurs\\\\n\\\\nVersion: 1.20.1\\\\nObjectives: 2\\\\nLength: Very Short\\\\nMap Type: Linear\\\\nDifficulty: Normal\\\\nMultiplayer: 1-3\\\"}\",\"{\\\"text\\\":\\\"About:\\\\n\\\\n  = Haunted Chills =\\\\n\\\\nYou lost your wool on the way to your house, but some evil took the wool from where it fell.\\\\nReturn to the haunted mansion, a completely maze-like dungeon, and recover your stolen wool.\\\"}\",\"{\\\"text\\\":\\\"Can you defeat the horror along the way?\\\"}\",\"{\\\"text\\\":\\\"Rules:\\\\n\\\\n  = Haunted Chills =\\\\n\\\\n* No Cheating:\\\\nCreative, Adventure & Spectator\\\\n* Play in Survival\\\\n* No Clouds\\\\n* Have Fun!\\\"}\",\"{\\\"text\\\":\\\"Datapacks:\\\\n\\\\n  = Haunted Chills =\\\\n\\\\n\\\\n* Loot Pots\\\\n\\\\nBreak loot pots to get basic loot like food & torches.\\\"}\",\"{\\\"text\\\":\\\"* Dead Pile\\\\n\\\\nDying will pile your items on one block so you don't loose your inventory.\\\"}\",\"{\\\"text\\\":\\\"Playtesters:\\\\n\\\\nSnowcone\\\\nJun\\\\nSheol\\\\ndmtill101\\\\nProJ-Yeet\\\\n\\\"}\"]": "[\"{\\\"text\\\":\\\"  = 鬼宅惊魂 =\\\\n\\\\n* 作者：Sandurs\\\\n\\\\n版本：1.20.1\\\\n目标：2\\\\n时长：极短\\\\n地图类型：线性\\\\n难度：普通\\\\n多人游戏：1-3\\\"}\",\"{\\\"text\\\":\\\"关于：\\\\n\\\\n  = 鬼宅惊魂 =\\\\n\\\\n你在回家的路上弄丢了羊毛，可某种邪物却把落在地上的羊毛夺走了。\\\\n回到那座鬼宅——一座宛如迷宫的地牢，夺回你被偷走的羊毛。\\\"}\",\"{\\\"text\\\":\\\"你能否击败沿途的恐怖？\\\"}\",\"{\\\"text\\\":\\\"规则：\\\\n\\\\n  = 鬼宅惊魂 =\\\\n\\\\n* 禁止作弊：\\\\n禁用创造、冒险与旁观模式\\\\n* 以生存模式游玩\\\\n* 关闭云层\\\\n* 玩得开心！\\\"}\",\"{\\\"text\\\":\\\"数据包：\\\\n\\\\n  = 鬼宅惊魂 =\\\\n\\\\n\\\\n* 战利品罐\\\\n\\\\n打破战利品罐，可获得食物、火把等基础战利品。\\\"}\",\"{\\\"text\\\":\\\"* 尸堆\\\\n\\\\n死亡后，你的物品会堆叠到同一个方块上，这样就不会弄丢背包里的东西。\\\"}\",\"{\\\"text\\\":\\\"测试人员：\\\\n\\\\nSnowcone\\\\nJun\\\\nSheol\\\\ndmtill101\\\\nProJ-Yeet\\\\n\\\"}\"]",
+  "Sandur_": null,
+  "Map Information": "地图信息",
+  "{\"text\":\"Purple Wool\",\"color\":\"#832396\",\"bold\":true}": "{\"text\":\"紫色羊毛\",\"color\":\"#832396\",\"bold\":true}",
+  "{\"text\":\"Haunted Zombie 2\"}": "{\"text\":\"幽灵僵尸 2\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Ghost\"}": "{\"text\":\"幽灵\"}",
+  "{\"text\":\"Haunted Zombie\"}": "{\"text\":\"幽灵僵尸\"}",
+  "{\"text\":\"Blaze\"}": "{\"text\":\"烈焰人\"}",
+  "{\"text\":\"Phantom\"}": "{\"text\":\"幻翼\"}",
+  "{\"text\":\"Ghost Baby\"}": "{\"text\":\"小幽灵\"}",
+  "{\"text\":\"Spider\"}": "{\"text\":\"蜘蛛\"}",
+  "{\"text\":\"Creeper\"}": "{\"text\":\"苦力怕\"}",
+  "{\"text\":\"⚔ Monument Completed! ⛏\",\"bold\":true,\"color\":\"gold\"}": "{\"text\":\"⚔ 纪念碑完成！ ⛏\",\"bold\":true,\"color\":\"gold\"}"
+}
