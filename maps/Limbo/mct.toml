@@ -1,0 +1,58 @@
+name = "Limbo"
+data_version = 512
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Limbo"
+    description = '''
+For Blindrun #6
+'''
+    authors = ["Leo FailSR"]
+    source = "https://www.ctmmaps.com/map/limbo"
+    minecraft_version = "1.10.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调：黑暗奇幻 + 虚空/灵魂题材，作者口吻略带调侃，严肃文案与冷幽默并存；译文分别保持庄重感与吐槽感，不用网络流行语。
+- 物品名称走“短、狠、有质感”的路线（如 Void Cloak→虚空斗篷、Soul Drinker→噬魂者），不加“的”字拖沓。
+- 物品描述与告示牌叙述用书面语，句子短促，善用四字结构；语气词与笑脸（:D、:P）保留。
+- 规则书、提示牌用清晰的口语化说明，第二人称“你”，祈使句简洁（“别浪费时间”“自己试试”）。
+- 告示牌按行拆分翻译，逐行可读、连起来通顺，单行控制在 15 个汉字内。
+- 专名统一：Limbo→灵薄狱、Karma→因果、Wraith→怨灵、Void→虚空、Shadow→暗影、Phantom→幻影、Illusion→幻象、Mimic→拟态魔、Guardian→守卫。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
