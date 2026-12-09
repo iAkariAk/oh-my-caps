@@ -1,0 +1,58 @@
+name = "Crystal Fear"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Crystal Fear"
+    description = '''
+Download the map and fight along side Billy the fifth 😉 You'll find throughout the map innovative items and interesting boss fights 🙂 Check out the trailer! :D
+'''
+    authors = ["jeremyroronoa", "PeNgUiN2598"]
+    source = "https://www.ctmmaps.com/map/crystal_fear"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然、避免翻译腔；NPC 对话用「你」，叙述与日记用书面语，语气克制不浮夸。
+- 本地图为 1.12.2 双语（法/英）CTM 地图，同一段落的两语版本必须译为同一中文，保证切换语言后文本一致。
+- 人名音译（Billy→比利、Kylie→凯莉、Carle→卡尔、John→约翰），地名、称号、套装名意译（Sanctuary→圣所、Cristal→水晶、Spectral Armor→幽灵护甲）。
+- 挑战、物品说明沿用原文三段式标签「规则／效果／特殊」，冒号改全角；保留 § 颜色码、=> 箭头、[ ] 括号与行首缩进空格。
+- 告示牌与全息文字按行处理，每行 8–12 个全角字以内，保持短句可读，不跨行拼长句。
+- 命令、资源 ID、玩家账号名（jeremyroronoa、PeNgUiN2598、MHF_Guardian 等）与纯符号行（-*-、===、\/ 等）原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
