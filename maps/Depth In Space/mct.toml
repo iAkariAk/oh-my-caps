@@ -1,0 +1,58 @@
+name = "Depth In Space"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Depth In Space"
+    description = '''
+Explore ISS Abyss, a spaceship abandoned years ago due to xeno life infestation. Features 3 areas of decreasing quality, some fun custom items to play with, and most importantly, sponge.
+'''
+    authors = ["GalacticAC"]
+    source = "https://www.ctmmaps.com/map/depth_in_space"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 科幻恐怖基调：废弃飞船「ISS 深渊号」遭异星生物入侵，措辞冷静克制，界面与说明不带语气词。
+- 装备与怪物命名取短促有力的双字或三字词，同阶前缀全文统一：Basic 基础、Improved 强化、Powered 充能、Advanced 高级、Super 超级、Fusion 聚变、Nano 纳米、Platsteel 铂钢、Flak 破片、Polished 抛光、Terminator 终结者、Explorer 探索者。
+- 商店告示牌与按钮用最简祈使式（领取、开始地图、按下、拒绝访问），单行不超 10 个汉字，优先保留分行的短词结构。
+- 物品 Lore 采用「标签：数值」的中文写法，动作说明用「丢弃即可使用」「右键使用」等直陈式，不加句末语气。
+- 战锤 40K 风格的虫族专名按中文惯例意译：Ripper 撕裂兽、Hive Tyrant 虫巢暴君、Biovore 生化兽、Pyrovore 焚焰兽、Infestor 侵染兽、Psyker 灵能者、Servitor 仆从机、Synapse 突触。
+- 作者名、机械标识与小写调试标签（r2、a1、ff 等）不译，仅翻译玩家可见的自然语言。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
