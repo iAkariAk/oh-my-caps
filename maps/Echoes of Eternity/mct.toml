@@ -1,0 +1,58 @@
+name = "Echoes of Eternity"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Echoes of Eternity"
+    description = '''
+This map was made for the first wave of the Strawberry Jam #32, however it took a little bit more than 3 days to make (it got dragged onto the second wave). It contains a datapack that I have been working on (commands are probably what I have worked on the most, and they are mostly for cosmetic purposes) and Cartographer for mob abilities. My aforementioned datapack is in an early stage and will probably cause lag (although I noticed 0 lag) and lots of bugs, so if you find any bug feel free to let me know (you can also ping me for feedback on the map).
+'''
+    authors = ["128_NyKi"]
+    source = "https://www.ctmmaps.com/map/echoes_of_eternity"
+    minecraft_version = "1.16.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 奇幻动作向 CTM 地图，冷峻、直接、紧凑；规则与能力说明用陈述句，不用敬语，不加语气词与感叹号（原文自带者除外）。
+- 说明文体用第三人称「敌人/该生物/玩家」，禁「你/您」；仅面向玩家的规则、提示与解说牌可用「你」。
+- 自造术语按体系意译：Eternity→永恒值；Blood 系作「XX之血」；Nova 系作「XX新星」；Corpse Crawler→尸行者；Exalted Soul→升华之魂；Spectre→幽魂。
+- 数值、斜杠、空格及「Ф/⚔/⚒/⬠/○/♥」等符号原样保留，符号前的空格不删。
+- 不新增标点；按中文语序重组复句，避免「的的」堆叠与「被…所…」式被动。
+- 法术与怪物名以四字左右为宜；速度 I、缓慢 III 等状态名沿用原版官方译名。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
