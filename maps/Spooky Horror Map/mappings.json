@@ -1,0 +1,22 @@
+{
+  "If you found this...": "如果你发现了这个……",
+  "... I love you.": "……我爱你。",
+  "@": null,
+  "Endless Tunnel": "无尽隧道",
+  "{\"extra\":[\"RUN\"],\"text\":\"\"}": "{\"extra\":[\"快跑\"],\"text\":\"\"}",
+  "Secret": "秘密",
+  "Rotting Basement": "腐朽地下室",
+  "\"\"": null,
+  "\"Silverfishes!\"": "\"蠹虫！\"",
+  "\"Warning!\"": "\"警告！\"",
+  "[\"\\\"RULES:\\\\n1. Don\\\\u0027t leave the map\\\\n2. Don\\\\u0027t destory the monument\\\\n3. Craft, place and destroy anything else\\\\n4. Don\\\\u0027t cheat or use mods\\\\n5. It\\\\u0027s my first map and I built it in a very short time, so tell me what to do better\\\\n6. I love you, drown in water \\\\u003e:D\\\"\"]": "[\"规则：\\n1. 不要离开地图\\n2. 不要破坏纪念碑\\n3. 其他方块可以随意合成、放置和破坏\\n4. 不要作弊，也不要使用模组\\n5. 这是我的第一张地图，做得很仓促，请告诉我哪里还能改进\\n6. 我爱你，去水里淹死吧 >:D\"]",
+  "TomatenToaster": null,
+  "RULES": "规则",
+  "Black": "黑色",
+  "Light Gray": "淡灰色",
+  "White": "白色",
+  "Deadly Cave": "致命洞穴",
+  "{text:\"!\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:true,extra:[{text:\" Monument Completed \",color:gold,bold:false,underlined:true,italic:false,strikethrough:false,obfuscated:false,extra:[{text:\"!\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:true}]}]}": "{text:\"!\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:true,extra:[{text:\" 纪念碑已完成 \",color:gold,bold:false,underlined:true,italic:false,strikethrough:false,obfuscated:false,extra:[{text:\"!\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:true}]}]}",
+  "{text:\"Thanks for playing!\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:false}": "{text:\"感谢游玩！\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:false}",
+  "\"Start the Map\"": "\"开始地图\""
+}
