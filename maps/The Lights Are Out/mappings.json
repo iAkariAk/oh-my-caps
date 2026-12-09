@@ -1,0 +1,23 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"CooleyBrekka\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell CooleyBrekka \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"aba46c08-1558-4500-a6b6-87453e64e21c\",\"name\":{\"text\":\"CooleyBrekka\"}}},\"text\":\"CooleyBrekka\"},\"54.500000\",\"142.000000\",\"-157.500000\"]}],\"text\":\"[19:12:19] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"CooleyBrekka\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell CooleyBrekka \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"aba46c08-1558-4500-a6b6-87453e64e21c\",\"name\":{\"text\":\"CooleyBrekka\"}}},\"text\":\"CooleyBrekka\"},\"50.500000\",\"143.000000\",\"-175.500000\"]}],\"text\":\"[19:12:29] \"}": null,
+  "[\"\\\"(+NBT)\\\"\"]": null,
+  "{\"text\":\"spider\"}": "{\"text\":\"蜘蛛\"}",
+  "{\"text\":\"zombie\"}": "{\"text\":\"僵尸\"}",
+  "{\"text\":\"skeleton\"}": "{\"text\":\"骷髅\"}",
+  "{\"text\":\"witch\"}": "{\"text\":\"女巫\"}",
+  "{\"text\":\"creeper\"}": "{\"text\":\"苦力怕\"}",
+  "{\"text\":\"silverfish\"}": "{\"text\":\"蠹虫\"}",
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"CooleyBrekka\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell CooleyBrekka \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"aba46c08-1558-4500-a6b6-87453e64e21c\",\"name\":{\"text\":\"CooleyBrekka\"}}},\"text\":\"CooleyBrekka\"},\"-0.500000\",\"145.000000\",\"-5.500000\"]}],\"text\":\"[19:12:12] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"CooleyBrekka\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell CooleyBrekka \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"aba46c08-1558-4500-a6b6-87453e64e21c\",\"name\":{\"text\":\"CooleyBrekka\"}}},\"text\":\"CooleyBrekka\"},\"-48.500000\",\"111.000000\",\"-95.500000\"]}],\"text\":\"[19:12:30] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"CooleyBrekka\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell CooleyBrekka \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"aba46c08-1558-4500-a6b6-87453e64e21c\",\"name\":{\"text\":\"CooleyBrekka\"}}},\"text\":\"CooleyBrekka\"},\"-23.500000\",\"85.000000\",\"124.500000\"]}],\"text\":\"[19:12:20] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"CooleyBrekka\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell CooleyBrekka \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"aba46c08-1558-4500-a6b6-87453e64e21c\",\"name\":{\"text\":\"CooleyBrekka\"}}},\"text\":\"CooleyBrekka\"},\"58.500000\",\"149.000000\",\"-166.500000\"]}],\"text\":\"[19:12:10] \"}": null,
+  "{\"text\":\"Fossilstone\",\"color\":\"#46618F\"}": "{\"text\":\"化石岩\",\"color\":\"#46618F\"}",
+  "{\"text\":\"Entering new area\",\"color\":\"#8F4764\"}": "{\"text\":\"进入新区域\",\"color\":\"#8F4764\"}",
+  "{\"text\":\"Gray Hollow\",\"color\":\"#46618F\"}": "{\"text\":\"灰谷\",\"color\":\"#46618F\"}",
+  "{\"text\":\"Muck Swamp\",\"color\":\"#46618F\"}": "{\"text\":\"泥沼\",\"color\":\"#46618F\"}",
+  "{\"text\":\"Collapsed Outpost\",\"color\":\"#46618F\"}": "{\"text\":\"坍塌前哨\",\"color\":\"#46618F\"}",
+  "\"players\"": "\"玩家\"",
+  "\"enemies\"": "\"敌人\""
+}
