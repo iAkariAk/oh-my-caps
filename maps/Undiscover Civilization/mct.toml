@@ -1,0 +1,64 @@
+name = "Undiscover Civilization"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Undiscover Civilization"
+    description = '''
+Last Update: Undiscover Civilization version 1.0
+
+There are no limit in amount of player but 2-3 is a recommend number.
+
+"We TTDSF, The Truth Discover Special Force who responsible for scout and rescue got a task from higher to go to Lab-T13 in the south of Podrea, search for a survivor and inspect it. We receive a called from the researcher director, Dr. Anthon. A weeks ago the lab got a hand on a mystery item that the ancient discover has found in a old temple which we know nothing about it. But they said to be a very old temple from the ancient civilization BC, the lost record. Our connection got cut three days ago. We don't know what we would find there or how dangerous will this mission be but this is our task and this is what we have to do."
+
+Are you ready to enter the world of mystery and unknown story?
+'''
+    authors = ["Zucth", "128_NyKi"]
+    source = "https://www.ctmmaps.com/map/undiscover_civilization"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，奇幻遗迹探险题材，文风克制，避免翻译腔与「将会/能够」式冗余。
+- 物品名取四到六字的意象化短名（Iceforged→冰铸、Snowbound→雪锁、Mossful→苔生），同一词根全文统一。
+- 附魔、状态、能力名一律意译成两到四字术语（Frostbite→霜噬、Evasion→闪避、Lifesteal→噬血），说明文用短句直陈机制，不加语气词。
+- 属性行译作「主手时：」「攻击伤害 3」「+1 护甲」等短标签，保留数值、百分号、正负号与「-=-」分隔符。
+- 图鉴与指南书用条目体：标题短、正文一段到底；告示牌与对话口语化，求简洁；日记体保留第一人称的疲惫与自嘲。
+- 作者与工具包署名（Zucth、128_NyKi、PearUhDox、Suso、RockNRed 等）原样保留；Cartographer→制图师，Lexica Cartographia→《制图师图鉴》。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
