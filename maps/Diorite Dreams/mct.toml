@@ -1,0 +1,58 @@
+name = "Diorite Dreams"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Diorite Dreams"
+    description = '''
+Diorite Dreams is a 3 objective procedurally generated roguelike CTM based around everyone's favourite blocks - diorite, granite and andesite. With randomised loot and tile placement you are garuanteed to get a fresh and interesting experience each time you play!
+'''
+    authors = ["GavstarB"]
+    source = "https://www.ctmmaps.com/map/diorite_dreams"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然口语，避免翻译腔；作者 GavstarB 的语气偏英式自嘲幽默，告示牌与吐槽保留俏皮调侃的口吻，玩梗处（如 BD2 复制品、整活道具）照译并保留梗的指向，不额外加注。
+- 道具命名用「材质或套装前缀 + 器型」的短名：护甲统一为「头盔/胸甲/护腿/靴子」，武器工具统一为「剑/弩/弓/斧/镐/盾/三叉戟」，套装前缀全文一致（魔棘、虚空、水晶、秘银、火蜥蜴、十字军、圣骑士、侍从、忍者、疾风、稳固、鳞甲）。
+- 稀有度沿用原版梯度：普通 / 优秀 / 稀有 / 史诗；物品类别后缀统一为「物品」（普通物品、目标物品、玩梗物品、功能物品）。
+- 进度与任务文案用动词开头的短句（进入……、将……放置在纪念碑上），描述句以句号结尾，不带感叹语气。
+- CTM 术语用中文社区惯用译法：目标、纪念碑、区域、刷怪笼、战利品、地牢；Minecraft 原版名词遵循官方译名（闪长岩、安山岩、花岗岩、末影箱、三叉戟、剧毒药水）。
+- 成书正文保持第一人称随笔口吻，段落之间保留空行；告示牌按整句重排，每行不超过 90px。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
