@@ -1,0 +1,57 @@
+name = "Prisoner's Delusion"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Prisoner's Delusion"
+    description = '''
+Escape the prison of delusion with your best friend, but there's a catch... they're already dead. This map is designed as an asymmetrical coop experience where one player scrounges up gear while another follows as a vengeful ghost. Mandatory resource pack included in the world folder.
+'''
+    authors = ["Cake", "CooleyBrekka"]
+    source = "https://www.ctmmaps.com/map/prisoners_delusion"
+    minecraft_version = "1.21.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，整体为阴森诡谲的越狱生存叙事：克制、冷峻、略带压抑感，不用网络流行语，避免翻译腔与冗长书面句。
+- 角色固定译名：Hero→英雄、Ghost→幽灵；系统提示用第二人称「你」，能力、物品与升级提示短促有力。
+- HUD 与面板标签控制在二到四字（延迟、数量、刷怪上限、范围、光照），保留原图标与符号（❤ ⚔ ⌚ ⁂ ᛤ ⦾ ⦿ ☀ ᛙ）及冒号、括号、空格的排版位置。
+- 灵异与恐怖描写用通感（发麻、回响、庇护的气息），不堆砌形容词；怪物与物品名直白简洁（Charged Creeper→高压苦力怕、Sack of Limbs→残肢袋）。
+- 开发者与第三方库文本（未安装提示、坐标工具、致谢）用平实的技术说明口吻，库名与作者名不译；告示牌上的玩笑保留顽皮语气。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
