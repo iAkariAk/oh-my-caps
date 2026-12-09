@@ -1,0 +1,9 @@
+{
+  "{translate:\"text_display.1.text\"}": "{text:\"纪念碑\"}",
+  "{extra:[{with:[{\"\":-65},{\"\":-55},{\"\":-20},{\"\":0.0f},{\"\":0.0f},{\"\":\"minecraft:overworld\"},{click_event:{action:\"suggest_command\",command:\"/tell MC_Wolf_Emperor \"},insertion:\"MC_Wolf_Emperor\",text:\"MC_Wolf_Emperor\",hover_event:{name:\"MC_Wolf_Emperor\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1546153791,1603293092,-1732217253,62777544]}}],translate:\"commands.spawnpoint.success.single\"}],text:\"[18:45:53] \"}": null,
+  "{color:\"green\",shadow_color:-16733696,bold:1b,translate:\"item.diamond_sword.1.name\"}": "{color:\"green\",shadow_color:-16733696,bold:1b,text:\"Gay 之剑\"}",
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[{translate:\"sign.1.front_text.0\"},{translate:\"sign.1.front_text.1\"},{translate:\"sign.1.front_text.2\"},{\"\":\"\"}]": "[{text:\"！警告！\"},{text:\"不要\"},{text:\"打开它\"},{\"\":\"\"}]",
+  "[{translate:\"sign.2.front_text.0\"},{\"\":\"\"},{\"\":\"\"},{\"\":\"\"}]": "[{text:\"跳！\"},{\"\":\"\"},{\"\":\"\"},{\"\":\"\"}]",
+  "[{translate:\"sign.3.front_text.0\"},{translate:\"sign.3.front_text.1\"},{translate:\"sign.3.front_text.2\"},{translate:\"sign.3.front_text.3\"}]": "[{text:\"白？红！\"},{text:\"把羊毛全部放好\"},{text:\"之后什么都不会\"},{text:\"发生，笑死\"}]"
+}
