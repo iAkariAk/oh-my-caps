@@ -1,0 +1,59 @@
+name = "Santa Boss Battle"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Santa Boss Battle"
+    description = '''
+You've gotten coal in your stocking one too many times! It's time to take matters into your own hands.
+'''
+    authors = ["link2012", "Sandurs", "DoM"]
+    source = "https://www.ctmmaps.com/map/santa_boss_battle"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体是恶搞童话基调：圣诞老人与「机械圣诞老人」当 Boss，物品文案爱玩谐音和自嘲。译文保留这股诙谐和俏皮，不装严肃、不写成正经奇幻。
+- 物品名一律短促有力、能读能喊：单件装备 2-5 字（「传说钻石头盔」「震地锤」）；药水、消耗品用「××药剂」句式；带玩笑的名号（Coaled Picaxe、Cyber-Bowwying、Streatch Dynomite）照样译出谐音梗，不直白解释。
+- 物品 lore 每行是独立一行，读起来要像说明书里的短句：用现在时、不用「您」，一句话说清用途与代价；分号与破折号可用，但避免每行都以句号收尾。
+- 成书（背包指南、震地锤说明书）用第一人称作者口吻，语气随和啰嗦、爱插科打诨（「好吧 ;-）」「就当它背在你背上吧」）；段落按中文逻辑连缀，不逐句对译英文语序。
+- Boss 台词与屏幕标题走短句节奏，每条标题最多 6-8 字，可用感叹，略带反派嚣张感（「难道你」「真的」「就要」「变成」「一只」「害虫。」）；避免书面语连词。
+- 开发者/调试文本（dev book、tp、scoreboard、LAG generator、spawner lore）只求功能准确：命令关键字、玩家名、坐标、记分板名一概不译，中文只作标签，保持冷面技术腔。
+- 专名固定译法：Santa Claus/Santa Clause→圣诞老人；Mecha Santa→机械圣诞老人；The Grinch→绿毛怪；Elf→精灵；Sordid Skull→阴森头骨；Hope (Sword)→希望（剑）；Nightmare Fragment→梦魇碎片；Susile Pincushion→苏茜尔箭靶；作者名（link2012、Sandurs、DoM、Sequex 等）原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
