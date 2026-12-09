@@ -1,0 +1,58 @@
+name = "ChocoLair Mini-CTM"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "ChocoLair Mini-CTM"
+    description = '''
+A map was originally made for Strawberry jam 35 with the theme of Gifts and Christmas on 2021 December. The map theme idea is to goes for something news and different from what other map present. It is indeed a late jam due to my work calendar and inner problem of burning out from Firefly 2. I always helplessly felt hungry middle-way while making this map. Let stop talking about those behind-scene.
+'''
+    authors = ["Zucth"]
+    source = "https://www.ctmmaps.com/map/chocolair_mini-ctm"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体：简体中文，自然流畅，避免翻译腔；甜点主题的俏皮感要保留，但说明书式的机制描述要保持简洁准确。
+- 语气分层：Cartographer 手册/附魔与生物能力描述用简明说明书腔（“此武器……”“持有者……”“该生物……”）；维修站 NPC 的吐槽对白用轻松、欠揍、略自嘲的口语；成书（剧情、规则、鸣谢）用克制、温情的散文腔。
+- 人称：直接对玩家说话时用“你”（含警告、提示、按钮说明）；描述物品或技能效果时用“使用者/持有者/穿戴者/该生物/敌人”，不用“他/她”。
+- 专名统一：Susile、Zucth、RockNRed、Suso 等人名与作者 ID 保留原文；Cartographer 译作“制图师”，Lexica Cartographia 译作“制图术典”，Monument 译作“纪念碑”，Repair Station 译作“维修站”，Tesseract 译作“超立方体”。
+- 格式：保留数字、百分比、逗号分隔、括号“（每级）”等排版；等级用 I/II/III 原样；手册与菜单里靠尾随空格对齐的条目保持原有空格数量。
+- 甜点双关：Candy/Cookie/Gummy/Cream 等甜点词按中文甜点对应词处理（糖果、饼干、软糖、奶油），不音译；可疑或刻意错拼的名词（如 Melting Sollipop、Hellmet）保留其玩笑意味。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
