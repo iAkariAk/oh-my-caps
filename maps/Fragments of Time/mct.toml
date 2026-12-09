@@ -1,0 +1,58 @@
+name = "Fragments of Time"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fragments of Time"
+    description = '''
+Explore different timelines to find Time Fragments to stop a great evil from breaking the Fabric of Reality.
+'''
+    authors = ["Gizmo"]
+    source = "https://www.ctmmaps.com/map/fragments_of_time"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与生硬直译。
+- 题材为穿越时空的迷你 CTM；剧情文本以第二人称向玩家（"你"）叙述，向导阿露拉口吻亲切、略带疲惫与焦急，语句可短促、带省略号。
+- 腐化（The Corruption）的台词要傲慢、居高临下、满口威胁；用"凡人""蝼蚁"一类蔑称体现蔑视，避免文绉绉。
+- 物品名与怪物名统一采用"形容词+核心名词"的简洁结构（如 Frosted Sword→霜冻之剑、Corrupted Cultist→腐化信徒），不使用英文原名。
+- 提示、成就、按钮等界面文本简洁直白，多用动词开头（如"收集……""打开……"）。
+- 告示牌按整句重排、各行字数尽量均衡；成书按页控制篇幅，每页不超过 14 行。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
