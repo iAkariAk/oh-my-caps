@@ -1,0 +1,58 @@
+name = "Sightless"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sightless"
+    description = '''
+A very short ctm 3 objectives maps, that present the map as full water levels. Strawberry Jams #33 event had a Collapse theme. The map was made under 72 hours. This map was made during April Fool days... One clue I can gave you about this map is "Do not believe in what ever you see!"
+'''
+    authors = ["Zucth"]
+    source = "https://www.ctmmaps.com/map/sightless"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、利落，避免翻译腔与逐字直译。
+- 本作是愚人节水下 CTM 恶搞图：提示语带俏皮、自嘲与调侃味，可玩梗但不粗俗，不剧透「眼见不为实」的把戏。
+- 物品名用 2–5 字短名（Deep Wealth → 深海财富、Faker → 赝影）；状态与强化名保持 2–4 字并全文统一。
+- Cartographer 机制说明按游戏内工具书体例：条目化、祈使句，数值与等级原样保留，动词统一为造成/施加/恢复/获得/消耗。
+- 被拆成短语的句子按任何顺序都能连读，短语不加句首标点，中文之间不留空格。
+- 专名音译从简（Watra → 瓦特拉），称号意译（The Maw → 巨口）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；物品名与状态名优先使用简洁短名；不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
