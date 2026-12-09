@@ -1,0 +1,58 @@
+name = "Icecream Meltdown"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Icecream Meltdown"
+    description = '''
+"A small town has been struck by calamity, one that can shake its day to day life by its core... The icecream machine broke. And you are the only one left to fix it"
+'''
+    authors = ["Nebuletta", "Borcho", "vertagen", "Sandurs"]
+    source = "https://www.ctmmaps.com/map/icecream_meltdown"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材：喜剧向 CTM 闯关地图，玩家是新入职的冰淇淋店员工；老板对话夹杂企业黑话与自嘲，告示牌与物品描述密集玩梗。
+- 语气：口语化、俏皮、略带挖苦，保留吐槽与冷笑话的力度；粗口按原强度用「蠢货」「白痴」「他妈」处理，不自行加脏。
+- 人称：NPC 对玩家一律称「你」；老板称玩家「2号员工」；自称用「我」，不用「吾」「本座」。
+- 告示牌与招牌：短语分行、直给信息，允许省略主语；全大写喊话用感叹号强化气势，四行内排满为先。
+- 物品名：短小有画面感，采用「形容词+名词」，不硬凑四字成语；效果说明用「适用于……」的简洁句式。
+- 专名：作者名 Snow、Borcho、Sandur_、Vertagen 原样保留；Muck'ones→泥巴客，Mucktown→泥巴镇，Snowtown→雪镇，Snow'scones→雪甜筒。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
