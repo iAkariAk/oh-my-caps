@@ -1,0 +1,67 @@
+name = "Tonight Is What It Means To Be Drunk"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Tonight Is What It Means To Be Drunk"
+    description = '''
+Here it is. The final quest.
+
+After arriving back in Wyoming via the transpacific railway, your homecoming is interrupted by an alarming email from the car dealership; due to your delay in returning from Venezuela, the warranty you purchased with their sacred wool is going to expire at midnight. To reclaim your car, you will have to race to the dealership and ignite your engine before the pick-up window closes, but there's a big problem: you aren't drunk enough.
+
+Consume several 6 packs of Brewskis to bypass your natural limits and sprint to the dealership, before igniting the engine with your Car Keys and reclaiming your vehicle before the deadline expires. Tonight, your journey of wool, discs, death and warranties will finally end. Tonight is when you take back your car, or die in the effort.
+Tonight... is what it means to be drunk.
+
+This map was built in only 2 hours (not including MCEdit time or compiling, which brings the total to around 6), with both creators working together to design a single dungeon.
+
+Did a power outage cause critical redstone builds to be erased?
+Did the psychosis of mapmaking cause both creators to improvise a song about FrostyAceHook's death?
+Will this map end up on Instagram Reels? There’s only one way to find out.
+'''
+    authors = ["Aviatic", "MoonUnit"]
+    source = "https://www.ctmmaps.com/map/tonight_is_what_it_means_to_be_drunk"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
