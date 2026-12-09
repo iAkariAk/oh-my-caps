@@ -1,0 +1,62 @@
+name = "UMWELT"
+data_version = 4435
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "UMWELT"
+    description = '''
+An absolutely perfect map, all flaws are a deliberate reference to like, how our society and our culture are flawed, mannnn.
+
+Probably multiplayer compatible, sorry for whatever schmucks you subject this to.
+
+18+ and NSFW, featuring dicks, drugs, more dicks, and swearing.
+'''
+    authors = ["Kaladun"]
+    source = "https://www.ctmmaps.com/map/umwelt"
+    minecraft_version = "1.21.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调：作者自称“100% 严肃的艺术地图”，全篇一本正经地胡说八道；译文保持讽刺、自嘲、痞气的网络烂梗腔，不净化、不端着。
+- 脏话与性暗示按原意用中文口语（他妈的、傻逼、屌、婊子、颜射）表达，粗俗但顺口，不改写成书面语。
+- 告示牌一律先合并整句再重排成 4 行，每行不超过 10 个全角字符，行首不得出现标点或“的”；书页长段落连续行文，保留原文分段、空行与列表符号。
+- 固定译名：laybrinth→迷径、maze→迷宫；Howl→《嚎叫》、Silksong→《丝之歌》、Silmarillion→《精灵宝钻》；Monumenta、CTMC、doomstrip、Mapwreck、Ragecraft、Corona Trials、Minimalist、ennui 保留原文。
+- 人名：作者 Kaladun 与 Kala、玩家名 Vehudur、Slimeking77777、14er 原样保留；Georges Meiles→乔治·梅里爱、Sigmund Freud→西格蒙德·弗洛伊德、Allen Ginsberg→艾伦·金斯堡、Cedpmak→塞德帕克。
+- 数字、坐标、ASCII 图形（8====D、||、---->）、音标 /änˈwē/ 以及命令、资源 ID 一律原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
