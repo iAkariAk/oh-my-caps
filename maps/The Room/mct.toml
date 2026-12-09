@@ -1,0 +1,58 @@
+name = "The Room"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Room"
+    description = '''
+This will be the first instalment of multiple 3-objective mini-maps called Project Relay. As with always with jam maps, don't expect a smooth ride as the pavers had haste. The theme is a unique combination of nostalgia and dreams.
+'''
+    authors = ["renderXR"]
+    source = "https://www.ctmmaps.com/map/the_room"
+    minecraft_version = "1.14.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，轻快口语化，保留原作的玩笑与梗（如 NEEDS MORE SPONGE!!! → 海绵还不够！！！），不硬凑四字格，避免翻译腔。
+- 装备与物品名用 2–5 字短名，成套装备保持同构（Duragold→硬金、Pyrite→黄铁、Miracle→奇迹、Sapphire/Ruby/Topaz/Onyx/Emerald→蓝宝石/红宝石/黄玉/黑玛瑙/绿宝石）。
+- 告示牌与书页逐行翻译，保留 § 颜色码、编号与换行结构；每行按中文语序独立成句。
+- 专名统一：The Room→房间、Monument→纪念碑、Emerald→绿宝石；玩家名与实体 ID 不译（RenderXR、TommyXR、Bdubs12、MHF_Ghast 等）。
+- 危险提示用短祈使句；怪物名沿用官方译法（苦力怕、恶魂、烈焰人、守卫者、蠹虫、岩浆怪、末影人）。
+- 音乐主题名按「曲式+意译」成套处理（Ode→颂、Minuet→小步舞曲、Bolero→波莱罗、Requiem→安魂曲、Toccata→托卡塔）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；玩家名、资源 ID、命令关键字不译。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
