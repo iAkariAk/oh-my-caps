@@ -1,0 +1,58 @@
+name = "Cosmic Cinders"
+data_version = 2567
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cosmic Cinders"
+    description = '''
+"The Cosmic Ones are creatures from outer space that travel from one world to another searching for thermal energy. This time you will have to save a withering world from them, by finding and placing the three Cosmic Cinders on the Cosmic Monument. You may also find some ancient relics from outer space, but they are very rare..."
+'''
+    authors = ["GandalfLME"]
+    source = "https://www.ctmmaps.com/map/cosmic_cinders"
+    minecraft_version = "1.16.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，CTM 遗迹探索口吻：旁白与书籍用凝练书面语，短句为主，第二人称"你"，不加"请""您"。
+- 装备与附魔说明用机制句式："当……时，……"、"每级……最多……"、"造成 X 点伤害"、"获得 X 秒速度 I"；数值、分数伤害（2/5/7/10/12）与罗马数字等级原样保留。
+- 告示牌为断行短句，逐行祈使或名词短语（打碎／放置／前往／检查点），单行不超过 10 个全角字，不出现行首标点。
+- 菜单与界面文案从简："选择等级：""为……添加 1 级""正在修改手持物品"，保留方括号与圆括号标注（[I 级]、[自动装填]（仅弩））。
+- 专名统一意译：Cinder→余烬、Cosmic Monument→宇宙纪念碑、The Core→核心、Dark Key→黑暗之钥、Moonstone→月石、Stardust→星尘、Auric Tesla→金辉特斯拉；怪物名用"X怪／X守卫／X之魂"式构名。
+- 装饰符与颜色码原样保留（-=、-=-、ᚸ、ᚡ 等），正文使用全角标点，中文与拉丁文之间留半角空格。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
