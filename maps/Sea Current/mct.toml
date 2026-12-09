@@ -1,0 +1,57 @@
+name = "Sea Current"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sea Current"
+    description = '''
+Fair warning: includes some 5 unknown equations that really sucks (idk why they had to add math that ruins the whole map horribly lel). Difficulty is not too balanced and length of the dungeons varies a lot. Turn on your render distance to 64 chunks to avoid math as the dungeons are about 600-700 blocks away from spawn, although you may see bedrock (lol) encasing the map.
+'''
+    authors = ["Leo FailSR", "Daleth", "King1024"]
+    source = "https://www.ctmmaps.com/map/sea_current"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 本图是 1.8 时代的老派 CTM：文本几乎全是规则板、提示牌、机关标签与物品名，译成简体中文时一律短促直白，用命令式或陈述句，不写书面长句与翻译腔。
+- 告示牌按整块四行合并成一句后再断行，单行控制在 10 个汉字以内，在语义边界断行，不拆词组，行首不留标点。
+- 物品名按中文习惯的名词短语处理，修饰语在前：Excalibur→王者之剑、Muramasa→村正、Spawner Destroyer→刷怪笼破坏者；稀有度统一用罕见／稀有／传奇／独特。
+- 机关与命令方块标签（Testfor、Clock、State、TP、RS Block 等）译为简短技术名词，同类标签句式统一，便于对照。
+- 面向玩家的话用第二人称「你」，语气像老玩家带新人：直接、略带孩子气的调侃；原文没有玩笑的地方不加网络流行语。
+- 书页与密码图形只译说明文字，保留原有的图形与空行排版。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；告示牌与书页按显示单元整体翻译后再断行。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
