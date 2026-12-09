@@ -1,0 +1,58 @@
+name = "The Golden Shanger"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Golden Shanger"
+    description = '''
+On a hot summer afternoon, three noble chuds decided to dump an hour or two into some mapmaking for the love of the game. This is a 3-objective minimap with datapacks copied from Apiary to crank out a map super easily. Not much effort was put into polishing it, so it can get pretty tough. Good luck!
+'''
+    authors = ["KVT", "renderXR", "CooleyBrekka"]
+    source = "https://www.ctmmaps.com/map/the_golden_shanger"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调：本图自称"不认真的三羊毛小型 CTM"，语气随性带梗。面向玩家的提示一律用第二人称"你"，口语直白，保留原作的自嘲与调侃（chud、Alzheimer's Mode、"I hope this map has touched you"），不刻意文雅化，也不低俗化。
+- 数据包 UI（刷怪笼调整器菜单、悬停说明、进度提示）：短句、动词开头，不堆"请"；按原文断行，每行不超过原行宽度，避免顶出界面。
+- 术语：Minecraft 官方译名优先（刷怪笼、苦力怕、骷髅、守卫者、恶魂、凋灵骷髅、凋灵、潜影盒、鞘翅、不死图腾、附魔金苹果）；自定义附魔统一用"词条/提升/削减/重制/强化"等后缀构词。
+- 符号、颜色与占位符：❤ ⚔ ⌚ ⁂ ᛤ ⦾ ⦿ ☀ ✨ ⚙ ➤ ⭕ 等装饰符号、颜色字段与 $(占位符) 原样保留；数字和单位（s/m/t/b/%）不译成中文。
+- 专名统一：The Golden Shanger→黄金煞客、Octashanger→八臂煞客、Monument→纪念碑、Checkpoint→检查点、Teleporter→传送器、Spawner Tweaker→刷怪笼调整器、Scrap→废料、Monster Coin→怪物币、Spawner Gem→刷怪笼宝石、Fodder/Ranged/Powerful Foes→杂兵/远程/强敌。
+- 避免翻译腔：不写"进行/使得/被"式冗句；同一英文词在各条目中译法一致（spawner 一律"刷怪笼"，container"容器"，chest 视语境"箱子/战利品箱"）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
