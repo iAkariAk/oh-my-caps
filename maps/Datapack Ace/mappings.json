@@ -1,0 +1,15 @@
+{
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"\",\"Orange Wool\",\"-----------\",\"\"]": "[\"\",\"橙色羊毛\",\"-----------\",\"\"]",
+  "[\"\",\"White Wool\",\"---------\",\"\"]": "[\"\",\"白色羊毛\",\"---------\",\"\"]",
+  "[{color:\"#B3B3B3\",text:\"Write your username and nothing else on\",italic:0b},{color:\"#B3B3B3\",text:\"the first page, then sign and drop the book.\",italic:0b},{color:\"#B3B3B3\",text:\"Your reward will be white wool.\",italic:0b}]": "[{color:\"#B3B3B3\",text:\"在第一页只写下你的用户名\",italic:0b},{color:\"#B3B3B3\",text:\"然后签名并丢掉这本书。\",italic:0b},{color:\"#B3B3B3\",text:\"你的奖励将是白色羊毛。\",italic:0b}]",
+  "{color:\"#38FFFF\",text:\"Instructions\",italic:0b}": "{color:\"#38FFFF\",text:\"说明\",italic:0b}",
+  "[{\"text\":\"Congratulations! Here's white wool. Orange will be slightly more tricky...\"}]": "[{\"text\":\"恭喜！这是白色羊毛。橙色会稍微更棘手一些……\"}]",
+  "\"$(command)\"": null,
+  "\"$(current)\"": null,
+  "message content: $(message)": "消息内容：$(message)",
+  "\"$(storage)\"": null,
+  "$(storage) is empty": "$(storage) 为空",
+  "$(printed_storage) content: $(message)": "$(printed_storage) 内容：$(message)",
+  "\"$(1)$(2)\"": null
+}
