@@ -1,0 +1,58 @@
+name = "Midnight Witch Hunt"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Midnight Witch Hunt"
+    description = '''
+Midnight Witch Hunt is an small, kinda open world map where you explore a valley with a long forgotten story. Include Fast-paced combat with no coldown like 1.8 .
+'''
+    authors = ["Matoreichon"]
+    source = "https://www.ctmmaps.com/map/midnight_witch_hunt"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材：以《巫师》怪物与猎魔人氛围为底色的中世纪黑暗奇幻小品，夹杂作者自嘲式恶搞彩蛋；正文保持阴郁克制，彩蛋保持跳脱口语。
+- 人称与语体：书页、物品描述用第二人称“你”叙述，简短书面；告示牌与提示语用口语化祈使句（如“按下按钮”“都不敢下水”）。
+- 怪物与物品名沿用《巫师》中文习惯译法，简洁有力（2–6 字），不加说明性补语；装备名不加引号，颜色名用“淡蓝/淡灰/黄绿”等标准称谓。
+- 歌词类告示牌译成可分行朗读的中文歌词短句，保留原分行节奏与口吻，不逐词硬译。
+- 机制文本沿用 CTM 中文社区术语：羊毛、目标、纪念碑；放置提示统一为“……已放置”。
+- 忌欧化长句与破折号堆砌；标点用全角，中英混排（如“怪物 DNA”）保留必要半角空格。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
