@@ -1,0 +1,58 @@
+name = "H.E.A.T"
+data_version = 2567
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "H.E.A.T"
+    description = '''
+A pretty unserious ctm, featuring randomly generated rooms, a class system, and a highly unique combat style.
+'''
+    authors = ["GalacticAC"]
+    source = "https://www.ctmmaps.com/map/heat"
+    minecraft_version = "1.16.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材是科幻设施扫荡：口吻利落、技术感强，用短句和祈使句，不堆形容词、不文言。
+- 面向玩家统一用第二人称「你」；规则、提示写成命令式（「丢弃即可使用」「别舍不得用消耗品」）。
+- 数值类词条写成「远程伤害 13-17」「爆炸伤害 25」的格式，保留原文数字、连字符与单位。
+- 职业名按希腊字母音译（阿尔法、贝塔、德尔塔、艾普西隆、伽马）；敌人名用「××者／××无人机／××泰坦」的称呼式命名。
+- 作者的自嘲与吐槽保留原语气（如「不知道，实在想不出好名字」），不必强行正经。
+- 书名、告示牌按游戏内宽度重新断行，行首不放标点，成对使用全角标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
