@@ -1,0 +1,58 @@
+name = "Sinner's Fate"
+data_version = 3953
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sinner's Fate"
+    description = '''
+Witness the Sinner’s Fate in this 3-Wool CTM made for Strawberry Jam #40: After the End. Don’t worry, combat is extremely easy so you can WITNESS.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/sinners_fate"
+    minecraft_version = "1.21"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，暗黑向叙事：启示独白与背景文本庄严、克制、偏文学；角色对话口语化，保留原文的语气、省略号与破折号。
+- 粗口按原文力度译出（shit→狗东西、bitch→婊子、whore→娼妇），不美化、不额外添加。
+- 台词沿用「说话人：内容」格式，说话人用身份意译（罪人、备受爱戴的歌者、悲痛的母亲、他们的孩子、死亡偶神、舆论）。
+- 专名统一意译、不保留英文：Idolis→偶神、Memory Drive→记忆驱动器、Monument→纪念碑、Remanant/Remanent→……的余孽；Vocaloid 角色用中文圈通行译名（凯特、初音未来、镜音铃、镜音连、巡音流歌、咲音芽衣子、德芙子）。
+- 告示牌与书页按中文重新断行，行首不出现标点，单行不超过宽度上限；不使用直译式拆行。
+- 时间戳、坐标、ID、URL 与玩家名等机器信息原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
