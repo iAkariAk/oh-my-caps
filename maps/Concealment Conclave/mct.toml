@@ -1,0 +1,59 @@
+name = "Concealment Conclave"
+data_version = 4440
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Concealment Conclave"
+    description = '''
+Concealment Conclave is a 1.21.8 CTM map made for Strawberry Jam #42, which is themed around "Hidden". In line with that, the map has four areas that is either mechanically or generally themed around that idea. Can you find the four Essences along with the secrets?
+'''
+    authors = ["SlimeKing77777", "SealedTugboat23", "Sandurs"]
+    source = "https://www.ctmmaps.com/map/concealment_conclave"
+    minecraft_version = "1.21.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，通篇用“你”，不用“您”；旁白保持原作第二人称回忆口吻，句子短、克制。
+- 物品注释与“记忆”文本略带自嘲和黑色幽默；省略号统一“……”，破折号统一“——”。
+- 角色对白口语化，保留结巴、打断和语气词（“呃”“啊”“什！？”），不改成书面语。
+- 专名统一：Silent Phantasm→无声幻影、Kakureta→卡库蕾塔、Archillusioner→大幻术师；地名与称号意译（Covet Cove→贪欲海湾、Twinmole Warrens→双鼹巢穴）。
+- 告示牌与提示每行不超过约 9 个全角字，按中文习惯重新断行；箭头、☆、❰ ❱ 等符号原样保留。
+- Minecraft/CTM 术语用中文社区惯用译法（羊毛、纪念碑、战利品、潮涌能量）；属性行保留数值与“+”“%”格式（When in Main Hand:→主手时：）。
+- 开发者菜单与库调试信息用简洁技术语体，命令、资源 ID、库名（Cartographer、Bookshelf）不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
