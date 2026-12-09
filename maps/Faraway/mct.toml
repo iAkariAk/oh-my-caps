@@ -1,0 +1,58 @@
+name = "Faraway"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Faraway"
+    description = '''
+Battle your way through mobs while making sure you don't get consumed by darkness to try clearing this hard challenge! Made for Strawberry Jam #33.
+'''
+    authors = ["128_NyKi"]
+    source = "https://www.ctmmaps.com/map/faraway"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与逐词直译。
+- 硬核 CTM 挑战图与 Cartographer 附魔/技能系统：能力说明用客观陈述句（“敌人蓄力，片刻后……”），按钮与选项用简短祈使句（“选择等级：”“为这件物品添加……”）。
+- 术语精简凝练：状态、附魔、技能名多为两到三字（流血、易伤、闪避、回光返照），正文中的名称与标签严格一致。
+- 数字用半角阿拉伯数字并与量词留一空格（10 点伤害、5 秒、8 格、30% 几率）；中英文之间保留半角空格。
+- 标点用中文全角（，。：！？（）“”）；不保留英文句末多余空格与对齐用的填充空格。
+- 玩家称“你”或“使用者”，敌对生物统称“敌人/怪物”，避免用“它”指代玩家。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
