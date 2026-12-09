@@ -1,0 +1,58 @@
+name = "Kamisato Duels"
+data_version = 3337
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Kamisato Duels"
+    description = '''
+A short map that features only three bosses, all of which are based off of Genshin Impact characters. Their abilities have been recreated to an extent.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/kamisato_duels"
+    minecraft_version = "1.19.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，短句为主，像中文玩家写给同伴的攻略与台词，避免逐词直译的翻译腔。
+- 首领登场独白（成书）用和风武侠的戏剧化口吻，第一人称「我」，对玩家称「你」而不称「您」；冷傲中带一点调侃。
+- 专名一律使用《原神》官方简中译名：神里绫华／神里绫人／托马／雷神／雾切／波乱月白经津／神里家；不保留英文原名。
+- 物品名 2–5 字名词短语（深渊头盔、死亡之刃、焰盾），称号式阶段名用「名字 - 词」格式（托马 - 余烬）。
+- 作者吐槽与提示语保持口语、轻松，可带感叹；BGM 行写作「BGM：曲名 - 原神」。
+- 数字、坐标、命令关键字、ID、玩家名、资源路径原样保留，不译不省略。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
