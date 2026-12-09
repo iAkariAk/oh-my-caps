@@ -1,0 +1,66 @@
+name = "Love and Debt and a Transpacific Railway-"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Love and Debt and a Transpacific Railway\n"
+    description = '''
+Following your escape from Bolivia courtesy of the Denny's Delivery Truck, your passage home is tragically cut short when the driver mounts a curb at 180mph, obliterating himself and all your belongings. Stranded in Peru, you must return home to reclaim your newly-insured car, but there's one minor hiccup: local politicians won't agree to build a transpacific railway.
+
+Pillage nearby government offices to obtain budgetary drafting items, which will allow you to amend the National Budget and allocate several billion dollars to an international sea bridge (you know, subtly). Time is running out... and life is a tale of love and debt and a transpacific railway.
+
+This map was built in only 3 hours (not including MCEdit time or compiling, which brings the total to around 12). Each builder designed areas for one objective each (which took 2 hours) before working together to finish the final dungeon in just 1 hour.
+
+Did squids inexplicably start clipping through the opening dungeon?
+Did a merciless oval of WiFi cause one of the builders to lose his mind?
+Did both creators start dreaming in Latin? There’s only one way to find out.
+'''
+    authors = ["Aviatic", "MoonUnit"]
+    source = "https://www.ctmmaps.com/map/love_and_debt_and_a_transpacific_railway"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 本图是 Warranty Quest 系列 CTM，语气自嘲、疯癫、玩梗，像朋友间的脑洞日志；译文保留这种一本正经胡说八道的喜剧感，不要书面化为公文腔。
+- 面向玩家与作者的旁白用第二人称“你”，作者自述用第一人称“我”，对 Aviat1c 说话时直接称呼其 ID。
+- 企业公文（邮件、边防通知、预算表）故意用正式、礼貌、官腔十足的中文，与荒唐内容形成反差；预算数字保持“九美元”“六十亿美元”这类中文读法。
+- 告示牌与道具名要短，一行尽量不超过 8 个汉字，允许为了版面把名称拆到多行告示牌上而不破坏阅读顺序。
+- 剧情书页保留英文原有的分行与段落数量，逐页翻译，书页内的换行位置尽量对应原文。
+- 专名一律按 terms.json 固定译法：作者 ID 与人名保留原文（Aviat1c、MoonUnit、Frosty、Nava），地名意译（玻利维亚、秘鲁、怀俄明），曲名与唱片名沿用社区译名。
+- 不译命令关键字、实体 ID、玩家 ID；告示牌上的技术标签（ldr、lsr、lr、lpr、mk2 等）原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；梗与双关优先保住笑点，可意译不必逐字对应；不得无故保留英文，人名、作者 ID 与命令语法除外。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
