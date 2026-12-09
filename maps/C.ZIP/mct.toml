@@ -1,0 +1,64 @@
+name = "C.ZIP"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "C.ZIP"
+    description = '''
+Read the full story below.
+"All weekend I was straight up stumped for ideas for this jam and late Sunday afternoon Dad comes up to me and says Tree can you please start clearing out the loft? So 5 hours later the loft is clear and I'v found a few gems up there including a 15 year old laptop. Looks something like this. So I ask dad if I'm OK to look around the hard-drive and keep it and he says Yeah, sure. I don't recognize that laptop so why not?. So I load it up and finde some really cool/weird stuff on there including what appears to be a Minecraft world. So I load it up and sure enough that what it is. But it get weirder because its a 1.12.2 world. So i played though it and though you know what! i have to share this with the other mappers taking part in the strawberry jam and it totally fits the theme! So I sat on it all day Monday and all day today and have now decided to publish it. So I guess you could say its my SJ18 entry? Anyways have a look. You can find the full drive here:"
+'''
+    authors = ["T54"]
+    source = "https://www.ctmmaps.com/map/czip"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 该地图是「伪故障」元叙事恶搞：旁白以第二人称（「你」）直接斥责玩家，语气暴躁、口语、短句连击；
+  译文保留这种咄咄逼人的腔调（可用「你他妈」「蠢透了」等糙话），但不堆砌脏话。
+- 告示牌按显示单元处理：先把被切碎的多行原文合并成一句自然中文，再按原有行数重新分行，
+  单行不超过约 9 个全角字，优先填满前面的行，避免只剩一两个字的碎片行。
+- 伪 Java 崩溃日志保留原样的类名、行号、颜色码与缩进：`[Client thread/WARN]`、`java.lang.*`、
+  `Class:`、`line:`、`ColorCore`/`StructureCore` 一律不译，只译人类可读句子（出问题了！/ 正在重启地图！/ 正在杀死玩家！）。
+- `§` 控制码、颜色字符串（white、dark_gray 等）、按键与命令（F3 + C、ESC、/tellraw、tellraw、setblock）原样保留；
+  `CORE`、`NBT`、`T54`、`Etho` 等机器标识或作者名不译。
+- 专名全文统一：CORE→核心，Color/Structure/Mechanics Core→颜色核心/结构核心/机制核心，
+  Inventory Monument→物品纪念碑，Space Wings→太空之翼，Elytra Booster→鞘翅助推器。
+- 拼字类文字彩蛋（如 n!o! 之类逐字分行）无法在中文保持拼法时，按语义合并成自然短语并保留原有分行数量。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
