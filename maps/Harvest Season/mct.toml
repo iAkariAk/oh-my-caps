@@ -1,0 +1,70 @@
+name = "Harvest Season"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Harvest Season"
+    description = '''
+A highly experimental map made by GalacticAC for testing the mechanism for a later project, explore the monster-filled facility of Galactic Industries and retrieve the data blocks inside.
+Features:
+Prng generated map
+-A class system
+-Unique abilties
+-Cursed Mobs and spawner spam
+Not featured:
+-Nice building
+-Balanced gameplay
+-Effort
+I have prolonged your unnecessary suffering in this map so I recommend you to play it in multiplayer.
+This map also isn't playtested yet so there might be bugs and unbalanced parts, please report all problems you encounter
+Play the map and have fun! (second part not guaranteed)
+'''
+    authors = ["GalacticAC"]
+    source = "https://www.ctmmaps.com/map/harvest_season"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，游戏内 UI 文本以名词短语为主，简洁直接，不加语气词，避免翻译腔。
+- 科幻生物武器设施背景：装备与生物名按「材质/系列＋职能」意译，同一前缀全文统一（针叶林、极地、真菌、金字塔）。
+- 装备部位固定译法：Helmet 头盔、Chestplate 胸甲、Leggings 护腿、Boots 靴子；稀有物品保留 `* … *` 星号与空格。
+- 规则、说明与书页保留原文的官僚腔和自嘲式冷幽默，用第二人称「你」，不加戏、不煽情。
+- 数值原样保留阿拉伯数字与连字符区间；`lvl cost` 译为「消耗 N 级」，属性行译为「N 攻击速度 / N 攻击伤害」。
+- 告示牌与控制台标签用短标签（≤9 个全角字）；书页按中文宽度重排，单行 ≤12 个全角字。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
