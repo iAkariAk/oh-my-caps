@@ -1,0 +1,58 @@
+name = "Lucidity"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Lucidity"
+    description = '''
+Alright here's my entry for the jam! Took a little longer than usual 👀. It has 6 objectives and is around medium difficulty (not too hard or easy). Hope you guys enjoy and be sure to report any bugs or issues to me!!
+'''
+    authors = ["Scepticism"]
+    source = "https://www.ctmmaps.com/map/lucidity"
+    minecraft_version = "1.12"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为梦境主题的 CTM 冒险图，整体语气轻快幽默、带作者自嘲与调侃；规则牌用祈使句，短促干脆，不堆敬语。
+- 告示牌为 4 行一牌、跨行断句，逐行翻译时按中文语义重新断行，保证上下行连读通顺，不逐词对应英文断行。
+- 物品名用「材质/意象＋器物」的短名（Dreamdust Sword→梦尘剑、Shroud of the Depths→深渊斗篷）；lore 只保留一句诗意短句，不写成「这是一件……」的解释句。
+- 生物名用「特征＋类别」（Static Bug→静电虫、Burnt Archer→焦黑弓手），同族生物前后统一。
+- 区域名以意译为主、省略 The；地图标题 LUCIDITY 与活动名 Strawberry Jam 保留英文不译。
+- 称呼玩家用「你」，不用「您」；避免「被」字句与「的的不休」，数字与百分比按中文习惯书写。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
