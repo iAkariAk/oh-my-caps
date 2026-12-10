@@ -1,0 +1,58 @@
+name = "Shadow Caves"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Shadow Caves"
+    description = '''
+A very difficult map of 16 objectives, Unfair and extreme, The typical caves of many ancient ctms have returned for their revenge, Now they want to see those veterans suffer
+'''
+    authors = ["MugiNii"]
+    source = "https://www.ctmmaps.com/map/shadow_caves"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图为高难度 CTM 地图，作者口吻调皮、爱玩梗，告示牌多用短句与省略号，译文同样简短俏皮，不端着。
+- 装备名统一为「材质/前缀 + 部件」的紧凑格式（如 Strong Iron Boots→强力铁靴），保留 § 颜色码与大小写层级，不加书名号。
+- 区域名意译为主、简短上口（Interseccion→交汇区、Hell Of Stars→星之炼狱），路线告示保留「前往/单向/双向」式指引语气。
+- 规则、彩蛋、作者吐槽类文本保留原作的错拼与无厘头感，但用通顺中文表达，不逐字硬译。
+- 作者名 MugiNii、测试者 ID、拼音字母彩蛋与表情符号保持原样。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
