@@ -1,0 +1,57 @@
+name = "Joke Caverns"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Joke Caverns"
+    description = '''
+
+'''
+    authors = ["Mixinu"]
+    source = "https://www.ctmmaps.com/map/joke_caverns"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材与语气：1.8 版 Mini CTM 恶搞图，作者借告示牌吐槽、整蛊玩家；译文须保留玩笑口吻，用短句和口头语，不堆书面语。
+- 行宽：原告示牌每行 15 字符，中文每行控制在 8 个全角字以内；宁可另起一行，也不让文字溢出牌面。
+- 原样保留：分隔线 ---------------、ASCII 表情（:-I、:-P、xD）、§k 乱码、URL、玩家账号（Mixin888、Trollface20）一律不译。
+- 梗的处理：Portal 梗 The cake is a lie 译作「蛋糕就是真理」；Rickroll 只保留链接；TARDIS 译「塔迪斯」并括注英文。
+- 专名统一：Troll→巨魔、Trollman→巨魔人、Monument→纪念碑、Sphinx→斯芬克斯；羊毛颜色沿用原版译名（白色羊毛、橙色羊毛……）。
+- 规则说明用祈使短句（「请遵守以下规则」「不要离开地图边界」），不用敬语。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
