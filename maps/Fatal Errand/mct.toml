@@ -1,0 +1,58 @@
+name = "Fatal Errand"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fatal Errand"
+    description = '''
+A challenging CTM with natural regen turned off, Fatal Errand offers seventeen threatening areas in an epic standalone adventure featuring a wide variety of custom items and mobs.
+'''
+    authors = ["Nava"]
+    source = "https://www.ctmmaps.com/map/fatal_errand"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，整体为暗黑奇幻 CTM 冒险地图，叙述阴沉克制，不用网络语与感叹堆叠，避免翻译腔。
+- 物品/怪物/装备名用 2–4 字凝练复合词，同一词根在套装与变体中保持统一（Warped→扭曲、Sunstruck→日灼、Sundown→日落、Frostwraith→霜灵、Voidiron→虚空铁）。
+- 附魔与技能名按效果意象命名而非字面直译（Ambush→伏击、Parting Gift→临别赠礼、Second Wind→二次生机），机制段落用陈述句说明，保留全部数值。
+- 属性行沿用游戏标签式短语：“手持时：”“饮用时：”“使用时：”“主手攻击力”，不加句末标点。
+- 剧情记事与对话用短句、破折号与省略号营造冷峻口吻；Omniphage 与 Infernal Sage 均以“影子”称呼玩家。
+- 界面与图鉴标题（Arcane Notes、Enemy Observations、Afflictions and Maladies）统一为四字名词短语，不留尾随空格外的标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
