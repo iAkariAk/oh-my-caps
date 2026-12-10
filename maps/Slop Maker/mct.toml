@@ -1,0 +1,60 @@
+name = "Slop Maker"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Slop Maker"
+    description = '''
+A compilation of various CTM maker areas put into one map. A lot like Slimeking's Melded Together maps but not as good and pure carto 2.0 slop.
+
+Also massive thank you to everyone who gave me permission to use their areas for this pile of slop.
+'''
+    authors = ["Everett"]
+    source = "https://www.ctmmaps.com/map/slop_maker"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然口语，避免翻译腔与逐词直译；句子该短就短，不堆砌“的”字。
+- 体裁分层：附魔与状态说明用机制化短句，动词开头（提高…、造成…伤害、使…）；商店与物品描述保留原文的调侃口吻；成书与提示用叙事体。
+- 人称：说明与系统提示用第二人称“你”；附魔描述以“使用者/目标”指代，不滥用“玩家”。
+- CTM 术语固定：Monument=纪念碑、Area=区域、Wool=羊毛、Spawner=刷怪笼、objective=目标、loot=战利品、Void=虚空、Boon=恩赐。
+- Cartographer 专名固定：Cartographer=制图师、Lexica=图鉴、Charon=卡戎、Shades=影身。
+- 数值公式保留占位符与括号结构，lvl 译作“等级”，Attack Damage=攻击伤害等属性名统一用中文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
