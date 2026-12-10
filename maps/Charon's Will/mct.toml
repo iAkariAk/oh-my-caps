@@ -1,0 +1,60 @@
+name = "Charon's Will"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Charon's Will"
+    description = '''
+在生与死的交界处，有一片神秘的领域……不过这不重要，因为神秘又酷炫的卡戎已经把它占为己有了。如今，卡戎对居住在这片土地上的灵魂施行残酷法律，比如“禁止拥有武器与盔甲”，以及“驱逐非法自然生成的——我是说，移民”。不过，只要能找到五颗特定的宝石，卡戎愿意放凡人离开……
+
+《卡戎的遗愿》是一张适用于 1.19.3 的 CTM 地图，大量使用了 PearUhDox 的 Cartographer（希望不会太让人晕头转向）。死亡系统基于该数据包的商人功能。
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/charons_will"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，贴合中文口语与阅读习惯，避免翻译腔与逐字直译。
+- 卡戎是女性，自大、爱玩梗、情绪夸张的冥界代理主；她的台词要演出浮夸、抱怨、突然破功的喜剧节奏，卡牌、宅文化、网络吐槽用中文玩家熟悉的说法意译，不硬搬英文梗。
+- 刻耳柏洛斯沉稳克制、称卡戎为“主人”，台词简洁有礼；妖精、村民、路人 NPC 用短句口语，带一点冷幽默。
+- 世界观融合希腊神话（冥界、哈迪斯）、东方传说（辉针城、少名针妙丸）与魂系、万智牌等梗；专名采用通行译名，梗保持可读，不额外加注释。
+- 系统文本（附魔、状态、死亡税、图鉴、选项）统一使用游戏术语与短标签式表达；数值、百分比、层数与罗马数字保持原样，如“感染 II”“速度 II（0:30）”。
+- 物品与生物说明按整段意译，lore 每行控制在约 14–18 个全角字；成书与告示牌先合并整句再重排，不沿用英文断行，避免行首标点与孤字。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
