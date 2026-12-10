@@ -1,0 +1,63 @@
+name = "The Shell"
+data_version = 4325
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Shell"
+    description = '''
+Hello! I'm glad to introduce my second CTM map, as well as my first CTM map in cooperation with a great builder--Amecyann02! This map took us about 1 month to make and to test, and provides a journey that contains 7 disc, 3 bosses and a total of 6-7 hours experience.
+The map contains a DEF calculation that transforms your armor and armor toughness into DEF, and works together with custom enchantments, skills and challenging battles. Anvils and enchantment tables are available in this map, along with a forge system that allows you to add active and passive skills. It's a pity that we don't have enough time to make it long enough for the system, but I believe all of you can enjoy it!
+
+Resources Zip: https://www.mediafire.com/file/ycuugwc1qu2zw3b/resources.zip/file
+
+(Additionally I made a CTM map that contains magic damage and projectile damage system before, it's also my first CTM map. However the map is in Chinese language, if you're interested, click here (map is for 1.20.2) : https://drive.google.com/file/d/14pLMCqEjDa3toR8psGUifKI-W_rspgJ3/view?usp=drive_link )
+'''
+    authors = ["Amecyann02", "I_Vuken_I"]
+    source = "https://www.ctmmaps.com/map/the_shell"
+    minecraft_version = "1.21.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，奇幻骑士史诗基调：装备说明用诗性短句，保留原文省略号与破折号的停顿节奏；系统提示直接简洁。
+- 人称：物品说明多用第三人称或省略主语；玩法提示统一称「你」。
+- 专名意译，宝物与技能采用「X之Y」结构（如 圣徒之风、月光之壳）；区域名意译，保留 `[区域 VII]` 标号格式。
+- 数值用阿拉伯数字，状态与附魔等级用罗马数字（凋零 II），公式写作（2.5×等级）。
+- 附魔、状态效果采用原版官方中文译名（锋利、亡灵杀手、节肢杀手、伤害吸收、缓慢、挖掘疲劳）。
+- 除玩家名 Amecyann02 / I_Vuken_I 与彩蛋名 Grumm / NotGrumm 外不留英文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
