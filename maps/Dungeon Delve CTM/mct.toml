@@ -1,0 +1,58 @@
+name = "Dungeon Delve CTM"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Dungeon Delve CTM"
+    description = '''
+Enjoy this map by yourself, or with up to three friends! Dungeon Delve CTM offers a randomly generated dungeon each run! Difficulty in the dungeon increases as the "simulator" becomes more familiar with you: easy, normal, hard, and ruthless. Each run completion rewards you with a random color of wool. You play as a Scout, working for the Dungeon Delve Sanctuary. You are tasked with completing the monument.
+'''
+    authors = ["Pineappleman83"]
+    source = "https://www.ctmmaps.com/map/dungeon_delve_ctm"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 体裁与语气：地牢探索加轻度科幻的「模拟器」设定；教程、成就与系统播报用简洁直接的说明口吻，Clark 与 Steve 的对话口语化、带点调侃。
+- 人称：面向玩家统一用「你」，Clark、Steve 自称「我」；操作指引用「请……」「……吧」。
+- 专名：地牢建筑与词缀偏暗黑奇幻（Crypt 墓穴、Bastion 棱堡、of Doom 毁灭）；职业用游戏惯用译名（Warrior 战士、Marksman 神射手、Elder 长老、Spelunker 探洞者）；药水按官方「喷溅型」前缀。
+- 术语：战利品与难度沿用中文社区通用译法（普通／罕见／稀有／史诗；普通／困难／无情），Dungeon Delve 统一译作「地牢探秘」。
+- 排版：告示牌按固定 4 行重排，每行约 10 个全角字，短句为主，行首不出现标点，成对使用全角标点。
+- 保留原文的俏皮与吐槽（kill stuffs、Shady Steve 等），但系统提示不加戏、不扩写。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
