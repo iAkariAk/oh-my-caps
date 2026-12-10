@@ -1,0 +1,64 @@
+name = "Heat Wave"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Heat Wave"
+    description = '''
+Map made by: q2kro, ConeOfSnow, iTBD
+
+Special thanks to:
+iTBD - For joining and helping out
+ConeOfSnow - For being a huge part in the creation of the map, helped out with lots of stuff!
+Borcho - For playtesting
+Luvelly - For helping out with the multiplayer testing
+'''
+    authors = ["q2kro", "Nebuletta", "iTBD"]
+    source = "https://www.ctmmaps.com/map/heat_wave"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为沙漠末世 CTM（《清醒梦者 #2：热浪》）：书页与剧情文本用低沉苍凉的叙述口吻，句子短促，保留"事件、热浪、教团、地狱"等末世意象。
+- 背景故事以村民/幸存者第一人称对读者说话，语气随和、略带自嘲，不堆砌书面语。
+- 告示牌与彩蛋密集玩梗（歌词梗、网络迷因、故意拼错）：保留玩笑语气，宁可改写也要让中文读者看出笑点，可用感叹号与口语。
+- 物品与怪物名短小有力，一般 2–5 字；自定怪物名可带戏谑感（Minor Creepage→微型苦力怕）。
+- 开发者标注类条目（含 NBT、place around these）用工具口吻直译，简洁不外扩。
+- 玩家 ID（q2kro、iTBD、ConeOfSnow、ImSheol、Dinnerbone）与命令、资源 ID 一律不译；NPC 人名统一音译；"The Lucid Dreamers"→清醒梦者，"Heatwave"→热浪。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
