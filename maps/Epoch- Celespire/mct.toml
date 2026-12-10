@@ -1,0 +1,58 @@
+name = "Epoch- Celespire"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Epoch: Celespire"
+    description = '''
+When the star falls, how will it climb back to the peak? Go forth, seek challenges across 6 exquisite but dangerous regions, battle your painful past amid delusions, fight against insane enemies, seize their power, reclaim the courage and faith that once belonged to you, and return to the summit!
+'''
+    authors = ["FX", "CTTZB"]
+    source = "https://www.ctmmaps.com/map/epoch_celespire"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，第二人称"你"叙述，自然流畅，避免翻译腔与长定语堆叠。
+- 母题为坠落之星与重返巅峰：star→星辰，spire→尖塔，monument→纪念碑，star core→星核，全文统一用星、光、坠落、攀登等意象。
+- 剧情、碑文与章节名用克制的抒情短句，留白多于铺陈；提示与操作说明用简洁动宾句；危险提示统一以"警告："开头。
+- 生物名采用中文社区与官方译名（苦力怕、溺尸、沼骸、尸壳、幻翼、劫掠兽、掠夺者、疣猪兽、岩浆怪、蠹虫、末影螨）；自制怪物按"种类+序号"命名，如 Elite3→精英3、Shadow2→暗影2、Vind3 (Weak)→卫道士3（虚弱）。
+- 专名固定：Epoch: Celespire→纪元：天穹尖塔，Stars Raider→星核掠夺者，Monument Item→纪念碑物品；章节名沿用地图自带中文（焚誓之火、彷徨梦魇、纠缠荆念、灯火残约、深渊凝望、心灵港湾、灰潮矿脉等）。
+- 玩家名（SMFuXing、CTTZB）、命令、资源 ID、以及 Dinnerbone 这类依赖原名触发彩蛋的名称一律不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；告示牌与书页按行对应翻译，不得合并或拆分；不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
