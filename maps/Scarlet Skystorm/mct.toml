@@ -1,0 +1,56 @@
+name = "Scarlet Skystorm"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Scarlet Skystorm"
+    description = '''
+A short, quick open world floating islands map filled with a vast array of small dungeons, featuring a gameplay style of old. Delve into the islands of this somewhat polished map and conquer the dungeons in Scarlet Skystorm!
+'''
+    authors = ["Aviatic"]
+    source = "https://www.ctmmaps.com/map/scarlet_skystorm"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 本图为 1.8.9 老式羊毛 CTM，语气轻松、大量玩梗；译文用口语化的调侃口吻，梗无法直译时改写成中文读者能会心一笑的说法，不逐字硬翻。
+- 告示牌一律先合并整句再按 4 行重排，每行不超过 10 个全角字，标点留在行尾，不逐行直译。
+- 商店与物品分级统一写作「名称＋（低级/中级/高级/大量）」，括号用全角；Dungeon #N 统一作「N 号地牢」，Level N 统一作「N 级」。
+- 物品名用简短意译或「X 之 Y」结构，人名从简音译（Rory→罗里），全文不中英夹杂，仅作者名 Aviatic 保留原文。
+- 原版术语沿用官方译名（羊毛、附魔书、药水、末影箱、下界传送门、僵尸村民、生存模式）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
