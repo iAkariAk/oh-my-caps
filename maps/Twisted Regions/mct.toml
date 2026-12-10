@@ -1,0 +1,57 @@
+name = "Twisted Regions"
+data_version = 2865
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Twisted Regions"
+    description = '''
+The long-awaited addition to the Mapwreck series has arrived, where over 50 builders were given a vast array of different terrain and seven days in which to fill it with content. Full of crazy dungeons and datapack wizardry, this devious world contains an adventure not to be soon forgotten. Can you survive to tell the tale of these Twisted Regions?
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/twisted_regions"
+    minecraft_version = "1.18.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，Minecraft CTM 冒险图语境；对玩家一律称呼“你”，不用“您”。
+- 物品、装备与称号短促有力，以四到八字为主，保留奇幻感与玩梗意图；谐音双关优先用中文谐音或意译保住笑点。
+- 属性与状态行统一格式：`<数值> 攻击伤害 / 攻击速度 / 护甲 / 护甲韧性 / 击退抗性 / 生命值 / 移动速度`；保留前导空格、正负号与百分号，`When in Main Hand:` 译作`主手持有：`。
+- 提示、告示牌与对话口语化、俏皮，可带网络化吐槽；成书与背景故事用书面叙事，克制感叹号。
+- 区域名意译并全文统一（Azalea Ruin 杜鹃遗迹、Mycelial Badlands 菌丝荒原、The Abyssal Prison 深渊监狱）；玩家 ID、UUID、资源 ID、命令与 § 控制码不译；Mapwreck 等社区品牌名保留，Cartographer 译作“制图师”。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
