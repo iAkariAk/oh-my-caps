@@ -1,0 +1,58 @@
+name = "Super Smash Bosses"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Super Smash Bosses"
+    description = '''
+Welcome to Super Smash Bosses! One of my biggest boss collections ever made. It was a map I made in my middle school days and it would have had more bosses. Then Mojang came with 1.16 and screwed over the whole project. However, there is still an impressive 37 bosses to fight. Just a warning though - Say goodbye to balance.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/super_smash_bosses"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，读起来像中文玩家自己写的：口语自然、句子短，杜绝逐词直译和欧化长句。
+- 本图是 Boss Rush 合集：Boss 名、招式名、物品名用短促有力的意译（如 Spoon of Doom → 末日汤匙），玩梗的名称保留玩笑感。
+- 图书管理员的笔记与旁白保持第一人称絮叨、自嘲的轻小说笔调；Boss 出场台词保留中二与夸张语气。
+- 东方 Project、Undertale、星之卡比等作品的专名用中文圈通行译名（Reimu → 灵梦、Cirno → 琪露诺、Remilia → 蕾米莉亚）。
+- 音乐署名行只翻译 Music / Phase / Cover / Arrangement 之类的说明性标签，作品名、曲名、作者名保留原文。
+- 计时、数值、坐标等机器信息只译单位与标签（Seconds → 秒），数字、符号、§ 控制码与命令关键字原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；告示牌与书页按显示单元整体翻译，不得逐行硬凑。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
