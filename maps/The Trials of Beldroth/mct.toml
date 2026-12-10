@@ -1,0 +1,64 @@
+name = "The Trials of Beldroth"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Trials of Beldroth"
+    description = '''
+In The Trials of Beldroth - the second full CTM by Eris - you must conquer a series of grand landscapes and tight corridors to claim the 13 discs and restore the monument.
+
+This map features extensive custom mechanics, enormous areas and a unique upgrade system.
+
+The map uses datapacks and features to alter the experience between difficulty levels. This offers a fair challenge for newer players and a significant one for veterans.
+
+Begin the trials if you dare.
+'''
+    authors = ["Eris"]
+    source = "https://www.ctmmaps.com/map/the_trials_of_beldroth"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，CTM 冒险叙事口吻；剧情与区域介绍用第二人称「你」，笔调克制、略带古意，不堆砌文言。
+- 物品风味文本重意象与诗性短句，按中文语序重组，不逐词直译；机制条目用简洁陈述句（如「+2 护甲」「击杀时恢复」）。
+- 希腊神话专名统一：神名用通行译名（宙斯、波塞冬、哈迪斯、赫菲斯托斯等），地名与称号优先意译。
+- 界面与提示语简短口语化（4–12 字），保留原文的强调、括注与感叹语气。
+- 告示牌逐行重排，每行独立成短句、语序自然；书页按中文宽度断行，不沿用英文断行。
+- Minecraft 术语用社区惯用译名（刷怪笼、检查点、战利品、保留物品栏、凋零、急迫），命令与资源 ID 不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
