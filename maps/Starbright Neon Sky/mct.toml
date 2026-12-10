@@ -1,0 +1,60 @@
+name = "Starbright Neon Sky"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Starbright Neon Sky"
+    description = '''
+Play as a mercenary who lives within the city of Conteamelc, a futuristic dystopian city ruled by pettiness and hedonism. Yet, you got a job from the noble lady Director Bluejay. She’s offering to pay you big if you can claim the Hard Drives from her scheming boyband. Explore the 5 unique districts of the city, defeat notorious marks, and augment yourself with powerful gear to take down swarms of foes while unraveling the secrets behind your employer and her underlings…
+
+A CTM map with custom health and regen, a class system, and way too much PearUhDox Cartographer.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/starbright_neon_sky"
+    minecraft_version = "1.20.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，赛博朋克反乌托邦黑色喜剧基调：对白短句、口语化、节奏快，保留原作的吐槽、荤段子与自嘲；粗口用“狗屎”“要命”“~”等弱化处理，但不删笑点、不改语气。
+- 角色声线分明：泽尔嘴贫毒舌爱吐槽，扬是护短的赏金板上司，艾米莉西亚冷静毒舌，鲍里尔轻浮爱调情，泽罗斯咋咋呼呼，奥玛自恋自负，埃莉妮泼辣直白，帕拉沙姆油腻商人，蓝松鸦主管高高在上。
+- Cartographer 系统文本（设置项、附魔/特性/异常状态说明、教程）用简洁说明书语体：“触发条件 + 效果”，术语统一：enchant→附魔、trait→特性、affliction→异常状态、On Hit→命中时、When in Main Hand→主手持有。
+- 物品名与风味文本短促、冷幽默；说明性长句按原文行宽（每行约 40 字符）断行，不跨行拆词、不并句，中文全角标点，CJK 之间不留空格。
+- 专名一律按 terms.json 固定译法；状态效果用官方译名（Speed 迅捷、Slowness 缓慢、Weakness 虚弱、Wither 凋零、Haste 急迫、Resistance 抗性提升、Regeneration 生命恢复、Instant Health 瞬间治疗、Hunger 饥饿、Darkness 黑暗、Saturation 饱和）。
+- 数值、罗马数字等级、+、%、坐标一律原样保留；梗与作品名按中文习惯处理（Among Us 内鬼、Primogems 原石、B R U H 兄弟……），BGM 曲名保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
