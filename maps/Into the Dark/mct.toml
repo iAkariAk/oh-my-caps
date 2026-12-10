@@ -1,0 +1,58 @@
+name = "Into the Dark"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Into the Dark"
+    description = '''
+奇玛利亚被黑暗吞没后，你只能一路深入地底：穿过冥界、实验室与古老洞窟，在敌对生物的围攻中集齐羊毛，完成纪念碑。
+'''
+    authors = ["Chipmunk"]
+    source = "https://www.ctmmaps.com/map/into_the_dark"
+    version = "1.0"
+    minecraft_version = "1.7"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体是 2013 年前后的老式 CTM 冒险图：开发者旁白轻松、爱吐槽、偶尔自嘲；实验室日志、警告、日记等剧情文本用冷峻克制的书面语，反差要保留。
+- 人称：旁白与提示统一用“你”，开发者自称“我”；不用“您”，不添加原文没有的敬语。
+- 告示牌常被拆成多行，逐行翻译并让各行竖读成句；单行控制在 8 个汉字内，必要时调整语序（如 Rise of Cthulu 拆作“克苏鲁”/“崛起”）。
+- 希腊神话与克苏鲁系专名从简：Hades→哈迪斯、Gaea→盖亚、Cthulu→克苏鲁；虚构氏族按 terms.json 音译（奇玛利亚、奇莫尼安、维尼连、布鲁西安、普罗克西安）。
+- 玩家名（Josh、CodeMasterXD、iFub、18awagstaff）与代号 I1/I3/I4、CM、CTP 保留原文；颜色代码 § 与引号、占位符数量不得改动。
+- 语序服从中文，不逐词硬贴英文；玩笑、双关和拼写错误（如 Hallway Cloesed、Firery Blast）用中文里同样俏皮的说法处理。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
