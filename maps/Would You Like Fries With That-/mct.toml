@@ -1,0 +1,70 @@
+name = "Would You Like Fries With That-"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Would You Like Fries With That?"
+    description = '''
+The last event map of 2023! This one ended up with a surprising quantity of fast food in it somehow. Can you manage this meal?
+
+For this 3HM, 2 waves were held. The first three areas were built during wave 1, while the second set were created during wave 2. So technically this is a 6HM, but each area set was a 3HM.
+
+Area Themes:
+Hamburger
+New Fears Eve
+Deadly Spider Nest
+2-Dimensional
+Under The Sea With Spongebob
+Tower
+
+...Would You Like Fries With That?
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/would_you_like_fries_with_that"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材与语气：CTMC 3HM 系列第 23 届 CTM 地图，快餐恶搞主题，夹杂海绵宝宝、新年夜、蜘蛛巢、2D、高塔等区域梗；整体顽皮、爱开玩笑，译文要活泼、口语化，保留冷笑话与双关。
+- 人称与句子：提示、告示牌、成就说明多用第二人称“你”和短句；书页正文可用稍完整的文学化叙述，但不要翻译腔。
+- 专名统一：海绵宝宝、章鱼哥、小蜗、痞老板、蟹堡王、蟹黄堡、珊迪；3-Hour Miracle→三小时奇迹，3HM 保留缩写；玩家名与作者名保留原文。
+- 物品与机制：物品名 2–6 字，附魔、属性、羊毛颜色沿用游戏官方译名（锋利、耐久、海之眷顾、淡蓝色羊毛等）。
+- 排版：告示牌每行控制在 8 个汉字以内，尽量与原文分行一一对应；箭头、括号、分隔线、颜色代码、翻译键与坐标原样保留。
+- 幽默处理：拼写错误、谐音梗与网络迷因可改写为中文里同样好笑的表达，但不得改变原意或加入原文没有的信息。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
