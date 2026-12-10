@@ -1,0 +1,57 @@
+name = "Remote District II"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Remote District II"
+    description = '''
+When I finished Remote District I, I enjoyed the experience and decided to create a sequel! This map turned out quite harder in difficulty than the first, so enjoy... :-)
+'''
+    authors = ["Examine"]
+    source = "https://www.ctmmaps.com/map/remote_district_ii"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材是 Minecraft 1.8 的 CTM 通关地图：作者全程以第二人称“你”对玩家说话，语气轻松、爱开玩笑，可适度用“哦”“呢”“吧”提味。
+- 告示牌逐行翻译，每行尽量不超过 10 个汉字，优先保证四行连读顺口，必要时调整语序或省略冠词。
+- 物品与套装走游戏化命名：X之剑/X之弓、X套装、X药水；分级写作“等级 1”“(低)(中)(高)”。
+- 颜色羊毛沿用原版译名（淡蓝色羊毛、品红色羊毛等），箭头、分隔线、表情符号原样保留。
+- 规则与说明文字简洁直接，不用公文腔；“CTM”“TNT”等玩家熟悉的英文缩写不硬译。
+- 玩家名与 YouTuber 账号（Docm77、Etho、VintageBeef 等）保留原文，梗句换成中文能读懂的俏皮说法。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
