@@ -1,0 +1,57 @@
+name = "Lumina Complex"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Lumina Complex"
+    description = '''
+"Inventors, scientists, visionaries; these are words commonly used to describe the folks over at Lumina Complex. They were decades ahead of their time, pushing the limits of what we thought possible. We still don't truly know what happened there, or why we never heard from them again..."
+'''
+    authors = ["link2012", "Mowse"]
+    source = "https://www.ctmmaps.com/map/lumina_complex"
+    minecraft_version = "1.20.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为科幻实验室探索向 CTM，文本以开发者工具菜单、物品说明和系统警告为主，另有少量剧情与速通规则。
+- 界面与提示用简洁短句、祈使句；警告与错误保留严肃语气；不用文言或过度书面语。
+- 面向玩家统一用第二人称「你」，系统提示可省略主语；开发者工具说明用平实陈述句。
+- 术语统一：spawner→刷怪笼、loot table→战利品表、render distance→渲染距离、light level→光照等级、pose→姿态、mob cap→生物上限、spawn egg→刷怪蛋、area→区域。
+- 专名保留：D.I.E.S.、BBL、RelCo、Lumina Complex、Blitz Mode 译作「闪击模式」；菜单项尽量控制在 8 个汉字内，保留原有空格、图标、§ 颜色符与换行数量。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128

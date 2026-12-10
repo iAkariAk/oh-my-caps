@@ -1,0 +1,20 @@
+{
+  "loot table": "战利品表",
+  "spawn egg": "刷怪蛋",
+  "spawner": "刷怪笼",
+  "mob cap": "生物上限",
+  "render distance": "渲染距离",
+  "light level": "光照等级",
+  "item size": "物品尺寸",
+  "pose": "姿态",
+  "area": "区域",
+  "Black Box Library": "黑箱库",
+  "Blitz Mode": "闪击模式",
+  "Speedrunner Rules": "速通规则",
+  "hookshot": "钩爪",
+  "Lightless": "无光者",
+  "Umbral Knight": "幽影骑士",
+  "Shadow Archer": "暗影弓手",
+  "Prism Eater": "棱镜吞噬者",
+  "Shimmer Sprite": "微光精灵"
+}
