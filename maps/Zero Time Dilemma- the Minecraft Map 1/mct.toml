@@ -1,0 +1,58 @@
+name = "Zero Time Dilemma- the Minecraft Map 1"
+data_version = 510
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Zero Time Dilemma: the Minecraft Map 1"
+    description = '''
+zero time dilemma is a very bad map. I wonder if there is anything worse than ztd. yes, there really is, just one. download, go through this map and see.
+'''
+    authors = ["SMA"]
+    source = "https://www.ctmmaps.com/map/zero_time_dilemma_the_minecraft_map_1"
+    minecraft_version = "1.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 本作是借《极限脱出》壳子的恶搞地图：通篇迷因、胡闹、一本正经地胡说和故意写错的拼写。译文保留这种低俗胡闹的味道，不得洗白成正经文本。
+- 全大写英文等于吼叫，用短句加感叹号（1~3 个）和加重的口语（必须、竟然、我操、他妈的）表达，不照搬大写，不加空格装腔。
+- 故意错拼与断词（docotor、LIBRARBY、EXCORT、EMXICO、marrage）用中文口语错别字或谐音处理（图书管、梦境地、施旺克），保留「这人写错了」的观感，不加注释、不纠正。
+- 对话统一「角色名：台词」，用全角冒号；「???:」保留三个问号；角色名全文一致（如波比斯·约翰逊、纳克·菲科、岛风、打越钢太郎、巨石强森）。
+- 告示牌按 4 行短句排版，每行不超过 10 个汉字，用口语路标口吻（往这边走、这里有线索、别往这边走），先通读整句再断行，不逐字直译。
+- 脏话与地狱梗（奥巴马、特朗普、岩田、墨西哥人、性玩笑）按原文强度译出，用中文常见粗口（我操、他妈的、去你妈的），不回避、不删改、不用拼音。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
