@@ -1,0 +1,67 @@
+name = "Undergrove Jungle"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Undergrove Jungle"
+    description = '''
+In Undergrove Jungle, your objective will be to search for 13 music discs scattered in various areas, which you will discover as you progress through the map. Then bring them to the Monument to complete it! What secret is hidden in the depths of the jungle?
+However, your quest will not be the easiest... hordes of creatures will attack you in deadly environments and many traps will test your courage.
+Of course, you can count on tons of custom items to help you in your adventure, you just have to defeat the monsters guarding them!
+
+Undergrove Jungle aims to remain a simple, straightforward experience, with many classic survival elements and an emphasis on exploration and combat.
+Original features are also present thanks to the Cartographer datapack (by PearUhDox) and the Death Toll datapack (by orian34)!
+I hope you will enjoy the map! Feel free to leave a comment, and you can contact me on discord if you find bugs or problems with the map : GeoCobra#5782
+CREDITS:
+Beta Testers : Eolio - LePriMath - orian34 - ZeyD_
+FH Logo designer : Bakku
+'''
+    authors = ["GeoCobra"]
+    source = "https://www.ctmmaps.com/map/undergrove_jungle"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与西式长句；该断句处断句。
+- 题材为丛林探险 CTM：殖民史、核研究站与丛林预言交织，叙述文本用克制的书面语，保留日记、史书摘录的年代感与第一人称口吻。
+- 告示牌、指引与提示用简短祈使句，每行不超过 9 至 10 个全角字，箭头、破折号与空格占位原样保留。
+- 物品、装备、附魔名用 2 至 6 字名词短语，同一体系共用词根（星际公司、工业、复古方块、林冠、蒙尘）；原版附魔与状态沿用官方译名（锋利、火焰附加、缓慢）。
+- 第三方数据包（制图师、死亡钟声）的设置界面与百科条目用简洁界面语：“点击查看”“已设为”“启用/禁用”，功能名与术语表严格一致。
+- 专名统一：地图名《地下丛林》，地名按意象意译（Groovy Grove 律动林地），人名音译（Johnny Bolstrom 约翰尼·博尔斯特罗姆），作者账号与唱片名保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
