@@ -1,0 +1,59 @@
+name = "Laingral"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Laingral"
+    description = '''
+This map should provide a nice, but difficult introduction to the CTM genre for newer players. If you're really uncomfortable with custom maps, or are still pretty new to minecraft, I reccomend easy. The limited resources should make this map a less overwhelming experience to new players.
+
+For veteran CTM players this map should also be a nice and difficult experience. If you are a total l33t pr0, I would recommend hard, but the map should be difficult enough playing on normal.
+'''
+    authors = ["Rubisk"]
+    source = "https://www.ctmmaps.com/map/laingral"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，语气轻松俏皮，保留作者 Rubisk 的调侃、自嘲与彩蛋感；提示语短促有力，不用书面腔。
+- 告示牌按 4 行容器整体重排，每行不超过 9 个全角字（90px），优先填满、长短均衡；箭头与 <3、:) 等符号原样保留。
+- 地名以意译为主（Stormcliff Castle→风暴崖城堡），音译仅用于 Laingral（莱恩格拉尔）与 Culver Creek（卡尔弗溪）；虚构公司 Sizzle Inc. 统一译为「嘶嘶公司」。
+- 物品名控制在 4–8 字、古朴简洁；附魔沿用官方译名（抢夺、火焰附加、节肢杀手、亡灵杀手、迅捷），lore 保留原行数与颜色码。
+- 书页用自然口语叙述，化解英文式长从句；每页不超过 14 行、每行约 12 个全角字。
+- 规则与教程告示使用祈使句，条目编号、数量与难度名原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
