@@ -1,0 +1,57 @@
+name = "Humble Beginnings"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Humble Beginnings"
+    description = '''
+This is the very first CTM map I ever made. Thus, while it is fun for a few afternoons of play, the aesthetics are not really up to par with my future/later maps. I made some radical decisions in terms of design in this map, and it's really a love-it-or-hate-it kind of deal. I'd recommend playing a newer map, but if you don't mind that some areas don't measure up to my exacting standards, this map really does have fun gameplay once you get into it. I'd consider this map an introductory map to my series. Play it, enjoy it, but keep in mind that when I made this map, I was still learning how to use WorldEdit and MCedit to their full advantage. My newer maps are up to a far higher standard, but I'm leaving this map up for download because it could be fun for an afternoon of CTM rage.
+'''
+    authors = ["isaac_bardin"]
+    source = "https://www.ctmmaps.com/map/humble_beginnings"
+    minecraft_version = "1.4.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 沿用作者自嘲式吐槽与调侃口吻：直呼玩家「你」，短句、俏皮话、威胁式玩笑照译，不解释笑点、不加书面语润色。
+- 告示牌单行不超过 8 个全角字符（约 90px），整块 4 行合读通顺；宁可精简等义，也不逐行直译成病句。
+- 装备工具沿用夸张命名法：「苦力怕杀手 9000」「西瓜收割机 2000」，型号数字与 xN 数量保留阿拉伯数字原样。
+- 表情与拟声按原样保留 :3、<3、:D、<:D、:)；Trololo 统一译「逗你玩」，yeyeyeye 译「耶耶耶耶」。
+- 区域与结构名意译且全文统一：Intersection→十字路口、Wool Monument→羊毛纪念碑、Friendly Start→友好起点、The Wildwood→荒野密林、Vault of Lights→光之穹顶、Hellgate Crypts→地狱门地穴。
+- 故意写错的网语（seekret、herd、liek、waterfalz）译成卖萌口吻，不保留英文原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
