@@ -1,0 +1,58 @@
+name = "Seasonal Skies"
+data_version = 2567
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Seasonal Skies"
+    description = '''
+Welcome to Seasonal Skies! This map is a 12-dungeon sky island CTM Map! There are 3 disc dungeons for each season, all with varying themes, layouts, design and more! To traverse each island, the player will need to mount their trusty steed across the ominous void! Don't ride too close to the islands though, the donk doesn't like that! Also, keep an eye out for the 5 map-makers' heads, they're a part of the bonus monument! DM any of the map makers with any feedback, suggestions, or bugs and such. We hope you enjoy!
+'''
+    authors = ["Gunter", "Omega", "Biw", "BSM", "KVT"]
+    source = "https://www.ctmmaps.com/map/seasonal_skies"
+    minecraft_version = "1.16.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与欧化长句。
+- 物品名用中文装备命名习惯「修饰+名词」：Heavenly Axe→天界之斧、Rosethorn Boots→玫瑰荆棘靴；同词根系列（Heavenly/Wrathful/Boreal/Rosethorn/Floral/Winterbringer/Lifebound）全文统一。
+- 属性行固定格式「<数值> 攻击速度」「<数值> 攻击伤害」「+5% 移动速度」，保留数值、正负号、百分号与原文行首空格。
+- 成就名短小口语、可保留俏皮口吻（2–10 字）；成就描述用第二人称「你」叙述。
+- 告示牌与书页按中文宽度重排，全角标点，行首不出现标点；「-=-」「>>>」「@」「;)」等装饰符号原样保留。
+- 作者与玩家 ID（Gunter、Omega、Biw、BSM、KVT、GunterSR、Ty_SR 等）原样保留，不译不音译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
