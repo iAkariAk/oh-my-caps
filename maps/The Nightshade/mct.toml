@@ -1,0 +1,58 @@
+name = "The Nightshade"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Nightshade"
+    description = '''
+You're sent to the dark realms, "The Nightshade" Realm below the lands, it's up to you to explore the dark lower lands. Escape the realm & find out why you're here!
+'''
+    authors = ["Sandurs"]
+    source = "https://www.ctmmaps.com/map/the_nightshade"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为地底黑暗奇幻 CTM（夜影界监狱），叙述阴沉克制、带一点黑色幽默，不用现代网络流行语。
+- 剧情、指南、物品说明用第二人称「你」；技能与物品名用 2–5 字名词短语；死亡讯息统一「被……斩倒／射杀／震死」的被动句式。
+- 专名统一意译并保持阴冷感：Nightshade→夜影、Deathrend→裂魂、Warp→传送、Soul→灵魂；生物名 2–4 字（噬魂者、织网者、疫黏怪、苔甲战骨）。
+- 物品 lore 原文按定宽断行，译文须逐行对应、行宽相近（每行约 10–14 个全角字），整段连读通顺，不得合并或拆行。
+- 界面与按键提示动词开头、口语化简短，保留 [按键] 方括号、原有空格与全角标点。
+- 颜色词用官方译法（淡灰、品红、青色）；药水与状态效果用官方译名（飘浮、缓降、伤害吸收、生命恢复）；资源 ID、粒子名、玩家名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
