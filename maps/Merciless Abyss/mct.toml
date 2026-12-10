@@ -1,0 +1,58 @@
+name = "Merciless Abyss"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Merciless Abyss"
+    description = '''
+This is a non-serious first map from philfou631 based on the Super Hostile series. With balance being non-existant, this map will likely be an extremely hard challenge for the veteran CTM enthusiast.
+'''
+    authors = ["philfou631"]
+    source = "https://www.ctmmaps.com/map/merciless_abyss"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为 1.12.2 硬核 CTM（Super Hostile 传统）叠加 SCP 式架空科研设施（RCP）：作者自述与提示用轻松自嘲的口语，设施档案与等级标识用冷峻简短的公文体。
+- 人称固定：作者自述一律第一人称「我」，面向玩家一律第二人称「你」；祈使句短促，不用「您」。
+- 告示牌逐行短句、能省则省，单行以 6–9 个全角字为宜；规则条目用「必须／不得／禁止」等硬性措辞，不写成解释性长句。
+- 专名保留原文的有 Vechs、philfou631、CTM、RCP；地名与称号优先意译（Mortem→亡者、Big Bad→大坏蛋），作品名统一加书名号（《超级敌对》《咒缚洞窟》《莱瑟米尔》）。
+- 编号与代号保留原样：实验体 T-8899、RCP-960、Minecraft 1.5.2；楼层写「4级」，路口写「四号路口」。
+- 粗话与吐槽轻量化处理（my a$$ 之类），保留玩笑语气但不作低俗直译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
