@@ -1,0 +1,60 @@
+name = "Nevermore"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Nevermore"
+    description = '''
+Made for Strawberry Jam #42: Hidden in just about 8 days.
+
+Explore the world inside a film reel as you attempt to complete the mysterious monument of color at its peak. There are hidden pathways and areas everywhere you turn, and there may be more than meets the eye initially! Brave the dangers of this gothic feature in extra danger, as your only way to heal is from killing the hordes of monsters ahead of you.
+'''
+    authors = ["PearUhDox", "Lylac"]
+    source = "https://www.ctmmaps.com/map/nevermore"
+    minecraft_version = "1.21.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为哥特恐怖 CTM 地图，并以胶片/影院作叙事外壳：剧情、成书与告示牌用阴冷诗意、长短句交错的书面语，影院意象统一为「胶片、片尾、帷幕」。
+- 机制、附魔与设置说明用简洁直白的游戏说明体，一句一事，不堆修饰；属性加成句沿用「提高/降低＋对象＋数值」的线性结构。
+- 人称固定：对玩家一律用「你」；效果与诅咒说明用「使用者」「受影响的生物」；避免「玩家」与「你」混用。
+- 爱伦·坡《乌鸦》典故统一译为「永不复焉」，渡鸦的啼语加引号直书，不音译、不改写。
+- 占位符（%1$s、%%、§）与数值原样保留，语序调整只在单个条目内部完成，不为通顺增删信息。
+- 专名从简：人名与玩家账号名保留原文，地名、装备与称号优先意译，译名以 terms.json 为准。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
