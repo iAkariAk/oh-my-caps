@@ -1,0 +1,58 @@
+name = "Corona Trials"
+data_version = 1139
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Corona Trials"
+    description = '''
+I've frequently gotten requests about an easier map, so here we go! This map is based around fire with a difficulty that builds up. It starts off at a manageable level suitable for newcomers to the CTM (Complete The Monument) genre, but will get quite tricky over time.
+'''
+    authors = ["renderXR"]
+    source = "https://www.ctmmaps.com/map/corona_trials"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；同一串全文同译。
+- 基调：作者旁白式的 CTM 冒险口吻，自述用「我」、对玩家用「你」，提示语短促口语；作者爱插科打诨，双关（Kitting/War/Nuggetaboutit/Minceraft）改写成中文里同样俏皮的玩笑，不硬译字面。
+- 区域名与称号意译、带幻想感并且简短（Corona→日冕、Kraken→海妖、Chillblast→寒爆），同一地名在路牌与羊毛标签中保持完全一致。
+- 告示牌每行控制在约 10 个全角字符内（≤90px），先按整句译出再按语义断行，禁止行首标点；箭头符号与 ASCII 图形保持原样。
+- 书籍与「荆棘矿工的日志」用手记体：短句、省略号、破碎语气，保留原分段与行首缩进，不写成现代口语。
+- 界面标签（Rules/Extra Info/Death Counter/Em:x）用简洁名词短语，与原文宽度相当；羊毛、方块、药水等 Minecraft 词条采用官方中文译名。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
