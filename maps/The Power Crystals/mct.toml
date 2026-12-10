@@ -1,0 +1,57 @@
+name = "The Power Crystals"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Power Crystals"
+    description = '''
+I’ve recently been developing a brand new CTM map which I am calling “The Power Crystals”. It is a 16-objective map with a wide variety of areas, mobs, and new mechanics. If you enjoy the CTM genre of custom maps, you will enjoy this map. I spent over 160 hours developing it in the past 2 months, so I am excited to share this creation with you!
+'''
+    authors = ["PCGMatt"]
+    source = "https://www.ctmmaps.com/map/the_power_crystals"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，面向玩家的第二人称冒险口吻：提示语简短有力，剧情与成书段落庄重、带史诗感，彩蛋处保留作者俏皮幽默的语气。
+- CTM 机制术语统一：Power Crystal→能量水晶、Victory Monument→胜利纪念碑、objective block→目标方块、checkpoint→检查点、intersection→交汇处、area→区域、spawner→刷怪笼。
+- 区域名意译且成体系（Frostburn Tundra→霜灼苔原、Horrorscape Tower→恐景之塔、Tangle Web Terror→缠网惊魂）；人名音译（Valdor→瓦尔多），玩家 ID 与作者名保留原文不译。
+- 告示牌按整句合并后重排为最多 4 行，单行不超过约 90px；书页按每行约 12 个全角字、每页不超过 14 行断行，保留原文的 --> 续页标记。
+- 标点全部使用全角，行首避免出现标点；中英混排时保留必要空格（如「耐久 III」「Minecraft 宇宙」），不残留英文句子。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
