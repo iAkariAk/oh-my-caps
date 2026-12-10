@@ -1,0 +1,59 @@
+name = "Scarcity"
+data_version = 1139
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Scarcity"
+    description = '''
+The smallest challenges make a grand return. This map is the sequel to the Austerity map, and features more tiny yet challenging areas to defeat.
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/scarcity"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 玩法提示（告示牌、机制说明）用祈使短句，如「按此按钮」「禁止入内」「需要 X 才能生效」，不用「您」、不加敬语。
+- 恶搞与网络梗保留原味：大麻/冰毒段子、涂鸦「卡拉到此一游」、pootis 等梗名直接口语化，不净化、不加解释。
+- 剧情书页另用一档：第一人称手记与寓言用完整书面语句，节奏舒缓，保留原作的悲凉与哥特气息，不拆成碎句。
+- 区域名、人物名全文统一（见 terms.json）；玩家账号名、作者署名、服务器名原样保留不译。
+- 物品名保持「修饰语＋类别」结构并遵循原版译名（羊毛颜色、药水效果、附魔名），数字与等级（II、5、6:00）不动。
+- 告示牌按 4 行整体重排，单行约十个全角字以内，行首不留标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
