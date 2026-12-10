@@ -1,0 +1,58 @@
+name = "Fuera De Servicio"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fuera De Servicio"
+    description = '''
+Originally created for the Out of Order jam, this map lay dormant before finally living up to the theme. Expect various out of order shenanigans, challenging areas, and unique mechanics in this mid-length CTM which doesn’t quite follow the pattern. 3 optional boss fights to find, a wand system, and a lot of command magic to tune difficulty up/down - if you go for the highest difficulties it will be rough, on easy it should be approachable!
+'''
+    authors = ["Eris", "renderXR", "Cake", "BSM", "Caecilleus"]
+    source = "https://www.ctmmaps.com/map/fuera_de_servicio"
+    minecraft_version = "1.20.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体语气：轻松、贫嘴、略带自嘲的 CTM 幽默腔（本图主题“停业故障”）；公告与提示用第二人称「你」，命令式文案短促直接，不加客套。
+- 告示牌与四行显示块：先并成整句读懂原意，再按行重排；单行约 6-9 个全角字，行首不放标点，禁止逐行硬译。
+- 物品名简洁有力（一般不超过 7 字），戏仿与双关优先保住趣味而非字面（Fowl Play→鸡飞蛋打、Nope Juice™→免谈果汁™）。
+- 物品描述沿用固定起句：「装备时：」「副手持有：」「投掷时：」「击杀时：」「命中时：」；蓝色加成写成短词组，不加句号。
+- 附魔与数值保留阿拉伯数字和罗马数字（Sharpness V→锋利 V、+2 Armour→+2 护甲）。
+- 刷怪笼、走廊、占位等开发者测试标签照字面译成简短中文，保持可辨识；语言键、标签名、资源 ID 一律不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
