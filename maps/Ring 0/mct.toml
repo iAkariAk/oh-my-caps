@@ -1,0 +1,59 @@
+name = "Ring 0"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ring 0"
+    description = '''
+This map aims to recreate the feeling of roblox games like Juke¨s towers of hell (also known as Jupiter¨s towers of hell). the map its not a standard ctm map. but it has 5 parkour challenges you have to beat in order to get the objectives. each challenge is longer and more difficult than the last. with nothing to break your fall and no checkpoints raging its inevitable. Will you be able to conquer the citadel of contortion?
+'''
+    authors = ["Ciclon5"]
+    source = "https://www.ctmmaps.com/map/ring_0"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材：Roblox《Juke 的地狱之塔》（JToH）同人跑酷图，共 5 座塔，作者 Ciclon5 口吻自嘲、爱吐槽。
+- 语气：轻松俏皮、口语短句为主，保留括号吐槽、感叹和“骗你的！”这类玩笑。
+- 人称：对玩家统一用“你”，作者自称“我”。
+- 告示牌：先合并整句再按原有行数重排，每行不超过 10 个汉字，避免逐行硬译与行首标点。
+- 专名：塔名意译（Citadel of Contortion=扭曲堡垒、Tower of Being Annoyed=烦人之塔、Stepple of Prooving Concepts=概念证明之阶、Box of 5th Objective Excuse=第五目标借口盒），简称 CoC/ToBA/SoPC/Bo5Oe/NEAT 原样保留。
+- 音乐提示牌：前缀“音乐提示：”译出，曲名与游戏名保留英文原名，方便玩家去视频网站搜歌。
+- 难度分级固定：Effortless=轻松、Very easy=很简单、Easy=简单、Normal=普通、Hard=困难、Very hard=非常难、Never again=再也不来。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
