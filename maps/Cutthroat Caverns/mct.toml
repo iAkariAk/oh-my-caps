@@ -1,0 +1,57 @@
+name = "Cutthroat Caverns"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cutthroat Caverns"
+    description = '''
+A land of sprawling caves and limitless adventure - The Cutthroat Caverns are terrifying, brutal, and full of ancient caves that span as far as the eye can see. Months of development was put in the creation of the map to give you the best possible experience - Are you up for the challenge?
+'''
+    authors = ["Amalon"]
+    source = "https://www.ctmmaps.com/map/cutthroat_caverns"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- CTM 挑战地图，管理员提示与规则用直接、略带挑衅的竞技口吻，多用短句和祈使句，保留原文的黑色幽默与脏话力度（“die in a fire”按原意骂回去，不弱化）。
+- 全部文本是旧式告示牌逐行抽取（Text1–Text4），须按整块四行重排：中文每行不超过 10 个全角字，优先填满前排，原文断行位置一律重算，不得逐行对应直译。
+- 日记残页与女王传说用略带古旧感的地牢冒险叙事腔：短句、保留省略号与未竟语气，不补充原文没有的信息。
+- 区域名、物品名与导航牌用四到六字短语（如“统御纪念碑”“冰封幽谷”“无情洞窟”），避免长定语与翻译腔。
+- 情绪符号（:D、<3、:-)、*Trollface*）、颜色码 §a/§4、数字与数量（35 分钟、x 128）保持原样；装饰性符号与原样英文名（Amalon、Vechs、Etho、Kingnewb）不译。
+- 专名统一：Sor'Tina=索尔蒂娜、Silverlight=银光、Arkanoth=阿卡诺斯、Mar'lith=玛尔利斯、Ar'Jewel=阿珠尔、Kindle=金德尔、Nightlock=夜锁、Manhunter=猎魔人、Earthcrusher=碎地者。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
