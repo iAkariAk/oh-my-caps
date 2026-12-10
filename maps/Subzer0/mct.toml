@@ -1,0 +1,60 @@
+name = "Subzer0"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Subzer0"
+    description = '''
+This map heavily utilizes 1.13+ features and strands the player in a frozen ocean world, with multiple unique biomes to explore. The map also uses a prototype of my datapack systems, to give some mobs custom attacks, and arm the player with new enchantments!
+
+Good Luck! Let me know of any bugs you find, I'll most likely make a future update to this map fixing issues.
+'''
+    authors = ["PearUhDox"]
+    source = "https://www.ctmmaps.com/map/subzer0"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，冷冽克制的深海/霜海生存基调：勘测报告与地图信息书用书面语，界面提示简洁直接，不口语化。
+- 物品 lore 保留原文短句断行的诗意与克制感，每行 8–14 字，不合并成冗长整句。
+- 附魔与菜单文案从简：名称 2–5 字（闪避、自动装填），说明用「每级……」「最多……」的紧凑结构。
+- 人称：面向玩家用「你」，描述机制用「玩家／使用者／持有者」，不使用「您」。
+- 专名按「特征＋类别」构词（藻藤鞭笞者、深渊窃贼）；诅咒类统一「……之咒」，波动类统一「……之波」。
+- 标点全角，省略号用「……」，书名用《》，引号用「」；作者名与 Pearuvian Tweaks 等工具名保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
