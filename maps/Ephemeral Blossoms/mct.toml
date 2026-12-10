@@ -1,0 +1,60 @@
+name = "Ephemeral Blossoms"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ephemeral Blossoms"
+    description = '''
+The land of Gensokyo is in trouble! Winter has gone on for far too long and is threatening to freeze all life in the land, again! Surely it must be the dastardly spirit of death Yuyuko, who stole spring the first time. With Gensokyo’s heroes nowhere to be seen, you must take their place and stop Yuyuko! All the while collecting strange colored packages and baskets seemingly filled with food…
+
+Features four bosses, custom music, and all sorts of Cartographer items!
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/ephemeral_blossoms"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为东方 Project 同人 CTM 地图：第一人称冒险视角，围绕失窃的春天与冥界展开，文字带童话感与轻幽默，用简体中文书面语，避免翻译腔。
+- 剧情日志（莉莉白手记、希卡利日记、旁白）保持短句分行、留白与停顿，语气温柔略哀；不合并、不增删段落。
+- NPC 对话口语化并区分声线：幽幽子慵懒优雅、八云紫从容带压迫感、橙莽撞、莉莉白天真直率、蓝恭敬克制。
+- 系统提示、物品说明、附魔描述用简洁短句，以“你/玩家”为视角，动词开头，不加语气词。
+- 术语按中文社区习惯：刷怪笼、附魔、战利品、刷怪点、魂影、Boss；制图师（Cartographer）数据包相关名词以 terms.json 为准。
+- 称号、附魔名、技能名力求短而有意境（四字内），同一名称在所有条目中保持完全一致。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
