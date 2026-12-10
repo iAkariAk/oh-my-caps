@@ -1,0 +1,60 @@
+name = "Isle Oblivion"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Isle Oblivion"
+    description = """
+单张 16 目标地图，从动工到完成只用了两周多。
+成品意外地精良，却又把风格迥异的区域乱炖成一锅。
+准备好迎接这座岛抛给你的一切挑战吧。
+"""
+    authors = ["Phoraxe", "DINOCREATOR"]
+    source = "https://www.ctmmaps.com/map/isle_oblivion"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = """
+
+- 整体语气：俏皮的 CTM 冒险文案，装备名短促有力（2–6 字）；恶搞与双关照译成中文能懂的梗，不硬搬英文谐音。
+- 人称与口吻：规则、书籍直接对玩家说“你”，口语化；告示牌用标签式短语，不加句末标点。
+- 术语：沿用中文社区惯用译法（苦力怕、恶魂、潜影贝、劫掠兽、胸甲、护腿、战利品、刷新点）。
+- 专名：区域与装备名优先意译；玩家 ID、作者名、彩蛋名保留原文；同一专名全图统一。
+- 排版：告示牌逐行对应，每行尽量不超过 8 个汉字；书页的换行与条目数和原文一致。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中译名一致；英文双关意译成中文好懂的梗，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
