@@ -1,0 +1,67 @@
+name = "The Empress"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Empress"
+    description = '''
+Lucid Nightmare 3 - The Empress
+Map Trailer by Narfu: https://www.youtube.com/watch?v=w5zsTrzIGZk
+
+Huge Thanks to:
+ImSheol - For Helping out with the map!
+Narfu - For the trailer!
+Jakkaboi - For worldpainter help!
+All the playtesters! <3
+
+Are you ready to take the challenge of saving an empire?
+'''
+    authors = ["q2kro", "ImSheol"]
+    source = "https://www.ctmmaps.com/map/the_empress"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；以短句为主，符合告示牌与物品描述的紧凑排版。
+- 题材为「清醒噩梦 3」的天空帝国与海盗同盟 CTM 冒险：剧情叙述庄重克制，物品与怪物注释保留原文的冷幽默与自嘲口吻。
+- 物品名以意译为主，尽量保住原文双关（Irony→反讽、Dust Turner→拂尘者、Rock Hard Beef→岩石坚硬牛肉）；双关不可兼得时取贴切意译，不音译、不保留英文。
+- 属性行统一使用原版格式（在主手时：/在副手时：/戴在头上时：/穿在身上时：/穿在腿上时：/穿在脚上时：），数值与符号原样保留（+5 护甲、-3 精神值、100 攻击速度），自造属性 Mental Health 统一译「精神值」。
+- 专名：人名从简音译，地名、区域与称号意译（Gleamsky City→辉空城、Floating Exile→浮空流放地、The Hierarchy→阶级之塔）；同名全文唯一译法，见 terms.json。
+- 告示牌与书页按中文宽度重排，不照搬英文断行；四行告示牌保持四行、单行不超过约 12 个全角字。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
