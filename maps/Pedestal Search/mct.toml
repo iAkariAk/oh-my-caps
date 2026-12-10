@@ -1,0 +1,64 @@
+name = "Pedestal Search"
+data_version = 4440
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Pedestal Search"
+    description = '''
+Riddles, Puzzles, Difficult layouts and Unforgiving mobs guard the 12 Glazed Terracotta blocks you need for the monument!
+
+From doomstrips to the classic Dino caves, and a few new tricks up my sleeve! Including the fact theres no monument..? You may need to find the pedestals to place your objectives too... Good luck! Im sure I left very clear and defo not cryptic instructions to help you find them!
+
+The Longest of the Jam maps, taking 12 days in total! Featuring the first dino map with loot tables, and the first REAL map with an ounce of effort that isnt meme-y or event flavoured since the beloved Heroic Conquest. Thanks to KVT, Mowse, link2012, CooleyBrekka and Dave Mapa for the help with mapmaking tools. And thanks to Yuruminee and Krys for testing.
+
+Inspired by Contrary (Phoraxe) and Deadly Sandstone Mines (Dave Mapa)
+'''
+    authors = ["DINOCREATOR"]
+    source = "https://www.ctmmaps.com/map/pedestal_search"
+    minecraft_version = "1.21.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化幽默，保留原图的吐槽与自嘲（Bruh → 服了、Lmao → 哈哈），不端着，避免翻译腔。
+- 遗物线索是四行一首的打油诗：保持分行与句末意象，译成有节奏的中文短句；押韵不强求，读起来顺口即可，禁止逐字硬译。
+- 装备与饰品名 4–6 字、带奇幻味且成体系（Crest of X → X纹章）；能力说明统一为「触发条件 + 获得/施加效果 + 持续 N 秒」。
+- 界面标签极简：Ability Item → 能力物品、Offhand → 副手、Monument Item → 纪念碑物品、Rare Roll Item → 稀有抽取物品；颜色沿用官方译名（lime → 黄绿色、magenta → 品红色、cyan → 青色）。
+- 歌词译成中文并保留原有引号；歌曲名与歌手名原样保留（如 [PEACE SELLS - Megadeth]），方便玩家对照。
+- 告示牌按中文宽度重排为 4 行，书页保留原有段落与空行，行首不出现标点；数字、坐标、作者名与 NPC 账号保持原样。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
