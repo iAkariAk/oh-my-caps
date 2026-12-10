@@ -1,0 +1,65 @@
+name = "Paradigm"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Paradigm"
+    description = '''
+You wake up suddenly, plummeting down a tall chute. With no memories or sense of self, you find yourself thrown into...
+
+---Paradigm---
+
+- Designed for (but not necessarily restricted to) 1-3 players
+- Resource Pack required and included.
+
+Features custom mechanics, confined exploration, and a mysterious atmosphere.
+'''
+    authors = ["Binsi"]
+    source = "https://www.ctmmaps.com/map/paradigm"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；除专名与玩家名外不残留英文。
+- 废土企业设施题材：标牌、系统播报、电梯与警报用简短有力的命令式或名词短语（“舱壁正在关闭！”“仅限工作人员”），不加语气词。
+- 日记（成书/lore）为第一人称、书面化、阴郁克制的独白，用词冷静，少用感叹号，允许省略号留白。
+- 物品名重气势与质感（“熔火之杖”“天穹之刃”），物品词条为游戏化短句，固定格式统一（“主手持握时：”“激活时：”）。
+- 反派“垃圾人”的台词口语化、带轻蔑与嘲讽；作者旁白、彩蛋保留俏皮与黑色幽默。
+- 标点全角，中文与中文之间不加空格，数字/单位保留半角（如“+2 攻击伤害”“30 级经验”）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
