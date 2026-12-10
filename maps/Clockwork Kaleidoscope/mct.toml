@@ -1,0 +1,69 @@
+name = "Clockwork Kaleidoscope"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Clockwork Kaleidoscope"
+    description = '''
+Colorfire is a massive collaboration project, where everybody must build a area where the color theme of area reflects the color of the objective.
+Map Features:
+-Custom mechanics powered by Cartographer and other datapacks
+-21 unique areas
+-Custom biome color supported by 1.16 datapack magic
+- More to explore in the map!
+
+Some notes:
+- This map is pretty performance intensive even with all the optimisations, I would suggest keeping render distance below 8 or hosting it on a good server for multiplayer
+- Since this is a collab project expect some lack of balance and difference of quality between areas
+
+Eris and GavstarB (finishing the map + polish), Counter_Coffee and Reddles (light blue), and Krys (design work and area sculpting) were not properly credited in the map itself and are noted here.
+'''
+    authors = ["Colorfire Team"]
+    source = "https://www.ctmmaps.com/map/clockwork_kaleidoscope"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，杜绝翻译腔与逐词硬译。
+- 语气分层：物品描述、区域简介与玩家提示口吻俏皮、干脆、略带中二热血；剧情书页与日记体用文学化的叙述腔；系统提示用简短祈使句或无主句。
+- 人称：面向读者一律用“你”；书页日记用“我”；不出现“玩家们”这类生硬称呼。
+- 专名与术语全图统一，见 terms.json：颜色水晶区域名用“颜色+水晶”，Boss、区域称号以意译为主、音译为辅。
+- 原版附魔/物品沿用官方简体中文译名（Sharpness→锋利、Lifesteal→吸血、Unbreaking→耐久），自定义名意译且保持 2–6 字精悍。
+- 严格保留颜色字段、§ 控制码、%s 占位符、换行与首尾空格；书页、告示牌逐行对应，不合并不拆分；命令关键字、资源 ID、玩家名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、贴合语境，同一实体在不同条目中译名一致；俏皮话要译出俏皮感，不可译成说明书口吻。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
