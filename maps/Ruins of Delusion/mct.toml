@@ -1,0 +1,57 @@
+name = "Ruins of Delusion"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ruins of Delusion"
+    description = '''
+After rewatching videos and reliving the nostalgic days from when I first got into Minecraft and CTM maps, I decided to try and make a map in the old school Vechs style, around version 1.2.5. Nearly every area has hidden shortcuts creating a web of interconnected areas, with every area containing my hidden secrets to find.
+'''
+    authors = ["masterzminer"]
+    source = "https://www.ctmmaps.com/map/ruins_of_delusion"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 老派 Vechs 式 CTM 旁白：第二人称「你」，语气顽皮、爱调侃，偶尔自夸整蛊（如「只是个恶作剧，兄弟」）。
+- 全部文本为告示牌逐行片段：每行不超过 8 个汉字，行与行连读须成句；箭头（-->、<--、<---、^、|、V）、空行与符号原样保留。
+- 专名统一：Ruins of Delusion→妄境遗迹、Deserted Beginnings→荒废之初、Lost in Translation→迷失在翻译里、Hall of the Defeated→败者之厅、Cold, Cold Cavern→严寒洞窟、Vineward Pass→藤蔓隘口、Elliptic Depths→椭圆深渊。
+- 物品与方块用官方译名（羊毛、刷怪蛋、青金石块、经验喷射器；附魔名用「时运」「丰收」等），玩家名 masterzminer 与作者 Vechs 不译。
+- 规则条目用「1. 2. 3.」编号配简洁书面语；提示与吐槽用口语，可带「吧／嘛／兄弟」等语气词。
+- 数字写法统一为「1 级」「12 个」，中文与拉丁字母、数字间留半角空格。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致。所有待译条目都是 Minecraft 告示牌的单独一行，翻译时须保证与上下相邻行连读通顺、单行简短；不得译出原文没有的内容，不得为了凑句而扩写。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
