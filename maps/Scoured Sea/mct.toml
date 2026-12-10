@@ -1,0 +1,58 @@
+name = "Scoured Sea"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Scoured Sea"
+    description = '''
+The series returns with a fast-paced open world! Capitalizing on the item builder datapack to explore a variety of custom items.
+'''
+    authors = ["orian34", "Cango"]
+    source = "https://www.ctmmaps.com/map/scoured_sea"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 深海寻宝题材的快节奏开放世界 CTM，物品与能力文案硬朗、简洁，提示语用第二人称「你」。
+- 物品名 2–5 字，材质/动作 + 形制（"Blackstone Cutlass" → 「黑石弯刀」），成套装备共用核心词（Lucky Shirt/Shoes → 「幸运衬衫」「幸运鞋」），不加多余的「的」。
+- 效果文案一义一句、动词开头、句末用「。」；条件行以「……时：」收尾，避免「将会」「使得」「对其进行」等欧化结构。
+- 固定标签统一：Soul Item → 「灵魂物品」、Rare Item → 「稀有物品」、Secret Item → 「秘密物品」，冒号用全角「：」，数值与中文间留半角空格（如「低于 5 时」）。
+- 告示牌多为玩梗彩蛋（弹丸论破、Rick Astley、RAID 广告），要保留笑点与口语语气，可改写为中文里同样好笑的说法，不逐字直译。
+- 区域与生物名以意译为主（Reef Cliffs → 「礁石断崖」），无实义词才音译（Quartlantis → 「石英特兰蒂斯」），专名全文统一。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
