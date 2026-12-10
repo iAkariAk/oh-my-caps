@@ -1,0 +1,60 @@
+name = "To The Sun"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "To The Sun"
+    description = '''
+Journey from planet to planet to eventually make your way to the Sun.  Cartographer enchantments will prove to be your greatest ally.
+
+This is my first map release and obviously that means there are several fundamental flaws with the map that I couldn't fix without starting from scratch so I apologize. By fundamental flaws, I mean design and gameplay flaws, I've patched out all the bugs I found.
+'''
+    authors = ["Everett"]
+    source = "https://www.ctmmaps.com/map/to_the_sun"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文第二人称「你」，口语直述，保留原作冷幽默与吐槽；物品说明多为一句短评，不加敬语、不扩写。
+- 物品与生物名用「材质/来源前缀＋名词」构成，不带「的」（火星头盔、花岗岩剑、末日蜘蛛）；带情绪修饰的玩笑名按中文语感意译（Aimbot Shotgun→自瞄霰弹枪）。
+- 系统提示（核心放置、难度、区域、检查点）用动词开头的短句，句末加句号，不堆感叹号。
+- 数值与公式（%1$s、[lvl]、[2 * lvl]）原样保留；附魔与效果说明按原文分行逐行对应，不跨行合并。
+- 书页与帮助手册保留「=====」「*」「-」等排版符号与 § 控制码；英文台词引号改用中文引号「」。
+- Minecraft 官方术语用国标译名（刷怪笼、唤魔者、监守者），自造系统名（DaBsu、SpawnPotentials）保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
