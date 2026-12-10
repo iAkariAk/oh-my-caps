@@ -1,0 +1,60 @@
+name = "Sandman's Dimension"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sandman's Dimension"
+    description = '''
+The earth exploded into a million pieces. it fell out of existence until a power source was created.
+By who you ask? The Sandman! This power source exploded one day, splitting the land into strange sky islands.
+It is up to you to get the 16 wools back and stop the power source from exploding once more. Can you defeat the Sandman?
+'''
+    authors = ["Sandurs"]
+    source = "https://www.ctmmaps.com/map/sandmans_dimension"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 剧情与成书文本用作者向玩家讲述的口吻，短句为主，可保留反问与感叹；机制说明（物品 lore、刷怪笼、缓存、商人）用简短客观的说明文。
+- 专名统一：Sandman→沙人、Charon→卡戎、Colossus→巨像、Moobloom→哞花；同类词缀保持一致（X 刷怪笼、X 缓存、X 花瓶）。
+- 怪物名取官方译名（苦力怕、末影人、凋灵、蠹虫、恶魂、幻翼、劫掠兽、流浪者、末影螨），颜色用官方色名（灰、淡灰、淡蓝、品红、黄绿）。
+- 原文全大写标题译作名词短语，不加标点与语气词；数字、罗马数字（I/II/VIII）、数值与单位（8 格、+X）不动。
+- 「之」字结构仅用于物品雅称（末日之刃、沙人之书），普通叙述不用，避免文言腔。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
