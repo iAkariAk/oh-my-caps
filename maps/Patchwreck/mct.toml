@@ -1,0 +1,58 @@
+name = "Patchwreck"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Patchwreck"
+    description = '''
+The culminated effort of 25+ mappers, each and every area was stitched together from many individual submitted sections! The result is a slightly chaotic but fun short map, I hope you enjoy!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/patchwreck"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 本图为 CTMC 多位作者拼接的短篇 CTM，基调轻松俏皮、爱玩梗；物品与区域走奇幻、蒸汽朋克、爱丽丝童话混搭风。
+- 物品 lore 以动词开头的短句为主（右键……、装备后……、持有时……），逐行对应、不添语气词；人物引文保留双引号与原说话口吻。
+- 双关与拟声词用中文口语意译（snicker-snack→咔嚓咔嚓、blast→炸裂、fumble→手忙脚乱），不硬凑英文谐音。
+- 爱丽丝主题专名沿用中文童话通行译法：Mad Hatter→疯帽匠、March Hare→三月兔、Queen of Hearts→红心皇后、Wonderland→仙境、DRINK ME!/EAT ME!→喝我！/吃我！。
+- HUD 与刷怪笼标签用短词：延迟／数量／生物上限／范围／玩家范围／光照／天空光照／生命／伤害；tick 记作「刻」，时间秒记作「秒」。
+- 玩家名、作者名、命令关键字、资源 ID、记分板与 NBT 路径一律原样保留；专名从简音译（Anlev→安列夫、Gremlod→格雷姆洛德）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
