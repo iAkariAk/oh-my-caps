@@ -1,0 +1,57 @@
+name = "Remote District"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Remote District"
+    description = '''
+This is my first ever completed map, so I was fairly new to using MC Edit and WorldEdit, which means the areas are not as good as they could be. Though I am proud of how the map looked in the end considering it was my first map!
+'''
+    authors = ["Examine"]
+    source = "https://www.ctmmaps.com/map/remote_district"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材：2013 年前后的老式 CTM 地图，作者是新手，语气随意、爱开玩笑；规则、提示、物品名用简短口语，保留 :)、:}、D:、*咳* 等原文符号与颜文字。
+- 告示牌按原分行逐行对译，每行不超过 7 个汉字（原版一行约 15 字符宽），全部居中读得通顺；<--- / ---> 等指向箭头原样保留。
+- 区域与关卡名用 2–4 字意译并全文统一：Remote District→偏远街区、Wool Monument→羊毛纪念碑、Intersection→交叉路口、Sluggish Start→迟缓开端、Bob's Backgarden→Bob 的后花园。
+- 物品名保留原版的俏皮感与双关（Flint and Kill→燧石与击杀、Coal Collector→煤炭收集者、The Bucket→水桶）；附魔用罗马数字（力量 V、火矢 I、冲击 II），等级用阿拉伯数字（第 3 关、5 级）。
+- 原作彩蛋、吐槽与致谢段（Bob 借剪刀、地图边界、作者留言）译成自然中文口语，不逐字硬译；引文保留中文引号“”。
+- 不译：命令与坐标（/tp ...）、ExamineKid 等玩家名、TNT/Notch 等固定名词；Steve 按惯例作史蒂夫。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
