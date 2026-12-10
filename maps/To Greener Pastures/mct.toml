@@ -1,0 +1,57 @@
+name = "To Greener Pastures"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "To Greener Pastures"
+    description = '''
+This is my very first CTM map, it involves a never seen before monument which includes 16 different farm items and a single emerald block. Also each intersection is themed differently with slight discrepancies in certain areas. For example there is a sky-land, earth, water, fire and mix themed intersections.
+'''
+    authors = ["Karrott"]
+    source = "https://www.ctmmaps.com/map/to_greener_pastures"
+    minecraft_version = "1.6.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 2013 年 CTM 喜剧向地图：作者爱自嘲、玩梗、打破第四面墙，译文保留吐槽与促狭口气，不端正文风。
+- 告示牌多为 4 行短句，先合句再断行，每行不超过 10 个汉字；行首不留标点，行尾可省句号。
+- 物品名与 lore 保留括号、引号里的俏皮说明；双关换成中文里同样好笑的说法，不硬搬英文。
+- 玩家名与社区昵称（Karrott、Skeeto、Zjarr、Torien、Vech、Dylan 等）保留原文，派生词用「Zisteau 式」这类写法。
+- 规则、传送提示等命令式文本用「破坏、敲击、前往、返回」等短动词，编号保持原样。
+- Minecraft 方块与物品用中文社区惯用译名，Monument 统一为「纪念碑」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
