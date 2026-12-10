@@ -1,0 +1,61 @@
+name = "The Day The Server Crashed"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Day The Server Crashed"
+    description = '''
+During the 7th Quickfire mapmaking event, several mappers made their areas offline due to some unfortunate server issues, hence the name! The map may or may not be balanced, and may or may not be worth your time, but it's a map.
+
+Credits: Caecilleus, Mobot, RenderXR, Fornan_II, ResolvedTerror, BSM, T54, KVT and TheCrims
+Compiled by PearUhDox
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/the_day_the_server_crashed"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为 2018 年 CTMC「快火」速建活动的拼图式 CTM 冒险，作者之间互相吐槽、埋内部梗；译文保持随口、戏谑的口语感，不写成说明书。
+- 面向玩家统一用「你」；作者自述与告示牌吐槽用第一人称「我」，落款式文字保持第三人称。
+- 区域名为短促的专名，2–6 字，天体一律用中文星座名（Orion→猎户、Cygnus→天鹅、Big Dipper→北斗七星）。
+- 物品名用「材质/属性＋物品」的中文结构（Duragold→恒金），怪物名 2–4 字、短促有力。
+- 告示牌按整块合并成一句再切行，不做逐行直译；句子可省虚词，允许感叹号与口语省略。
+- 书页说明文用简洁的书面口语，规则用祈使句；保留 §0 控制码与原有换行位置。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
