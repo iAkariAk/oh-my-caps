@@ -1,0 +1,57 @@
+name = "Elemental Collapse"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Elemental Collapse"
+    description = '''
+Elemental Collapse is a six-dungeon, twelve-objective map that is intended to be a good time to play. The map leans more towards the old style of building, so the atmosphere is a little more retro than modern maps you might be used to. Don't waste time starving or raiding dungeons in leather armour, gear up right from the start and get conquering!
+'''
+    authors = ["FrostyAceHook", "MoonUnit", "Aviatic"]
+    source = "https://www.ctmmaps.com/map/elemental_collapse"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材：1.8.9 复古 CTM 探索图，六羊毛十二目标，奇幻地牢配作者式恶搞旁白；译文保留怀旧、手工地图的味道。
+- 语气：告示牌是"老玩家贴的便条"，短句、口语、带调侃与自嘲；玩家提示直接了当，不用书面腔，也不堆网络烂梗。
+- 人称：对玩家统一用"你"；作者插话用"我们"；署名与作者 ID 保留原样。
+- 年代感：1985、老歌、老梗按原意意译，不替换成更新的流行文化梗。
+- 排版：告示牌先合并整句再断行，每行不超过 10 个汉字；成书每页不超过 14 行、每行不超过 12 个汉字；行首不留标点。
+- 专名：地牢、试炼、羊毛名意译并全文统一；人物音译；作者 ID 与玩家名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
