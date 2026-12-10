@@ -1,0 +1,58 @@
+name = "The Unknown Depths"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Unknown Depths"
+    description = '''
+The Unknown Depths tries to replicate the feel of classic CTM maps, both in gameplay and appearance. This is my first CTM map, so don't expect anything great.
+'''
+    authors = ["gjgpv"]
+    source = "https://www.ctmmaps.com/map/the_unknown_depths"
+    minecraft_version = "1.16.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 文本以告示牌短标签和物品名为主，一条只传达一个意思，用 2~7 个字的直白说法，不加修饰；箭头、编号等排版符号原样保留。
+- 作者随笔《往事回顾》用第一人称口语，坦白、自嘲、句子短；称玩家为"你"，不用"笔者""此外""综上所述"等公文腔。
+- 规则与玩法说明用祈使句，一条一句，动词开头（如"找到并补全纪念碑"），不写成被动句。
+- 地牢名、BOSS 名等称号要凝练有分量，用"至善元首""移山者""斩尽者"这类四字或多字称号，前面不加"伟大的""可怕的"之类空泛修饰。
+- 维基、博物馆介绍等科普段落用平实书面语，长句拆短，年代、尺寸、金额等数据照录，专名采用通行译名。
+- 术语全文统一：Intersection→交叉点、Wool→羊毛、Monument→纪念碑、dungeon→地牢、area→区域、loot→战利品、spawner→刷怪笼。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
