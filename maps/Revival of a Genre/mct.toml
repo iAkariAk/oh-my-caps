@@ -1,0 +1,84 @@
+name = "Revival of a Genre"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Revival of a Genre"
+    description = '''
+The map is unlike the last couple quickfires. Because we had 2 Monument builds, one of them has been turned into a teleporter hub. All areas are linked to that hub, and can theoretically be played in any order.
+
+Note: It starts in Peaceful. Considering you can easily change the difficulty, I'm not gonna fix that, but just a general notice for you.
+
+As usual with quickfires, quality is not assured, and its probably an unbalanced mess.
+
+People who participated:
+-Will Sylvie
+-KVT
+-Chipmunk
+-SuperKirbyMaster
+-Lynxie
+-Gunter
+-Adrii
+-Moldy
+-Dinocreator
+-Micro
+-sw3aterCS
+-PearUhDox (who also compiled the map)
+-SGraal
+-MineBye
+-TheRealTot
+-RenderXR
+-CooleyBrekka
+-Caecilleus
+-Gizmo
+-And last but not least, BSM
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/revival_of_a_genre"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，语气轻松口语化，保留作者的自嘲、吐槽与网络梗，避免翻译腔。
+- 区域名与唱片名按音乐气质意译（如 Swingtime→摇摆节拍、Creeper Blues→苦力怕蓝调），不硬音译。
+- 告示牌每行控制在 14 个汉字以内，保持四行短句的节奏；被拆开的句子按行意译，整块连读要通顺。
+- 术语统一：Wool→羊毛、Bonus Objective→额外目标、Bonus Disc→附赠碟、Tier→第 N 层、Theme→主题、Area→区域。
+- 作者与玩家 ID 保留原文；CTM、CTMC、Vechs 等专名不译。
+- 使用“你/我”，不用“您”；书籍正文保留原分段与空行，§ 颜色码位置不变。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
