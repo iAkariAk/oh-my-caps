@@ -1,0 +1,58 @@
+name = "In The Frame"
+data_version = 4435
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "In The Frame"
+    description = '''
+This mansion appears to have been abandoned for quite some time now... You feel like something about this place feels unusual. Voices are calling out to you from this Mansion, but from where?...
+'''
+    authors = ["SilverPwnz"]
+    source = "https://www.ctmmaps.com/map/in_the_frame"
+    minecraft_version = "1.21.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为废弃宅邸 CTM：物品、装备、刷怪笼名一律用短名（2–6 字），便于物品栏与名牌显示；怪物名与装备名保持同一词根（如 虚空镰刀 / 虚空骑士 / 虚空之刃）。
+- 告示牌逐行翻译，每行不超过 10 个汉字，保留原有 4 行断句、空行、省略号与行末转折。
+- 作者旁白口吻的口语吐槽（告示牌、彩蛋）要带坏笑、接地气，不加敬语，可用“你”“别跟我说”这类直白说法。
+- 管家、女仆的书页与留言用书面语，称宅邸主人为“大人”，带古意的台词保留“汝”“吾”等字眼。
+- Cartographer/RelCo/BBL 等框架界面文字简洁直译，术语与 Minecraft 官方中文一致（重载、数据包、附魔、属性、整合包）；品牌名与工具名保留英文。
+- 专名固定：Void→虚空、Void-Warped→虚空扭曲、Head Maid→女仆长、Reality Rupturer→现实撕裂者；玩家与作者名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
