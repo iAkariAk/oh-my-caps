@@ -1,0 +1,57 @@
+name = "Syzygy Mines"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Syzygy Mines"
+    description = '''
+Can you beat the map? Delve into long-abandoned mines and try to collect 16 wool before you just give up. I describe this map as a poorly executed Inferno Mines ripoff.
+'''
+    authors = ["14er"]
+    source = "https://www.ctmmaps.com/map/syzygy_mines"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，贴合作者 14er 的口吻：轻松、自嘲、爱开玩笑，不端文学腔。
+- 告示牌按原有四行逐行翻译，每行不超过十个汉字，箭头 <--- / ---> 原样保留。
+- 难度标签统一为「- 低 -」「- 中 -」「- 高 -」，等级统一写「Lv.N」，房间写「房间 N」。
+- 物品名走 CTM 奖励风格（如「愤怒之弓」「荆棘守卫头盔」），lore 用简短吐槽句，保留 :D、xD、:V、>:D 等颜文字。
+- 区域名意译并全文统一：矿坑、废墟、洞窟、营地等固定译法以 terms.json 为准。
+- 作者名、玩家账号与域名（14ercooper、Zacvn02、ploxtheelite、UltraMiner、weebly.com）保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
