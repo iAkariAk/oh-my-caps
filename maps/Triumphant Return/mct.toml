@@ -1,0 +1,58 @@
+name = "Triumphant Return"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Triumphant Return"
+    description = '''
+Triumphant Return is a 5 objective minimap with 5 bonus objectives, erring on the easier side. Be sure to read the README!
+'''
+    authors = ["Kaider"]
+    source = "https://www.ctmmaps.com/map/triumphant_return"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，英雄奇幻冒险基调：叙述自然舒展，提示与对话口语化，避免翻译腔。
+- 告示牌按标题式短句处理，合并 4 行译成整句后重排，每行不超过 12 个全角字。
+- 区域名统一为“地名+类别”结构（旅者交汇处、爆晶洞窟、云中城堡），物品名为“等级/属性+类别”（一级头盔、高效镐）。
+- 物品说明（lore）用文雅、略带古意的短句；成书用第一人称回忆体，语气从容自嘲；README 用作者对读者说话的口吻。
+- 专名统一：人名从简音译（埃弗加德、萨曼莎、普尔曼），地名与称号意译。
+- 术语统一：objective block=目标方块，bonus objective=奖励目标，loot=战利品，checkpoint=检查点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
