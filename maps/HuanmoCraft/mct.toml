@@ -1,0 +1,58 @@
+name = "HuanmoCraft"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "HuanmoCraft"
+    description = '''
+Hello everyone! We are back to bring you some April Fools' Day fun! We spent nearly 30 hours crafting this wild, survival-adventure island map. Just a heads-up: this is not your standard CTM map—think of it as a lighthearted, chaotic experiment. It’s definitely worth checking out. Jump in and see what we’ve cooked up for you. Have fun!
+'''
+    authors = ["CHS CTM Community"]
+    source = "https://www.ctmmaps.com/map/huanmocraft"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 全图是愚人节整活向的生存冒险 CTM，语气以中文 MC 社区玩梗、自夸与自嘲为主，译文保留这股胡闹劲，不强行文雅。
+- 提示语、物品名、刷怪笼名等短条目走标签化短句（“难度：♥♥”“护盾刷怪笼”“圣苹果”）；书籍、告示牌、物品 lore 用完整自然句，允许抒情与排版断行。
+- 英文、法文、德文、意大利文原文一律译为简体中文；Dante 的 Lasciate ogni speranza 采用通行译法“入此门者，弃绝一切希望”。
+- 作者名、玩家名、资源 ID、记分板目标、本地化键（如 block.minecraft.*）一律保留原文，不音译、不意译。
+- 渐变色逐字文本保持逐字结构与原有颜色顺序，只替换字符，不合并、不重排、不增减颜色字段。
+- 原文已有的中文（含繁体、日式谐音梗）统一转为简体并按同一术语表定名；量词与数值格式统一为“数值+单位”“难度：♥”。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
