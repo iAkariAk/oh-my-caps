@@ -1,0 +1,70 @@
+name = "Colorfire"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Colorfire"
+    description = '''
+Map Resource Pack (For Multiplayer): https://www.mediafire.com/file/gni1i7wp63gfwtz/QF25_-_Resource_Pack.zip/file
+
+Compiled by: KVT & Mowse
+
+Build Contributors: WillSylveon, SlimeKing77777, Matt97, Sandurs, Cake, TorixWW, Blitzbeast, Cafeslayeur, ImSheol, link2012, Codzilla, Vladomeme, Riletty, Mowse, KVT, Narfu, saihoku hiroppi, Enderayo, ConeOfSnow, DINOCREATOR, renderXR, Liminar, & Gizmo
+
+After over AN ENTIRE MONTH, we proudly present this community event map from March 2025 with a couple more new things for you! Featuring 16 Dungeons + 1 Monument all made from the talent of the CTM Community in 90 minutes given randomly designated themes!
+
+This map is a time-trial map that uses a coin system that matters much less since it is solely used as currency in this map.
+
+Each dungeon has its own bonus objective which are side tasks unique to each dungeon. Completing these bonus objectives yields you more bountiful rewards. Even more so when done in a timely manner. Look out for these completionists! More on that in-game!
+
+This map is a bit tighter with resources than previous time-trial maps so you'll be working with a bit less, and making the majority of your equipment yourself!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/colorfire"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，游戏界面语气：提示与动作说明用简洁祈使句，不用"请""您可以"等客套填充。
+- 物品与地牢名简短有力、可带戏谑；地牢名与称号以意译为主，保留原文的幽默感。
+- 专名全文固定：Colorfire 彩焰、Quickfire 速焰、Casualfire 休闲焰、Hellfire 炼狱焰、Monument 纪念碑、Dungeon 地牢、Bonus Objective 奖励目标、Coin 硬币。
+- 数值统一写作阿拉伯数字加半角单位（+30 秒、25% 硬币、8 分钟），中文括号用全角。
+- 告示牌与书页逐行对应原文行数，每行尽量不超过 15 个汉字，避免断句跨行生硬。
+- 占位符 $(...)、颜色字段、命令、资源 ID、玩家名一律原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
