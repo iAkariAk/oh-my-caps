@@ -1,0 +1,58 @@
+name = "Project- M.E.M.E"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Project: M.E.M.E"
+    description = '''
+A map made for April Fools Day 2023. Made over a period of three months, I attempted to make this map as efficiently as possible. That means using datapacks made by other people, using loot made for another map (which has not, as of time of writing, been released), and doing minimal terrain polish.
+'''
+    authors = ["BSM"]
+    source = "https://www.ctmmaps.com/map/project_meme"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图为愚人节恶搞图：道具说明与提示语简短口语化，俏皮但不轻浮；文档类条目（安全条例、事故报告、发票、收据）刻意保留严肃公文腔，以制造反差笑点。
+- 面向玩家统一用“你”，物品效果描述用“持有者”，不使用“您”。
+- 数值与效果行保持原文的排版：保留颜色分段、前导空格与句末句号；效果名用官方译名（力量/急迫/抗性提升/生命恢复/伤害吸收/缓慢/中毒/凋零）。
+- 术语固定：Wul→羊毛，Spawner→刷怪笼，Tier→阶，Loot→战利品，章节名保持“序号 - 中文标题”格式。
+- 专名统一：人名音译从简，称号与章节名意译；双关语与无意义胡话（如 bongos/binted）保留荒诞感，不强行解释。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
