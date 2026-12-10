@@ -1,0 +1,13 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"V\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"|\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"Blue\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"蓝色\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"Yellow\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"黄色\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"item frames.\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"物品展示框。\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"with wool from\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"羊毛，取自\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"Replace glass\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"玻璃替换为\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"The Monument\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"纪念碑\"}],\"text\":\"\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Levitation Potion\",\"italic\":false}": "{\"text\":\"漂浮药水\",\"italic\":false}"
+}
