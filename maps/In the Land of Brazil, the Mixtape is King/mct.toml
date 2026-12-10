@@ -1,0 +1,59 @@
+name = "In the Land of Brazil, the Mixtape is King"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "In the Land of Brazil, the Mixtape is King"
+    description = '''
+After renewing your warranty and exiting Venezuela through a Nether Portal, you find yourself confronted with a new enemy: the Brazilian Government. Attack armed music repositories to acquire discs for a legendary mixtape, in the hopes of persuading Border Security to grant you a visa. For as everyone knows, in the land of Brazil… the mixtape is king.
+
+This map was built in only 12 hours (not including MCEdit time or compiling, which brings the total to around 22). Each builder designed 6 discs, with 2 hours allocated to each. Did Aviat1c massively overscope Int 1 to the detriment of other areas? Did multiple wifi failures send MoonUnit back in time, erasing crucial builds? Did we even remember to include disc boxes? There’s only one way to find out.
+'''
+    authors = ["Aviatic", "MoonUnit"]
+    source = "https://www.ctmmaps.com/map/in_the_land_of_brazil_the_mixtape_is_king"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图为 Warranty Quest 续作式 CTM 恶搞地图，整体玩梗、自嘲、口语化；告示牌与成书里的作者留言用吐槽口吻，允许「我靠」「笑死」这类轻脏话，但不堆砌。
+- 面向玩家的规则、商店标签、地牢名用简洁有力的四字以内短语；书页公文（签证申请、边境局信件）保持一本正经的官僚腔，与荒诞内容形成反差笑点。
+- Minecraft 术语用中文社区惯用译法（disc→唱片、jukebox→点唱机、Ender Chest→末影箱、Nether Portal→下界传送门、Easy→简单、Peaceful→和平）。
+- 专名全文统一：人名与作者 ID（Aviat1c、MoonUnit、FrostyAceHook）保留原文；地牢名与称号意译（Frostborne→霜裔、Sandswept→沙噬、Jaggercropolis→贾格卫城）。
+- The Mixtape 指地图核心装置，统一作「混音带」；Intersection 统一作「交叉路口」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
