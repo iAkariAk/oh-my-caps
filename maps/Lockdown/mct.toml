@@ -1,0 +1,62 @@
+name = "Lockdown"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Lockdown"
+    description = '''
+Quickfire #14: Lockdown includes 30 different areas, being a full wool and disc map with 2 monuments! This Quickfire featured mapping restrictions that participants had to abide by. Each area's restriction is revealed when its respective objective is placed. As per usual Quickfire, the map is definitely not 100% balanced, however most of the areas have been reordered to compensate.
+
+Contributors Include: Fornan_II, CooleyBrekka, SuperKirbyMaster, GandalfLME, Torskzilla, daneeko, TheRealTot, KVT, LeMicro, Fwap_a_Durp, sw3aterCS, lifeofchrome, 8lam, dylanamite, BSM, WillSylvie, GavstarB, GalacticAC, Black Bird, DINOCREATOR, & gizmo90704
+
+The map features advancements, short cuts, an updated version, and natural mobs after Intersection 1!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/lockdown"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；题材为 CTM 收集地图（羊毛/唱片）的元信息与区域介绍，语气轻快，作者的吐槽与网络梗（god why、oof、Yeet、:P）用口语化中文轻译，不硬套文言。
+- 告示牌按整块 4 行重排，每行不超过 10 个汉字；全大写咏唱句译成短促有力的中文短语，保留狂热、肃杀的仪式感，不逐词硬译。
+- 物品名用「定语＋物件」紧凑结构（腐化长剑、繁茂护腿、附魔金胸甲），不加「的」；颜色代码与 § 前缀全部保留。
+- 区域名用 2–4 字意象化译名（蠕行深渊、螺旋辉光、暴雪之巅），在告示牌、目标面板与成书中保持完全一致。
+- 面向玩家用第二人称「你」，作者与建造者署名一律保留原账号名；by: 行统一译作「作者：」。
+- 规则与教程用简洁书面语，祈使句用「请勿／须／至少」等规范措辞。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
