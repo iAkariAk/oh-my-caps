@@ -1,0 +1,64 @@
+name = "Surviv0r's Land"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Surviv0r's Land"
+    description = '''
+My first ever project and I decided why go easy when I can start with a full CTM! As mentioned, this is my attempt at returning to the classic style of CTM, where each mineral found was a great upgrade and supplies were low. Thanks to the power of datapacks, I had the opportunities to tweak the game in ways to allow a tighter control on the progression.
+
+See if you can manage to fill the monument with all the hidden wools and the mineral blocks (and any other challenges that could pop up!). Dig, build, mine, basically do what it takes (within the rules!) to beat it! I'm throwing all at you, I expect the same in return!
+
+The map supports Multiplayer, just make sure that the datapack and command blocks are enable, both are required for the map to work properly.
+
+Good luck!
+'''
+    authors = ["The_Surviv0r"]
+    source = "https://www.ctmmaps.com/map/surviv0rs_land"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 叙述者是地图作者 The_Surviv0r，全程用第二人称“你”直接对玩家说话，语气戏谑、爱挖苦、带点幸灾乐祸的挑衅，但始终轻松不阴森；保留“嘴上损你、心里夸你”的调子，多用短句和口语转折（行吧、说真的、算了、总之）。
+- 场景道具按场合分腔调：废墟长牌与剧情牌走抒情叙事；研究设施、海盗船、西部小镇的牌子走官方公告腔或店铺招牌的短促腔；全大写强调用短词组呈现，不逐词硬译。
+- 告示牌每行不超过 10 个全角字，先合并整句再按语义重排，优先填满前两行，不留单字行。
+- Minecraft/CTM 术语沿用中文社区惯用译法：CTM、纪念碑（Monument）、羊毛、交叉口（Intersection）、区域（Zone）、战利品、命令方块、数据包。
+- 专名全文统一：地名与称号优先意译（The Nest→巢穴、Dusty Plateau→尘土高原），人名音译从简（Stilley→斯蒂利、Valjor→瓦尔乔、Eolonda→伊奥隆达），The_Surviv0r 与 Vechs 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
