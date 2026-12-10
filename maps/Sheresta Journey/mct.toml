@@ -1,0 +1,58 @@
+name = "Sheresta Journey"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sheresta Journey"
+    description = '''
+The three eggs of this island have been stolen by an army of evil monsters and you must retrieve them back to save the island from permanent darkness. The monsters are using these eggs for their own good and have shrouded the world in darkness. Restore the eggs to their proper placed to bring the land back to light.
+'''
+    authors = ["KVT", "BlackBird_6"]
+    source = "https://www.ctmmaps.com/map/sheresta_journey"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 物品名与称号用三到六字短名，优先意译，少用「之」字堆叠（Mythic Rabbit Meat→神话兔肉、Encased Power→被封存的力量）。
+- 告示牌按显示单元整体译出再分行，每行不超过十个全角字，可连读成通顺整句，行尾标点不强行补齐。
+- 复活节主题区语气轻快俏皮、口语化（le sigh→唉、get metatrolled lel→被整蛊了吧 哈哈）。
+- 恐怖区（Path of Terror）语气低沉，带威胁感与黑色幽默（It's a matter of when. Not if.→问题只在于早晚，而不是会不会）。
+- 日记与笔记保持第一人称，情绪浓、口语自然，保留原文的重复与失控感。
+- 作者与玩家名（KVT、Black Bird、TheRealTot、NoxAthena）原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文须自然通顺、符合中文表达习惯，避免直译腔；同一实体全文保持同一译名；告示牌与书页分行后要能连读成通顺整句。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
