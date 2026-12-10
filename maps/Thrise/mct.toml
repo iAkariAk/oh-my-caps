@@ -1,0 +1,58 @@
+name = "Thrise"
+data_version = 3955
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Thrise"
+    description = '''
+Finally after 6 months three hour miracle 25 has been released. Explore an very tall island made mostly in 3 hours by various members in the ctmc (With more hours spend fixing issues in compilement) in this new installment of this long running event.
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/thrise"
+    minecraft_version = "1.21.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，整体是互联网沙雕玩梗风：作者吐槽、谐音梗、感叹号保留原作的“整活感”，可用轻量语气词，但不要堆砌网络烂梗。
+- 生物与刷怪笼名短小口语化（如“生气的猪崽”“峡谷狂风哥”）；作者故意拼错的恶搞名（Defenestrater、Catherdralian Cureeper、Immemeorial）用中文谐趣译名呼应错字，不把幽默“改正”。
+- 装备与物品名 2–6 字，系列前缀统一（Paladin→圣骑士、Manafuse→魔力熔、Immemorial→永念、Ruin→废墟）；告示牌分行后拼接必须等于完整名称。
+- 属性说明沿用官方译名与格式（主手时/副手时、攻击伤害、护甲、台阶高度、实体交互距离），保留前导空格与数值原样。
+- 刷怪笼说明统一句式“生成一只……”“最多生成 N 只……”；全大写喊话用短句加感叹号保留吼叫语气。
+- 玩家账号名、资源 ID、命令关键字、translate 键一律不译；游戏/作品引用用书名号（《歧路旅人》）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
