@@ -1,0 +1,58 @@
+name = "The Blackened Realm"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Blackened Realm"
+    description = '''
+I hope you're not afraid of the dark, voyager... Ashtem's magic has plunged this area in eternal night. Castles, volcanoes, giant beasts, floating isles admist a pitch black abyss, such are the lovely things that await you here, hope you didn't forget your flashlight...
+'''
+    authors = ["Mystic"]
+    source = "https://www.ctmmaps.com/map/the_blackened_realm"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 暗黑奇幻 CTM：剧情、告示牌、墓志铭冷峻克制、略带史诗感；机制说明简洁准确，用「敌人/玩家/此武器」作主语，不用「你」（直接提示除外）。
+- 能力、附魔、物品名压缩到 2–5 字，冷硬简练；类别标题用「主动技能/亡语/被动/特性」。
+- 专名统一：Ashtem→阿什特姆、Cissalc→希萨尔克、Cireneg→西雷内格、Eternis→埃特尼斯、Ashborer→灰蚀；Hypixel、Technoblade、Dream 等真实人名与服务器名保留原文。
+- Minecraft 术语沿用官方中文译名（Blaze 烈焰人、Enderman 末影人、Shulker 潜影贝、Piglin 猪灵、Hoglin 疣猪兽）；机制自造词按字面意译，禁止无故保留英文。
+- 保留原文的行尾空格用于对齐，颜色与格式字段不动；书籍、图鉴名不加书名号；数字与单位按中文习惯（+1 支箭/每级）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
