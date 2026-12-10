@@ -1,0 +1,59 @@
+name = "The Dawnglare Oblivion"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Dawnglare Oblivion"
+    description = '''
+This project began with the intention to create a full 16-wool CTM map in just one month.
+Unfortunately, it didn't go quite as planned, and at the end of the month we had just 11 wool areas created. I thought it would be best to release what we had made instead of letting the project die out!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/the_dawnglare_oblivion"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 体裁为 CTM 挑战地图：物品说明、成就、告示牌偏简洁的奇幻口吻，句子短促有力，不用书面长句堆砌。
+- 物品名与武器特效走「直译意象」路线：Soul Slicer→灵魂切割者、Living Blade→活体之刃、Consuming Shadow→蚀影，避免音译。
+- 地名与区域名意译为主，四至六字，带史诗感：Dreamstone Colosseum→梦石竞技场、Brimstone Point→硫磺角。
+- 难度标签统一为「形容词 • N阶」：Average/Decent/Superb/Excellent→普通/良好/优秀/卓越，保留 • 与数字层级。
+- 操作说明与提示用第二人称「你」，动词开头，禁用「请」；警告语保留 ★/§ 颜色与原强调强度。
+- 分行 lore 按原文行数逐行对应，每行独立成句，避免把一句拆到两行的破碎译法；装饰符（=、✧、✩、◈、❤）原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
