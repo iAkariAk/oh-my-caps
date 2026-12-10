@@ -1,0 +1,58 @@
+name = "Feed The Plump King"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Feed The Plump King"
+    description = '''
+Do you like food? Well, turns out your king does too! This plump old geezer has you running laps around the kingdom collecting goodies to stuff his chubby cheeks with. Embark on a light-hearted fun-filled adventure to discover the fortunes of feeding royalty
+'''
+    authors = ["link2012", "DoM"]
+    source = "https://www.ctmmaps.com/map/feed_the_plump_king"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为恶搞向 CTM 地图：胖国王贪吃，玩家四处跑腿给他搜罗美食。整体轻松、俏皮、带无厘头冷幽默，避免严肃书面腔，玩笑与吐槽要保留原味（如 pp potion→PP 药水）。
+- 物品词条采用仿 RPG 图鉴的短句结构：「等级 + 品质评价，用途」；等级写作「III 级」，评价与用途各用一短句，拼接后须通顺，如「上等工具，为伟大的骑士所用」。
+- 面向玩家的提示、聊天反馈用第二人称「你」，口语简短；书页、告示牌、自言自语用第一人称，逐行对应原文换行，不合并、不增删行。
+- Minecraft/CTM 官方术语统一：Attack Damage→攻击伤害、Attack Speed→攻击速度、Monument item→纪念碑物品、area→区域、mob→怪物、Reflected Damage→反弹伤害、Keep Inventory→保留物品、Difficulty→难度。
+- 命令关键字、资源 ID、玩家名（_link_2012_、DoMMMMMMM、Quillver、Eniah、Sp00xie、RobotPantaloons、14er）、URL、JSON 字段与颜色值一律不译；装饰性符号串（如 ~~-=-~♥~-=-~~）原样保留。
+- 专名统一：The Gorp→戈普、The Throngler→斯朗格勒、Quiblingzoom!→奎布林祖姆！、TACO→塔可；生造词以音译为主。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；专有名词按中文习惯处理，不得无故保留英文；物品描述的断句需保证相邻组件拼接后语义完整。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
