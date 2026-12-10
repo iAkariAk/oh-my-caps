@@ -1,0 +1,59 @@
+name = "Liminal Tesseract"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Liminal Tesseract"
+    description = '''
+The third entry from the much beloved (?) collabration event is here! Featuring mappers from CTMC, CCTMC (simplified AND traditional) and CTLC. 
+Colorfire is a massive collaboration project, where the color theme of areas reflects the colors of the objective. Colorfire III additionally introduces strict restrictions on area length and datapack usage, encouraging mappers to express their creativity within the limitations.
+'''
+    authors = ["Colorfire Team"]
+    source = "https://www.ctmmaps.com/map/liminal_tesseract"
+    minecraft_version = "1.21.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文；菜单、提示、开关用短句直陈（「已启用」「已停用」「已保存」），不使用「您」。
+- 物品名 2–6 字，硬朗简练，取「材质+形制」（Deepslate Pickaxe→深板岩镐）；品质后缀统一为「一阶物品」「普通物品」「稀有物品」「特殊物品」「传说物品」「独特」。
+- 怪物名短促、冷峻，精英怪不加修饰；括号内的构成说明统一用全角括号。
+- 书页、碑文、剧情文本用第一人称复数的科考记录口吻，短句、留白，不用四字成语堆砌，不加解释性内容。
+- 数据包界面术语统一：Enabled/Disabled→已启用/已停用，Confirm→确认，Cancel→取消，Tooltip 说明用「点击…」句式。
+- 数值、百分号、占位符原样保留；lvl*2 写作「每级×2」，时间单位译为「秒」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
