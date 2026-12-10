@@ -1,0 +1,57 @@
+name = "Experimental Glop"
+data_version = 3953
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Experimental Glop"
+    description = '''
+A CTM that started out as a mistake and then “half finished” due to the frustrating world type. Yet I was able to put something together somehow through my delirious summer drowsiness. Thus behold, an experimental glop where normal spawners are nowhere to found and random loot gushes forth from the Trial Spawners. Can you survive my experimental glop?
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/experimental_glop"
+    minecraft_version = "1.21"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、带梗的吐槽口吻：「BAKA！笨蛋！」「嗡嗡嗡嗡」「原版女巫嗡嗡叫」，别端着也别用书面腔。
+- 怪物名、物品名用短促的称号式译名（2–6 字），保留原作的怪趣味与双关：Red Herring→红鲱鱼、Vanilla Witch go brrrrr→原版女巫嗡嗡叫、The Big Funny→大笑话。
+- 同一实体在 CustomName、物品名称、聊天记录与告示牌中必须同名同字，称号式不加「的」。
+- 客串角色用官方译名（Kogasa→小伞、Paimon→派蒙、Wriggle Nightbug→莉格露·奈特巴格）；玩家名（SlimeKing77777、SealedTugBoat23）与工具名（Axiom、MCStacker）不译。
+- BGM 曲名译出中文曲名，格式「BGM：曲名 - 作品」，作品名用官方中文名（原神、崩坏：星穹铁道）。
+- 告示牌四行整句重排、前排优先、行首不放标点；成书每行不超过 12 个全角字，全角标点，省略号用「……」。'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
