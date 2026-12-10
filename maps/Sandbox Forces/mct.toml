@@ -1,0 +1,69 @@
+name = "Sandbox Forces"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sandbox Forces"
+    description = '''
+The neighbours are out to get you! You're the only one with the ability to change your environment, and some jealous people aren't happy about it... Explore the wide world, and take the coloured powders back to the Monument to prove you're worthy of your sandbox powers!
+
+This unusual CTM map will confront you with hordes of varied enemies in zany landscapes. Along the way, collect items with unique abilities and meet the strange residents of this world! Good luck :D
+
+Make sure you play this map in 1.20.1, and without any mods. Otherwise, the map won't work.
+
+Credits:
+GeoCobra - Mapmaker
+orian34 - Betatester
+Cartographer datapack by PearUhDox
+ItemBuilder datapack by ZungryWare
+Monument Pack by Eris
+'''
+    authors = ["GeoCobra"]
+    source = "https://www.ctmmaps.com/map/sandbox_forces"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调：荒诞搞笑的冒险旁白 + 浮夸广告腔；旁白、告示牌用第二人称和短句，语气轻松俏皮。
+- 道具描述模仿“沙盒™科技”广告：先吹牛、再甩警告、末句自嘲，保持浮夸，不要文绉绉。
+- 人物口吻区分：爷爷慈祥耐心；租客约翰话痨爱吹牛、越说越急躁；雪人礼貌热忱；幽魂卡戎冷淡吝啬、像在记账。
+- 英文双关与绰号优先意译成中文可读的叫法（Rising Starr→升起之星、Fool's Lucky Charm→傻瓜幸运符），星星与符号保留原位。
+- 技术界面（制图师/卡戎菜单）从简直译、术语统一：Boon→恩惠、shade→幽魂、Death Drop→就地掉落、spawner→刷怪笼；方括号按钮与箭头保持原样。
+- 告示牌与书页逐行翻译，每行控制在约 14–18 个汉字内，不跨行断词。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
