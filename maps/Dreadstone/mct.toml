@@ -1,0 +1,58 @@
+name = "Dreadstone"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Dreadstone"
+    description = '''
+After what feels like an eternity of searching, you finally find the passage that leads to the surface.  But the way out is blocked!  Will you be strong enough to return the 5 Emerald Blocks to the Door so that you can finally escape?
+'''
+    authors = ["KVT", "Caecilleus"]
+    source = "https://www.ctmmaps.com/map/dreadstone"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，地牢探险口吻：冷硬、直接，偶带黑色幽默；避免翻译腔与过长定语。
+- 怪物、装备、战利品名用短称号式译名（2–6 字），优先意译，全文统一。
+- 括号内机制速记用紧凑形式，用「·」「/」分隔，如「（16点生命·力量）」「（2个图腾）」「（头顶绑着TNT）」，不写成句子。
+- 系统提示、告示牌、剧情残句用口语短句；保留 § 颜色码、箭头、[!] 等符号与感叹语气。
+- 原文恶搞（Undeadn't、Creeper Aww Man）用等量戏谑译法，不硬译、不保留英文。
+- 地图名 Dreadstone、活动名 Strawberry Jam、作者名 CaeVT/KVT/Caecilleus 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
