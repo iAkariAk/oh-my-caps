@@ -1,0 +1,58 @@
+name = "The Descent"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Descent"
+    description = '''
+What happens when you take a dozen or so mappers, tell them to make a dungeon with a theme, and every 20 minutes shuffle all the mappers between every available dungeon? You get a Cycler, that's what. In this iteration of Cycler, 12 dungeons each received four waves of work from four different mappers (or group of mappers), resulting a wild variety of dungeons, each mostly complete in only 80 minutes. And somehow despite all that, they didn't turn out half bad!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/the_descent"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，面向 Minecraft/CTM 玩家，口语化、轻快，保留原作自嘲与玩梗语气，不额外解释梗。
+- 刷怪笼调整器等管理界面用术语式短句，动作在前，数值原样，保留原有符号（⌚ ❤ ⚔ ⛨ ⁂ ᛤ ⦿ ⦾ ☀）与配色。
+- 告示牌按 4 行重排、单行不超过 90px；书籍页保留原有分页与行数（每页最多 14 行），使用全角标点，行首不出现标点。
+- 自定义怪物名按「修饰＋本体」意译（Mini Ghast 迷你恶魂、Maniac Chef 疯狂厨师），道具名短促有力（Bulbous Blade 球茎之刃）。
+- 专名：作者与玩家 ID（Cake、KVT、SlimeKing77777 等）原样保留；地名与主题用中文社区惯用译法（Bowser's Castle 库巴城堡、Monument 纪念碑）。
+- 不译：命令、记分板目标、资源 ID、NBT 字段、$(...) 占位符与颜色枚举值。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
