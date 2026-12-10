@@ -1,0 +1,60 @@
+name = "Dreams of the Innocent"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Dreams of the Innocent"
+    description = '''
+Play as a junior researcher trapped in a purgatory with three other researchers. In order to escape, you must collect eight Emotional Spools within the mind of a Warden. Will you succeed or will you succumb to the Dreams of the Innocent?
+
+This map was originally made just so I could use the 1.19 Update when it releases, so you will see many features from that update in this map. Otherwise it's just a mid CTM map.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/dreams_of_the_innocent"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为黑暗奇幻恐怖 CTM：正文多为“我们”（四名研究员）的实验室日志，保持压抑、克制、带自嘲的叙述语气，不用书面腔。
+- 对话按角色分层：卡门活泼跳脱爱自夸，苏拉冷淡挖苦，艾莉热情天真；米莉尔用带古风的皇家腔（自称“我们”），埃德塞尔的少年傲慢用短句与脏话边缘词。
+- 神明与誓约台词用庄重短句，可用少量文言色彩（“我已备好一场试炼”“罪孽已得赦免”），但不堆砌文言虚词。
+- 书页、告示牌严格沿用原文换行与分页，`-----`、`年龄：`、`标记色：` 等字段格式保持一致，单行不宜过长。
+- 物品与附魔描述用凝练、偏诗性的短句，直译会生硬时改写而非硬凑。
+- 专名统一：Echthra=埃克特拉、Miriel=米莉尔、Seel=希尔、Edsel=埃德塞尔、Cassy=卡茜、Ariel=艾莉尔、Zil=齐尔、Perum=佩鲁姆、Emotional Spool=情绪线轴、Emotion Strand=情绪丝线、Warden=监守者、Spawner=刷怪笼。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
