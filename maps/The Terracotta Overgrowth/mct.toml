@@ -1,0 +1,59 @@
+name = "The Terracotta Overgrowth"
+data_version = 1241
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Terracotta Overgrowth"
+    description = '''
+From [BSG]Skepticism_:
+Hey ya'll! I've finally completed two intersections in my map, which means you guys can play test it now! (I know this is an awkward time to do this but whatever :P) Here's the download link ingnore the name of the file it makes more sense in game, also its for 1.12.1:
+'''
+    authors = ["Scepticism"]
+    source = "https://www.ctmmaps.com/map/the_terracotta_overgrowth"
+    minecraft_version = "1.12.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，1.12 冒险探索地图（CTM）笔调：指引明确、口语自然，保留原文的俏皮与夸张（感叹号、:D、:P）。
+- 告示牌按整面墙连读成句再断行，每行不超过约 9 个汉字，行尾不吊标点，句子结束处补句号；同一面墙的若干块牌共用一种译法。
+- 专名统一：Xalar→扎拉尔、Alzari→阿尔扎里、Vincent→文森特、Arnold→阿诺德、Hans→汉斯；地名意译（Fungal Highlands→真菌高地、Mines of Alzari→阿尔扎里矿坑）。
+- 物品名 2–6 字为宜；lore 用短句旁观口吻，保留原文玩笑（OP→太强、Web-B-Gone→净网剂）。
+- Minecraft 原版术语用官方译名：恼鬼、僵尸村民、末影箱、腐肉、骨块、压力板、刷怪笼、金苹果、卫道士。
+- 魔法咒语音译（ICANTUS RESTORIUM→伊坎图斯·雷斯托里姆）；数字、箭头、罗马数字与版本号原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
