@@ -1,0 +1,59 @@
+name = "In The Shadow of the Yellow King"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "In The Shadow of the Yellow King"
+    description = '''
+This map features a souls-like healing system. Natural regeneration from food is turned off, instead you must heal from a "Healing Chalice" that has 3 uses. The Chalice can be refilled at checkpoints around the map.
+'''
+    authors = ["The Brick Boys"]
+    source = "https://www.ctmmaps.com/map/in_the_shadow_of_the_yellow_king"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，克苏鲁式黑暗奇幻基调（黄衣之王／蓝衣之王／赤衣之王三王并立），文字冷峻、压抑、带史诗感，避免翻译腔与网络用语。
+- 物品名与区域名用四到六字凝练译名（如“黑石断脊”“悲伤之冠”“林苑之下”），不加书名号与引号。
+- 红色机制说明（lore）用简短陈述句，动词开头，不出现“你”以外的人称，句末加句号。
+- 书籍按体裁分层：日记口语、诚恳而带情绪；官方公告刻板威严，多用“严禁”“奉……之命”；小报标题耸动，正文带煽动性。
+- 全大写英文用简短有力的中文对应（BEWARE→当心，DO NOT THROW AWAY→切勿丢弃），不保留英文。
+- 系统术语全文统一（圣杯、神龛、贝壳、纪念碑、升级方块）；Minecraft 官方词汇沿用社区译名（唱片、刷怪笼、绿宝石块、抗性提升、伤害吸收、生命恢复）。
+- 告示牌每行不超过约 10 个汉字，按语义断行，不拆词，标点不落在行首。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
