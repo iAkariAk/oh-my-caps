@@ -1,0 +1,60 @@
+name = "Imperishable Revolution"
+data_version = 3839
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Imperishable Revolution"
+    description = '''
+Travel to the land of Gensokyo, twisted and turned by the power of a powerful artifact and its wielder. Can you quell the Delusions of Gensokyo’s denizens and restore peace?
+
+Use powerful custom items to turn the tables against an army of foes! Or if you find that too easy, forgo using the magical artifacts but prepare for an unfair challenge. Take on this 15 Objective CTM in your own way!
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/imperishable_revolution"
+    minecraft_version = "1.20.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，人物台词贴合角色个性（琪露诺幼稚自大、蕾米莉亚高贵慵懒、魔理沙爽朗），叙述与书籍用简洁书面语，避免翻译腔。
+- 物品名「X of Y」译为「Y之X」（Dagger of Wrath→愤怒之匕首）；防具按部位直译（Helmet→头盔、Chestplate→胸甲、Leggings→护腿、Boots→靴）。
+- 属性行统一为「±数值 属性名」（+8.5 生命上限、-1 方块交互距离）；触发条件用「穿戴时：」「副手持有：」「头部穿戴：」，机制说明句末不加句号。
+- 东方 Project 专名沿用中文社区通行译法（Gensokyo→幻想乡、Miracle Mallet→奇迹之槌）；自定义怪物按「魔槌X」「X之Y」构词。
+- 技术标识（刷怪笼标签、触发器名、玩家昵称、Custom Head ID、BGM 曲目与艺术家）保留原文；开发者调试牌按普通可见文本译出。
+- 书页与告示牌按语义整句重排，中文断行避免行首标点；原文使用直引号处译文保留同等数量的直引号。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
