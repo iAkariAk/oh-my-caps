@@ -1,0 +1,60 @@
+name = "The Sands of Challenge"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Sands of Challenge"
+    description = '''
+Become an adventurer or team up with your friends and take on The Sands of Challenge! The Sands of Challenge is a survival map based on classic CTM maps!
+
+Tackle a dungeon, liberate a castle, or explore the depths of a forest in this exciting map! Collect the eggs and bring them to the Egg Place to win the game! This map is a great challenge for anyone! So download now and start your own adventure today!
+'''
+    authors = ["digo321"]
+    source = "https://www.ctmmaps.com/map/the_sands_of_challenge"
+    minecraft_version = "1.3.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 文本载体以告示牌为主（每块 4 行）：先按整块成句翻译，再按行宽断行，单行不超过 10 个全角字；保持原文短促、跳跃的口语节奏。
+- 叙述者是地图作者本人，第一人称“我”，语气随性、熟人式吐槽：对玩家直接说话（你/你得/别），带善意的挖苦和自嘲，不摆官方腔，不用书面语连接词。
+- 威胁与死亡玩笑按“夸张的玩笑”处理，语气轻佻（多杀你几次、送你上路），不写成真正的恶意或血腥描写。
+- 拟声词与鼓点用中文拟音并保留重复节奏（Boom Chika→咚其其/锵咚/恰卡，Boom Boom!→咚咚！）。
+- 表情与网络用语（:3、lol、:)）原样保留；原文全大写强调改用中文语气（EVERYWHERE→无处不在），不保留全大写。
+- 区域与地图名用“X之Y”式标题；西方人名音译（尤里·格雷戈罗维奇），绰号半译（Cpt. Picklesworth→上尉匹克尔斯沃斯）；digo321、Vechs、Etho 等作者与知名玩家名原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
