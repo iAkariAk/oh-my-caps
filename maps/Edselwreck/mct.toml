@@ -1,0 +1,65 @@
+name = "Edselwreck"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Edselwreck"
+    description = '''
+“Hello world! It is I, Edsel! The richest kid on earth. After laboring on this project for so long, I am finally proud to release it to you all! This map is the greatest you will ever see, created by the greatest people from across time and space. With well over 40+ custom items and enemies to challenge you, get ready for an adventure that you will not soon forget!
+
+And if you manage to get to me… you are in for a special surprise!
+(Ignore any allegations that I have stolen content or abused the build team)” - Edsel
+
+---
+
+As Edsel claims, this map is filled to the brim with Cartographer enemies and items. It is a chaotic experience that will be the weirdest CTM map you will ever play, mostly.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/edselwreck"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 全图基调是元叙事恶搞与自嘲式吐槽：对白用短句口语，保留角色玩梗、阴阳怪气和打破第四面墙的玩笑；脏话沿用原文的掩码感，译作「X的」「该死的」一类，不放大尺度。
+- 人称贴近中文习惯：NPC 对玩家称「你」，牧师、学者等正式角色用「您」；自称直接说「我是某某」或省略主语，不逐字译「我，某某」。
+- 专名统一采用中文社区通行译名（见 terms.json）；附魔与词缀用二到四字短名（Starfall→星陨、Frostbite→霜咬），等级保留罗马数字。
+- Cartographer 技术手册用简洁说明文与第二人称祈使句，固定术语：enchantment→附魔、Augment→强化、trait→特性、spawner→刷怪笼、Mob Essence→怪物精华、Boon→庇佑、Lapis→青金石、Wool→羊毛。
+- 诗歌、引语保留引号与「——署名」格式；省略号用「……」，破折号用「——」，统一全角标点，句末不留半角空格。
+- 数值与格式原样保留（+10%、0:30、II 等），但 Damage、Scaling 等可见标签译成中文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
