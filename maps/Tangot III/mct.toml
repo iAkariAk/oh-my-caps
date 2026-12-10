@@ -1,0 +1,56 @@
+name = "Tangot III"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Tangot III"
+    description = "Diversity 系列风格的仿制地图（Minecraft 1.16.5）。由大厅串联 Survival、Trivia、Escape、Parkour、Dropper、Puzzle、Labyrinthian、Arena、Adventure、Boss Battle 等分支，收集羊毛并完成纪念像，另含“病毒”剧情与凋灵 Boss 战。"
+    authors = ["andreaadimaa_"]
+    source = "https://www.ctmmaps.com/map/tangot_iii"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 语气：2010 年代 Minecraft 小游戏地图的少年口吻，爱吐槽、爱吹牛、爱装狠；用短句和大白话，禁止书面腔、翻译腔、敬语。
+- 人称：一律用“你”称呼玩家，NPC 自称“我”，同伴对话用“我们”；说话人前缀保留尖括号，如 <我>、<凋灵>、<问答分支>、<Lost_Andreaz08>，台词前用全角冒号“：”。
+- 喊话处理：原文全大写的咆哮（凋灵、病毒、任务提示）译成短促有力、多感叹号的句子，用“！”显气势，不照搬大写、不逐词硬翻。
+- 告示牌与书页：逐行翻译、行数一一对应，每行控制在 8 个汉字以内（如 Every level / has a start / button! → 每一关 / 都有 / 开始按钮！）；箭头、括号、#、√、✔、<3 等符号原样保留，数学题数字不动。
+- 术语与专名：分支名统一（Survival 生存、Trivia 问答、Escape 逃脱、Parkour 跑酷、Dropper 坠落、Puzzle 解谜、Labyrinthian 迷宫、Arena 竞技场、Boss Battle Boss 战、Hub 大厅）；难度用 简单/普通/困难；玩家名、命令、资源 ID、物品 ID 一律不译。
+- 粗口软化：screw you、F my spacebar 之类译成“去你的”“我的空格键完了”一类中文吐槽，保留情绪、去掉脏字与谐音脏词。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
