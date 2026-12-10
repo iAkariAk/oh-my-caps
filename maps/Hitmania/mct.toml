@@ -1,0 +1,59 @@
+name = "Hitmania"
+data_version = 4435
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Hitmania"
+    description = '''
+In this adventure mode CTM you'll face 29 enemies in 5 areas, dodge their custom skills, kill them before being hugged to death and preserve the only heart in your health bar. All that while trying to get the fastest completion time possible ! Customize your run with 2 difficulty settings, 6 optional challenges and a randomizer so you can make the map as easy/hard as you want. (includes a run timer for speedruns)
+
+Includes 2 optional achievements for the most dedicated or skilled players.
+'''
+    authors = ["Sandurs", "Hectopascal"]
+    source = "https://www.ctmmaps.com/map/hitmania"
+    minecraft_version = "1.21.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，游戏内提示与按钮用短句，语气轻松、带点嘴炮和自嘲，保留原文的玩笑梗（如 git gud、cowardice license、把难度当花钱买的挑战）意译成中文里同等俏皮的说法，不逐字硬翻。
+- 界面与属性行统一「标签：数值」格式，一律用全角冒号与全角括号；保留 ❤ ⚔ ⛨ ✥ 🏃 ⁂ ⌚ ⦿ ⦾ ᛤ ☀ ★ 等图标及其前后空格，不改动 § 与颜色字段。
+- 专名按 terms.json 统一：区域、怪物、装备、挑战、NPC 全部沿用同一译名；作者名、玩家名、Discord／链接、命令与资源 ID 一律不译。
+- 怪物与技能名偏好短促有力的意译（如 Hugging Fish→拥抱鱼、Corrupted body→腐化躯体），首领级与普通杂兵的语气区分开；成段说明（规则、致谢、挑战描述）用简洁书面语。
+- 刷怪笼调节器相关文本按社区习惯用词：spawner→刷怪笼、priming→预热、Mob Cap→生物上限、SpawnPotentials／ID 保留原文。
+- 死亡嘲讽、成就祝贺一类短句用口语化中文，宁可重写也不留翻译腔；行内换行 \n 的位置按中文语序重新安排，不沿用英文断行。'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
