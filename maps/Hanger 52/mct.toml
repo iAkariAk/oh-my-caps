@@ -1,0 +1,62 @@
+name = "Hanger 52"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Hanger 52"
+    description = '''
+With A Little Help From...
+Jack Spero | Dylanamite | Compsogbrickus | Nava
+Biw | Fornan_II | Ty | Cooley Brekka
+ShadowVisions | WonderSim | PearUhDox | LeMicro
+KVT | Gizmo | Vehudur | Caecilleus
+'''
+    authors = ["BSM", "co"]
+    source = "https://www.ctmmaps.com/map/hanger_52"
+    minecraft_version = "1.16.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；英文整句必须译出，不留半句原文。
+- 档案体裁：标题与字段沿用「维度威胁 062 / 代号：/ 威胁等级：/ 遭遇报告编号：」格式，保留编号、冒号与原有换行；叙述冷峻克制，像内部机密报告。
+- 实体代号意译（Cervidae→鹿科、Corvid→鸦科、Baseball→棒球、Ringmaster→马戏团长、Wildcard→万能牌、Firebunny→火兔、Flashlight→手电筒）；机构用基金会、管理局，MEKHANE→梅卡涅，Albion→阿尔比昂。
+- 物品名按「材质/气质＋器型」意译，四到七字，不加标点；稀有度「X Epic」译作「X色史诗」。
+- 告示牌四行整体重排、每行长度均衡、优先填满前排，不逐词硬译；彩蛋与玩笑（Among Us、brrr、sus 等）用中文网络语感保留笑点。
+- 属性行沿用原版译名与排版：When in main hand→主手持有：、Attack Damage→攻击伤害、Attack Speed→攻击速度、Armor→护甲，数值与前导空格保持不变。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
