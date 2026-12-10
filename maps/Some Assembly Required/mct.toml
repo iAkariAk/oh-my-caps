@@ -1,0 +1,65 @@
+name = "Some Assembly Required"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Some Assembly Required"
+    description = '''
+Quickfire #19 features themed areas made by different mapmakers in only 75 min! Part of the monument has been completed already. Do you have what it takes to finish the rest?
+
+Mapmakers: 128_NyKi, BentleyCooper, bob5768, Codzilla, Enshano, Eris, Ethanxmb, Forite, GavstarB, Gizmo, GunterXR, KVT, Kunii, Mr. Oops, saihoku_hiroppi, sw3aterCS, WillSylvie, Zucth
+
+Event Coordinator: 14er
+Compiler: Kunii
+
+Note: Please note that while this map has been semi-balanced through intuition of things like spawner density, it has *not* been playtested, nor has there been any quality control done on spawners placed by each of the mapmakers for their areas. QF19 is almost certainly unbalanced as a result. Good luck!!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/some_assembly_required"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，面向玩家口语化，祈使句简短直接，不用书面腔与翻译腔。
+- 物品、怪物与区域名以 4–8 字意译为主；传说与精英装备用“之”字结构（深渊切割者、矿工荣光、大小遗迹之剑）。
+- CTM 术语统一：Wool→羊毛、Monument→纪念碑、Area→第 N 区、Intersection→交汇区、Theme→主题、Builder/By→作者。
+- 告示牌逐行翻译，每行不超过 10 个汉字，保留原行数与箭头、符号行；同一块牌子上的句子连读要通顺。
+- 作者吐槽、双关和“Thou shalt”式戏仿用轻松口吻意译，优先保住笑点而非字面。
+- Quickfire、玩家名与资源 ID 保留原文；地图名译作《尚需组装》。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文自然通顺，符合中文玩家的表达习惯，避免直译腔；同一名称在不同条目中保持一致；告示牌与物品名控制长度，不要无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
