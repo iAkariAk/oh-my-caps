@@ -1,0 +1,62 @@
+name = "Lacuna Sanctum"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Lacuna Sanctum"
+    description = '''
+Floating among the gentle pearly clouds in a crimson sky is Lacuna Cathedral. You are the first person to explore this cathedral's halls in years. This is its big chance and it is going to give it all it's got. It has spent a long time brooding and making sure almost all spawners are secreted, all treasures are stashed away, and all passages are obscured. Now an opening has given it the opportunity to strut its hour.
+
+The map features some experimental features to shake things up a bit. An experimental health system in combination with permanent health upgrades and a death system where your items are taxed when you die.
+
+The map is quite long for a jam map. I spent 95 hours across 10 cherry-picked days to bring you this gargantuan jam map. It sits in an awkward spot where I can't decide if it will become a mini or full Untold Stories map. The map has been thoroughly untested, so it might contain issues. I will update the map in the future.
+'''
+    authors = ["renderXR"]
+    source = "https://www.ctmmaps.com/map/lacuna_sanctum"
+    minecraft_version = "1.21.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，第二人称「你」；物品说明、系统提示简短直接，多用动词开头的短句。
+- 题材为赤色天空与乳白云海之间的废弃大教堂：碑文、成书、致谢用克制庄重的叙述语调，带宗教废墟的静谧与压迫感，避免翻译腔。
+- 作者的吐槽、彩蛋与调试告示保留自嘲式幽默和口语节奏（可带「吧、嘛、啊」），不搬用网络流行梗。
+- 刷怪点与怪物名用「属性＋本体」紧凑命名（快速恶魂、持斧凋灵骷髅、强化僵尸），不加「的」；层级用全角括号（微／小／中／大／巨、长距）。
+- 被世界侵蚀的碑文按原文缺损位置在中文里对应留空（如「在我 们神圣」「瑟 瑟发 抖」），保持四行告示的断行与破碎感。
+- 唱片、物品与方块名沿用 Minecraft 官方中文译名（Pigstep→猪灵步、Creator→创世者、Otherside→彼岸、Turtle Helmet→海龟壳）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
