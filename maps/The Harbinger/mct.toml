@@ -1,0 +1,58 @@
+name = "The Harbinger"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Harbinger"
+    description = '''
+In a world ravaged by a mysterious demon, only shards of a civilisation that was driven underground remain.
+'''
+    authors = ["Eris"]
+    source = "https://www.ctmmaps.com/map/the_harbinger"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为 1.15.2 CTM 羊毛纪念碑地牢：奇幻废墟、恶魔「凶兆使者」的旁白，夹杂冷幽默与流行文化彩蛋。
+- 说明、嘲讽与按钮提示用「你」；书籍、碑文与传说用第三人称书面语，庄重凝练。
+- 告示牌逐行短句，每行不超过 9 个全角字，按意群断行；箭头与装饰符号保留原样。
+- 提示语口语化、简短，保留原文的俏皮感（「！」「:)」「xoxo」等）。
+- 术语统一：Emerald=绿宝石，Wool=羊毛，Monument=纪念碑，Intersection=十字路口；套装用「贝尔德罗斯之刃 I」式并保留罗马数字。
+- 原版方块、生物与物品采用官方简中译名（苦力怕、凋灵骷髅、鞘翅、金块等）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
