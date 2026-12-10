@@ -1,0 +1,59 @@
+name = "The Construct"
+data_version = 184
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Construct"
+    description = '''
+        以 NEXIO 研究设施为舞台的 CTM 地图：在实验室、矿井与训练场之间探索，
+        破解各类生物实验装置，收集羊毛并完成纪念碑。
+    '''
+    authors = ["Myren"]
+    source = "https://www.ctmmaps.com/map/the_construct"
+    minecraft_version = "1.9.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+        - 题材为实验室／研究设施风格的 CTM：说明文字冷静克制，带一点研究所式的冷幽默；道格的信件用第一人称口语，语气随和、略带自嘲。
+        - 告示牌逐行翻译，保持 4 行结构与原文断行位置，单行不超过 10 个全角字符；箭头 ← → 原样保留。
+        - 物品名用短名（精英靴子、骑手胸甲、实体上限填充物），lore 行以属性名词或动词开头，不加句末句号。
+        - 机制说明统一使用 Minecraft 中文社区术语：刷怪笼、刷怪蛋、重生点、抗性、荆棘、抢夺、游戏刻；命令关键字与 NBT 原样保留。
+        - 人称统一用「你」，不用「您」；信件中第一人称为「我」。
+        - 专名固定：NEXIO 保留大写，人名音译（道格、特拉沃克、阿尔波洛、通诺斯），地名意译（纪念碑、菌丝矿井、岁月之谷、生成器工坊）。
+    '''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；告示牌按原文分行逐行翻译，不得合并或拆分条目。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
