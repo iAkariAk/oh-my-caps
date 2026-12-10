@@ -1,0 +1,62 @@
+name = "Starting from the Bottom"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "从底层爬起"
+    description = '''
+由 KVT、Mowse 与 Cake 汇编
+
+建筑名单：Nebuletta UserOwO Sandurs bigMoma89 Cake KVT Gizmo CobaltClaws Enderayo Pruneau DINOCREATOR boneruck Phoraxe Mowse Hectopascal Codzilla mandamelon 6_Black_Bird_6 SlimeKing77777
+
+这是热门地图活动 CYCLER 的又一场混乱盛会！参与者被分到 13 座地牢和一座纪念碑，但每 20 分钟就得换一块区域继续干活！我们准备了不少有趣的主题和阴险的设计！汇编时几乎没做平衡调整，但加了大量提升体验的功能，比如 Izolatt 墓碑、ZAT、Chud 传送器、攻击距离、更好的掉落等等！
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/starting_from_the_bottom"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体是轻松搞怪的 CTM 冒险地图，区域名、成就名、玩笑文本保留原作的不正经与网络迷因感，用口语化中文，拒绝书面腔。
+- 数据包 UI 与命令反馈用简短直接的中文：动词前置（已启用、已取消、点击复制），省略客套，技术名词照搬（ID、SpawnPotentials、execute if/unless 不译）。
+- 怪物标签统一「类别 | 名称」体例：Fodder→炮灰、Ranged→远程、Foe→精英，名称用官方中文译名；括号内的武器、血量、状态译作「（剑）（低血量）」。
+- 区域标题保持原有分行与气势，短句意译；Checkpoint→检查点、Area→区域、Monument→纪念碑、Teleporter→传送器，编号格式保留「#」。
+- 专名与道具名全文统一，双关和梗优先意译（如 Toggle Alzheimer's Mode→切换健忘模式），脏话用同等强度的中文口语表达，不逐字直译。
+- 保留全部符号、颜色、占位符与换行：❤ ⚔ ⌚ ⁂ ᛤ ⦿ ⦾ ᛙ ☀ ⚙ ✨ 等原样不动，$(name)、$(id)、@p 等占位符不得改写。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
