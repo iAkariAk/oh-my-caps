@@ -1,0 +1,59 @@
+name = "Build Wars- Rebuilt"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Build Wars: Rebuilt"
+    description = '''
+In Build Wars, I (Sandurs) face off against a member of CTMC (from the CTMC community Discord) in a 1vs1 Build Battle where we build a CTM area.
+After the build battle i compile the map into a playable 16 wooler.
+'''
+    authors = ["Sandurs", "The CTMC"]
+    source = "https://www.ctmmaps.com/map/build_wars_rebuilt"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与生硬直译。
+- 日志采用第一人称叙事，按作者区分口吻：探险家米卡严谨克制、略带自嘲；研究员奥诺斯傲慢狂热、爱用感叹与自夸；药剂师阿尔芬质朴热情、口语化；引用台词保留引号“”。
+- 区域名、物品名与怪物名优先意译，讲究气势与风味，宁可简洁有力；人名音译并从简，东方 Project、《八方旅人》、原神等作品角色沿用官方中文译名。
+- 界面标签、检查点、宝箱等级、传送提示等短文本用简洁名词短语，不加句号；正文用全角标点。
+- 数值与属性行保留加号、数字及原排版空格（如“+2 护甲”“ 5 攻击伤害”）；药水与附魔效果沿用原版译名（迅捷、抗性、力量、再生、急迫、抗火、水下呼吸、伤害吸收）。
+- 告示牌与悬浮字先通读整句再按原行数重新断行，每行约 6–10 个汉字，避免行首标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
