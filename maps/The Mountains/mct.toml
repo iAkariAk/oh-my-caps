@@ -1,0 +1,58 @@
+name = "The Mountains"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Mountains"
+    description = '''
+Work your way through caves filled with spiders, lava pyramids, conquer forts and hats (Yes, hats.), overcome the mightiest of monsters, face your fears! In this map you'll be required to manage your resources well. There are also quite a few mobs. Prepare!
+Trailer: https://www.youtube.com/watch?v=L3o9NzGU2QU
+'''
+    authors = ["Csillagvihar"]
+    source = "https://www.ctmmaps.com/map/the_mountains"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、俏皮带吐槽，保留原文的恶搞与自嘲；提示语短促，成段说明可略长但不用书面腔。
+- 告示牌、指示牌多用 2–6 字短语，箭头与边框符号（---->、<----、====、||、/\）原样保留，不改 ASCII 布局。
+- 区域与关卡名意译为有画面感的短名：Lake of Despair→绝望之湖、Timeless Volcano→永恒火山、Castle of Tears→泪之城堡、Cross o' Roads→十字路口、Well of Death→死亡之井。
+- 流行文化梗保留可辨认的专名：Stargate SG-1 人物用中文惯用译名（杰克·奥尼尔、提尔克、萨曼莎·卡特、丹尼尔·杰克逊、弗雷泽医生、哈蒙德将军）；Eiffel 65 及歌曲无意义音节保留原文。
+- 物品与怪物名简洁游戏化，夸张修饰照译（Ultra Super Mega Awesome→究极超级无敌酷炫）；"lvl. X" 统一写作 "X级"。
+- 人称用「你」，语气词（啊、啦、呢、吧）适量；惊叹句保留多叹号与拉长音的效果。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
