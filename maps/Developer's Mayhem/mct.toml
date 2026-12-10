@@ -1,0 +1,58 @@
+name = "Developer's Mayhem"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Developer's Mayhem"
+    description = '''
+Get into a corrupted world created by the Developer, or rather, glitched. Unravel the strange reality you find yourself in as you search for the 4 objectives in a CTM that, despite being linear, strives to give a sense of freedom.
+'''
+    authors = ["AlejandroBek"]
+    source = "https://www.ctmmaps.com/map/developers_mayhem"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 现代汉语，语气贴近玩家口语；物品说明、告示牌短句用简短有力的表达，不加敬语与书面腔。
+- 主题是「代码／系统崩坏」的元游戏：Glitched 一律作「乱码」，与代码、解密相关的比喻保留而不替换成奇幻词汇。
+- 「开发者」是愤懑、崩溃、爆粗口的中二反派，台词用短句、重复与破折号还原其失控感，不弱化为礼貌抗议。
+- 冒险日志为第一人称旁白，用书面但克制的叙述语气，保留原文的错别字与乱码字符（如 mistak3~、he@3~&e）。
+- 数字、百分比、指令（/trigger …）原样保留，中英文之间按中文习惯加空格（如「区域 3」「1.21.11 版本」）。
+- 专名全文统一：EldenCraft→艾尔登工艺、Capital→王都、Zone→区域、Decryptor Chip→解密芯片。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
