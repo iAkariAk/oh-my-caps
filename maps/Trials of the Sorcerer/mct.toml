@@ -1,0 +1,70 @@
+name = "Trials of the Sorcerer"
+data_version = 3337
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Trials of the Sorcerer"
+    description = '''
+Summoned as a desperate cry for help from a broken world, you must set out on a perilous journey to uncover the many mysteries of this land and save who remains.
+
+A combat focused challenging open world CTM featuring a large variety of custom loot, and many relentless enemies. To stand a chance, you'll need to find synergies and builds which best suit your playstyle to gain strength.
+
+Full Credits:
+Lead Map Makers - Compsogbrickus, Gizmo
+Map Makers - Quillver, Matoreichon, Forite, Mr. Speech
+Textures & Art Help - Compsogbrickus, RockNRed, xKosmic
+Music Composers - Eniah, Quillver
+Story & Lore - Gizmo, Compsogbrickus
+Mechanics & Mechanic Help - Gizmo, Compsogbrickus, PearUhDox, RenderXR, CooleyBrekka, RockNRed, Codzilla, Godlander, 14er, Crowdford
+Tools & Datapacks Used - Cartographer, Bow Attributes, D.I.E.S, Suso Nats, BSE, Mason, Legacy Food, 14erEdit, FAWE, Mcstacker, Amulet, Voxel Sniper, Misode Worldgen Generator, Player Skin Models, RNG Datapack
+Beta Testers - Quillver, Tris & Rhino, NyKi, RockNRed, PearUhDox, Sequex, Cango & Orian, Mowse & Jake, Spooxie, Krys
+'''
+    authors = ["Compsogbrickus", "Gizmo"]
+    source = "https://www.ctmmaps.com/map/trials_of_the_sorcerer"
+    minecraft_version = "1.19.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，暗黑奇幻 CTM 基调：剧情、书页、NPC 对话保持文学性与人物语气（卡莱伊斯文雅耐心、吉尔伯特粗鲁、玛德琳温和庄重），机制说明则用准确简洁的客观表述。
+- 机制/物品描述以“使用者/持有者/佩戴者”为主语；直接对玩家说明时用“你”，不使用“您”。
+- 物品名、附魔名、状态名力求简短（多为 2–4 字）：附魔以动词或名词短语命名（涌刺、灼封、霜咬），状态名一律二字（流血、眩晕、破防）。
+- UI 提示语用短句祈使式，不加主语；数值、单位、百分比与括号保持原样（+20% 速度、3 秒、2.5 点伤害）。
+- 专名音译从简（卡莱伊斯、蕾妮莉亚、维特拉），地名与组织名意译（扭曲城、死根丛林、烈焰骑士团）；“巫师”指玩家本人。
+- 不用“它/他”指代玩家；句末统一全角句号，破折号用“——”，引号用中文双引号“”。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
