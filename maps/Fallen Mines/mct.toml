@@ -1,0 +1,56 @@
+name = "Fallen Mines"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fallen Mines"
+    description = '''
+Explore the underground outpost made by an ancient civilization. Go deep underground to find never before seen types of stone, crazy monsters, treasures, and so much more. This map uses the 1.3-1.6 mapping features, making for an experience unlike vanilla.
+'''
+    authors = ["masterzminer"]
+    source = "https://www.ctmmaps.com/map/fallen_mines"
+    minecraft_version = "1.7.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 这是一张 2013 年风格的搞笑向 CTM 地图，告示牌充满玩笑、吐槽和故意写错的英文。译文必须同样俏皮口语化，绝不正经直译，原文的梗尽量换成中文能懂的梗。
+- 告示牌按原分行逐行翻译，每行控制在 10 个汉字以内，单行省略主语也无妨，上下行连读要通顺；书页按段落翻译，保持矿工日志的粗粝口语感。
+- 物品与装备名从简（2–5 字），意译优先于音译，保留"之"字结构以显古旧感；后缀等级写作"等级2/等级3"。
+- 玩家与作者名一律不译（masterzminer、SethBling、Dinnerbone、Herobrine、Jeff、George、Larry、Etho、AMLUP）；地名、区域名、头衔意译。
+- 全半角与标点跟随中文习惯：省略号用"……"、感叹号不堆叠；原文的"!!!!!"保留为"！！"或"!!!!!"一处即可。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
