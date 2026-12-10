@@ -1,0 +1,65 @@
+name = "The Good Old Days"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Good Old Days"
+    description = '''
+The CTM Community proudly presents 3-Hour Miracle #24...
+
+The Good Old Days
+
+This map is an event style map built by the CTM Community, it is the 24th map in the 3-Hour Miracle collection where 20 mapmakers build a map in 2 waves of 3 hours! This time it was different, the mapmakers had an island template to build on with 6 separate themes!
+
+This map features beta Minecraft textures, custom mechanics, a shop, teleporters, Mowse's Death Datapack, RenderXR's Legacy Food Datapack, and a whole lot of secrets!
+
+This is my (Narfu) first time compiling a map so please let me know how it plays! Thank you so much to the CTMC (you know who you are) for helping me learn mapmaking and datapacks, I could not have done it without you! <3
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/the_good_old_days"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 主题是 Beta 怀旧与社区派对：老玩家口吻，玩笑、吐槽和彩蛋保持俏皮，读起来像中文玩家随手写的，不解释梗。
+- 告示牌按原有分行逐行翻译，每行短促口语；成书、日志保持文学性与年代感，长句可自然重组。
+- 怪物与物品用中文社区惯用译名（Zombie→僵尸、Creeper→苦力怕、Wither Skeleton→凋灵骷髅、Netherite Sword→下界合金剑），自造怪物名按“形象+职能”意译（Tar Chucker→焦油投手、Raveyard→狂欢墓园）。
+- 只改可见文字：JSON 字段、颜色、§ 码、符号装饰（• ➤ ✨ ⁂ 等）、资源 ID、玩家 ID、命令、计分板名一律原样保留。
+- 专名全文统一，见 terms.json：Monument→纪念碑、Wool→羊毛、Checkpoint→检查点、3-Hour Miracle→三小时奇迹。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体、怪物名、地名在全书保持译名一致；告示牌与书页不得合并或拆分行；不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
