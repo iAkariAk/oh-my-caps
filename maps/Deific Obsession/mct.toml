@@ -1,0 +1,59 @@
+name = "Deific Obsession"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Deific Obsession"
+    description = '''
+Deific Obsession is a vanilla style 16 wool CTM with a heavy emphasis on the story.
+
+Warning: Some of the dialogue and written books in the map can be uncomfortable to read. This map was made with an age rating of 13+ in mind.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/deific_obsession"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 体裁为剧情向 CTM：叙述用第二人称「你」，语气悬疑而不安；角色对话用「名字：台词」，冒号统一为全角，原文半角标点一律改全角。
+- 阿伽佩（Agape）俏皮甜腻、任性黏人，句尾拖音保留为「～」，爱提披萨；游侠（Rogue）口语化、带粗口感叹（Frick、HOLY HELL 等译为「见鬼」「老天」级别的中文口语）；变化魔王（Demon King of Change）庄重、富有哲理，多用「终结」「新生」「停滞」等词。
+- 奇幻神话语体，但保留现代生活口语（披萨、约会经历、18+ 等梗照直译，不文绉绉）。
+- 成书页保留原有分页与段落换行，`\n` 的位置与数量尽量不变；过宽的单行按全角宽度重排，行首不出现标点。
+- 机制名词用中文社区通行译法：Spawner→刷怪笼、Lock→锁、Sage→贤者、Trial→试炼、Monument→纪念碑、loot chest→战利品箱；The End 作概念时译「终焉」，不作「末地」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
