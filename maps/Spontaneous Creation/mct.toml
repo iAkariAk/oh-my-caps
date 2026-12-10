@@ -1,0 +1,57 @@
+name = "Spontaneous Creation"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Spontaneous Creation"
+    description = '''
+When 1.20.5 isn’t coming out and RC4 seems so far away… SlimeKing77777 satisfies his boredom by creating a CTM map in 1.20.2! In less than a month no less! Explore the map makers Spontaneous Creation starting from the esoteric and random to eventually a grounded theme. But be warned, a powerful thief lurks within the dream…\
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/spontaneous_creation"
+    minecraft_version = "1.20.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；界面与提示用短句，少用“的”字堆叠与被动式。
+- 机制与数值文案统一格式：属性写“+4 生命上限”“-1.5 攻击伤害”“+20% 攻击速度”，数值与单位紧跟，保留原百分号与括号。
+- 技能、状态、附魔、诅咒名称意译且从简（Bleeding→流血、Shattering→碎裂诅咒、Second Wind→重振），专名按 terms.json 全文统一。
+- 剧情、成书、告示牌保留原作轻松诙谐、带梗的语调；对话用中文引号与语气词，不写成书面报告腔。
+- 保留原文的颜色、表情符号、装饰线（----、-=）、缩进空格与换行意图，仅按中文阅读习惯重排过长的成书行。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
