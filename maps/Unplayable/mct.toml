@@ -1,0 +1,70 @@
+name = "Unplayable"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Unplayable"
+    description = '''
+Welcome to the End as you have never seen it before! Filled with pain, despair and lots of bedrock. Featuring a series of nigh impossible challenges that start with the dragon fight (using wooden tools and leather armor) and only get tougher from there.
+
+You probably won't beat this map, but lets see how far you get...
+
+Notes:
+This map is intended as a compilation of the worst, most evil mapmaking ideas I have encountered during my time in the CTMC. It is heavily inspired by the maps 'Unconquerable' and 'Undefeatable', although with slightly better aesthetics than boring bedrock cubes (I hope). Each area is supposed to encourage tactical thinking and utilisation of game knowledge, because running in blind will get you killed.
+
+The map is built with multiplayer compatibility in mind. Both a hardcore and non-hardcore version of the map are given in the download.
+
+Warnings:
+Due to the large numbers of entities and spawners in certain areas, the map may cause fairly severe lag on weaker computers. It is recommended to turn particles off.
+
+It is recommended to set allow-flight=true in server.properties as otherwise players may be kicked for flying during a part of the black wool dungeon
+'''
+    authors = ["GavstarB"]
+    source = "https://www.ctmmaps.com/map/unplayable"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文、第二人称口语化；告示牌与提示用短句，保留原作者毒舌、自嘲与 ":D" ">:D" 一类表情，不端正文腔。
+- 怪物名取「特征+本体」的短词结构（Weakening Skeleton → 虚弱骷髅、Drop Creeper → 坠落苦力怕），控制在 6 字内以便读条与记分板。
+- 物品名、成就名短促有力（2–6 字），双关尽量保留（Totem of Dying → 将死图腾、Your Wool is in Another Castle! → 你的羊毛在另一座城堡！）。
+- 规则、信息、商店类文本用条目式指令口吻（不得、可以、请），一句一事，避免长定语。
+- 书名与正文（Scholarly Text）用略带做作的书面语，配合「深奥哲理」的反讽语气。
+- 社区人名与地图标题（VB、Vex Bad、14er、Cooley、RenderXR、GalacticAC、sw3aterCS、GavstarB、Unplayable、Unconquerable、Undefeatable、Infernal Sky II）保留原文，不音译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；告示牌按整句重排，勿逐行直译；专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
