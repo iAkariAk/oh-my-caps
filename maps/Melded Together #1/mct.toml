@@ -1,0 +1,58 @@
+name = "Melded Together #1"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Melded Together #1"
+    description = '''
+Enter a world created by the areas made by the CTMC for the CTM Maker #2 and #3 events! Break spawners to get supplies along with Amethyst which can be used to buy powerful gear from the mysterious(?) Aeons of the Night who oppose a unique terror that should not be. Can you complete the monument and take down the horror at the far edge of reality?
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/melded_together_1"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；本作是 CTM 地图的剧情与 UI 混合文本。
+- NPC 对话口语、温和，用“你”称呼玩家；四位 Aeon 互称“我们”，对玩家称“凡人”（mortal）；旁白用第二人称叙述。
+- 恐怖实体与终局低语用短句、断句与省略号制造压迫感，对应原文全大写时不给中文加叹号堆砌。
+- UI、物品说明、刷怪笼面板等功能文本简洁动词化（使用、装备、丢弃、开启），告示牌逐行翻译并控制每行长度。
+- 专名全文统一：Aeon→永恒者，Will of X→X之遗志，Servitor of X→X之仆从，Wisp→幽魂，Phantom→幻影，Dusk/Dawn/Midnight→暮色/曙光/午夜，Ashen→烬灰，Lesser/Greater→次级/强化。
+- 原版生物、物品、附魔用官方中文译名；歌曲与作品名按中文常用译名，保留 ♪ 标题 - 作品 ♪ 格式。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
