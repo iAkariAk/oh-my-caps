@@ -1,0 +1,58 @@
+name = "Subterranean Blast"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Subterranean Blast"
+    description = '''
+In a cold frigid winter, a fireplace burns brightly. It warms a shivering soul who resides in a bucket. However, that soul still shivers in the cold. To this end, you must find the Reactors and install them into the Monument to bring more heat. However, the Reactors are hidden deep beneath the earth in climates much more warm.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/subterranean_blast"
+    version = "1.0"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然、带点俏皮与吐槽感，避免翻译腔；琪丝美的台词与开发者笔记保留轻松幽默。
+- 术语全图统一：Reactor→反应堆、Monument→纪念碑、Boon→恩惠、Affliction→异常状态、Colossus→巨像、Mimic→宝箱怪、Cache→物资箱、Shade→幽影。
+- 东方 Project 人名采用中文社区通行译名（琪丝美、灵乌路空、山女、帕露西、铃仙、灵梦、萃香、恋恋、古明地觉）。
+- 数据包机制说明用陈述句、不加多余感叹号；状态与附魔名控制在 2–5 字；数值、罗马数字等级与单位按原文保留。
+- 可选音乐条目统一为「可选音乐：作品 - 曲名」，曲名尽量意译；作者名、玩家名、资源 ID 与命令一律不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
