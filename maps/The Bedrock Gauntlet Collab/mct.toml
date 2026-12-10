@@ -1,0 +1,59 @@
+name = "The Bedrock Gauntlet Collab"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Bedrock Gauntlet Collab"
+    description = '''
+A map in a CTMC event where mapmakers were given the task of designing all the areas with the same theme - a bedrock gauntlet. Struggle through a lineup of devious and bedrock-coated areas with a relatively low gear progression in such of the answer to a single question; is there such a thing as too much bedrock?
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/the_bedrock_gauntlet_collab"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图是 CTMC 社区合作 CTM 挑战图：告示牌、标语与商店说明口语化、短促俏皮，保留原图吐槽、自嘲和整活语气；原文全大写标语改译为短句加感叹号，不照搬全大写。
+- 面向玩家的提示统一用第二人称“你”，不用“您”；操作提示以动词开头或“请……”表达。
+- 物品与怪物恶搞名保留双关趣味、简短上口（如 the tickler→挠痒棒、Fire Walk with Me→与我同行于火中）；同一怪物名在刷怪笼挂架、刷怪蛋与聊天提示中译法一致。
+- 作者与玩家 ID（BSM、SlimeKing77777、Chuck3n、sw3atercs 等）原样保留；区域名意译并全文统一（Extinction→灭绝、Sakura Overgrowth→樱花蔓生）；Busta 系列品牌统一音译为“巴斯塔”。
+- 告示牌按整句重排为 4 行，每行不超过 10 个全角字，保留 --->/<--- 箭头与 V 标记；书页与 lore 断行按中文语序重算，不留行首标点。
+- 采用中文社区惯用译法：checkpoint→检查点、loot→战利品、spawner→刷怪笼、Charged Creeper→蓄力苦力怕、Breeze→旋风人、Bogged→沼骸。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
