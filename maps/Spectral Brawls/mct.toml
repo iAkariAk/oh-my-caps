@@ -1,0 +1,58 @@
+name = "Spectral Brawls"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Spectral Brawls"
+    description = '''
+An Ultimate CTM Map by CCTMM created by 8 experienced CCTMM authors. You will explore 9 bizarre areas with vastly different styles, complete monuments, experience a vast number of custom items and monsters, and ultimately have an unforgettable OMG experience.
+'''
+    authors = ["CHS CTM Community"]
+    source = "https://www.ctmmaps.com/map/spectral_brawls"
+    minecraft_version = "1.21.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然、节奏明快，符合中文玩家的阅读习惯，杜绝逐字直译腔。
+- 本图是中文社区 CCTMM 的整活向作品，遍布玩梗、吐槽与夸张感叹：把英文笑点换成中文玩家一听就懂的说法，不硬译、不注释。
+- 物品名 2~6 字、凝练有画面感；法器描述沿用“ : 说明”的行式（保留行首空格与冒号），技能与冷却提示短促有力。
+- 怪物名、区域名以意译四字或简练词组为主，专名从简，全文译名统一（见 terms.json）。
+- 告示牌与成书按原文逐行断句，每行信息完整、长度接近原行，避免中文换行后断词。
+- 附魔与属性用官方中文名（锋利、亡灵杀手、力量、穿透、在主手时等）；数值、§ 颜色代码、占位符、命令、资源 ID、玩家名一律原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；玩梗与吐槽保留原味；专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
