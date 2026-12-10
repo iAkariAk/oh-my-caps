@@ -1,0 +1,59 @@
+name = "Memefire"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Memefire"
+    description = '''
+一堆稀奇古怪的梗图被投进了 2025 年的 Memefire 建图活动，地图作者们尽力以这些梗为灵感做出了各自的区域。之后 cake 和我像躲瘟疫一样避开了这些成果——要不是 slimeking，你们根本见不到 Memefire！谢了，KING！！！
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/memefire"
+    version = "1.0"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，轻松口语化，保留原作的自嘲、玩梗和夸张语气，不添加原文没有的梗。
+- 怪物、道具、区域名一律用 3–8 字短标题，优先译出字面趣味（Long Fingers→长手指），不做事无意义的音译。
+- 告示牌与书页按“四行一格”逐行翻译，单行尽量不超过 16 个全角字符，跨行句子在断行处自然衔接。
+- 数据包界面（Spawner Tweaker）用简洁的软件界面用语：刷怪笼、预热、随机化、注册、批量编辑。
+- 玩家名、命令、资源 ID、计分板名、translate 键与 $(占位符) 一律保留原文。
+- 专名统一：Memefire、P.E.K.K.A、Darude、SlimeKing77777 保留英文；Area Lead→区域负责人，Jockey→骑乘。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文口语习惯，避免直译腔；同一实体在不同条目中保持译名一致；不得整句保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
