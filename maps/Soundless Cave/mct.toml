@@ -1,0 +1,58 @@
+name = "Soundless Cave"
+data_version = 3105
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Soundless Cave"
+    description = '''
+Don't expect any balance from my jam map! I use this jam map as a chance of testing new idea and my new mapping+loot style, heavily relate to 14er and Nyki_128.
+'''
+    authors = ["Zucth"]
+    source = "https://www.ctmmaps.com/map/soundless_cave"
+    minecraft_version = "1.19"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，游戏内工具书与物品说明口吻：短句直述，符合中文阅读习惯，杜绝翻译腔。
+- 游玩指引与彩蛋对话用第二人称"你"并带口语感；敌人技能说明统一用"该敌人/该生物"，附魔与被动说明统一用"使用者/持有者/穿戴者"。
+- 数值格式照原样保留：数字、百分号、计时括号（如 0:05）、斜杠分隔、等级后缀 I/II/III；属性行译作"6.5 攻击伤害""120% 力度"等。
+- 术语统一：Cartographer→制图师，Lexica Cartographia→制图师大典，Lexica→图鉴，Afflictions→折磨，Morbids→亡语，Armament→武装，Skin→表皮，Traits→特性。
+- 硬换行的长段说明按原分行逐行翻译，每行不超过原行显示宽度，且相邻行连读必须通顺为完整句子。
+- 修理站等吐槽文本保留原作俏皮语气，可用语气词与短句，不逐字直译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
