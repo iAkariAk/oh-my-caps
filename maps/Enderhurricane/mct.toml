@@ -1,0 +1,59 @@
+name = "Enderhurricane"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Enderhurricane"
+    description = '''
+Welcome to the Overworld... or rather, what's left of it. The earth is barren, the undead run rampant, and the sun is choked by an endless storm. You might wonder how the world you once knew descended into this nightmare. Now, you awaken deep within forgotten ruins, completely unarmed. Yet, you are the Player. Fight your way through the darkness, return to the surface, and face the storm with your own eyes—an all-devouring cataclysm that threatens to tear the horizon apart...
+
+This map is originally for Bedrock edition, but has also been completely rebuilt and optimized for Java Edition with unique features, so we highly recommend giving this map a try! Hope you all have an absolute blast playing it!
+'''
+    authors = ["Dr_Structure"]
+    source = "https://www.ctmmaps.com/map/enderhurricane"
+    minecraft_version = "1.21.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；剧情、成书与告示牌统一用第二人称“你”，末世废土基调里留一点克制的希望。
+- 剧情文本偏文学性，长句可断成短句；NPC 手记按人物分语气：教徒布道用祈使与感叹，猎人笔记用疲惫的自嘲。
+- 物品 lore 与技能说明走机制化短句：“造成 4 点伤害并施加 3 秒虚弱 I”这类结构，先效果后数值，不堆修饰。
+- 作者吐槽与英语梗（“我不懂中文”告示牌、Tealido 免责声明）保留戏谑口吻，意译不直译。
+- 地图名 Enderhurricane 统一作“终焉风暴”，Pioneer 作“开拓者”，Monument 作“纪念碑”；命令、记分板目标、资源 ID、玩家名一律保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
