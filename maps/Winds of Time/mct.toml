@@ -1,0 +1,58 @@
+name = "Winds of Time"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Winds of Time"
+    description = '''
+After months of work, I’m happy to announce my first full CTM release; Nemesis: Winds of Time! The map puts a modern spin on a classic, linear-branching layout, with sixteen unique areas to explore, as well as a wide variety of custom loot and mobs. It’s a beginner-accessible, multiplayer-friendly map that should (hopefully) be fun for newcomers and veterans alike. Please be sure to let me (Nava on the CTMC discord) know if you have any questions or concerns about the map, and I hope you enjoy it!
+'''
+    authors = ["Nava"]
+    source = "https://www.ctmmaps.com/map/winds_of_time"
+    minecraft_version = "1.14.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，叙述自然口语化，避免翻译腔与欧式长句；英文破折号插入语译成中文短句或分号。
+- 主线为奇幻 CTM 剧情：法师希拉娜以第二人称向"勇者"留言，语气克制、带歉疚与紧迫感；旁白保持沉稳的书面语。
+- 反派与恶魔（低语、噬界者）的台词阴冷、简短、带讥讽，保留省略号制造停顿。
+- 物品名以四到六字简洁直译为主，颜色符号 § 与等级词（优良/稀有/英雄/至尊）逐字保留；怪物名从简，如"Cinderfang"→"烬牙"。
+- 幽默与自嘲处（如"我就是速度""我当矿工已经……"、告示牌玩笑）译得轻快，不加解释性内容。
+- 书页按 12 字/行、14 行/页排版，段落间空行保留，不拆句中词。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
