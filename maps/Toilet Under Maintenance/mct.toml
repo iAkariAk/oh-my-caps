@@ -1,0 +1,60 @@
+name = "Toilet Under Maintenance"
+data_version = 3463
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Toilet Under Maintenance"
+    description = '''
+Your bathroom is dirty and not usable.
+It's up to you to return the 5 objects to your bathroom in order to use the toilet again.
+Explore different types of rooms, find loot, battle custom monsters, collect gold nuggets for custom rewards and many more!
+'''
+    authors = ["Sandurs"]
+    source = "https://www.ctmmaps.com/map/toilet_under_maintenance"
+    minecraft_version = "1.20"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 现代简体中文口语，轻松诙谐，贴合“厕所维修”恶搞冒险题材，避免书面腔和翻译腔。
+- 物品名、成就名短促有力，一般 2–6 个字；保留原文 emoji 与 ❤ ★ ◆ ☠ ✖ 等装饰符及颜色。
+- 告示牌、箭头指示按中文重排为 4 行短句，删去句末标点，避免行首标点，箭头符号原样保留。
+- 对白与提示多用祈使句和“你”，语气像唠叨的房主；不用敬语堆砌。
+- 物品描述为图鉴式短句，句末不加句号；d.i.e.s. 等调试工具文本按界面说明体处理，措辞简洁统一。
+- 专名统一：Borcho→博乔、Charon→卡戎、Froggers→蛙蛙、Sandur_ 等作者名保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
