@@ -1,0 +1,58 @@
+name = "Eclipse"
+data_version = 1139
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Eclipse"
+    description = '''
+They just keep coming! @ShadowVisions and @SunnyVisions have submitted their gorgeous Strawberry Jam submission, Eclipse! The map features custom loot, terrain generation, mobs, and a unique day/night cycle that gives buffs based on the time of day.
+'''
+    authors = ["ShadowVisions", "SunnyVisions"]
+    source = "https://www.ctmmaps.com/map/eclipse"
+    minecraft_version = "1.12"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材是轻松诙谐的奇幻 CTM 地图（1.12，太阳、月亮、中世纪三座山谷），语气俏皮，叙述用第二人称「你」。
+- NPC 对话与作者留言用口语短句，保留吐槽、笑声和颜文字（*哼*、^. ^）；书页与规则说明用平实书面语，不用长定语从句。
+- 物品、怪物、地名按意象直译的史诗奇幻命名：Stellar→星辉、Solcrusher→碎日者、Muddy→泥泞、Leafy→树叶，同一词根全文统一。
+- 告示牌先合并整句再重排为 2–4 行短句，各行宽均衡，行首不出标点，禁止逐行对应直译。
+- 玩家 ID（Tostitokid、ShadowVisions、SunnyVisions、Kabloie259）原样保留；NPC 人名音译，地名与称号意译。
+- 数字用阿拉伯数字；CTM、LAN、WorldPainter、MCEdit、《英雄联盟》等专名按中文习惯书写。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
