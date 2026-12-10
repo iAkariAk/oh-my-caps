@@ -1,0 +1,57 @@
+name = "The Forgotten Lands II"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Forgotten Lands II"
+    description = '''
+The Forgotten Lands II is the second installment of a map series I started a long time ago. I started working on this map all the way back when Minecraft 1.7 came out. I went through many breaks and a few setbacks (my laptop with the map-save got stolen, for example), but after a good few years, its finally done. The Forgotten Lands II is supposed to be a nod to the old-school CTM’s, but with a more modern twist. Expect to find beautiful areas, ranging from small to large, with a good assortment of mobs, ranging from weak to strong, and, of course, expect to enjoy taking on The Forgotten Lands II!
+'''
+    authors = ["Jasper"]
+    source = "https://www.ctmmaps.com/map/the_forgotten_lands_ii"
+    minecraft_version = "1.14.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 本图为 1.14.4 老派 CTM：文本主体是路标区域名、物品名与说明书，语气简洁实用，不用书面腔。
+- 路标每行 2–8 个汉字，只交代区域与方向；区域名与编号统一格式（「X 色核心」「十字路口 N」「N 号牢房」「X 组」）。
+- 说明书保留作者第一人称的亲切口吻，用短句直说规则，标点全角，不逐词直译；数字与拉丁字母两侧留半角空格。
+- 「灵魂之书」内的 NBT 数据表：字段名译为中文并接全角冒号，实体 ID、物品 ID、数值与 base64 数据原样保留。
+- 控制码 § 与颜色字段数量保持不变；不擅自改动数值，也不把数据表译成句子。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
