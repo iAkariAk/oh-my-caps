@@ -1,0 +1,57 @@
+name = "Engulfing Darkness"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Engulfing Darkness"
+    description = '''
+
+'''
+    authors = ["Chipmunk"]
+    source = "https://www.ctmmaps.com/map/engulfing_darkness"
+    minecraft_version = "1.7"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图为 1.7 CTM 探索地图：文本以路牌指引、宝箱与怪物命名、作者自嘲玩笑为主，语气轻松口语，略带恶趣味，不写成书面长定语。
+- 路牌一行对应原文一行，每行控制在 4–6 个全角字内，优先短句与短语；跨行句子先译整句再按语义断行。
+- 区域/建筑名用简洁名词组合（如 Forest of Monstrosities→森林怪物、Sundown Valley→落日谷），不加多余的「的」。
+- 物品名直译且短语化（Granite Trousers→花岗岩护腿、Head of Granite Warrior→花岗岩战士头颅）；颜色用「X色」，等级用「等级 N」，方向指示用「前往」。
+- 派系专名统一音译（Chimarian 奇玛里安、Chimonian 奇莫尼安、Chimodian 奇莫迪安、Chamarian 查玛里安），Vinylian 意译为「黑胶」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
