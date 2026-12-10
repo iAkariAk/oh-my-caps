@@ -1,0 +1,65 @@
+name = "The Void Isle"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Void Isle"
+    description = '''
+This open world CTM offers quite a bit of exploration to be done, but beware the peril that lurks around every corner of this mysterious island...
+
+Features:
+- new custom biomes/weapons/mobs
+- open world CTM
+- medium/high level of difficulty
+- boss battles
+~7 wools to collect
+'''
+    authors = ["Gyrgon"]
+    source = "https://www.ctmmaps.com/map/the_void_isle"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为 1.12.2 开放世界 CTM：奇幻冒险、虚空教团与奥林匹斯神话交织，整体语气古老而带一丝幽默。
+- 物品名与区域名用凝练的四字或短词，带史诗感（Soul Splitting Sabre→裂魂军刀、Monolith of the Void→虚空巨碑、Hellfire→狱火）。
+- 告示牌、商店标签、NPC 称号用简短口语；碎片化短句按可拼接方式译，单行尽量简短，不擅自补全上下文。
+- 成书与剧情文本用书面语、略带古典叙事腔；临终嘱托与船长日志保留省略号节奏，不扩写。
+- 角色语气：宙斯等神祇傲慢夸张，海盗粗野带拖腔，村民朴实话短；玩家统称「你」，日志与遗书用「我」。
+- 颜色码 §、坐标、命令与资源 ID（如 minecraft:coal、Gyrgon22）原样保留；专名统一按 terms.json。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
