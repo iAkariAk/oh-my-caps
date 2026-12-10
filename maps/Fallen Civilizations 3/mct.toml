@@ -1,0 +1,61 @@
+name = "Fallen Civilizations 3"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fallen Civilizations 3"
+    description = '''
+Map includes:
+19 massive areas filled with content to explore, conquer, and loot
+3 Bosses to find and defeat
+Custom items
+Very Hard difficulty scaling
+'''
+    authors = ["Eumeus14"]
+    source = "https://www.ctmmaps.com/map/fallen_civilizations_3"
+    minecraft_version = "1.14.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，叙述口语化；保留原作者的俏皮吐槽与黑色幽默（如 "Oh god run"、"One tanky boi"），用对应的中文轻松说法，不逐字直译。
+- 数值与机制标签固定：Max HP→最大生命值、Base Attack→基础攻击力、Knockback Resistance→击退抗性、Base Armor→基础护甲、Hearts→颗心；数字、单位与换行原样保留。
+- 拉丁语系专名统一意译或半音译：Solitudinem→孤寂城、Sanguis→血洲、Academy Praecantatio→咒法学院、Abruptum→阿布鲁普图姆、Nequam Praeliator→涅夸姆·普雷利亚托、Ragnarok→诸神黄昏。
+- 生物志条目用说明文语气，短句有力；成书页保持页数与页序，断行只在自然句读处分，单行不超过约 12 个汉字。
+- 告示牌先合并整句再排 4 行；机关代号（H1、V7、Ctrl2 等）保留，只译可读的词；玩家提示一律用简洁祈使句。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
