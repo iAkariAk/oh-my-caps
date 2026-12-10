@@ -1,0 +1,57 @@
+name = "Calamity Canyon (Jam Version)"
+data_version = 1139
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Calamity Canyon (Jam Version)"
+    description = '''
+
+'''
+    authors = ["renderXR"]
+    source = "https://www.ctmmaps.com/map/calamity_canyon_jam_version"
+    minecraft_version = "1.12"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 万圣夜惊悚主题的 CTM 地牢探索图：物品名为 2–5 字短名，冷峻中带黑色幽默；刷怪笼、箱子等界面标签用简短的机制说明口吻。
+- 规则书、告示牌与提示文本用平实直白的第二人称祈使句（如“不要离开地图边界”），不堆砌文言。
+- CTM 术语统一：刷怪笼、纪念碑、目标、战利品、配方；地名与套装名统一意译。
+- 玩家名与作者名（RenderXR、WarNev3rChanges、Goldhawk 等）保留原文；被命令用 name= 选中的实体名保留英文，避免机制失效。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
