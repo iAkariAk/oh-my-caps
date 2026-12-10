@@ -1,0 +1,66 @@
+name = "Slopfire"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Slopfire"
+    description = '''
+That's right, we threw a dozen or so mappers onto a server for 90 minutes, and one way or another, they cobbled together some CTM dungeons. 
+
+Are the dungeons playable? 
+Probably.
+
+Are they balanced?
+Absolutely not.
+
+Unlike most Quickfire events, we've let the loot and mobs that mappers were scrambling to place last minute stick around, for a slightly more chaotic experience!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/slopfire"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，短标签优先：面板与物品名多为名词短语，不加句号；完整提示句加句号。
+- 术语固定：Spawner=刷怪笼、Spawner Tweaker=刷怪笼调整器、Area=区域、Monument=纪念碑、Theme=主题、Spawn Potentials=生成潜力、Mob Cap=生物上限、Jockey=骑乘者。
+- 原文符号与数字（❤⚔⌚⁂ᛤ⦿⦾☀ 及分数、秒数）原样保留，只译其旁文字；中英混排留单个半角空格。
+- 怪物变体沿用「怪物 - 变体」格式，变体取短词：默认/远程/坦克/近战斧/高压/大型/中型/低血量/凶悍/蛮兵。
+- 告示牌 4 行按整句重排，箭头 ← → 保留，单行不超过 10 个汉字。
+- 语气：机制说明冷静直接、不啰嗦；彩蛋与区域标题可玩梗但不过度，不添加原文没有的信息。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
