@@ -1,0 +1,58 @@
+name = "Season's Wrath"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Season's Wrath"
+    description = '''
+Featuring 4 seasonal islands, 6 wool dungeons of varying length and some... additions from KVT & Dylanamite, this map is sure to provide hours of fun for all. ...or at least most. Well, maybe some anyway. A few?
+'''
+    authors = ["BSM", "Gizmo"]
+    source = "https://www.ctmmaps.com/map/seasons_wrath"
+    minecraft_version = ""
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 这是一张草莓酱 29 届的四季主题 CTM 地图，作者 BSM 与 Gizmo 常玩冷幽默和自嘲，译文要保留这种调侃语气，不要一本正经。
+- 物品名用两到五字的雅称（如 Cold Longbow→寒冰长弓、Mountain Carver→开山者），颜色与粗体 § 码原样保留，附带的效果行统一为“主手持有时：”“攻击速度”“攻击伤害”“护甲”。
+- 分级统一译作“一阶/二阶/三阶”；四季统一作 冬季/春季/夏季/秋季；区域与地牢名意译且全文一致（往昔遗迹、树根之下、奥术之树、沙之镇、火山深渊、霜覆之墙）。
+- 告示牌与 JSON 文本节点按整句语义拆开翻译，拼接后必须通顺成句；标题、分隔线、箭头等纯符号保持原样不译。
+- 信息页与规则页保留 1) 2) 3) 编号、§0 换行与破折号分隔结构，条目之间用语简洁。
+- 玩家名与作品名（BSM、Giz、Dylanamite、oreo、Strawberry Jam、FAWE）不翻译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
