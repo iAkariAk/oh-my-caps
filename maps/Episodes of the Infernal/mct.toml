@@ -1,0 +1,60 @@
+name = "Episodes of the Infernal"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Episodes of the Infernal"
+    description = '''
+This simple, shortish (6-8 hour) map features a progressive difficulty curve and a focus on varied and exciting gameplay. Veterans will find fast-paced gameplay that gives the player a large range of combat options, whereas newer players will find many different challenges to adapt to and overcome.
+In the map, will journey through 13 distinct areas, facing different enemies in each and discovering powerful custom items, created with Cartographer's Custom Enchantments module. The map also features Cartographer's Death Drop System, which gets you back in the action as quickly as possible!
+While the map should work fine technically in multiplayer, the gameplay works best for 1 player and I definitely would not recommend the map for any more than 2 players.
+'''
+    authors = ["The_Waddler"]
+    source = "https://www.ctmmaps.com/map/episodes_of_the_infernal"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，玩家可见的界面、提示与物品名用短促直白的短语，避免翻译腔与"将会/被"式长句。
+- 附魔名、物品名直译并保留罗马数字等级（Cauterize II → 灼烧 II）；同名前缀分不同等级时，译名主体保持一致。
+- 机制说明用说明体：条件在前（"命中时，……"），少用第二人称，数值、百分比、时长与原文严格对应。
+- 剧情、书页与《制图师指南》正文保持书面语的短句节奏，保留原作的自嘲、幽默与"地狱"的黑暗气质。
+- 术语统一：Boon→恩赐、Curse→诅咒、Enchantment→附魔、Area→区域、Loot→战利品、Cartographer→制图师。
+- 专名统一：Charon→卡戎、Susile→苏西尔；地图作者与玩家账号名（The_Waddler、PearUhDox、RockNRed、McTsts）保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
