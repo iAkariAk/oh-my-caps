@@ -1,0 +1,59 @@
+name = "Last Gift"
+data_version = 2865
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Last Gift"
+    description = '''
+Climb a mountain in this text-based adventure roguelike, defeating monsters and encountering secrets along the way.
+Drawing inspiration from Slay the Spire and CTM: The Card Game, this map is sure to test your tactical skills!
+'''
+    authors = ["CooleyBrekka"]
+    source = "https://www.ctmmaps.com/map/last_gift"
+    minecraft_version = "1.18.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为雪山攀登主题的卡牌式 roguelike（CTM 地图），全程第二人称「你」，语气冷静克制，不煽情。
+- 叙事短句为主，用逗号切分，避免长定语与被动倒装；营造寒意与孤绝感，但不堆砌辞藻。
+- 操作标签统一放在方括号内，2–4 字动词短语且不加句号：「[攀爬]」「[搜刮]」「[离开]」「[结束回合]」。
+- 数值句式统一：「获得 X 点生命/力量/敏捷」「支付 X 肉块，恢复 Y 点生命」「攻击 1 名敌人，造成 X-Y 点伤害」。
+- 物品说明两条轨道：「- 」开头为机制效果，「> 」开头为风味文字，风味文字可用较松散的文学笔调。
+- 专名以意译为主，按形象与气质命名（如 Mountain Hermit→山隐者、Vampiric Flyer→血族飞翼、Reckless Engineer→狂放工程师）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
