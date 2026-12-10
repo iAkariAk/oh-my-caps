@@ -1,0 +1,57 @@
+name = "Dragonscale Caverns"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Dragonscale Caverns"
+    description = '''
+Welcome to Dragonscale Caverns. You, the aspiring dragonslayer have come with big dreams. Good luck! To reach The Dragon, you must first defeat her guardians. Compared to most other ctms, this map focuses much more heavily on combat than survival elements Expect many fights which may not be as straight-forward as they would seem... This 4-6 hour adventure is my love letter to the frenetic click-fest that was old minecraft combat, which I really tried to push its boundaries on what minecraft pve could be.
+'''
+    authors = ["Venefica"]
+    source = "https://www.ctmmaps.com/map/dragonscale_caverns"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 整体为冷峻的奇幻冒险基调：叙述克制、短句为主，描写点到即止，不堆砌辞藻。
+- 首领喊话与村民留言用口语化短句，保留原作的狂妄、戏谑与嘲讽语气，不添加原文没有的信息。
+- 告示牌按整块语义重新断行，单行不超过 10 个全角字符，行首不出现标点，行尾不留多余空格。
+- 区域名以"意译+地形名词"为主（Cavern→洞穴、Fortress→堡垒），人物名从简音译，同一专名在告示牌、物品与对话中保持一致。
+- 装备命名采用"材质或来源+形制"结构（Mythril Helmet→秘银头盔），§ 颜色码位置不变。
+- 幽默与彩蛋（Fkn Noob、MANPANCE、AWP、50 Shades of Grey）保留原梗的荒诞感，可直译玩笑，不加解释。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文须自然通顺、符合中文表达习惯，避免直译腔；同一实体与物品在不同条目中保持译名一致；不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
