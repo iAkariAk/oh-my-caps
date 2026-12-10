@@ -1,0 +1,83 @@
+name = "Final Paradox"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Final Paradox"
+    description = '''
+"There are things beyond the stars that very few can understand.
+Time travel drives you crazy, but the universe requires it." - Thar Kroo
+
+You will find an immersive story and a deep lore, with interesting characters and memorable antagonists, from the imposing conqueror to your faithful companion Koros.
+
+Immerse yourself in the unique experience of Final Paradox.
+
+This map contains amazing scenery, challenging enemies, and unique mechanics. It has more than 40 hours of gameplay that you can enjoy alone or with friends.
+
+Content:
+More than 30 different zones
+Original soundtrack
+Unique mechanics and items
+10 boss fights
+Trailers
+https://www.youtube.com/watch?v=bGSMZeFQkZ4
+
+https://www.youtube.com/watch?v=NYYHnfkOojo
+
+https://www.youtube.com/watch?v=AmjTWdpeuxM
+
+
+Synopsis of the story
+
+In a galaxy far, far away a powerful threat has emerged: The Conqueror, a powerful anti-age that has begun a campaign for the unification of the galaxy, its "noble" purpose of bringing peace has caused a great catastrophe on many planets.
+
+Thar Kroo, a mysterious character, has brought you from the future to resume your mission: Stop the conqueror. For this he will provide you with legendary tools and allies. Your adventure begins here, but you will soon discover that there are no easy decisions and that there are no good or bad, only people with great convictions.
+'''
+    authors = ["DarthVid", "luisb2012"]
+    source = "https://www.ctmmaps.com/map/final_paradox"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，科幻歌剧基调：叙事与独白用短句、有画面感，避免英语式长定语与被动句。
+- 角色口吻分明：皇帝与征服者一党傲慢、命令式短句；格莱沃鲁斯嗜血夸张；科罗斯及回响温和可靠，提示语简洁亲切；商人村民随口、带市井气。
+- 界面文字（动作栏、Boss 栏、成就、物品名与 lore）用名词短语或祈使句，通常不加句末句号；等级写作「Lv.x」，数值与单位保留（秒、格）。
+- 保留原文的 § 颜色码、方括号标签、箭头与进度条符号；强调词的颜色码尽量对应到译文关键词上。
+- 专名按 terms.json 全文统一，地名与关卡名优先意译；对话中的停顿「...」写作「……」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
