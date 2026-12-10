@@ -1,0 +1,58 @@
+name = "Generation"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Generation"
+    description = '''
+Quickfire #15: Generation includes 16 wool areas, a complete map! This Quickfire had most of its themes loaded from a random area name generator. As per usual Quickfire, the map is definitely not 100% balanced, however most of the areas have been reordered to compensate. Natural mobs spawn in areas after Intersection 1. The map features advancements, short cuts, sponge, meaty candy, and more!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/generation"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 现代简体中文、轻松幽默，贴合速建（Quickfire）与 CTM 玩家口吻；可用"我跟你讲""行吧""干得漂亮"等口语，不端着，避免翻译腔。
+- 告示牌（Text1–Text4）与悬空字逐行翻译，每行约 8–12 个汉字，上下行连读成句；原文跨行断句则译文同样断在自然停顿处。
+- 区域名统一意译：Gallery Below→地下画廊、Deep Gallery→深层画廊、Ghostly Highlands→幽魂高地、Scarlet Spire→猩红尖塔、Monochrome Nightmare→黑白噩梦、The Mending Root→愈合之根。主题（Theme:）与作者（by:）分行处理，主题为名词短语。
+- 物品名统一"属性＋类别"结构：Life-Giving Boots→生命之靴、Sturdy Candy Helm→坚固糖果头盔、Corrupted Sword→腐化剑、Sunsteel Chestplate→日钢胸甲；套装内同类部件保持同字。
+- 玩家昵称（8lam、KVT、GalacticAC、daneeko 等）、命令、资源 ID、颜色代码 § 原样保留；物品与提示中的颜色代码只随原文迁移，不新增。
+- 成书（介绍、规则、设定）保持书面语与排行格式，规则页逐条编号；作者的玩梗页可用口语，但不得改掉笑点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
