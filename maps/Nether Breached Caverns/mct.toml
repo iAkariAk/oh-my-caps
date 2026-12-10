@@ -1,0 +1,58 @@
+name = "Nether Breached Caverns"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Nether Breached Caverns"
+    description = '''
+Nether Breached Caverns is a classic style of CTM set in an actively inhabited cavern network beneath the ocean, featuring both the Nether and End as late game areas.
+'''
+    authors = ["Mowse"]
+    source = "https://www.ctmmaps.com/map/nether_breached_caverns"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，口语化表达，避免翻译腔与生硬的被动句、堆叠的「的」。
+- 设施告示牌与区域名用短标签（2–8 字），不加语气词；方向符号（--->、< ----、===============）与颜色标注（- 红 -）原样保留。
+- 日志与成书用第一人称、克制的书面语，保留原文省略号与未竟句的悬停感；日期写作「2058 年 4 月 29 日」。
+- 物品名与怪物名沿用游戏命名习惯，2–6 字；史诗物品可用四字词，如「镜光锋刃」「破浪者」。
+- 开发者吐槽类告示牌（Prepare to die、Have fun :D、"freebie"）保留俏皮口吻与颜文字，可适度口语化。
+- 专名全文统一：Ender Pelagic→末影远洋、Kauna→考纳、The Lost Ones→迷失者、The Helix→螺旋；作者 Mowse/Mowse98 保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
