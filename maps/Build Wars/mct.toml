@@ -1,0 +1,59 @@
+name = "Build Wars"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Build Wars"
+    description = '''
+In Build Wars, I (Sandurs) face off against a member of CTMC (from the CTMC community Discord) in a 1vs1 Build Battle where we build a CTM area.
+After the build battle i compile the map into a playable 16 wooler.
+'''
+    authors = ["Sandurs", "The CTMC"]
+    source = "https://www.ctmmaps.com/map/build_wars"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文口语与阅读习惯，禁止逐字直译。
+- 剧情手记以首席研究员奥诺斯的第一人称展开：自鸣得意、阴森又爱自嘲，语气活泼，多用破折号与省略号表现慌乱、停顿和坏笑。
+- 书页与告示牌按原文行数分行，每行约 18–26 个全角字符，行首不得出现标点，中文标点全角。
+- 物品名、附魔与状态说明用简洁的游戏说明体，动宾结构，数值与 %1$s 等占位符原位保留。
+- 系统菜单与提示（制图师数据包）用直白的动宾短语，不加语气词。
+- 专名统一：人物用官方中文译名（赛诺、妖梦、蕾米莉亚、天马司、魔理沙），怪物与地名意译，固定译法见 terms.json。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
