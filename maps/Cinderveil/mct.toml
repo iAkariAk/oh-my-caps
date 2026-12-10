@@ -1,0 +1,57 @@
+name = "Cinderveil"
+data_version = 4556
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cinderveil"
+    description = '''
+Cinderveil is a sprawling molten cavern filled with 16 objectives. However, it seems there are only 8 slots available on the monument? Fortunately for you each wool comes with a hint that will clue you in to the solution. Be careful though! If the wool doesn't belong on the monument, its hint is a LIE 😾 . Your goal is to solve the puzzle, deduce which wools belong on the monument AND which order they're meant to be placed in. Can you beat the map with the least number of submissions? Lets find out 😈
+'''
+    authors = ["KVT", "Mowse"]
+    source = "https://www.ctmmaps.com/map/cinderveil"
+    minecraft_version = "1.21.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、带一点玩笑腔：本地图是 CTM 地图创作活动作品，提示与告示牌多为玩梗短句，避免书面翻译腔。
+- 谜题提示统一用「我/我的」自称，槽位固定译「槽位」，编号与槽位号须区分清楚（编号=羊毛上的数字，槽位号=摆放位置）。
+- 数值、倍率、等级保持阿拉伯数字与半角符号（如 +0.5、T1-T4、×3），颜色词用原版译名（淡灰色、淡蓝色、品红色、黄绿色等）。
+- 刷怪笼调整器、地牢计时器等插件/系统界面语用「已……」「请……」的简洁提示体，按钮名用 2–4 字动宾结构（提交答案、批量更新、查看检查点）。
+- 专名统一：地图名 Cinderveil 作为标题原样保留；装备与区域名走「意译+武侠感」（烬斩、寒锋、究极方盒），作者与贡献者名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
