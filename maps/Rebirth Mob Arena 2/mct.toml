@@ -1,0 +1,59 @@
+name = "Rebirth Mob Arena 2"
+data_version = 3337
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Rebirth Mob Arena 2"
+    description = '''
+Smash and destroy your way through hordes of mobs in order to save your beloved stepsister! Multiple upgrades and tons of levels it is sure to be experience to remember.
+'''
+    authors = ["link2012", "DoM"]
+    source = "https://www.ctmmaps.com/map/rebirth_mob_arena_2"
+    minecraft_version = "1.19.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材定位：2014 年代 CTM 竞技场闯关图，作者口吻爱开玩笑、偶尔自嘲，偶有"哈哈，懂了吗？"式冷幽默；译文保留这股痞气，宁可俏皮也不生硬。
+- 人称与语气：对玩家用"你/你们"，作者自称"我"；系统提示短促直接（如"升级成功！"），不用敬语、不加"请"。
+- 机制文本（升级、物品 lore）用无主语短句 + 术语式写法，数值与百分比原样保留，等级用罗马数字（攻击强化 I、抗性 IV）。
+- 等级/区域/波次统一：Zone→区域、Level→关卡、Wave→第 N 波、Boss→首领；货币与点数统一为"重生点数""丁格尔币"。
+- 剧情与首领台词保留""> ""开头表示说话，译成口语化的挑衅与叫嚣，不加书名号。
+- 装备名统一"前缀色码 + 名称 + 部位"结构（§b符文头盔、§b符文胸甲、§b符文护腿、§b符文靴子），套装加成写"§9+力量 套装加成"。
+- 歌名、作者名、Discord 链接、资源包链接与 Helix/Hypixel 等外部专名保留原文；拼字/滚动标题彩蛋整组保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；游戏内提示语要短，宁可精简也不要啰嗦。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
