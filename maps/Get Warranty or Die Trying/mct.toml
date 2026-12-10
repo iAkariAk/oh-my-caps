@@ -1,0 +1,59 @@
+name = "Get Warranty or Die Trying"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Get Warranty or Die Trying"
+    description = '''
+With your car warranty about to expire, you find yourself with only one place to turn: the Venezuelan Black Market. Battle through sacred religious sites to obtain valuable blocks of coloured wool, before selling them to the citizens of Venezuela in order to pay off your warranty. Will you extend your warranty... or will you die trying?
+
+This map was made in only 24 hours (not including MCEdit time or balancing, which likely brings the total to around 32). Each builder designed 8 wool, with 3 hours allocated for each. Do the dungeons even work? Are there gigantic, fatal bedrock errors? Were huge sections of other people's dungeons accidentally smoothed? There's only one way to find out.
+'''
+    authors = ["MoonUnit", "Aviatic"]
+    source = "https://www.ctmmaps.com/map/get_warranty_or_die_trying"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，短句口语，像玩家与朋友互相吐槽；不写"本图将引导您"这类书面套话。
+- 叙事用第二人称"你"直接称呼玩家；作者自述、书页前言用第一人称"我"。
+- 保留恶搞与网络梗的调性：形容词堆叠（Super-Ultra-Mega-Hyper）可叠加译出，自嘲、夸张、轻度脏话照原语气放，不硬加注释。
+- 专名全文统一：人名音译从简（Rory→罗里、Gabriel→加百列、Eminem→阿姆），物品与区域名意译（Aegis→神盾、Dark Rory→暗影罗里）。
+- 告示牌按行拆译，单行控制在 10 个汉字以内，必要时跨行调整语序，箭头与符号原样保留。
+- 书页保留原有分页、编号与空行，标点使用全角中文标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
