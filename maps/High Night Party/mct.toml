@@ -1,0 +1,57 @@
+name = "High Night Party"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "High Night Party"
+    description = '''
+You have been invited by The Golden Gods to their High Night Party. Yet to get there, you must fight through mobs from both the dark and from spawners. Create your own powerful gear with the help from familiar merchants in order to reach the Heavens where the Golden Gods are hosting their High Night Party. This map features areas from the CTMC’s first CTM Maker event.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/high_night_party"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免翻译腔；轻松场合可带“啦、吧、呢”等语气词。
+- 地图提示与作者闲谈用第二人称“你”，活泼幽默；物品传记、区域介绍用第三人称，保持奇幻史诗的庄重感。
+- 书籍与告示牌原文按行硬换行，译文沿用相同行数重排，句意连贯、每行长度相近，不逐行硬译。
+- 专名统一：地名与称号意译，人名、品牌音译或保留原文，详见 terms.json。
+- 保留数值与占位符：%1$s、$()、[lvl]、§ 颜色码、❤/❱/₍₎ 等图标不译不动。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
