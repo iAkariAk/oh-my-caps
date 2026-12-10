@@ -1,0 +1,67 @@
+name = "Divided"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Divided"
+    description = '''
+3-Hour Miracle #12: Divided for 1.12.2 was a made during a map-making event involving two teams of participants. Each team was given 3 hours to build a functional CTM map within a 3 hour time frame. Both maps have been put together, but must be completed separately. The map features advancements, unexpectedly acceptable aesthetics, questionable balance, and too much loot!
+
+Red Team: Astral Torment by: Black Bird, MrMatthews, GalacticAC, Pakstf, TheAnonymousBadger, WillSylvie, lifeofchrome & sw3aterCS
+-Themes: Drone Factory, Electric Village, & War of Dimensions
+-3 Objectives
+
+
+Blue Team: Questionable Fables by: EERussianguy, GandalfLME, KVT, PearUhDox, Josh B, gizmo90704, dylanamite, & Jack Spero
+-Themes: Kyoto Japan, Arid, & Sith Temple
+-3 Objectives + 4 Bonus
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/divided"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调：2010 年代 CTM 社区风格，轻松俏皮、自嘲玩梗，允许网络流行语与二次元口吻；物品/成就简短有力，剧情告示牌略带戏剧化。
+- 人称：玩家称呼用「你」，NPC（西斯尊主等）自称「我们/我」，不用敬语；旁白与书页用陈述句，不出现「笔者」「玩家们」。
+- 告示牌：4 行按 Text1→Text4（自上而下）逐行成句，纵向连读必须通顺；单行控制在 7 个汉字左右以免超出牌子宽度，行数与原牌严格一致。
+- 专名：Sith→西斯、The Sith Lords→西斯尊主、Monument→纪念碑、Area→区域、Hub→枢纽；星战与日系专名沿用中文惯译（Sidious→西迪厄斯），地图名 Divided、RWBY、CTM 保留原文。
+- 彩蛋：Dinnerbone、#pear-wtf、renderXR、玩家 ID 原样保留，不硬翻；双关与梗优先保留笑点，其次才是字面忠实。
+- 书页：条文用「请勿/禁止」等规范口吻，正文分段与原文空行一致，§0 等控制码位置不变。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
