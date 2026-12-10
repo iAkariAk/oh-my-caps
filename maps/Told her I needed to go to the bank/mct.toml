@@ -1,0 +1,58 @@
+name = "Told her I needed to go to the bank"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Told her I needed to go to the bank"
+    description = '''
+Fishing-based adventure mode CTM, the goal is to relax and have a good time fishing around a small set of islands
+'''
+    authors = ["Auribouros", "Butcherberries", "Chiinox_", "Syrenyx"]
+    source = "https://www.ctmmaps.com/map/told_her_i_needed_to_go_to_the_bank"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，休闲钓鱼 CTM，整体轻松幽默、爱玩梗；笑点与双关优先保住，必要时改写成中文里同样好笑的表达，不硬译字面。
+- 物品名短促名词化，多为「X 羊毛 / X 鱼 / X 钓竿」，控制在 2–6 字，不加解释性修饰。
+- 开发者留言、被困者日志、顾客评价用第一人称口语，保留感叹号、省略号、颜文字与 :( 一类表情。
+- 告示牌与大字招牌先合并成整句再重排为 4 行，每行 2–5 字，保留 │ ^ <--- ☠ --- 等示意图符号，不逐行直译。
+- Lore 末行分类固定：Treasure→宝藏、Trash→垃圾、Fish→鱼类、Monument Objective→纪念碑目标、Monument Wool→纪念碑羊毛、Developer Item→开发者物品。
+- 专名统一：Fusiji→富司吉、Moonglades→月光林地、Moonspring→月泉、Moonpool→月池、Bank→银行、Fred→弗雷德；作者名与另一地图标题 Shimmerscale Waves 保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
