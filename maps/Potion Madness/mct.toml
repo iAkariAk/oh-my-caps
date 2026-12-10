@@ -1,0 +1,57 @@
+name = "Potion Madness"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Potion Madness"
+    description = '''
+Time Capsule is a map series that focuses on fast paced potion gameplay using the old combat mechanics of 1.8.9 era minecraft, In Time Capsule you use potions againts the enemies and the enemies use potions againts you, additionally the map features Ragecraft 3 and ragecraft 4 inspired Elite enemies that can unleash deadly custom abilties.
+'''
+    authors = ["Pizzadog", "vladi"]
+    source = "https://www.ctmmaps.com/map/potion_madness"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，玩家第二人称“你”，短句直给，像老玩家带新人：干脆、略带痞气与调侃，不用书面长句与翻译腔。
+- 教程书页、告示牌、浮空提示按“标题／说明／提示”分行，保留原文箭头（→）、分隔线、☠ ✦ » 等符号及 § 颜色代码的位置。
+- 怪物与职业意译（Peasant 农夫、Archer 弓箭手、Knight 骑士、Grenadier 掷弹兵、Elite 精英），Boss 用称号式（Inferno Landlord 炼狱领主）；标题、刷怪笼名、书页中的译名一致。
+- 物品名按“属性／材质＋器物”意译（Dirty Cap 脏帽子、Reinforced Iron Sword 加固铁剑），不加多余修饰；§x§l 原样保留。
+- 状态提示用“标签：状态”，状态词只用开／关、启用／未启用（KEEP INVENTORY: OFF → 保留物品：关）。
+- 被命令选择器引用的实体名（Old_Mage、Ninja、Inferno_Landlord_* 等）保留英文，玩家账号名与作者名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
