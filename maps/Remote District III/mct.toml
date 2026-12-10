@@ -1,0 +1,56 @@
+name = "Remote District III"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Remote District III"
+    description = '''
+The finale of the Remote District trilogy, this map will challenge the skills you have learned so far. Will you complete the monument, or die trying?
+'''
+    authors = ["Examine"]
+    source = "https://www.ctmmaps.com/map/remote_district_iii"
+    minecraft_version = "1.7"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，口语吐槽与提示并重；保留原作者的俏皮语气与颜文字（:D、:O、:)、:'] 等）原样。
+- 告示牌先按整句理解再重排为 4 行，标题类路牌沿用原文分行节奏与箭头（---|>、<|---），每行不超过约 10 个全角字。
+- 专名统一：Intersection→交汇点、Wool→羊毛、Monument→纪念碑、Remote District III→偏远街区 III；区域名用「厉嚎洞窟 / 亡者孤堡 / 涡旋断崖」这类简洁意译。
+- 物品与方块采用官方译名；稀有度 Very Common/Uncommon/Rare/Very Rare/Ultra Rare 译作很常见/不常见/稀有/极稀有/超稀有。
+- 玩家名与作者名（ExamineKid、Browneye414、snivy456 等）不翻译；书籍规则保留条目编号与段落结构，不增删规则。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
