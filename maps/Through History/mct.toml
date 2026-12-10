@@ -1,0 +1,57 @@
+name = "Through History"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Through History"
+    description = '''
+Through History was a map made for the CTM Strawberry Jam #27: Time Travel. In order to progress through each area, you will have to find the 2 Wool Objectives and place them onto the area's monument. Traveling through each area is one-way, and you won't be able to return to previous areas. In each area, you will find various amounts of loot, enemies, shulker boxes, and Epic Items that have specialized passive abilities. We wish you luck on your adventure Through History!
+'''
+    authors = ["KVT", "Ty"]
+    source = "https://www.ctmmaps.com/map/through_history"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；提示与告示牌用简短口语，成书与成就文案用沉稳的冒险叙事语气。
+- 题材为时间旅行 CTM：按「时代」推进，「区域」指单个可游玩场景，不混用「关卡」「章节」。
+- 墓碑玩笑（RIP 系列）保留冷幽默，意译其梗、不加解释；人名保留原文，前面用「安息吧」。
+- 物品名沿用原版构词（剑、斧、镐、胸甲、护腿、靴、头盔），修饰语简短；§ 颜色码与原文完全一致。
+- 固定译名：Time Shard=时之碎片，Monument=纪念碑，Epic Item=史诗物品，Doom Bearer=末日使者，区域名一律意译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
