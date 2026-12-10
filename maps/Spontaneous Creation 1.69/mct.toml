@@ -1,0 +1,58 @@
+name = "Spontaneous Creation 1.69"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Spontaneous Creation 1.69"
+    description = '''
+Behold, the world’s very first Cartographer 2.0 map with custom enchantments. Explore a wild untamed wilderness filled with many powerful custom mobs. However, with the power of the new Enchanting Table you can tip the scales in your favor… SlimeKing77777 may have gone quite overboard with the use of Cartographer though...
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/spontaneous_creation_169"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 题材为 1.21.4 CTM 战斗地图：荒野战地、自定义附魔与强敌，语气介于奇幻冒险与俏皮吐槽之间。
+- 旁白与提示对玩家统一用“你”，口语化、简短有梗；神器、Boss 的独白傲慢古雅，用“凡人”“吾”等词，句子短促。
+- 物品 lore 与书页保持文学性和节奏感，分行成句，每行独立成句且连读通顺，不用书面长句。
+- 系统菜单、手册与技术说明用简洁的操作指示口吻，动词开头，不堆砌敬语。
+- Minecraft 术语与附魔名沿用中文版惯用译法；自定义附魔名优先意译并保持二字或三字词感；玩家 ID、作者名、歌曲原名保留原文。
+- 地名与区域名意译，羊毛以颜色命名（Orange Wool→橙色羊毛）；数字、颜色代码、占位符与 § 符号原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
