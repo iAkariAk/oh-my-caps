@@ -1,0 +1,66 @@
+name = "Gluttony"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Gluttony"
+    description = '''
+This map's production began on January 3rd, 2024 as a small project by KVT. The goal was to make as many reasonably sized areas as fast as possible without compromising quality by too much. With generous help from several other talented mappers, we made this map!
+
+You, the player, are a hungry sinner. The most gluttonous of them all. The only way to satiate this hunger is to consume delicious wool. That is all.
+
+This map features the new Cartographer 2.0, Ender Pouches, Custom Non-Carto Items, Random Loot, a Harsh Death System, Custom Natural Mob Spawns, Edible Objectives, a Brutal Challenge Mode, and more!
+
+With help from: Compsogbrickus, Gizmo, ConeOfSnow, Mowse, MoonUnit, DINOCREATOR, Phoraxe, link2012, BSM, renderXR, Cango, Caecilleus, RockNRed, Suso, & Tyler.
+
+Playtesters: Aviatic, Mowse, Enigma, Sequex, Quillver, Compsogbrickus, & Aurabolt
+'''
+    authors = ["KVT"]
+    source = "https://www.ctmmaps.com/map/gluttony"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调：黑色幽默的硬核 CTM 提示，第二人称"你"，多用短句和口语，允许吐槽与俏皮话，不端书面腔。
+- 数值条目保留正负号与百分比并紧贴数值：`+2 护甲`、`-20% 重力`、`+1 攻击伤害`；等级写作 `3 级（优良）`。
+- 状态/效果行沿用原版译名并保留括号时长：`急迫（3:00）`、`抗性提升（5:00）`、`生命恢复（0:15）`。
+- UI 标签用两到四字短名词：`目标物品`、`检查点 #5`、`食用时：`、`戴在头上时：`；条目式文本不补句号。
+- 专名：地名与称号意译（Gluttony→暴食、Dark Crossroads→黑暗十字路口），人名按读音音译，玩梗人名取谐音搞笑名并全文统一。
+- 长句按中文语序重组，避免"的的不休"与被动直译；换行文本按中文宽度重排，行首不出现标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
