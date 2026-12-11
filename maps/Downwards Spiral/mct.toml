@@ -1,0 +1,57 @@
+name = "Downwards Spiral"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Downwards Spiral"
+    description = '''
+Cycler #2: Downwards Spiral was the recently made Cycler map built almost 2 years after the first! This time around, we had 24 participants, some of which were put into duo teams. Each area has content contributed by 5 of these duos/solos. The map earned its title through the initial acceptable quality it has in the early game and its eventual cursed and forbidden end game. The map's quality is extraordinarily questionable and shouldn't be taken seriously! The map features 16 objectives, 4 intersections (with shortcuts), advancements, and cursed sponge! There were too many people to credit but tell them all they're epic gamers anyways!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/downwards_spiral"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 恶搞向 CTM 合作图：提示与告示牌用口语短句，保留原文的吐槽、自嘲和玩梗语气，不写成正式说明书。
+- 区域名多为「形容词＋名词」的两行告示牌，译成可拼合的两行短语（Glorious Whirl→辉煌／漩涡，Deserted Bastion→荒废／堡垒），两行连读要通顺。
+- 成书与规则页用简洁书面语、条目化，保留 §0 颜色码位置与换行结构。
+- 物品与刷怪笼命名以意译为主，挖苦式命名保留荒诞感（Anti-Unalive→防去世），不硬套原版正式术语。
+- 玩家 ID、作者署名、装饰符（-=-、<--、-->、sss/x 涂鸦）原样保留；活动名 Cycler、Quickfire 不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
