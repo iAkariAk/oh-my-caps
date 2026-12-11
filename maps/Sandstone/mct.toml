@@ -1,0 +1,57 @@
+name = "Sandstone"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sandstone"
+    description = '''
+Welcome to Sandstone. This map is a complete overhaul of my very first CTM map of the same name. Sandstone is pure desert; hot, arid, surrounded by lava and filled with Creepers. You’ll either need to be tough enough to overpower the creatures that reside here, or clever enough to outwit them, if you hope to stand a chance of taking back the land. Find the 3 wool blocks, craft the 2 metal blocks and collect all 9 ‘Challenge Block Fragments’ to craft the bonus ‘Challenge Block’ to complete the monument. This map features; Custom Spawners, Custom Potions, and Custom Item Names with Lore Text.
+'''
+    authors = ["bRanN"]
+    source = "https://www.ctmmaps.com/map/sandstone"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文玩家阅读习惯，避免逐字直译与翻译腔。
+- 物品、武器与护甲名简洁意译，采用「属性+类别」结构（Windstorm Battlebow→风暴战弓）；同系列装备后缀统一（Helm of Power→之力头盔）。
+- 物品说明与人物引语用口语化短句，保留原署名的破折号；俏皮、双关的语气（Sssugar Cane、Infinity Bow of Infinitude）用中文谐趣表达，不保留英文。
+- 告示牌与标题按显示单元聚合：四行短句先译整句再切行，每行尽量短，禁止行首标点；TIP 统一译「提示」，Dungeon #NN 统一译「地牢 #NN」。
+- 装饰性符号（=、[]、<> 组成的边框）与 § 颜色码原样保留，仅翻译其中可见文字。
+- 专名统一：bRanN、MiniCTM、bDoubleN.com 保留原文；Gailforce→烈风，Lavarock→熔岩，Sorrow Desert→悲恸沙漠。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
