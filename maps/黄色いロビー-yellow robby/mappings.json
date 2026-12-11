@@ -1,0 +1,8 @@
+{
+  "poorrooms": "简陋房间",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell trtrtrtr927 \"},insertion:\"trtrtrtr927\",text:\"trtrtrtr927\",hover_event:{name:\"trtrtrtr927\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1269804716,-717205825,-2029927290,-979230947]}}],translate:\"commands.title.show.title.single\"}],text:\"[18:35:40] \"}": null,
+  "clear": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell trtrtrtr927 \"},insertion:\"trtrtrtr927\",text:\"trtrtrtr927\",hover_event:{name:\"trtrtrtr927\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1269804716,-717205825,-2029927290,-979230947]}}],translate:\"commands.title.show.title.single\"}],text:\"[18:41:21] \"}": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell trtrtrtr927 \"},insertion:\"trtrtrtr927\",text:\"trtrtrtr927\",hover_event:{name:\"trtrtrtr927\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1269804716,-717205825,-2029927290,-979230947]}},{\"\":\"-84.500000\"},{\"\":\"-59.000000\"},{\"\":\"281.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[18:33:04] \"}": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell trtrtrtr927 \"},insertion:\"trtrtrtr927\",text:\"trtrtrtr927\",hover_event:{name:\"trtrtrtr927\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1269804716,-717205825,-2029927290,-979230947]}},{translate:\"gameMode.adventure\"}],translate:\"commands.gamemode.success.other\"}],text:\"[18:38:54] \"}": null
+}
