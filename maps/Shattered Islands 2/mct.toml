@@ -1,0 +1,64 @@
+name = "Shattered Islands 2"
+data_version = 3105
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Shattered Islands 2"
+    description = '''
+This custom map blends Survival, Skyblock and CTM into one huge and fun experience! 
+
+The Shattered Islands II
+What will you find in the archipelago?
+Complete The Monument: This map will have a trophy on each island that you need to find! Once collected, you can submit your trophy in The Hub and have it showcased. Find them all!
+Currency and Trade: Not only will you be mining and surviving, you will also be able to buy and sell items for Block Credits.
+Unique Gear: Every island will have it's own selection of unique gear for you to collect and use against your foes! Gear will also follow a rarity scale of Common, Uncommon, Rare, Very Rare and Legendary. You can also store your gear in The Vault as well as see what else you need to collect on each of the islands!
+Boss Fights: Some islands will have bosses (which can also be re-summoned!) for you to challenge! When defeated, they drop unique loot and valuable items to sell.
+'''
+    authors = ["The Cubic Team"]
+    source = "https://www.ctmmaps.com/map/shattered_islands_2"
+    minecraft_version = "1.19"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 整体基调为奇幻冒险 + 轻松吐槽：物品说明、章节标题可俏皮；成书、誓词、墓碑等文本保持文学性。
+- NPC 对话与提示语口语化、简短；系统提示（获得物品、难度、游戏规则）使用简洁的界面式措辞。
+- Minecraft 术语采用中文社区惯用译法（Max Health→最大生命值、Knockback Resistance→击退抗性、Smite→亡灵杀手）。
+- 专名全文统一：岛屿与地点优先意译（Provenance→源境），人名、Boss 名从简音译或意译结合（Cryptus the Grim→阴森者克里普图斯）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
