@@ -1,0 +1,56 @@
+name = "Archangel Rising"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Archangel Rising"
+    description = '''
+You've located the origin of the storm on the border of Falkorah, another Chimarian country. There is something strange about this place though. The Storm never had the chance to corrupt Falkorah, but something has left it in ruins. There is also some creature here, Cirrus, who warns about a dark force called the Archangel. Cirrus believes that the Archangel is the one who corrupted Falkorah. Prepare to fight through bigger and more dangerous areas than ever before seen in Chimaria. You finally have the chance to ACTUALLY destroy the Storm, but could destroying the Storm cause an even worse danger than before?
+'''
+    authors = ["Chipmunk"]
+    source = "https://www.ctmmaps.com/map/archangel_rising"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，叙述自然流畅，避免逐字直译和翻译腔。
+- 对话保留原文的口语与戏谑感；说话人标签随原文，保留尖括号：<你>、<卷云>、<大天使>、<？？？>。
+- 物品名、书名、告示牌用简短名词短语；告示牌单行不超过约 10 个汉字，不拆词组。
+- 游戏与 CTM 术语用社区惯用译法：羊毛、刷怪笼、纪念碑、灌注器、故事碎片、检查点。
+- 专名全图统一：地名音译（奇玛利亚、法尔科拉、科雷拉、莫科拉斯神殿），称号与地名意译（大天使、焦土、暗黑天堂）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
