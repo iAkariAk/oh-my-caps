@@ -1,0 +1,60 @@
+name = "Time Capsule Remastered"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Time Capsule Remastered"
+    description = '''
+This map features a unique difficulty style balanced around using and brewing potions as part of the intended gameplay experience. Without potions, certain areas can reach a difficulty of 9/10, but with proper preparation they can drop to around 3/10. 
+
+Fire-based zones are designed with Fire Resistance in mind, combat-heavy encounters benefit from Strength, movement challenges are easier with Speed, and some sections are designed around stealth using Invisibility. 
+
+The map uses the vanilla brewing system as part of its progression, making potions an essential tool for overcoming challenges and maintaining a balanced experience.
+'''
+    authors = ["Pizzadog"]
+    source = "https://www.ctmmaps.com/map/time_capsule_remastered"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、直接，保留原作作者的幽默、吐槽与粗口力度（可轻度润色，但不改成书面腔）。
+- 告示牌、按钮与路标用短句祈使语气，能省主语就省，单行尽量不超过 10 个全角字，不堆四字成语。
+- 书籍与日志保留作者第一人称、随性絮叨的语气，长句按中文习惯拆分，不逐词硬译。
+- 术语统一：Wool→羊毛、Monument→纪念碑、Zone/Area→区域（后接阿拉伯数字）、Intersection→岔路口、Teleporter Hub→传送枢纽、Challenge room→挑战房间、Safe zone→安全区。
+- 专名统一：区域名意译并固定（Mossy Ruins→苔藓废墟、Hellish Desert→炼狱沙漠 等）；怪物名与物品名意译；玩家与作者昵称保留拉丁原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
