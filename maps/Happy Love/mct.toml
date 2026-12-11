@@ -1,0 +1,57 @@
+name = "Happy Love"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Happy Love"
+    description = '''
+Happy Love starts out in a not so scary world — filled with great equipment, pathetic enemies and an endless supply of cows. Though be warned, don't try to progress too far unless you want to risk being thrown into another world. A world quite different. There will still be great equipment, but you'll have to fight for it. And forget ever seeing daylight again. Good luck!
+'''
+    authors = ["bRanN"]
+    source = "https://www.ctmmaps.com/map/happy_love"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免翻译腔；告示牌与提示语短促有力，多用祈使句。
+- 冷幽默、谐音梗尽量译出双关意味（如 Rest in Pieces→碎尸安息），宁可略改字面也不丢笑点。
+- Minecraft 术语用中文社区惯用译法：羊毛、苦力怕、骷髅、岩浆、刷怪笼、战利品、纪念碑、地牢、试炼、基岩。
+- 专名全文统一：人名音译（Steve McSteveson→史蒂夫·麦克史蒂文森），地名与装备名意译（Floating Disk→浮空圆盘、Focal Point→焦点据点）。
+- 装饰符号行（=====、[]-[]、=+=+）原样保留，仅翻译其中的英文单词（TIP→提示、BONUS→奖励、CHALLENGE→挑战、MONUMENT→纪念碑）。
+- 装备说明（§8§o 斜体 lore）保持产品说明书与角色台词混合的冷幽默语气，署名写作「——名字」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
