@@ -1,0 +1,57 @@
+name = "Break Build Forever"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Break Build Forever"
+    description = '''
+A puzzling epic with a whole slew of mechanics and nearly 200 puzzles. Based around Minecraft's most basic actions: placing and breaking blocks. Though this time it gets a bit more complex than just that. Lenient progression means the map should be beatable by anyone but 100% should pose a challenge even for puzzle enthusiasts.
+'''
+    authors = ["Codzilla"]
+    source = "https://www.ctmmaps.com/map/break_build_forever"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 谜题名用 2–4 字中文短语，保留双关与意象（如 Tower of Madness → 疯狂之塔、Bag of Holding → 次元袋），不译成句子。
+- 告示牌每行不超过 10 个全角字，先合句再按语义断行，不逐词硬译；标题类两行牌按中文语序重排（如 Return of / the Slope → 斜坡 / 归来）。
+- 作者署名统一写作「作者：XXX」，Forge、Spigot、GDLauncher、Minecraft、CTMC 等平台与产品名保留原文。
+- 说明与提示用简洁书面语、第二人称「你」；门禁条件写作「X色谜题N个」。
+- 开发笔记保留作者随意、自嘲的口吻（如 Couldnt be bothered to though. → 不过实在懒得去弄）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
