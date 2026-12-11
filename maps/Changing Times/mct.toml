@@ -1,0 +1,57 @@
+name = "Changing Times"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Changing Times"
+    description = '''
+
+'''
+    authors = ["Fuchsia"]
+    source = "https://www.ctmmaps.com/map/changing_times"
+    minecraft_version = "1.3.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化轻快，保留原文的玩笑、吐槽与整蛊语气，不逐字硬译。
+- 告示牌单行不超过 10 个全角字，按语义整句重排，禁止逐行对应直译。
+- 专名统一：Varrucktu→瓦鲁克图、Casparade→卡斯帕拉德、Emera→埃梅拉、Asheepment→羊就、Doombringer→毁灭使者。
+- 作者 Fuchsia 与 Mindcrack 成员名（Guude、Etho、Vechs 等）保留原文，音译会破坏彩蛋。
+- 区域名意译：Fungal Nightmare→真菌梦魇、Blackened Void→漆黑虚空、Glacial Drift→冰川漂流、Lava Pockets→熔岩坑洞。
+- 唱片名用官方中文译名（strad→失传、mellohi→旋律）；难度标签 -Low-/-Medium-/-High-/-Extreme- 译为 -低-/-中-/-高-/-极限-。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
