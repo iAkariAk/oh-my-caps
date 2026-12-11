@@ -1,0 +1,10 @@
+{
+    "{\"text\":\"ゴミ\"}": "{\"text\":\"垃圾\"}",
+    "{\"text\":\"@\"}": null,
+    "{\"extra\":[{\"translate\":\"commands.summon.success\",\"with\":[{\"insertion\":\"357d0c2c-1808-4af4-a66a-31257e83fa90\",\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:husk\",\"id\":\"357d0c2c-1808-4af4-a66a-31257e83fa90\",\"name\":{\"translate\":\"entity.minecraft.husk\"}}},\"translate\":\"entity.minecraft.husk\"}]}],\"text\":\"[22:22:37] \"}": null,
+    "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"Dev\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Dev \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"380df991-f603-344c-a090-369bad2a924a\",\"name\":{\"text\":\"Dev\"}}},\"extra\":[{\"text\":\"Dev\"}],\"text\":\"\"},\"1.500000\",\"72.000000\",\"30.500000\"]}],\"text\":\"[23:10:41] \"}": null,
+    "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"1000\"]}],\"text\":\"[23:00:00] \"}": null,
+    "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"Dev\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Dev \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"380df991-f603-344c-a090-369bad2a924a\",\"name\":{\"text\":\"Dev\"}}},\"extra\":[{\"text\":\"Dev\"}],\"text\":\"\"},\"-19.500000\",\"-60.000000\",\"12.500000\"]}],\"text\":\"[22:19:30] \"}": null,
+    "{\"extra\":[{\"translate\":\"commands.weather.set.clear\"}],\"text\":\"[23:00:00] \"}": null,
+    "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"1000\"]}],\"text\":\"[20:12:44] \"}": null
+}
