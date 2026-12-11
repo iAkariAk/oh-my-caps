@@ -1,0 +1,57 @@
+name = "Black Coat's World"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Black Coat's World"
+    description = '''
+        1.12.2 CTM 地图。在亨塔尼亚大陆上穿越各具主题的区域，收集羊毛、闯过黑袍设下的试炼，最终抵达亨特里斯的王座。
+    '''
+    authors = ["Huntanian"]
+    source = "https://www.ctmmaps.com/map/black_coats_world"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文；告示牌与提示语短促直白，博物馆导览、成书与剧情段落保留叙述感与一点苍凉史诗味。
+- 专名统一：Black Coat→黑袍、Huntania/Huntanian→亨塔尼亚、Hentrien→亨特里恩、Frenso→弗雷恩索、Glarir→格拉里尔、Nifer→尼弗、Extren→埃克斯特伦；人名按名从简音译。
+- 物品名 2–6 字为主，武器/护甲附注按原文分行逐行对译，行数与原文一致。
+- 被拆成多行的告示牌逐段意译，保证各行拼起来能读通；打散的字母拼写彩蛋（如 Tree）保留原文。
+- 画作、假广告等幽默标题用中文梗意译，不保留英文；§ 颜色码、@p、$ 与数字原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
