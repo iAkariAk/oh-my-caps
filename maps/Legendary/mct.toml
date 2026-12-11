@@ -1,0 +1,56 @@
+name = "Legendary"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Legendary"
+    description = '''
+This map features a variety of environments, so the name "Legendary" refers to the size and scale. This is a lengthy CTM map that will provide a long term challenge for even veteran players.
+'''
+    authors = ["Vechs"]
+    source = "https://www.ctmmaps.com/map/legendary"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，Vechs 式毒舌吐槽：短句、口语、边挖苦边卖萌，避免书面化长句和翻译腔。
+- 告示牌按整块四行先合并译出再断行，单行不超过 10 个全角字；<--- / ---> / :D / <3 / >:( 等符号原样保留在原行位。
+- 区域与城堡名统一意译：Humble Start→谦逊起点、Castle Acedia/Invidia/Ira→阿凯迪亚/因维迪亚/伊拉城堡、Caves of Confusion→迷乱洞穴、End of Sanity→理智尽头。
+- 玩家名、论坛 ID、YouTube 昵称、数字密码与坐标一律保留原文；提及他作时加书名号（《改造洞窟》《忍者神龟》）。
+- 梗与玩笑（taco、DIE、blue da ba dee、moar signs）保留俏皮感，宁可意译双关，不生硬直译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
