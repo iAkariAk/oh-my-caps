@@ -1,0 +1,20 @@
+{
+  "とらわれた村人": "被困的村民",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":\"-23.500000\"},{\"\":\"-56.000000\"},{\"\":\"-6.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[08:50:58] \"}": null,
+  "{extra:[{color:\"red\",extra:[{translate:\"commands.effect.give.failed\"}],text:\"\"}],text:\"[07:44:43] \"}": null,
+  "\"たすけて\"": "\"救救我\"",
+  "\"ありがとう!\"": "\"谢谢！\"",
+  "\"\"": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}}],translate:\"commands.title.show.title.single\"}],text:\"[07:47:02] \"}": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{translate:\"gameMode.spectator\"}],translate:\"commands.gamemode.success.other\"}],text:\"[07:47:02] \"}": null,
+  "\"廃墟からの脱出\"": "\"逃离废墟\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}}],translate:\"commands.title.show.title.single\"}],text:\"[07:46:56] \"}": null,
+  "\"クリア!\"": "\"通关！\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}}],translate:\"commands.title.show.title.single\"}],text:\"[07:46:59] \"}": null,
+  "{extra:[{color:\"red\",extra:[{translate:\"commands.fill.failed\"}],text:\"\"}],text:\"[08:46:46] \"}": null,
+  "\"くさくてはいれない...\"": "\"太臭了，进不去……\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":\"-6.500000\"},{\"\":\"-60.000000\"},{\"\":\"-11.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[18:00:17] \"}": null,
+  "{extra:[{with:[18000],translate:\"commands.time.set\"}],text:\"[07:47:07] \"}": null,
+  "{extra:[{with:[{translate:\"effect.minecraft.blindness\"},{click_event:{action:\"suggest_command\",command:\"/tell fuun_hotaru \"},insertion:\"fuun_hotaru\",text:\"fuun_hotaru\",hover_event:{name:\"fuun_hotaru\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":0}],translate:\"commands.effect.give.success.single\"}],text:\"[07:47:07] \"}": null,
+  "{extra:[{color:\"red\",extra:[{translate:\"commands.effect.give.failed\"}],text:\"\"}],text:\"[07:47:07] \"}": null
+}
