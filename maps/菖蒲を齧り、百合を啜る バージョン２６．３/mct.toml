@@ -1,0 +1,57 @@
+name = "菖蒲を齧り、百合を啜る バージョン２６．３"
+data_version = 5023
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "菖蒲を齧り、百合を啜る バージョン２６．３"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/277335/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与日式语序。
+- 本作是西洋宅邸怪谈：手记、信函、供述等叙事文本用书面语、略带时代感；界面提示、按钮、调试信息简洁直白。
+- 引语统一用中文引号“……”；原文『』的嵌套引语改为‘……’。
+- 房间与物件术语全文统一：城館→宅邸、奥方→夫人、殿→领主、化粧室→梳妆室、閲覧庫→阅览室、絵画回廊→绘画长廊、ワイン庫→酒窖、鍵庫→钥匙库、客間→小客厅、客室→客房、宿泊札→住宿牌、客札→客牌。
+- 人名从简音译并保持一致（エリン→艾琳、リーズ→莉兹）；纹章体系意译：菖蒲→菖蒲、百合→百合、若葉→嫩叶、枯枝→枯枝、剣→剑、鏡→镜。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
