@@ -1,0 +1,63 @@
+name = "Funni Interdimensional"
+data_version = 2580
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Funni Interdimensional"
+    description = '''
+Colorfire is a community event where players build a 16 wool map in a week (read: 3 months) where color theme of the area must match the wool color.
+Featuring:
+Funni Areas with a great variety of theme, size, quality  and gameplay
+Funni loot with custom enchant from cartographer and custom commands!
+Funni Mobs
+Other funni features like [Data Expunged]
+'''
+    authors = ["Colorfire Team"]
+    source = "https://www.ctmmaps.com/map/funni_interdimensional"
+    minecraft_version = "1.16.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文、口语化叙事，避免“你的目标是去……”式翻译腔；提示语用短句、祈使句（如 “Don't activate those,” → “别激活那些，”）。
+- 物品名按「品质+材质+类型」组织：Common 普通、Uncommon 精良、Rare 稀有、Epic 史诗、Legendary 传说；自定义附魔与效果保留罗马数字（Sapper I → 工兵 I，Lifesteal II → 吸血 II）。
+- 区域专名一律意译并全文统一（Abyssal Wasteland → 深渊荒原，Sakura Dynasty → 樱花王朝，Stratosphere Acropolis → 平流层卫城）；书籍字段统一为「羊毛颜色：」「名称：」「主题：」「限制：」「区域作者：」。
+- 建造者署名统一为「作者：X」，玩家 ID 与账号名一律不译。
+- 小游戏语境下 Red/Blue 等译作「红队/蓝队」；单指羊毛颜色或颜色标签时译作「红色/蓝色」；Imposter/Impostor 译作「内鬼」。
+- 书页与 lore 保持文学性，长句按中文语序重组；被拆行处自然衔接，不留半句残句。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
