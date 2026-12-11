@@ -1,0 +1,60 @@
+name = "Deific Imprisonment"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Deific Imprisonment"
+    description = '''
+Within the ruins of the world, an immortal spirit seeks brave adventurers to complete the monument he is bound at. Yet an destructive deity watches over the land, populating it with monsters. Will you survive to finish the monument, or will you fall like the adventurers before you?
+
+Deific Imprisonment is a vanilla styled 16 wool CTM map with 14 music discs as bonus objectives. There is a story that is told with each piece of wool restored to the monument.
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/deific_imprisonment"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，现代口语，自然流畅，避免翻译腔和书面腔。
+- 巴德尔（Baldr）语气轻快跳脱、带少年感，多用感叹与玩笑；埃克瑟拉（Echthra）冷漠刻薄、措辞文雅而带刺，动怒时用短句和连串感叹号。
+- 人物对话一律用"你/我"相称，不用"您"；玩家固定称"冒险者"。
+- 保留原文省略号、破折号和连串感叹号所表达的停顿与情绪，不堆砌额外语气词。
+- 粗口与自我审查（###、ass-）用中文相应的遮掩写法（"混——"）处理，不照搬符号。
+- 专名与罪名统一：Baldr→巴德尔、Echthra→埃克瑟拉、Sogerthker→索格瑟克；Lust/Pride/Wrath→色欲/傲慢/暴怒；生物与物品名沿用 Minecraft 官方简体中文译名。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
