@@ -1,0 +1,57 @@
+name = "The Mysterious Well"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Mysterious Well"
+    description = '''
+你在一座被亡灵占据的墓园城中醒来，得知自己身患绝症。集齐 16 块羊毛、修复海底神殿是唯一的解药；在此之前，你必须熬过亡灵苏醒的漫漫长夜。
+'''
+    authors = ["McTsts"]
+    source = "https://www.ctmmaps.com/map/the_mysterious_well"
+    minecraft_version = "1.8.x"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简短；剧情、告示牌与《敌人图鉴》保持轻快、略带黑色幽默的叙述语气。
+- Minecraft 方块与生物采用官方中文译名（羊毛、苦力怕、岩浆怪、末影螨、海晶灯等）。
+- 专名全文统一：The Graveyard→《墓地》，Graveyard City→墓园城，Ocean Monument→海底神殿，Clocktower→钟楼，Mushroom Boss→蘑菇王，Wool Stealer→偷羊毛贼，Eikinhout→艾金霍特，Quad→夸德。
+- 时间统一写作 24 小时制（如 11:00 PM→23:00），保留 ~、颜色与箭头等装饰符。
+- Herobrine 的错乱拼写用汉字变体表现（希罗布林、希洛布林、赫布罗林等），保留文字扭曲感。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
