@@ -1,0 +1,56 @@
+name = "The Kaizo Caverns"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Kaizo Caverns"
+    description = '''
+This map is a network of linked underground caverns. The map takes place entirely underground, and the whole thing is wrapped in a giant cube of bedrock (no escape!) This was the first map of the series where I introduced the Victory Monument goal system. To me, it has a very "Super Metroid" or "Castlevania: Symphony of the Night" feel to it.
+'''
+    authors = ["Vechs"]
+    source = "https://www.ctmmaps.com/map/the_kaizo_caverns"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；整体保持硬核 CTM 的压迫感与冷幽默。
+- 告示牌与指路牌用短句直陈，标点从简，方向与难度沿用「-」「→」等符号样式。
+- 地牢日志（day N）用第一人称，口吻疲惫而克制，句子短促。
+- 警告与死亡标语口语化、有冲击力，但不夸大原文信息。
+- 专名全文统一：地名优先意译，人名与称号从简音译或意译，详见 terms.json。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
