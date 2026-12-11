@@ -1,0 +1,57 @@
+name = "Zero Time Dilemma 2"
+data_version = 922
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Zero Time Dilemma 2"
+    description = '''
+Sequel for the worst map ever. Made by SpeedMemesArchive. Collect 140 'anime girls' to win the game. once again sex so 18+, there is no information of this map on the web so don't search. SMAspeedrunning#5349 April#5722. no suitable pic sorry
+'''
+    authors = ["SMA"]
+    source = "https://www.ctmmaps.com/map/zero_time_dilemma_2"
+    minecraft_version = "1.11.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 全篇是 2016 年网络屎尿屁恶搞风格：粗口要狠、口语要活，可用网络流行语，但不做无谓的本地化改写。
+- 对白保留“说话人：”前缀，台词短促口语化；全大写喊叫用中文感叹与短句表现，不逐字克隆大写。
+- 旁白、书籍页、伪纪录片评论用顺畅叙述口吻，保留原作夸张、讽刺、胡说八道的语感。
+- 专名统一：历史人物用通行译名，虚构角色音译，二次元角色用常用译名（Reimu→灵梦、Shimakaze→岛风）。
+- 冒犯性台词照原意直译，不洗白、不额外加料；粗俗用语按中文语境自然落地。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
