@@ -1,0 +1,56 @@
+name = "GELD CITY RIDDLES"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Geld City Riddles"
+    description = "以《塞尔达传说：王国之泪》中的格鲁德小镇为舞台的解谜探索地图，收集散落各处的石板，寻找通往绿洲的道路。"
+    authors = ["Rai_Lai_3stone"]
+    source = "https://minecraft-mcworld.com/206853/"
+    version = "1.0"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免日式语序与语气词堆叠，不滥用「～呢」「～哦」收尾。
+- 本作为《塞尔达传说》格鲁德小镇复刻解谜图：地名、种族沿用官方译名（格鲁德小镇、族长、卓拉、芭伊、沃伊），成书保持攻略手册的条理与书面感。
+- 随行小精灵台词俏皮亲昵、略带撒娇；族长、卫兵与士兵持重、略带古风敬语；村民、商人、醉汉用日常口语。
+- 石板名与成就名为四至六字短句，成就描述简洁有意境，不作逐字直译。
+- 告示牌每行不超过十个全角字；成书每行约十二个全角字、每页不超过十四行，标题用全角空格居中。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
