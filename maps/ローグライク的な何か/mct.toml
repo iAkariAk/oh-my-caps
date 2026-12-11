@@ -1,0 +1,57 @@
+name = "ローグライク的な何か"
+data_version = 2865
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "ローグライク的な何か"
+    description = '''
+随机生成地下城探索地图。收集宝箱、精挑细选武器，挑战越来越强的敌人与 BOSS。
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/8891/"
+    minecraft_version = "1.18.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌等长文本保留轻松幽默的叙述语气。
+- 界面与物品名短小精炼，优先保留数值、等级、占比等可读信息。
+- Minecraft/CTM 术语采用中文社区惯用译法（dungeon→地下城、loot→战利品、sneak→潜行、BOSS 保留原文）。
+- 专名全文统一：人名与武器名从简音译，地下城名按属性意译（初始/木之/砂岩/海底/冰结/噩梦/神殿/地狱/终结/原点）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
