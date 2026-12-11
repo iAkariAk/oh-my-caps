@@ -1,0 +1,60 @@
+name = "Sylar's CTM Training II"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sylar's CTM Training II"
+    description = '''
+A map for newcomers to the CTM genre, filled with easier areas and tips, as well as... a bottomless world!!
+For this, I used the starting platform from my original second planned CTM map, which was supposed to be a sky map :3
+
+It’s a map to get you started and also the predecessor to the map - Hellish Heaven
+'''
+    authors = ["Sylar7"]
+    source = "https://www.ctmmaps.com/map/sylars_ctm_training_ii"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，作者向玩家当面讲解的口吻，轻松幽默，避免翻译腔。
+- 告示牌按整块连读成句，再分四行排布，每行简短；箭头与分隔线原样保留。
+- 提示编号统一写作「提示 N」，规则条目保留「1.」「2.」等序号。
+- Minecraft/CTM 术语沿用中文社区惯用译法：羊毛、刷怪笼、交叉路口、胜利纪念碑、检查点。
+- 地名与区域名意译并全文统一：Black Desert 黑色沙漠、Steinerne Festung 石之要塞、Main Area 主区域、Nether Way 下界之路。
+- 命令与技术标识（keepInventory、Time set 0）保留原文，不加解释。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
