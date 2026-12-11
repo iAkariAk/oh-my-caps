@@ -1,0 +1,57 @@
+name = "The Mighty Banichar"
+data_version = 1968
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Mighty Banichar"
+    description = '''
+The Nasty Banichars lived in peace on their islands. But one day an evil warrior called The Mighty Banichar took over the islands and cursed The Nasty Banichars' souls. But there is still hope for their souls to be released. Lots of custom mobs, bosses, items, music (copyright free), recipes and advancements await you in this map. Your mission is to kill every boss in every dungeon in the map and complete The Victory Monument. Have fun!
+'''
+    authors = ["SikaBg"]
+    source = "https://www.ctmmaps.com/map/the_mighty_banichar"
+    minecraft_version = "1.14.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，杜绝翻译腔与生硬直译。
+- Boss 的挑衅台词要嚣张、有气势，保留原文密集的感叹号和嘲讽语气。
+- 物品名用简洁的“XX之X”结构；地牢名意译，统一称“第 N 号地牢”。
+- 告示牌按原文分行逐行翻译，相邻告示牌从上到下拼读时语序通顺。
+- 人名、玩家 ID 保留英文原样；Minecraft 术语用官方中文译名（羊毛、萤石、纪念碑）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；人名与玩家 ID 保留英文；地图名、书名用《》；不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
