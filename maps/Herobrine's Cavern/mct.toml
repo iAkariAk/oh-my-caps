@@ -1,0 +1,56 @@
+name = "Herobrine's Cavern"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Herobrine's Cavern"
+    description = '''
+
+'''
+    authors = ["Huntanian"]
+    source = "https://www.ctmmaps.com/map/herobrines_cavern"
+    minecraft_version = "1.4.4?"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文；告示牌文字口语化、带作者自嘲和吐槽味，按整块告示牌理解后再分行，每行尽量不超过 10 个汉字。
+- Herobrine 的台词用夸张的反派腔：短句、多感叹号，原文大写的威胁用强调语气译出。
+- Minecraft 术语沿用官方中文译名（凋灵、萤石、苦力怕、末影人、精准采集、抢夺）；CTM 概念用中文社区说法（羊毛收集、路口、区域、补给包）。
+- 区域名与道具名意译并全文统一（岩石通道、阵亡玩家之墓、死神镰刀）；Herobrine、Vechs、AMLP、MCEdit 等专名保留原文。
+- 拟声词、颜色代码、ASCII 图画与纯乱码保留原样；leet 文字按可读含义译出。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
