@@ -1,0 +1,12 @@
+{
+  "はずれ": "未中奖",
+  "{extra:[{with:[{translate:\"effect.minecraft.saturation\"},{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":0}],translate:\"commands.effect.give.success.single\"}],text:\"[09:03:13] \"}": null,
+  "{extra:[{with:[{translate:\"effect.minecraft.speed\"},{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":3}],translate:\"commands.effect.give.success.single\"}],text:\"[09:03:56] \"}": null,
+  "{extra:[{with:[{\"\":\"minecraft:entity.ender_dragon.death\"},{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}}],translate:\"commands.playsound.success.single\"}],text:\"[09:03:37] \"}": null,
+  "{extra:[{with:[{insertion:\"54ac7d35-65b2-42c7-8c9e-3a2b413b02a9\",hover_event:{name:{translate:\"entity.minecraft.firework_rocket\"},action:\"show_entity\",id:\"minecraft:firework_rocket\",uuid:[I;1420590389,1706181319,-1935787477,1094386345]},translate:\"entity.minecraft.firework_rocket\"}],translate:\"commands.summon.success\"}],text:\"[09:03:38] \"}": null,
+  "\"おめでとう!\"": "\"恭喜！\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}}],translate:\"commands.title.show.title.single\"}],text:\"[09:03:38] \"}": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"ゴールおめでとう!\",\"\",\"\",\"\"]": "[\"恭喜通关！\",\"\",\"\",\"\"]",
+  "{extra:[{color:\"red\",extra:[{translate:\"argument.entity.notfound.entity\"}],text:\"\"}],text:\"[08:59:14] \"}": null
+}
