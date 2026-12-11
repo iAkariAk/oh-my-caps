@@ -1,0 +1,55 @@
+name = "森の中の不思議な図書館"
+data_version = 4325
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "森林中的不可思议图书馆"
+    description = "欢迎来到不可思议图书馆！希望你能找到对自己重要的东西！"
+    authors = ["hatchy"]
+    source = "https://minecraft-mcworld.com/146819/"
+    minecraft_version = "1.21.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，童话绘本式的温柔叙事，自然流畅，避免翻译腔与生硬直译。
+- 对话口语化且贴合人物：图书馆员温和神秘，主角礼貌拘谨，姐姐亲切随意，寻宝者与村民各有语气。
+- 书籍页面与告示牌沿用原有分行节奏，每行约 10～12 个全角字，不出现行首标点。
+- 解谜提示与系统说明简洁明确，保留「※」「→」「～」等原有符号与编号。
+- Minecraft 术语采用中文官方译名；解谜关键词全文统一（愿望之花、水晶碎片、踏板、储物柜）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
