@@ -1,0 +1,66 @@
+name = "Space Expedition to EPIC 204"
+data_version = 1241
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Space Expedition to EPIC 204"
+    description = '''
+It is the beginning of space colonization. With a growing earth population and limited resources, humanity has begun to explore the stars for a suitable new home. The search has taken them far into the cosmos... You were selected to investigate the wacky system designated as EPIC 204, a dense cloud of asteroids swirling about a Red Dwarf Star.
+
+You and your trusty AI companion, the Biosuit Mark 12.3b, are charged with observing the system. Your task is to study the environment and catalogue the native life forms, but only a few days into the mission you find yourself stranded in an alien world by a massive meteor shower. To survive and eventually escape, you will need to learn how to survive in a world with rapidly changing seasons, bizarre weather, exotic life... and a dark secret.
+
+Version: Beta 1.12. This is the Final Version and all scenario features are complete other than the ending. Development of this project has concluded due to the Creators no longer having the time to update the map to latest Minecraft versions. You can still play this map as it was originally intended in Minecraft Version 1.12 and there are hundreds of hours of survival and adventure content, we hope you enjoy!
+Many of the survival features we experimented with in this version of Minecraft are now official vanilla features, such as Coral reefs, fish, rockets for elytra, recycling, disenchanting, and more! We are super proud to have been a part of developing these ideas in the community before they were officially added by Minecraft.
+
+It is recommended to use a render distance of at least 16, and a render distance of at least 11 is required. Optifine with Dynamic Lights enabled is strongly encouraged.
+
+This map can be played on either Vanilla or Forge. Please do not use a Spigot or CraftBukkit server, which modify how some commands are run. In addition, make sure command blocks, chat, and particles are enabled. You can disable particle weather in the Holodeck if performance is suffering from this last requirement. For best performance, assign 2GB of RAM for singleplayer (assigning more may cause performance to suffer instead!) and 4GB of RAM or more for servers.
+'''
+    authors = ["Caplex Oathbros"]
+    source = "https://www.ctmmaps.com/map/space_expedition_to_epic_204"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 生物服 AI 的台词亲切、口语化，用第一人称；系统提示与物品说明简洁直接。
+- 成书、日志、剧情对话保持文学性与叙事节奏，保留原文段落与换行。
+- 科幻与 Minecraft 术语采用中文社区惯用译法（biosuit→生物服、warp gate→传送门、cryo-pod→冷冻舱、loot→战利品）。
+- 专名全文统一：外星种族与派系用固定译名（太空人、建造者、村民、赤红派、蓝方），人名从简音译，称号与地名优先意译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
