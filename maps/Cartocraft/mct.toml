@@ -1,0 +1,70 @@
+name = "Cartocraft"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cartocraft"
+    description = '''
+This map is created by the MC Map Development Association (CTLC), also known as the "Creation Federation"
+The general call "MiG" combines more than 16 large CTM maps produced by authors from multiple countries.
+Each author has his own unique skills and incorporates his own unique skills
+
+In each level, you can feel the "surprise" brought by different authors (o ゚▽ ゚)o☆
+If you have any thoughts on the map, or if you encounter any problems while playing
+You can post or leave a message under this article to inquire and communicate with each other~
+
+At the same time, welcome all those who love live streaming to live this map ( •̀ ω •́ )✧
+
+Since this is our first time making a multiplayer map, not every author is an optimization master;
+Therefore, this map has a high configuration for the computer, so if you have a bad computer, please consider playing!
+
+Disclaimer: This map is primarily in Chinese
+'''
+    authors = ["Cartoland Community"]
+    source = "https://www.ctmmaps.com/map/cartocraft"
+    minecraft_version = "1.20.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文；物品名四至六字、紧实有力（「猎杀护符」「蒸汽链锯」），说明文用短句，先描述再点特性。
+- 地图腔调混杂奇幻与机械科技：奇幻区（星月神殿、诺拉遗址）用雅致的书面语，灰度工业区用冷静的说明书口吻。
+- BOSS 提示与系统播报用短促命令句（「保持移动！」「注意头顶！」），不加句末语气词；角色台词带台湾腔的俏皮感，可保留「啦」「喔」「欸」等口语助词。
+- 数学梗按大陆数学教材习惯译（Lemma/Theorem→引理/定理，洛必达法则、单连通紧致二维流形），谐音梗优先保「梗」而非字面。
+- Minecraft 术语用官方简体译名：指令方块→命令方块、生怪砖→刷怪笼、终界使者→末影人、盔甲值→护甲值、回復→生命恢复、緩速→缓慢、挖掘加速→急迫；盾牌、图腾等正文夹注保持全角标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
