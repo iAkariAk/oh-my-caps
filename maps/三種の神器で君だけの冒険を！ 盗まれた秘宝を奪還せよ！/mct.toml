@@ -1,0 +1,55 @@
+name = "三種の神器で君だけの冒険を！ 盗まれた秘宝を奪還せよ！"
+data_version = 3955
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "三種の神器で君だけの冒険を！ 盗まれた秘宝を奪還せよ！"
+    description = '''为夺回被偷走的钻石，选择武器、技能与能力，闯过二十道关卡的日式 RPG 冒险地图。'''
+    authors = []
+    source = "https://minecraft-mcworld.com/198731/"
+    minecraft_version = "1.21.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，按中文语序行文，避免翻译腔与日式敬语残留；长句按中文习惯断句。
+- 长老对话用略带古风的现代口语：自称「老夫」、称玩家「你」，不使用文白夹杂的句式。
+- 反派与防卫系统台词保持机械感：短句、陈述式、句末用句号，保留原文的停顿空格。
+- 武器、技能、能力名采用「中文译名＋英文副名」的双行或连字符格式，如「冰霜破击 / Ice Break」「剑 - Sword」。
+- 数值统一写作「伤害／攻击距离／攻击速度／冷却时间：数值+单位」，标签统一用全角冒号「：」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
