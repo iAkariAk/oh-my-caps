@@ -1,0 +1,56 @@
+name = "Into the Storm"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Into the Storm"
+    description = '''
+The Dekara were always a peaceful people. Never any war, no strife, no pain, until now that is. The Storm, an unknown force, has been destroying Dekara, the first land of Chimaria. Explore violent (yet pretty) environments, destroy the Storm's minions, and complete the monument. Maybe you can escape. Just maybe.
+'''
+    authors = ["Chipmunk"]
+    source = "https://www.ctmmaps.com/map/into_the_storm"
+    minecraft_version = "1.7.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化并保留作者的俏皮吐槽语气，避免翻译腔。
+- 告示牌每行控制在 7 个汉字以内，四行连读成句；箭头与颜文字（---->、<----、<3、:)）原样保留。
+- 成书（日志、日记、通告）保持书面叙事与紧张感，多用短句，沿用原有空行排版。
+- 物品名沿用中文社区习惯：武器用“剑/刃/弓/镐”，护甲部件用“头盔/胸甲/护腿/靴”，药水用“××药水”，等级写作“等级 N”。
+- 专名全文统一：Chimaria→奇玛利亚，Dekara→德卡拉，Stormrider→风暴骑士，Chimarian Monument→奇玛利亚纪念碑，Cthulhu→克苏鲁；Vechs、Proxy、Infinity8 等人名保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
