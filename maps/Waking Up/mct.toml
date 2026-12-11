@@ -1,0 +1,56 @@
+name = "Waking Up"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Waking Up"
+    description = '''
+Based on a short story of the same name by Andrea J. Buchanan, this CTM map is a wicked and challenging experience, which has been officially adopted as part of the Super Hostile series. Fans of Kaizo Caverns and Spellbound Caves will really enjoy this map. But, fair warning, it's very difficult.
+'''
+    authors = ["Vechs"]
+    source = "https://www.ctmmaps.com/map/waking_up"
+    minecraft_version = "1.4.7"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，第一人称少女叙述，冷静、内省、克制；长短句交替，避免翻译腔与网络流行语。
+- 反乌托邦科幻语体：制度、设备与机构名称保持书面、统一；日常对话自然口语化。
+- 心理独白保留原文的呼吸感与重复节奏（如“我在这里。我在做梦。我是做梦的人。”），不合并、不解释。
+- 书页按段落意译，保留章节标题与引用；箴言、题记保持文雅简洁。
+- 告示牌按整块语义重排，控制每行宽度，方向箭头与代码原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
