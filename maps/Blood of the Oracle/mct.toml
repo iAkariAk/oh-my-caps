@@ -1,0 +1,56 @@
+name = "Blood of the Oracle"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Blood of the Oracle"
+    description = '''
+The fourth entry in the Chimarian Memories series, this map, longer than all previous maps, will test you as you attempt to find the wool and complete the monument.
+'''
+    authors = ["Chipmunk"]
+    source = "https://www.ctmmaps.com/map/blood_of_the_oracle"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；叙述口吻随场景切换。
+- 物品名与套装说明简洁利落：Tier 译为「N 级」，材质与部位复合词按「材质+部位」排列（如 Marvelium Helmet→玛维利姆头盔）。
+- 对话保留角色语气：恶魔首领与军团的台词用短句、强势口吻；大天使与先知偏叙事、略带古意；地图作者的吐槽保持轻松戏谑。
+- 告示牌按 4 行重排，单行不超过 10 个全角字；成书每行约 12 个全角字，文字不跨页。
+- 专名统一：人名音译（Markalagron→马尔卡拉格隆），地名与称号优先意译（The Gauntlet→试炼场），与 terms.json 保持一致。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
