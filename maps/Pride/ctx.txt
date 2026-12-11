@@ -1,0 +1,137 @@
+--- 0 len=1 occ=61
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#CustomName
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#CustomName
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#CustomName
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>1>#CustomName
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>2>#CustomName
+--- 1 len=203 occ=0
+--- 2 len=3046 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>15>#Items>1>#tag>#pages
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>8>#tag>#pages
+--- 3 len=8 occ=5
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>15>#Items>1>#tag>#author
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>15>#Items>3>#tag>#author
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>5>#tag>#author
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>7>#tag>#author
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>8>#tag>#author
+--- 4 len=15 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>15>#Items>1>#tag>#title
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>8>#tag>#title
+--- 5 len=1119 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>15>#Items>3>#tag>#pages
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>7>#tag>#pages
+--- 6 len=15 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>15>#Items>3>#tag>#title
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>7>#tag>#title
+--- 7 len=76 occ=0
+--- 8 len=93 occ=0
+--- 9 len=17 occ=0
+--- 10 len=16 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>0>#tag>#display>#Name
+--- 11 len=15 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>1>#tag>#display>#Name
+--- 12 len=22 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>2>#tag>#display>#Name
+--- 13 len=15 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>3>#tag>#display>#Name
+--- 14 len=1214 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>4>#tag>#pages
+--- 15 len=6 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>4>#tag>#author
+--- 16 len=14 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>4>#tag>#title
+--- 17 len=3219 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>5>#tag>#pages
+--- 18 len=14 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>5>#tag>#title
+--- 19 len=3059 occ=0
+--- 20 len=10 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>6>#tag>#display>#Lore
+--- 21 len=63 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>9>#tag>#display>#Lore
+--- 22 len=19 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>9>#tag>#display>#Name
+--- 23 len=45 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>10>#tag>#display>#Lore
+--- 24 len=16 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>5>#Items>10>#tag>#display>#Name
+--- 25 len=15 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>7>#Items>1>#tag>#display>#Name
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>4>#Items>0>#tag>#display>#Name
+--- 26 len=33 occ=6
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>7>#Items>3>#tag>#display>#Lore
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>7>#Items>4>#tag>#display>#Lore
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>9>#SpawnData>#HandItems>1>#tag>#display>#Lore
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>9>#SpawnPotentials>0>#Entity>#HandItems>1>#tag>#display>#Lore
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnData>#HandItems>1>#tag>#display>#Lore
+--- 27 len=21 occ=6
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>7>#Items>3>#tag>#display>#Name
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>7>#Items>4>#tag>#display>#Name
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>9>#SpawnData>#HandItems>1>#tag>#display>#Name
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>9>#SpawnPotentials>0>#Entity>#HandItems>1>#tag>#display>#Name
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnData>#HandItems>1>#tag>#display>#Name
+--- 28 len=16 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>7>#Items>7>#tag>#display>#Name
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>4>#Items>2>#tag>#display>#Name
+--- 29 len=11 occ=2
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#Text4
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Text4
+--- 30 len=33 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#Text3
+--- 31 len=20 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#Text2
+--- 32 len=32 occ=1
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>0>#Text1
+--- 33 len=20 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#CustomName
+--- 34 len=15 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#HandItems>1>#tag>#display>#Name
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#HandItems>1>#tag>#display>#Name
+--- 35 len=46 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#HandItems>1>#tag>#display>#Lore
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#HandItems>1>#tag>#display>#Lore
+--- 36 len=18 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#CustomName
+--- 37 len=13 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#HandItems>1>#tag>#display>#Name
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#HandItems>1>#tag>#display>#Name
+--- 38 len=44 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#HandItems>1>#tag>#display>#Lore
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#HandItems>1>#tag>#display>#Lore
+--- 39 len=10 occ=4
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>9>#SpawnData>#CustomName
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>9>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnPotentials>0>#Entity>#CustomName
+--- 40 len=17 occ=30
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>2>#SpawnData>#CustomName
+--- 41 len=11 occ=20
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>2>#SpawnData>#CustomName
+--- 42 len=12 occ=26
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>6>#SpawnData>#CustomName
+  {'x': -1, 'z': 3} >#>#Level>#TileEntities>6>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnData>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#SpawnPotentials>0>#Entity>#CustomName
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>1>#SpawnData>#CustomName
+--- 43 len=33 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Items>0>#tag>#display>#Lore
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Items>0>#tag>#display>#Lore
+--- 44 len=15 occ=2
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Items>0>#tag>#display>#Name
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Items>0>#tag>#display>#Name
+--- 45 len=19 occ=1
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Text3
+--- 46 len=26 occ=1
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Text2
+--- 47 len=23 occ=1
+  {'x': -2, 'z': 3} >#>#Level>#TileEntities>0>#Text1
