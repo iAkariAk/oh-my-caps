@@ -1,0 +1,56 @@
+name = "Deadly Sandstone Caves"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Deadly Sandstone Caves"
+    description = '''
+Deadly Sandstone Caves is a map that takes place in a series of sandstone caves which give off a nostalgic "Vechs" feel. This CTM is a somewhat difficult, but enjoyable map that should be hard for those new to the genre and easy for veterans.
+'''
+    authors = ["Ty"]
+    source = "https://www.ctmmaps.com/map/deadly_sandstone_caves"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，沿用作者 Ty 的戏谑吐槽口吻：先夸后吓，多用省略号与“:D”“:)”。
+- 告示牌按 4 行短句重排，单行不超过 9 个全角字；同组告示牌连读成句，行首不放标点。
+- CTM 术语统一：黏土（clay）、岔路口（intersection）、刷怪笼（spawner）、战利品（loot）、超强装备（OP gear）。
+- 结构与生物用原版译名：下界要塞、下界、恶魂、烈焰人、苦力怕、骷髅、远古守卫者。
+- 提示书保留“1. 2. 3.”编号与简洁祈使句，不添加原文没有的劝告。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
