@@ -1,0 +1,56 @@
+name = "Fallen Civilizations"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fallen Civilizations"
+    description = '''
+
+'''
+    authors = ["Eumeus14"]
+    source = "https://www.ctmmaps.com/map/fallen_civilizations"
+    minecraft_version = "1.5.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图是 CTM 生存探险图：物品名简短（2–6 字），采用「部位/功能+名词」结构；怪物名统一「特征+种族」，如 Dark Skull→黑暗骷髅。
+- 告示牌按整块聚合翻译，每行不超过 7–8 个汉字，保持原有 4 行；箭头与符号（--->、^、:3）原样保留。
+- 书籍与字条用第一人称叙事：作者吐槽和玩笑保持口语俏皮，文明兴衰的记述保持沉静书面语；书页每行不超过 12 字、每页不超过 14 行。
+- 地名意译并突出地貌（Withering Fjord→凋零峡湾、Dead Grove→枯死林地）；路口统一译作「交汇点 N」，Boss 统一译作「首领」。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
