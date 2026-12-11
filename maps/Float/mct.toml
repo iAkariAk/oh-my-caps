@@ -1,0 +1,57 @@
+name = "Float"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Float"
+    description = '''
+A world once not unlike our own. Hit by an unknown global event, the land was ripped from the surface - stuck floating in the sky. Make your way through this foreign land where any misstep could have you falling for a very long distance. It is also rumored that there is a rift opening somewhere close by and through that rift there is an entire ship full of explosive creatures waiting to break through. Stop them from doing so, if you can remain alive long enough...
+'''
+    authors = ["bRanN"]
+    source = "https://www.ctmmaps.com/map/float"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然、有画面感，避免逐词直译与翻译腔。
+- 本图是轻松搞怪的 MiniCTM：提示语、整蛊牌和作者吐槽要俏皮口语化，装备与怪物描述保留夸张的幽默。
+- 成书与铭文（§8§o 段落）用书面语，引语加中文引号，署名统一写成“——名字”。
+- 告示牌按行分行，单行尽量不超过 8 个汉字；同一块牌的各行合起来必须是一句通顺的话。
+- 专名统一：Float、MiniCTM、bRanN、bDoubleN.com 保留原文；Leah 译作莉娅，Deckard Cain 译作迪卡·凯恩；地名意译（Holy Blade→圣刃）。
+- 物品名与怪物名简洁有力，以 2–6 字为主；羊毛、方块、生物等采用原版中文译名。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
