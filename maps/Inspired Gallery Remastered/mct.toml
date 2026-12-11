@@ -1,0 +1,57 @@
+name = "Inspired Gallery Remastered"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Inspired Gallery Remastered"
+    description = '''
+
+'''
+    authors = ["Chiefwiggy"]
+    source = "https://www.ctmmaps.com/map/inspired_gallery_remastered"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 2013 年老派 CTM 的幽默、自嘲与作者吐槽为基调；保留原文的粗口和恶搞尺度，用中文表达自然，不额外加料。
+- 告示牌按整段语义翻译，再拆回原来的四行；指路牌用极简短句，箭头、数字、坐标与符号原样保留。
+- 物品名走中二炫酷风（Sword of Awesome→无双之剑、Palm of…→…之掌）；后缀 -Level N- 统一作「N 级」，-xN- 数量标记保持原样。
+- 专名全文统一：维吉（Wiggian/Wiggy）、迪奥索姆、迪亚热姆、奥瑞安、巴兹安、罗茜安、海布兰尼安、斯特兹安、古斯提安、穆兹安、男人裤、羊毛怪、纪念碑目标、交叉点；作者名与玩家 ID 保留原文。
+- 成书（梅尔文博士日记）保持第一人称日记口吻，情绪连贯，不逐词硬译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
