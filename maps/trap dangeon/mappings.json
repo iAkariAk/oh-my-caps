@@ -1,0 +1,14 @@
+{
+  "\"lod\"": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"16\",\"\",\"\",\"\"]": null,
+  "[\"8\",\"\",\"\",\"\"]": null,
+  "[\"4\",\"\",\"\",\"\"]": null,
+  "[\"2\",\"\",\"\",\"\"]": null,
+  "\"KEY\"": "\"钥匙\"",
+  "[\"1\",\"\",\"\",\"\"]": null,
+  "{\"bold\":true,\"color\":\"white\",\"italic\":true,\"text\":\"THANKS FOR PLAYING!\"}": "{\"bold\":true,\"color\":\"white\",\"italic\":true,\"text\":\"感谢游玩！\"}",
+  "[{\"bold\":true,\"color\":\"red\",\"shadow_color\":-48128,\"text\":\"C\"},{\"bold\":true,\"color\":\"yellow\",\"shadow_color\":-6684928,\"text\":\"L\"},{\"color\":\"green\",\"shadow_color\":-16737793,\"text\":\"E\"},{\"bold\":true,\"color\":\"blue\",\"shadow_color\":-5635841,\"text\":\"A\"},{\"bold\":true,\"color\":\"dark_purple\",\"shadow_color\":-65536,\"text\":\"R\"}]": "[{\"bold\":true,\"color\":\"red\",\"shadow_color\":-48128,\"text\":\"恭\"},{\"bold\":true,\"color\":\"yellow\",\"shadow_color\":-6684928,\"text\":\"喜\"},{\"color\":\"green\",\"shadow_color\":-16737793,\"text\":\"通\"},{\"bold\":true,\"color\":\"blue\",\"shadow_color\":-5635841,\"text\":\"关\"},{\"bold\":true,\"color\":\"dark_purple\",\"shadow_color\":-65536,\"text\":\"！\"}]",
+  "lod": null,
+  "[\"X X X\",\"X O X\",\"X X X\",\"↓\"]": null
+}
