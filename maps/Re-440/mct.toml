@@ -1,0 +1,57 @@
+name = "Re-440"
+data_version = 4790
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Re-440"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/220060/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语叙述与说明文混排，自然通顺，避免翻译腔与逐字直译。
+- 接待人员的正式说明用礼貌敬语（「您」），作者的旁白与吐槽用轻松口语（「嘛」「好啦」）。
+- 括号里的日式吐槽（如 (ﾜｶﾙｶ!)）译成简短中文口语，括号形式保留。
+- ROOM0–ROOM9、function、物品 id 与命令一律保留原文；谜题字形（假名密码、ドレミ 图解）保留原文不译。
+- Minecraft 术语用中文社区惯用译法：刷怪蛋、下界合金、监守者、猪灵、恼鬼、陷阱箱、缠怨藤、海泡菜、失活的脑珊瑚、幽匿催发体。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
