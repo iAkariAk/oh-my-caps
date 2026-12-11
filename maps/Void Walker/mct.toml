@@ -1,0 +1,56 @@
+name = "Void Walker"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Void Walker"
+    description = '''
+以虚空为主题的 CTM 地牢地图，共 9 个区域；收集全部颜色的羊毛即可通关，沿途有大量告示牌讲述下界城的往事。
+'''
+    authors = ["LordOfLagiacrus"]
+    source = "https://www.ctmmaps.com/map/void_walker"
+    minecraft_version = "1.4.7"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然口语化，保留作者 LOL 俏皮吐槽的语气，避免翻译腔。
+- 告示牌按整块四行的语义先译成整句再断行，单行不超过 10 个全角字符，不逐行硬译成碎片。
+- 提示、规则与路标直白清楚；店铺名、彩蛋和吐槽用短句与轻松语气。
+- Minecraft 术语采用中文社区惯用译法（羊毛、蠹虫、苦力怕、凋灵、虚空迷雾、附魔、战利品）。
+- 专名全文统一：人名与地图名按中文习惯处理，作者简称 LOL 保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
