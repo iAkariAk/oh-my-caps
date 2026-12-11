@@ -1,0 +1,12 @@
+{
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"Start\",\"\",\"スタート位置にTP\",\"\"]": "[\"开始\",\"\",\"传送到起点位置\",\"\"]",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Icchi_002 \"},insertion:\"Icchi_002\",text:\"Icchi_002\",hover_event:{name:\"Icchi_002\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1147806225,-1113569205,-2116349253,-1099039842]}},{\"\":\"500.500000\"},{\"\":\"-62.000000\"},{\"\":\"500.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[06:50:35] \"}": null,
+  "ダウンロードして頂きありがとうございます。\n\nこの迷路マップには、特にルールはございません。\n\n開始位置を設けていますが変えても構いません。\n\nマップを編集して他のゲームに使用して頂いても大丈夫です。使用した場合は、このマップを配布しているURLを記載して下さい。": "感谢您的下载。\n\n这张迷宫地图没有特别的规则。\n\n虽然设置了开始位置，但也可以随意更改。\n\n您可以编辑地图并用于其他游戏。使用时，请注明发布此地图的URL。",
+  "マップ作成：Icchi_002": "地图制作：Icchi_002",
+  "Icchi_002": null,
+  "[\"Goal\",\"\",\"ゴール地点\",\"\"]": "[\"终点\",\"\",\"终点位置\",\"\"]",
+  "[\"start position\",\"\",\"開始位置\",\"\"]": "[\"起点位置\",\"\",\"起始位置\",\"\"]",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Icchi_002 \"},insertion:\"Icchi_002\",text:\"Icchi_002\",hover_event:{name:\"Icchi_002\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1147806225,-1113569205,-2116349253,-1099039842]}},{\"\":\"-500.500000\"},{\"\":\"-60.000000\"},{\"\":\"-506.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[06:50:37] \"}": null,
+  "[\"ゴール地点へTP\",\"\",\"\",\"\"]": "[\"传送到终点\",\"\",\"\",\"\"]"
+}
