@@ -1,0 +1,57 @@
+name = "The Ultimate CTMC Quiz"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Ultimate CTMC Quiz"
+    description = '''
+You're dropped in the world of the CTMC - it's time to answer questions about this community. Grind through 20 random questions, fight through CTMC players & much more!
+'''
+    authors = ["Sandurs", "link2012"]
+    source = "https://www.ctmmaps.com/map/the_ultimate_ctmc_quiz"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，口语化，避免翻译腔与生硬直译。
+- 问答、提示与计分消息保持轻松幽默的社区玩笑口吻；规则与成书页则通顺沉稳。
+- Minecraft/CTM 术语沿用社区惯用译法：monument→纪念碑、loot→战利品、mob cap→生物上限、spawn egg→刷怪蛋。
+- CTMC 玩家名与账号（Sandurs、link2012、Quillver、Gibbs 等）保留原文；食物、物品与玩笑称号按中文习惯意译。
+- 告示牌与书籍按中文宽度重新断行，不沿用英文原文的断行位置。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
