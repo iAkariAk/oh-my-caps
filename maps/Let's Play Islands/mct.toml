@@ -1,0 +1,57 @@
+name = "Let's Play Islands"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Let's Play Islands"
+    description = '''
+Lets Play Islands is a CTM map that is made up of many different islands based off of youtubers & livestreamers. Instead of wool you use player skulls to complete the monument. Command blocks keep it night (On most islands) so make sure command blocks are on.
+'''
+    authors = ["Buikes"]
+    source = "https://www.ctmmaps.com/map/lets_play_islands"
+    minecraft_version = "1.4.5?"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化短句，符合中文阅读习惯，避免翻译腔与逐词直译。
+- 告示牌按中文语序重排断行，行数与原文一致，各行宽尽量均衡。
+- 知名主播用中文通行译名（Etho→埃索、Vechs→维奇、SethBling→塞斯布林），玩家 ID 与作者名保留原文，称号与地名意译（Spy Chicken→间谍鸡）。
+- 红石术语用中文社区惯用译法（BUD、T 触发器、与门/或门/异或门、脉冲延长器）。
+- Minecraft 专有名词按官方中文（苦力怕、末影人、蠹虫、恶魂之泪、萤石）。
+- 玩笑与双关优先保留幽默感，必要时改写而非直译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
