@@ -1,0 +1,56 @@
+name = "The Land of Lost Wool"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Land of Lost Wool"
+    description = '''
+The map is set in a massive desert. When you begin your adventure you will immediately witness many of the dungeons keeping their wool safe within. From sandstone mountains, to massive dark clouds, and huge mossy towers, each offers a unique challenge trying to push minecraft into murdering you over and over again. But should you try hard hard enough, and explore far enough, you will eventually seek out, recover, and take each color of wool back to the Victory Monument. This is the atmosphere I hope to create when you play my map.
+'''
+    authors = ["Cake"]
+    source = "https://www.ctmmaps.com/map/the_land_of_lost_wool"
+    minecraft_version = "1.4.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免翻译腔；告示牌每行控制在 10 个汉字以内。
+- 告示牌保留原文俏皮、吐槽的语气（:3、:P、Lol、Yaaay 等），可用“哈哈”“好耶”等口语。
+- 《翡翠之书》为第一人称手记，保持文学性、略带感伤与怀旧，不堆砌文言。
+- 专名统一：Emerald Book→翡翠之书，Victory Monument→胜利纪念碑，The Land of Lost Wool→失落羊毛之地。
+- 角色称谓与装备名从简：Sir→……爵士，武器按“……之剑/之镐/之铲”格式。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
