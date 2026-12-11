@@ -1,0 +1,56 @@
+name = "Terra Restore"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Terra Restore"
+    description = '''
+Features Terra Restore is a new CTM map for 1.8 that I began development in 1.6 and has the following features: Length: 15-30 hours of gameplay Difficulty: Easy for the first part of the map but gets progressively harder and more challenging Players: 1-4 players (1-2 recommended) 5 unique, challenging, and well thought-out boss monsters which have abilities controlled by redstone and fully reset if you die Bosses scale with the amount of players, up to 2 players A custom upgradable base with farms, teleports, music and such Restore the monument area to it's original state! You can find up to 16 Terra Restores located in chests in dungeons to use on the monument area to restore structures and bring life back to the land Recipe system for 3 custom types of armors which have 4 tiers Custom potion system to make potions more useful Takes full control of the newest commands in 1.6-1.8 Beautiful and immersive music, every area has a song attached to it and so do bosses A wide variety of beautiful environments including some outdoor areas Partially inspired by many great games such as Kingdom Hearts, Legend of Zelda, World of Warcraft, Final Fantasy, Rogue Legacy, and many more Fantasy setting with some story elements and some cutscenes
+'''
+    authors = ["Mithey"]
+    source = "https://www.ctmmaps.com/map/terra_restore"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
