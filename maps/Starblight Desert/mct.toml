@@ -1,0 +1,66 @@
+name = "Starblight Desert"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Starblight Desert"
+    description = '''
+A map, a compass and a ship is all you have - well... you had a ship. You find yourself on a desert island. The sun has long set and now a blood moon hangs in the sky. Can you keep your sanity while trying to bring the sun back?
+
+This map features no natural health regeneration. Food restores health directly. In addition, an optional sanity mechanic rewards dying less and exploring this densely populated open world!
+
+Legacy Food Datapack by RenderXR:
+https://twitter.com/renderXR
+https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/maps/2295375-ctm-collection-renderxrs-untold-stories-series
+
+Custom Map Intro Music by Jack Towse
+'''
+    authors = ["Mowse"]
+    source = "https://www.ctmmaps.com/map/starblight_desert"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 基调：血月笼罩的末世沙漠冒险，叙述冷峻神秘；村民与告示牌上的吐槽则轻快、口语化。
+- 告示牌先合并整句意译，再按 4 行重排，每行不超过 10 个汉字；保留原作谐音双关（仙人掌、prickly 等），宁可改写也要让中文读得出笑点。
+- 物品与怪物名从简：装备用「来源/属性＋部位」（Dragonslayer Helm→屠龙者头盔），羊毛按中文颜色名，药水与书籍分初/中/高级。
+- 专名统一：Selona→塞洛娜、Kauna→考纳、Kodos→科多斯、Bluedawn→蓝晨、Starblight Desert→星蚀沙漠；作者名 Mowse 保留原文。
+- 书页保留原有空行分段，语气像作者亲笔指南；界面提示简洁，不用书面长句。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
