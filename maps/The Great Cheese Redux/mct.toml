@@ -1,0 +1,56 @@
+name = "The Great Cheese Redux"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Great Cheese Redux"
+    description = '''
+
+'''
+    authors = ["Verques"]
+    source = "https://www.ctmmaps.com/map/the_great_cheese_redux"
+    minecraft_version = "1.6.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与逐词直译。
+- 告示牌先按整句意译，再切回原有行数；单行不超过约 10 个汉字，保留箭头与行序。
+- 对话、操作提示口语化；书籍与题记保留叙事文学性。
+- 专名统一：大奶酪、叮当先生、加里、海莱维娜、弗拉基米尔爵士；奶酪品种按常见音译处理。
+- Minecraft 机制沿用中文社区译名（苦力怕、烈焰人、刷怪笼、信标、跑酷），物品与界面说明简洁。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
