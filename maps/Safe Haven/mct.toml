@@ -1,0 +1,64 @@
+name = "Safe Haven"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Safe Haven"
+    description = '''
+Safe Haven has a lot to offer to any Minecraft player out there! Not only does it have 41 monument pieces, but it has side quests that help keep the game moving along.
+
+A lot of detail has went into creating this map, including: Story, Quests, Scenery, and Dungeons. The story grows and evolves as you go through the map, learning more about the mysterious behaviours of the HUGE island. The reason I say there's a lot of detail is because a lot of this map was done by hand to give the dungeons a more "natural" feel to them.
+
+Those white blobs on the map are actually giant butts that rest in the sky. They hide a lot from you on the map (on purpose, of course) and create a LOT of darkness. Just a heads up, there are several layers to the largest butts, but the top layer is only for darkness of the one below. Don't bother trying to go to the top one, it is literally just a pile of lava (to limit spawning up there).
+
+You spawn in the bottom right corner of the map. There's a book that you need to read, it doesn't take long. Also around your spawn are beta testers and youtubers that have made Let's Plays of my map. Check them out!
+
+RESEARCH NOTES: The research notes were left by an adventurer like you. They are scattered only in the overworld. I put that in bold so you don't waste your time looking around the Nether or the End for them.
+'''
+    authors = ["Domara"]
+    source = "https://www.ctmmaps.com/map/safe_haven"
+    minecraft_version = "1.5.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
