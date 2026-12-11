@@ -1,0 +1,57 @@
+name = "Ring 1"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ring 1"
+    description = '''
+This is the "sequel" to ring 0. while ring 0 was the "proof of concept" for this map. ring 1 its a full lenght ctm using the same concept. and the first map in the ring saga. this is the only main ring map (appart from ring 0) to feature parkour as the main focus. further maps will be traditional CTM.
+'''
+    authors = ["Ciclon5"]
+    source = "https://www.ctmmaps.com/map/ring_1"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图为跑酷 CTM，作者语气轻松、爱开玩笑，告示牌保留这种痞气与自嘲，不要端正文风。
+- 成书中的神祇对白庄重而口语化，用“你/我们”直接称呼，长句拆短，避免译制腔。
+- 告示牌单行尽量控制在 9 个汉字以内，短促有力，可省略主语。
+- 术语统一：stepple→尖塔、citadel→城塞、tower→高塔、essence→精华、ether→以太、the elder gods→远古众神、darkshade→暗影山。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
