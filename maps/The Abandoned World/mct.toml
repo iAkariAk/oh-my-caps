@@ -1,0 +1,58 @@
+name = "The Abandoned World"
+data_version = 3953
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Abandoned World"
+    description = '''
+Explore the mysterious places of this world lost to time, fighting through all the monsters and enemies in your way to reach your way back home
+'''
+    authors = ["coco"]
+    source = "https://www.ctmmaps.com/map/the_abandoned_world"
+    minecraft_version = "1.21"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，不保留英文语序，避免翻译腔。
+- 物品名以 2–6 字为主，武器优先「X之刃／之弓／之冠」式简洁命名；属性行写成「6 攻击伤害」「1.6 攻击速度」「+20% 移动速度」。
+- 系统提示、聊天回放保持原版中文表述；玩家账号名（GamrCatgirl 等）、坐标、时间戳原样保留。
+- 告示牌固定 4 行、成书分页：先合译整句再重排，单行不超过约 10 个汉字，禁止行首标点与拆词。
+- 装饰符号（☼ ✦ ◈ 🌹 ✟ ♢ 等）与颜色码原样保留，只替换其间文字；羊毛关卡名统一为「颜色+羊毛」。
+- 专名以 terms.json 为准：人名从简音译（Floofyloof→弗洛菲），地名、称号与武器名意译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
