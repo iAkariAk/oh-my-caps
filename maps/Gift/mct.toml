@@ -1,0 +1,56 @@
+name = "Gift"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Gift"
+    description = '''
+Classified as a mini-hostile, marking the first Vechs map created for the author Andi Buchanan to accompany her book of the same name. (The second being 'Waking Up: a Super Hostile map' released by Vechs later that same year.)
+'''
+    authors = ["Vechs"]
+    source = "https://www.ctmmaps.com/map/gift"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，口语化，避免翻译腔；校规与通知用简洁祈使句。
+- 本图为校园小镇恶搞地图，告示牌多按行抽取：先连读整句再断行，保证上下行拼接后通顺，单行不超过 10 个汉字。
+- 店铺、商品与机构名保留戏谑味，按字面意译而不硬凑四字（Fakeburger→假汉堡、MilkFake→假牛奶、Fleecy Box→羊毛盒）。
+- 菜单、价目、门牌保留数字与符号格式，价格写成「2.50」，难度沿用官方译名（Easy→简单、Peaceful→和平）。
+- 专名全文统一：Castle Creek→城堡溪、Pacific Breeze→太平洋微风、Coronado→科罗纳多、GIFT 保留原文；作者 Vechs 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
