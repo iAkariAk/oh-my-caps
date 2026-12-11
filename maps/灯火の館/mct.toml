@@ -1,0 +1,58 @@
+name = "灯火の館"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "灯火の館"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/130040/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，日式逃脱解谜地图语境；日记与手记用第一人称过去时，语气克制，带轻微不安感，避免翻译腔。
+- 对话与系统提示口语化、短句为主；敬称「あなた様」译作「你」，仅在书页前言、后记保留礼貌语。
+- 告示牌与提示牌用短语式书面语（如「点亮灯」「放入对应的方块」），不加句末语气词，保持指示感。
+- 解谜线索、扑克牌型与角色证词须字面准确，不得合并或润色事实；花色统一为方块、红桃、黑桃、梅花，牌型统一为三条、一对、葫芦、皇家同花顺。
+- 专名统一：灯火の館→灯火之馆、執事→管家、ジョージ→乔治、翔太→翔太、一樹→一树、理恵→理惠、明空スカイ→明空苍穹、アレ→那件宝贝。
+- 恐怖要素（謎の屍、亡霊、固まった血）保持阴冷简短的叙述，不添加夸张形容。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
