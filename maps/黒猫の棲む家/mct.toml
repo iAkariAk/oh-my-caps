@@ -1,0 +1,58 @@
+name = "黒猫の棲む家"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "黒猫の棲む家"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/172538/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，恐怖解谜地图文风；日记、手记用第一人称口语，句子短促、留白，逐日累积不安感，避免华丽修饰。
+- 提示、规则、系统反馈直白简洁，多用「试着…」「…吧」的口吻；惊叹与恐慌处保留原文的破碎句式（如「为什么」「救救我」断行）。
+- 家族称谓统一口语化：父为「爸爸」、母为「妈妈」、长女为「姐姐」、次男为「我（正角）」，叙述中不用敬称。
+- 书页与告示牌沿用原文的分行节奏，中文每页字数不多于原文，避免行首出现标点，不出现裸换行。
+- 谜题中的假名、算式、符号与数字原样保留，不作翻译或改写。
+- 专名统一：クロ→小黑、バステト→芭丝特、M社→M公司；日本人名保留汉字并以简体书写（瀬戸→濑户、満実→满实）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
