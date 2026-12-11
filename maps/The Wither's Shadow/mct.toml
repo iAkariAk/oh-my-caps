@@ -1,0 +1,57 @@
+name = "The Wither's Shadow"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Wither's Shadow"
+    description = '''
+《凋灵之影》是 Huntanian 制作的 CTM 地图，亨塔尼亚系列第二作。凋灵把亨塔尼亚拖入永夜，玩家要在被暗影侵蚀的土地上收集羊毛、完成纪念碑，并终结凋灵的黑暗魔法。
+'''
+    authors = ["Huntanian"]
+    source = "https://www.ctmmaps.com/map/the_withers_shadow"
+    minecraft_version = "1.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免翻译腔与书面套话。
+- 作者吐槽、自嘲、嘲讽玩家时保留俏皮劲儿，可用短句、感叹号和省略号制造节奏。
+- 告示牌先按整块四行意译再分行，每行短促能独立读通，单行不超过约 12 个汉字。
+- 装备与道具名简洁有力，多为 2-5 字；原文用大写强调的地方改用中文语气词表达。
+- 剧情、日志与成书保持第一人称叙事口吻，书页每行不超过约 12 个汉字。
+- 专名沿用系列译名：Huntania 亨塔尼亚、Hentrien 亨特里恩、Flamestar 焰星、Black Coat 黑袍、Hezkec 赫兹凯克、Skylown 斯凯隆、Extren 埃克斯特伦。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
