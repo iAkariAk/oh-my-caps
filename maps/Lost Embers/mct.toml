@@ -1,0 +1,63 @@
+name = "Lost Embers"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Lost Embers"
+    description = '''
+Explore a fiery landscape riddled with beautiful sights, hostile monsters, and a full suite of 16 tantalizing woolboxes. Take care though, this map doesn't pull its punches - expect a survival-oriented map where you'll be constantly fighting for your life and leveraging every advantage you can think of while exploring the burning landscape. Between mob hoards, traps, and the constant threat of lava flowing underneath your feet, you'll need to give everything you've got if you want to survive, lest you become lost to the embers... or whatever.
+
+Expect to find a slew of unique content, including a variety of customized monsters, unique items, 15 custom music discs, a resource pack with over 100 modified textures, and over 300 files worth of custom datapack shenanigans. If you can withstand the flames, you're in for a completely unique experience!
+
+This has been an ongoing project of mine for over a year, and I couldn't be more thrilled to finally release it. I'm interested to hear about your experience. Be it feedback, video footage, livestreams, victory screenshots, or anything else, don't be afraid to DM me. I'm always glad to hear it!
+
+Best of luck and enjoy! 🙂
+'''
+    authors = ["Cake"]
+    source = "https://www.ctmmaps.com/map/lost_embers"
+    minecraft_version = "1.19.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 语体：CTM 生存挑战地图；提示书、字条、聊天消息用轻松俏皮的口语，允许吐槽与玩笑，不写成书面语。
+- 地名：区域名「The X」统一译作二字地名（纪念碑、大桥、深坑、矿坑、高墙、悬崖、蛛网、神庙、城市、下水道、堡垒、洞窟、烤炉、电缆），全图一致。
+- 羊毛与物品：羊毛名按颜色意译并保持「X羊毛」结构；物品名控制在 2–6 字，简洁有力，效果与附魔沿用原版译名（抗火、缓降、飘浮、精准采集、炽足兽、摔落保护等）。
+- 排版：物品 lore 与书籍页保留原文的分行与缩进空格，不新增句末标点；被样式切分的文本片段拼接后必须读作完整通顺的中文。
+- 专名：人名音译统一（弗利斯队长、骨头先生、乔恩、乔里斯）；玩家名、命令关键字、资源 ID 与本地化键保持原样。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
