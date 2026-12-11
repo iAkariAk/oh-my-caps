@@ -1,0 +1,58 @@
+name = "Pandemic"
+data_version = 1139
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Pandemic"
+    description = '''
+Those being: Gigantic Plants / Corona Trials / Massive Painful Spider Nest of Doom. The map features a death counter in the player list, advancements, disabled mob griefing (as a sign would have clowned on me for had I not), and starting items for each player that joins the world.
+Contributors: DINOCREATOR, renderXR, AgentPanda, NeunEinser, reyyro, moldybread1, gizmo90704, Black Bird, slime345creep, GluonCraft, lifeofchrome, Nava, CooleyBrekka, Asometric, sw3aterCS, 14er, GandalfLME, SuperKirbyMaster, GunterSR, & WillSylvie
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/pandemic"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，第一人称叙述与口语对话，自然流畅，避免翻译腔与书面腔。
+- 主角独白与日常对话（吉尔伯特、莉莎、夏洛特等）轻松、略带冷幽默；紧急与恐怖场景改用短句与强感叹。
+- 反派与外星人阿尔忒弥斯全大写台词保持短促咆哮的威胁口吻，外星人名音译，辱骂弱化为“白痴／蠢货”，不粗俗化。
+- 设施用语统一：Sector→区域、core→反应堆核心、escape pod→逃生舱、space station→空间站、intern→实习生、XY Labs→XY 实验室。
+- 告示牌与成书按中文显示宽度断行，数字编号、坐标、命令与资源 ID 原样保留，装饰符号与颜色代码不动。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
