@@ -1,0 +1,58 @@
+name = "幻の高天神城からの帰還"
+data_version = 3839
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "幻之高天神城归来"
+    description = '''
+以静冈县挂川市的高天神城遗址为舞台的剧情探索地图。误入妖怪世界的旅人，必须通过守护者们的四道试炼，才能返回人界。
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/118543/"
+    version = "1.0"
+    minecraft_version = "1.20.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，叙事、解说与对话都自然地道，避免日式直译腔；省略号统一用「……」，「――」译为「——」。
+- 舞台为战国山城遗址，城郭术语采用中文通行写法：曲輪→曲轮、土塁→土垒、堀切→堑切、横堀→横堀、馬出→马出、櫓→橹、搦手→搦手、追手→追手。
+- 人物口吻分层：尾白狐沉稳略带古风，元信自称「老夫」、语气端方，鹤翁猫轻快俏皮，风云粗豪，花月活泼，元天之主优雅从容。
+- 守护者名号全文统一：尾白狐、鹤翁猫、元信、风云、花月、阿、吽、元天之主；村民形态统一加「村民·」前缀。
+- 游戏提示、告示牌与书页按中文阅读节奏断行，不沿用日文断行与假名注音；正文使用全角标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
