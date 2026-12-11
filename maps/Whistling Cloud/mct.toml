@@ -1,0 +1,65 @@
+name = "Whistling Cloud"
+data_version = 2586
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Whistling Cloud"
+    description = '''
+FireFly is a series of wooden sword and leather armor through the whole map the map design for a full multiplayer-cartographer, the early part of the map difficulty won't hurt amateur player. This is a potion user map, try to manage your hot bars.
+
+The map made extra care for the addition setting such as
+-Natural Regeneration: False (This is required for 100% completion)
+-Hardcore Run: One life game (This is required for 100% completion)
+-Multiplayer Support [3 recommend numbers, max at 4]
+
+
+The areas inside the map were following a theme of the frog that trying to find the truth about the sound of the sky. He travelling all over the place looking for the whistling cloud. the longer he travel the more he knows. At the end of each adventure he met with the firefly that make different sound, end up kept them in the jar beside him.
+'''
+    authors = ["Zucth"]
+    source = "https://www.ctmmaps.com/map/whistling_cloud"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；UI、设置与机制提示简洁直白，书页与剧情保持略带诗意的口语叙事。
+- 保留原文换行与装饰符号（=-...-=、---、[➤]），拟声词（ribbit、sob sob）用中文拟声词还原；书页按约 12 个全角字宽重排，行首不出现标点。
+- Minecraft 术语用官方译名（生命恢复、抗性提升、急迫、失明、缓慢、虚弱、伤害吸收、生命提升、抗火、水下呼吸、海豚的恩惠）；自定义附魔沿用同系列《萤火虫》译名（Fealty→效忠、Spike→尖刺、Second Wind→回光返照）。
+- Mist 统一译「雾」，Mist Essence 译「雾精华」；Cartographer→制图师，Lexica Cartographia→《制图百科》，14er→十四层。
+- 专名音译从简：Cryst→克瑞斯特、Zhurn→祖恩、Helsmure→赫尔缪尔；作者名与玩家 ID（Zucth、Suso、GavstarB 等）保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
