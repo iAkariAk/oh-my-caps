@@ -1,0 +1,57 @@
+name = "Box Therapy"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Box Therapy"
+    description = '''
+If you haven't used MCEdit before, let me tell you: the brush tool is a thing of wonder. For caves, platforms, islands, you name it. So why not try to build an entire map without using it? Created over the course of 2 months, Box Therapy was made entirely without the use of the brush tool in MCEdit. Imagine an entire map full of square rooms, choppy dungeons, and the occasional void pit. You'd need therapy after a while, too. This map is the only one of the Dwindling Hopes series to use records and flowers instead of wool for monument blocks. In addition, in order to add an extra layer of complexity to the map, 15 Bonus Shards are also hidden in chests throughout the different areas you encounter. There is only one of each, so be careful to store them safely before you get the monument!
+'''
+    authors = ["QuailCakes"]
+    source = "https://www.ctmmaps.com/map/box_therapy"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 这是 CTM 闯关图，作者旁白爱调侃、自嘲、玩恶作剧：告示牌一律用口语短句，保留那股痞气和打趣的味道，绝不写成说明书腔或公告腔。
+- 告示牌译文严格保持原文行数，每行不超过 13 个全角字符；一句跨多张牌时按语序接续，宁可重新切分句意，也不把一个词劈到两行里。
+- 物品名走奇幻装备腔：「称号·人名」用于带称号的传奇物品（the Binding → 缚之达纳里斯、凶斧·加斯顿），普通装备用「材质＋形制」（Gold-Iron Leggings → 金铁护腿）。
+- 怪物名意译成二到四字（Firecaller → 唤火者、Stone Titan → 石之泰坦），同一名称全文一致，不使用音译。
+- 双关和谐音梗换成中文里同样好笑的说法（Anether-NETHER 用「下界」的谐音绕法），不必逐字对应；翻不出来时优先保证语气自然。
+- 唱片名（Cat、Wait、Blocks、Mellohi 等）、MCEdit、CTM 等专有词保留原文；商店牌保持「品名／数量」的短标签节奏，数量写作 ×N，箱型写小箱、大箱、高级箱。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
