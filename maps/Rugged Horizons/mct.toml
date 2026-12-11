@@ -1,0 +1,64 @@
+name = "Rugged Horizons"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Rugged Horizons"
+    description = '''
+Pulled this from the Worldpuncher page on the map: This is a skylands survival type CTM map, so you’ll have to avoid the void whilst searching for wool. This is a CTM survival map in the true sense of the word. Crafting is allowed and extensive use of Command Blocks means that you never know what’s going to happen next.
+
+There are plenty of interesting locations to explore in this CTM map, from the blue castle island to the sailing ship ready to set out into the great blue yonder. And beyond it all, waiting for your explorations to bear fruit, is the monument, the monument that yearns to be completed.
+
+In addition to the larger, more obvious builds, there are plenty of smaller nooks and crannies to explore. Teleportation plays a significant role in this map, as does creeping along the edges of ledges. There are many sky islands to explore, some of which can be simply built towards and others of which can only be accessed through the miracles of the command block.
+
+Plenty of clay means plenty of easy opportunities to build and create. This isn’t what I’d call a super hostile CTM map, it’s actually a rather friendly CTM map, if you don’t count the attempt to actually find the monument you’re supposed to be completing. There are also plenty of special puzzles to complete, including an entire set of puzzle islands, where every island is a quandary and even the instructions don’t always help.
+
+This is a fun, very well built minecraft CTM map and it’s very visual appealing as well. It’s also a pretty gentle introduction to the CTM genre, so if you found Vechs’ super hostile series a little too super hostile, this minecraft map is a little more Nintendo about things, fun for all the family and with a bunch of cute buildings to distract from the fact you just fell. Again.
+'''
+    authors = ["AimoSkeeto"]
+    source = "https://www.ctmmaps.com/map/rugged_horizons"
+    minecraft_version = "1.6.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
