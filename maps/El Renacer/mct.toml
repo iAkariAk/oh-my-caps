@@ -1,0 +1,57 @@
+name = "El Renacer"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "El Renacer"
+    description = '''
+
+'''
+    authors = ["Xgenstudioz"]
+    source = "https://www.ctmmaps.com/map/el_renacer"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 装备与物品名采用「特征/材质 + 类别」结构（防摔靴、煤炭矿镐、骑士胸甲），告示牌与物品栏中的同名装备保持同一译名。
+- 稀有度标签统一为：[Item Común]→[普通物品]、[Item inusual]→[稀有物品]、[Item Especial]→[特殊物品]、[Item Poderoso]→[强力物品]、[ITEM LEGENDARIO]→[传说物品]。
+- 1.8 告示牌按短句逐行处理：每行独立成短语、不加句末标点，优先保证单行不超过 10 个全角字；同一短串在多块牌上只保留一个译法。
+- 成就文本去掉下划线后按整句翻译并保留 § 颜色码与感叹语气；地图书页保留原分页与空行布局，名单类专名（作者、测试者）保留原文。
+- 系列与区域名统一：Underground Caves I/II 保留英文，The Forest→森林、The Cave→洞穴、The Castle→城堡、The Ladders→梯井、Desert→沙漠、Jungle→丛林、Labyrinth→迷宫、Underwater→水下、Colored Clay→彩色黏土。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
