@@ -1,0 +1,57 @@
+name = "わたしはルームコーディネイター"
+data_version = 4790
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "わたしはルームコーディネイター"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/266826/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，生活化解谜地图的自然叙述语气，避免翻译腔与过度书面化。
+- 对话按人物区分：哥哥诚二朴实、略随意；妹妹结花轻快、带点小得意，用中文语气自然表达，不硬加“呀、呢”。
+- 提示、说明书与物品说明用简洁的条目式表达，保留原文分行与项目符号，只译可见文字。
+- 家具与房间的描写具体、温和，突出“为委托人打造理想房间”的治愈感。
+- Minecraft 术语用中文社区惯用译法：镐、羊毛、红石、苦力怕、凋灵骷髅、烈焰人、末影人、悦灵、渲染距离、模拟距离、粒子效果。
+- 专名固定：ルームコーディネイター→室内搭配师，佐伊東→佐伊东，かくにん/おやすみ/おはなしルーム→确认室/晚安室/谈话室，解の本→解答之书；保留 GAME CLEAR、EAT ME、DRINK ME、TIPS、TNTsweeper 等原文英文与摩尔斯电码表。'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
