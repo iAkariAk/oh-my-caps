@@ -1,0 +1,55 @@
+name = "Pathfinder- Elemental"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Pathfinder: Elemental"
+    description = "Cold Fusion 制作的经典 CTM 地图：穿越多个风格各异的区域，集齐羊毛图鉴与精通图鉴，最终迎战黑暗领域。"
+    authors = ["Cold Fusion"]
+    source = "https://www.ctmmaps.com/map/pathfinder_elemental"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 旁白是带调侃意味的作者口吻：对玩家的赞叹要夸张，威胁与吐槽要俏皮干脆，不要一本正经。
+- 告示牌文本按四行排布：每行不超过约十字，句意跨牌连续时顺读自然，不逐行硬译。
+- 区域名与地标名意译并保持风格统一（如 Domain of Darkness→黑暗领域），物品名简明有力，可用“X之Y”结构，方括号内说明语保持短句。
+- 装备/物资类标签用直白名词（铁制工具、圆石、萤石），羊毛颜色采用原版译名；数量与编号（x64、#3）原样保留。
+- 专名全文统一：人名从简音译，地名与称号优先意译；作者名与玩家名不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
