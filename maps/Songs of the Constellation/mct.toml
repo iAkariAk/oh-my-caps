@@ -1,0 +1,85 @@
+name = "Songs of the Constellation"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Songs of the Constellation"
+    description = '''
+Songs of the Constellation was created by over 30 mapmakers in the span of 24h for the Musicfire event. Each team worked on their own piece of the world to design an area around a specific song of the map's soundtrack. Are you ready to explore the shape of the stars?
+
+Mod Warning: Playing the map using a modified client or server may cause major issues. Performance client-side mods are typically safe to use.
+
+Multiplayer: Make sure to play on an unmodified server. The resourcepack for the map can be found inside of the world file as resources.zip, and every player must install it.
+
+
+
+Full Credits:
+
+Organisers & Compilers: Asometric & Enshano
+
+Music Composers: AnonymousBadger, Caecilleus, Enshano, Quillver & SuperKirby
+CTM Music Repository: https://ctmmusicrepository.bandcamp.com
+
+Cartographer: PearUhDox https://github.com/pearuhdox/Cartographer
+
+Area 1: Compsogbrickus, Gizmo & xKosmic
+Area 2: Mr. Speech, Sw3aterCS & Tris
+Area 3: Atlas, Jun & Lifeofchrome
+Area 4: Dom, Quillver & Sporcle
+Area 5: CounterCoffee, Oli, Pk_Deer & SuperKirby
+Area 6: Zucth
+Area 7: Jakkaboi & Redox
+Area 8: CooleyBrekka, Falcn & Firestorm
+Area 9: GeoCobra & Saihoku_hiroppi
+Area 10: Caecilleus, KVT & RenderXR
+Area 11: BeastMaster, PearUhDox, Rhino & RockNRed
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/songs_of_the_constellation"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 物品与附魔名称简洁有力（2–6 字），保留 I/II/III 等罗马数字等级；同一附魔在词缀、图鉴与提示中使用同一译名。
+- 装备描述与彩蛋保留原文的幽默、自嘲与玩梗语气，可适度本土化，但不得添加原文没有的信息。
+- 图鉴与系统说明用客观、准确的说明文语体；歌词、区域名与题词保持诗意的文学语感。
+- 数值与状态行保持“标签：数值”格式，中文与数字之间不额外加空格，保留原文的前导空格与符号。
+- 专名统一：地图作者 ID 原样保留；区域名、曲名与称号意译并保持全文一致。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
