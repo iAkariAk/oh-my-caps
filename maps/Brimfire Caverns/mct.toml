@@ -1,0 +1,56 @@
+name = "Brimfire Caverns"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Brimfire Caverns"
+    description = '''
+
+'''
+    authors = ["simao1234"]
+    source = "https://www.ctmmaps.com/map/brimfire_caverns"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图文本几乎全是告示牌，按行独立翻译时须保证相邻行堆叠后语义连贯，每行尽量不超过 10 个汉字。
+- 规则与任务提示用简洁的祈使句；书信、墓志铭和地名标题保留文学感与神秘气息。
+- CTM/Minecraft 术语统一：dungeon→地牢、spawner→刷怪笼、loot→战利品、exp→经验、boss→首领、mob arena→怪物竞技场、lockpick→开锁。
+- 专名统一：Brimfire→硫火、Jerl'Kargh→杰尔卡格、Krou'Lar→克鲁拉尔、Mark Lupond→马克·卢庞德、Harje'hk→哈杰赫克、Fhj'aaga→弗贾加。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
