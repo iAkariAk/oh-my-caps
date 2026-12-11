@@ -1,0 +1,57 @@
+name = "Austerity"
+data_version = 922
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Austerity"
+    description = '''
+This map, inspired by Kaladun's Minimalist, is a map made entirely within a series of 31x31x31 bedrock cubes, and each area is contained within one of them. This challenging constraint required mapmakers to design areas as intelligently as they could. Featuring 12 compact yet beautiful areas, this smaller map will still force you to play like any other map! Complete the monument, and win the game!
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/austerity"
+    minecraft_version = "1.11.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文习惯，避免翻译腔。
+- 本地图充满梗与恶搞：开发者留言、玩笑告示牌保留口语化的俏皮与粗俗，不要雅化成正经书面语。
+- 龙、国王与地堡的剧情告示牌用略带史诗感的叙事口吻；规则与按钮提示简洁、指令化。
+- 告示牌每行不超过 10 个汉字，按中文宽度重排，避免行首标点；书页每行不超过 12 个汉字。
+- Minecraft/CTM 术语统一：刷怪笼、羊毛、目标、区域、检查点、战利品；原版唱片名用官方译名（猫、方块、啁啾、远行、商场、旋律、陈旧、斯特拉德、守卫、等待）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
