@@ -1,0 +1,57 @@
+name = "RPGマップ「Hakoniwa Adventure」"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "RPGマップ「Hakoniwa Adventure」"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/109261/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，日式奇幻 RPG 基调：叙述与成书偏文学、有画面感，店员与系统提示用简洁口语。
+- 对话保留店员/向导的亲切敬语感，但用中文自然说法，不堆砌「您」「请」；战斗喊话短促有力。
+- 属性与系统用语统一：Strength→力量、Defence→防御、Crit Chance→暴击率、Crit Damage→暴击伤害、Luck→幸运、Fortune→财富、Intelligence→智力、Mana→法力、Soul→灵魂、Coin→金币。
+- 保留原文 emoji 与符号装饰（⚔❋❤✭✯☘💎🦋🌠）、数值与「: +N」格式，只替换文字与标签。
+- 专名：人名按读音音译，地名与称号意译；輝石→辉石、結晶→结晶、サイダー→汽水、サイダーボックス→汽水箱。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
