@@ -1,0 +1,66 @@
+name = "The Awakening of Cracked Labs"
+data_version = 510
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Awakening of Cracked Labs"
+    description = '''
+Este mapa consiste en completar un CTM de 3 lanas HARDCORE ordenadas por orden de dificultad:
+
+◥ Lana Blanca -  Fácil ◣
+◥ Lana Cian -  Medio ◣
+◥ Lana Azul -  Boss Battle ◣
+
+También consta de un Monumento Adicional (No Obligatorio Para Completar El Mapa) por 3 cabezas que forman la palabra LAB.
+Además el mapa tiene distintos objetivos para aumentar el poder del jugador.
+
+El mapa esta ambientado en un laboratorio ubicado al final de una grieta en la nieve.
+'''
+    authors = ["Rcomico98"]
+    source = "https://www.ctmmaps.com/map/the_awakening_of_cracked_labs"
+    minecraft_version = "1.10.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，按中文语序重组短句，避免逐字直译的翻译腔。
+- 告示牌与物品说明用名词短语或短句，可删冗余助词，保证单行不超过 90px。
+- 剧情书页与回忆旁白用平静、带自责感的第一人称口吻，省略号写作“……”。
+- Boss「亚巴顿」的喊话短促狂傲，句末用全角“！”，保留原有感叹强度。
+- 固定译名：羊毛 / 牢笼 / 增幅器 / 水晶 / 接收器 / 替代纪念碑 / 应急箱；设施与地名意译，人名音译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
