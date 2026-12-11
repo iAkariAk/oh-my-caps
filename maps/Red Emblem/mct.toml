@@ -1,0 +1,59 @@
+name = "Red Emblem"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Red Emblem"
+    description = '''
+- Expect a crazy amount of random, hidden, special, and named chest.
+- Almost every area has it's own custom mob, along with other custom and normal mobs.
+- The map works by dungeons, and not all dungeons contain wool, but instead, awesome game-changing loot!
+- Difficulty balancing was something I focused on a lot in this map, trying to make it as good as I can.
+'''
+    authors = ["Zer0_Glyph"]
+    source = "https://www.ctmmaps.com/map/red_emblem"
+    minecraft_version = "1.6.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 告示牌与提示语用短句，单行控制在十个全角字以内；作者吐槽、颜文字（;)、:D、<3）保留俏皮语气。
+- 地牢标题统一为「地牢 XX-」加两行意译名称，名称凝练、有探险感。
+- 物品与装备名采用中文 MC 社区风格（之剑、之杖、护甲），羊毛颜色与附魔等使用官方译名。
+- 专名全文统一：人名从简音译，地名与称号优先意译，作者名与玩家 ID 保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
