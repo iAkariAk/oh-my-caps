@@ -1,0 +1,56 @@
+name = "Storm the Castles"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Storm the Castles"
+    description = '''
+Need a CTM challenge? Storm the Castles is a huge CTM map with tons of side goals, unique loot, hilarious enemies and implementation of many new features introduced in Minecraft 1.7. All of the wools are obtained via a "Fleecymob" which is a tough boss mob with a wool head that it will drop when killed. You'll notice as you play the map that I focused mainly on making the mobs dynamic and fun to kill, with the Fleecymobs being the most extreme examples.
+'''
+    authors = ["Smeagolow"]
+    source = "https://www.ctmmaps.com/map/storm_the_castles"
+    minecraft_version = "1.7.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、俏皮带挑衅，贴合 Vechs 系 CTM 作者吐槽玩家的语气，避免翻译腔与官腔。
+- 告示牌受 4 行限制，每行控制在约 10 个全角字内，短句直给，可省略主语。
+- 成书（规则、地图总览、玩法建议）用完整书面语，条理清楚，保持敬告语气。
+- 物品名与 lore 精炼；lore 保留原文的暗示与幽默，§ 颜色代码原样保留。
+- 专名全文统一：Fleecy Mob→羊毛怪、Wool Monument→羊毛纪念碑、Intersection→交叉路口。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
