@@ -1,0 +1,58 @@
+name = "Totality"
+data_version = 1952
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Totality"
+    description = '''
+You've been trapped in a strange realm by an unknown entity. Will you have the courage to face its challenges?
+'''
+    authors = ["Cold Fusion"]
+    source = "https://www.ctmmaps.com/map/totality"
+    minecraft_version = "1.17"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；句子短，少用长定语。
+- 机器人与系统提示简洁克制，保留「**」包裹的状态播报；NPC 对话口语化、带俏皮劲。
+- 剧情旁白与「能量源」独白庄重、略带经文腔；终章旁白保持克制的史诗感。
+- 双关梗（Eggsplosive、donut know、FUN GUY、stick up 等）改用中文谐音或近义俏皮话，不硬译、不加注释。
+- 保留 § 颜色码、尖括号说话人标签 <>、命令、ID、URL 与玩家名；界面标签用全角标点。
+- 专名全文统一：索尔公司／索尔市／索尔币、菌影影业、癫月大教堂、全息块、能量源、机械荚虫、赛博犬、土豆板；告示牌按整句重排为 4 行（单行不超过 12 个全角字），成书与 lore 按整段重排，不逐行直译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
