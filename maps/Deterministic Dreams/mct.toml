@@ -1,0 +1,59 @@
+name = "Deterministic Dreams"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Deterministic Dreams"
+    description = '''
+Hey everybody, Yknottalk has released a full 16 wool CTM map for 1.12.2 called Deterministic Dreams! http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/maps/2854006-yknottalks-ctm-saga-1-12-compatible-ctm-maps
+"Deterministic Dreams is the 1st map I've made in over half a decade. I made it back in October 2017. Did some testing over December, sat on it in January. And now, on January 31st, I'm finally ready to put it out there.For Deterministic Dreams I've stuck very heavily to my roots, while trying to gently move my way into some of the more mechanical aspects of Minecraft that were alien to me. My main goal was to keep this map as open-ended as possible. There's some custom spawners, loot and mobs but I personally find that makes replays of the same map samey. Be prepared to put yourself in perilous situations just to get some tasty iron. If you're looking for a nostalgic trip down some early-2010's CTMing that's mindful of the new direction the game as taken: this map may well be for you!"
+'''
+    authors = ["Yknottalk"]
+    source = "https://www.ctmmaps.com/map/deterministic_dreams"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免逐字直译；作者吐槽用轻松调侃的语气（如“爽到爆”“挺坑”“别费劲”）。
+- 告示牌按原文分行，译文同样分行，每行尽量不超过 15 个汉字，保证上下行连读通顺。
+- 规则书、S093-P 档案等书籍用正式书面语；档案保持冷峻的实验记录口吻。
+- 区块标题统一为“~~~区域~~~”；16 色羊毛使用官方译名（淡灰色、品红色、粉红色等）。
+- 专名按 terms.json 统一：Deterministic Dreams→注定之梦，Ferrum→铁之，作者名 Vechs、Yknottalk、Player_15 保留原文。
+- 保留原文表情符号（:)、:p）与颜色代码（§c），不擅自增删。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文须与原文逐条对应：告示牌按原分行翻译，单行简洁，保证跨行连读通顺；书籍按原文段落翻译并保留换行分段；保留 § 颜色代码与表情符号；专名按 terms.json 统一。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
