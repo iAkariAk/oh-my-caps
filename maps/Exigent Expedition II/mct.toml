@@ -1,0 +1,56 @@
+name = "Exigent Expedition II"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Exigent Expedition II"
+    description = '''
+
+'''
+    authors = ["Bascersauce"]
+    source = "https://www.ctmmaps.com/map/exigent_expedition_ii"
+    minecraft_version = "1.6.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然，避免翻译腔；保留 2013 年老式 CTM 的轻松语气与玩笑。
+- 告示牌先按整块 4 行理解再断行，每行简短；分隔线、纯装饰符号沿用原文。
+- 物品、药水、装备使用中文社区惯用译法（羊毛、苦力怕、末影箱、附魔台、抗性提升）。
+- 歌名统一为《曲名》 - 歌手；KeepInventory、/tp、CTM 等规则或命令名保留原文。
+- 专名统一：Exigent Expedition=极限远征，Dreadsky Castle=暗空城堡，Fungal Hollows=真菌幽谷，The Intersection=十字路口；作者与玩家 ID 保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
