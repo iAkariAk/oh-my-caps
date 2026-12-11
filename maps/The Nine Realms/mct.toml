@@ -1,0 +1,99 @@
+name = "The Nine Realms"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Nine Realms"
+    description = '''
+Do you have what it takes to conquer The Nine Realms? Built from the ground up for a unique death and healing system, face the challenges that await you in a map perfect for any skill level.
+
+The Nine Realms
+
+Are you tired of the typical CTM map formula? Care for something different to test your PvE skills in a unique way? Explore nine unique and dangerous realms in a quest to return the 16 Heavenly Wools and 5 Metal Blocks to the Heavenly Monument.
+
+Built from the ground up to be fun for single or multiplayer and featuring many unique mechanics to make a never-before-seen CTM experience. Perfect for any skill level with tuneable difficulty and forgiving mechanics.
+
+With mob drops disabled and crafting prohibited, it's up to you to use every resource given to you to tackle the challenges ahead in a borderline adventure-map style that will force you to rethink what a CTM map can even be and push your PvE skills to the limit. Every heart matters and a shield is your best friend.
+
+Features:
+
+Unique and upgradable healing system that is restored upon death.
+Every enemy is customized to provide a fun and challenging experience.
+Ten diverse levels, each with its own unique theme/gimmick.
+Fully designed for multiplayer or singleplayer.
+Semi-linear design allows player freedom and eases getting "stuck".
+Entirely original death/respawn system.
+Exploration is Rewarded:
+
+Collect nine different shields with varying attributes.
+Find 13 music discs hidden across the nine realms.
+Different potions, weapons, and armour scattered throughout, waiting to be found.
+Unique Death System:
+
+(Only activated once you reach the monument)
+
+Designed from the ground up around keepInventory being enabled, upon death, you will keep all your items and tools, however, all spawners will reappear, creating a unique gameplay experience that incentivizes experimentation and learning each area to tackle the challenges ahead best, but with limited healing items and no natural health regeneration, can you make it to the exit with the wool before your enemies bring you to death's door? 
+
+In multiplayer, all players have to die before spawners reappear.
+
+Key Rules:
+
+Find and complete the Heavenly Monument.
+Play on EASY or above, designed around NORMAL.
+Crafting is ONLY permitted to create the five metal blocks.
+Render distance MUST be at 8 or above (10+ is recommended, if you start dying on load entering area, try reducing render distance)
+Cheats of any kind are prohibited.
+ALL players must have command privileges and command blocks MUST be enabled.
+Dying is encouraged.
+Behind the Scenes/Development:
+
+My third CTM map, and first full-sized endeavour. Every realm was crafted using a strict 1-hour time limit as a challenge. I then took these barebones areas, filled them with unique items and mobs, and customized their overall appearance to fit the overall feel of The Nine Realms.
+'''
+    authors = ["Littlepeople"]
+    source = "https://www.ctmmaps.com/map/the_nine_realms"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
