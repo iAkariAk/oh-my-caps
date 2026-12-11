@@ -1,0 +1,60 @@
+name = "Vortex of Ordeal"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Vortex of Ordeal"
+    description = '''
+[HIGHLY Recommended Settings]
+Graphics -> Fabulous (to see shaders)
+Sound -> Weather -> 1% (lightning is really loud for some reason)
+Sound -> Hostile Mobs -> Pretty Low (trust)
+'''
+    authors = ["Tris"]
+    source = "https://www.ctmmaps.com/map/vortex_of_ordeal"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 叙事者 [???] 的台词保持玩世不恭、略带挖苦的口语语气，多用短句。
+- 机制说明与物品提示用简洁的说明文语体，数值、等级与单位保留阿拉伯数字。
+- Minecraft/CTM 术语沿用中文社区惯用译法（刷怪笼、快捷栏、副手、战利品、检查点）。
+- 专名全文统一：人名音译，地名与称号意译；自定义附魔与诅咒名保持固定译名（如灼愈、破碎诅咒）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
