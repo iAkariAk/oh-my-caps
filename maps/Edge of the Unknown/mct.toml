@@ -1,0 +1,56 @@
+name = "Edge of the Unknown"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Edge of the Unknown"
+    description = '''
+My first CTM map, hopefully you guys like it! This map does not really have a theme, as it is my first CTM map I've made.
+'''
+    authors = ["MrRedstone"]
+    source = "https://www.ctmmaps.com/map/edge_of_the_unknown"
+    minecraft_version = "1.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然口语，避免翻译腔；告示牌与提示语从简，一行说清。
+- 作者旁白带自嘲与恶趣味，保留调侃语气；粗话用轻度中文对应（bloody 作「该死的」）。
+- 告示牌按四行容器整体意译后重排，单行尽量不超过 10 个全角字；箭头与数字保持原样。
+- 区域名与物品名统一意译；署名 MrRedstone、-Red 与 Notch 原样保留。
+- Minecraft 术语用中文社区惯用译法：羊毛、刷怪笼、恶魂、烈焰人、末影箱、附魔。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
