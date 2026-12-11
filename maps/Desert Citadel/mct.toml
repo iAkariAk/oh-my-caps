@@ -1,0 +1,65 @@
+name = "Desert Citadel"
+data_version = 1241
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Desert Citadel"
+    description = '''
+The Desert Citadel is a classic, open world CTM map. The wools are located on different islands, each piece has its own dungeon.
+
+Welcome adventurer!
+
+The Desert Citadel is a classic CTM (Complete The Monument) map, where the player(s) must collect at least one of each pieces of wools, and place them in their corresponding place on the Victory Monument. By classic, the creator (that's me) means that command blocks are not a viral part of the map. They are used for some fancy stuff only - by which the creator means: mostly traps.
+
+The Desert Citadel is an open world map, the first barrier players will face is finding the islands which the dungeons are located on. The creator (again, that would be me) helps the players in their journey with different clues and waypoints.
+
+The Desert Citadel facilitates custom mobs, loot chests, unique weapons, shields and armor with different attributes, custom terrain, relics, custom spawners, local bosses etc.. The creator thinks that his map is not very difficult (but he's the creator of it, duh).
+'''
+    authors = ["david0f"]
+    source = "https://www.ctmmaps.com/map/desert_citadel"
+    minecraft_version = "1.12.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔与逐词直译。
+- 成书、日志采用第一人称探险者口吻：回忆与叙述略带感慨，警语简洁有力，对话口语化。
+- 提示类文本（Tip/Hint）写成短句清单式说明，先结论后解释，不与原文逐句对应。
+- 装备名与怪物名沿用 Minecraft 中文习惯：属性行写作「+N 攻击伤害，+N 攻击速度」，状态值写作「极高/较高/平均/偏低/极低」。
+- 地名意译（Monument Island→纪念碑岛），虚构文明名与 NPC 名音译（Desertarx→德塞塔克斯），全文统一。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
