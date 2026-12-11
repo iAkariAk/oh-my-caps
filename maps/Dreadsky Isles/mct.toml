@@ -1,0 +1,57 @@
+name = "Dreadsky Isles"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Dreadsky Isles"
+    description = '''
+This is my first CTM map, and your introduction to the world of Dreadsky and the "Tales of Dreadsky" series. The difficulty ranges from Easy to Medium, but depending on how you play certain areas (rushing, planning ahead, exploring, etc.,) it can be very difficult.
+'''
+    authors = ["Drago"]
+    source = "https://www.ctmmaps.com/map/dreadsky_isles"
+    minecraft_version = "1.7.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅、口语化，避免翻译腔与逐字直译。
+- 告示牌原文常被拆成多行短句：按整块或相邻告示牌连读成完整句子后再切分，每行尽量不超过 10 个汉字。
+- 武器与物品采用「称号·描述」式译名（如 Shadowscythe, the Rending Blade→影镰·裂魂之刃），同一专名全文统一。
+- 地名优先意译，人物名从简音译；作者名 Drago、社区 ID 与前作名原样保留。
+- 弗兰克的日记与便条保留幼稚潦草的语感，emerald 的拼写错误统一作「绿宝实」，正确拼写仍作「绿宝石」。
+- 旁白、提示与彩蛋保留作者俏皮自嘲的口吻，不额外增加事实。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
