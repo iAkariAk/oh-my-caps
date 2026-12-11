@@ -1,0 +1,56 @@
+name = "The Red Court"
+data_version = 184
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Red Court"
+    description = "一款以猎杀吸血鬼为主题的三羊毛 CTM 地图。玩家可扮演牧师、圣骑士或游侠，通过击杀敌人与收集海晶石升级解锁能力，最终闯入猩红宫廷讨伐吸血鬼首领。"
+    authors = ["Kaladun"]
+    source = "https://www.ctmmaps.com/map/the_red_court"
+    version = "1.0"
+    minecraft_version = "1.9.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 吸血鬼题材：首领台词与旁白偏哥特戏剧腔，优雅、讥讽、多用短句与停顿；战斗播报直白简洁。
+- 称号前置：弗尔芬伯爵、埃斯梅女公爵、冯·阿尔巴赫公爵；诸神名从简音译，神格称号意译。
+- 职业与技能名统一为两到四字词（圣甲、壁垒、游击、生存专家），便于悬浮文字排版。
+- 成书与告示按原分行与 §0 分段翻译，行末不留孤字；Minecraft 术语用社区惯用译法。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
