@@ -1,0 +1,56 @@
+name = "Animus Awakening"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Animus Awakening"
+    description = '''
+It's the first map I made. This is a dungeon/cave style map with a lot of inspiration from Kaizo, Spellbound, and also all my friends. Expect awesome loot, original dungeons, and a overall suspenseful challenge!
+'''
+    authors = ["LordOfLagiacrus"]
+    source = "https://www.ctmmaps.com/map/animus_awakening"
+    minecraft_version = "1.4.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，语气口语化、俏皮，贴合作者爱开玩笑、爱自嘲的口吻，避免翻译腔。
+- 告示牌内容先按整块意译，再重新分到 4 行，每行以 8 个汉字以内为佳，行首不放标点。
+- 保留原文的双关、网络梗与吐槽（Vechs、上古卷轴、塔防、真男人裤子），用中文读者熟悉的等效说法改写。
+- 专名统一：Animus Awakening 译作「灵魂觉醒」，Herobrine、Vechs 与玩家 ID 保留原文。
+- 羊毛等方块名采用官方译名；CTM 术语沿用社区习惯（纪念碑、领奖台、交叉路口、青金石）。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
