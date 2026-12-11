@@ -1,0 +1,58 @@
+name = "聖なる剣と伝説の冒険を！"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "聖なる剣と伝説の冒険を！"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/246287/"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，日式奇幻 RPG 口吻：叙述与对白自然流畅，避免逐字直译和翻译腔。
+- 圣剑是活泼亲和的少年语气，自称“我”、称呼玩家“你”，句尾可用“哦、呢、吧”；暗黑之王用傲慢缓慢的书面腔（“你”“……”“哼”），两者语气不可混淆。
+- 日式引号「」『』改为中文“”与‘’，省略号“......”统一作“……”，破折号“――”作“——”。
+- 保留原作界面符号与排版：颜色、加粗、换行位置与 `[BOSS] `、`Lv.`、`HP` 等标签不动；坐标、时间戳、函数 ID、选择器保持原样。
+- 能力与药水统一：アタック/ショット/スラッシュ/ヘルス → 攻击/射击/斩击/体力；ステージ → 关卡；パルクール → 跑酷。
+- 提示语口语化、简短（“连按……拔剑吧”“就是这样”）；说明性长文保持分条排版，只译文字，不增删信息。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
