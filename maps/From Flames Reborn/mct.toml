@@ -1,0 +1,57 @@
+name = "From Flames Reborn"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "From Flames Reborn"
+    description = '''
+You survived nuclear holocaust, hiding inside your personal atomic shelter, but now you are forced to go out, into the ashes and flames of the destroyed Flemchester city.
+'''
+    authors = ["Gustavo Team"]
+    source = "https://www.ctmmaps.com/map/from_flames_reborn"
+    version = "03"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，末世废土基调，保留原文的黑色幽默、双关与恶搞品牌名，避免翻译腔。
+- 对话与告示牌口语化、短促有力；书籍、录音日志与剧情文本保持连贯的叙述感。
+- 专名全文统一：人名从简音译，地名、组织与称号优先意译；Minecraft 专有名词沿用社区惯用译法。
+- 物品名采用「名称 - 部位」体例，Mk/Mark 统一为「N型」，价格与数字原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
