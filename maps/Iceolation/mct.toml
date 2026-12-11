@@ -1,0 +1,58 @@
+name = "Iceolation"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Iceolation"
+    description = '''
+The first Super Hostile map using functions, Iceolation features a custom built temperature mechanic. Players must keep warm or face the real possibility of freezing to death! From your crashed airship wreckage, embark on a quest to escape your frozen wasteland, and end your Iceolation.
+'''
+    authors = ["Vechs"]
+    source = "https://www.ctmmaps.com/map/iceolation"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，第一人称少女探险手记：轻快、自嘲、口语化，保留 :D、T_T、<3、:c 等表情与原有括注。
+- 英文全大写改用中文强调手段（短句、叹号、引号）；原作刻意拆开的碎词（如 I-Was-Too-Scared-To-Bridge）合并为通顺短语。
+- 告示牌按 Text1→Text4 自上而下连成整句再重排为 4 行，每行不超过 10 个全角字，禁止逐行直译；同组短行可调换语序以读通。
+- 企业广告、招聘、公告、律师函用公文腔加叫卖腔，带一点黑色幽默的挖苦；女巫忏悔、古文明记述用稍文雅的书面语，称“黑暗之主”“黑暗姐妹们”。
+- 成书每页不超过 14 行，每行不超过 12 个全角字，按语义断行，避免行首标点与超宽截断。
+- 玩家 ID、Patreon 账号、作者署名及表情、箭头、编号等符号保留原文；专名与术语全文统一（见 terms.json）：斥候、魔导、飞艇、霜蜘蛛、北境谷、冰封孤岛、归返符文、黑恩公司。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；不得无故保留英文原文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
