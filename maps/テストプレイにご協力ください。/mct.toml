@@ -1,0 +1,61 @@
+name = "テストプレイにご協力ください。"
+data_version = 5023
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "请协助试玩。"
+    description = '''
+作者第一次正式制作的逃脱地图。每位玩家都会被分配到各不相同的「门」，需要循着蜡烛的颜色与数量、火把、时间、声音、方位这六种标记，逐个房间攻克课题，最终到达第七个房间。
+
+地图内含战斗、跑酷、赌场与多种谜题，通关后还能查看试玩结果并再次挑战。
+'''
+    authors = ["Noah_Meret"]
+    source = "https://minecraft-mcworld.com/279558/"
+    version = "1.0"
+    minecraft_version = "26.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，口语化对白优先，避免翻译腔与生硬直译。
+- 引导傀儡的台词用略显生硬但通顺的敬语口吻，体现其机械感；作者书信保持诚恳、克制的文学性。
+- 逐字显示的提示文本先译成整句，再按比例截断，保持前后帧连贯递进。
+- Minecraft 术语用中文社区惯用译法（ゲート→门、松明→火把、ロウソク→蜡烛、残響の欠片→回响碎片、コンジット→潮涌核心）。
+- 赌场与扑克用语保持简短（ブラックジャック→21 点、ハイアンドロー→猜高低、ロイヤルストレートフラッシュ→皇家同花顺）。
+- 专名全文统一：不思議な球→神秘之球、灯火の壺→灯火之壶、運命のリモコン→命运的遥控器。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
