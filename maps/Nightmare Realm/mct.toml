@@ -1,0 +1,57 @@
+name = "Nightmare Realm"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Nightmare Realm"
+    description = '''
+A dark, brutal world of nothing but despair. Voted for and requested by the community, this map starts out brutal and stays that way. Unlike Legendary, in which the difficulty gradually increased the farther you got into the map, Nightmare Realm is the real deal from the very second you load into the map.
+What will be your high score? (You'll never actually complete the monument...)
+'''
+    authors = ["Vechs"]
+    source = "https://www.ctmmaps.com/map/nightmare_realm"
+    minecraft_version = "1.2.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化短句，保留 Vechs 式冷嘲热讽、自嘲与夸张威胁，避免翻译腔。
+- 作者以「我」向玩家喊话，玩家统一称「你」，调侃与玩笑语气不得弱化。
+- 告示牌每行不超过 10 个全角字，按语义断行，不拆散词组，不出现行首标点。
+- 区域名意译并全文统一：Sanctuary→圣所、Winter Wonderhell→冬日奇狱、Victory Monument→胜利纪念碑。
+- 人名从简音译，作者名 Vechs 保留原文；Minecraft 机制词沿用中文原版译名。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
