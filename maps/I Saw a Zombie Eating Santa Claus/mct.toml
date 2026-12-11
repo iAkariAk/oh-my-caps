@@ -1,0 +1,59 @@
+name = "I Saw a Zombie Eating Santa Claus"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "I Saw a Zombie Eating Santa Claus"
+    description = '''
+Welcome to the first CTM Community map release! A large group of CTM map makers and players have been working very hard for the last few weeks to create the first in a hopefully long line of maps for your enjoyment! I Saw a Zombie Eating Santa Claus is a 6-objective Complete the Monument map created with the holiday spirit in mind. Raid the abandoned ruins of Santa's Workshop after a horrific zombie outbreak and reclaim 5 special colored Presents (and a Diamond Block, cuz loot) to complete the map and show your dominion over all save Christmas forever!
+.
+This map features several large areas for you to explore, custom mobs, loot, and potions, alongside hand-crafted zones for your enjoyment.
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/i_saw_a_zombie_eating_santa_claus"
+    minecraft_version = "1.7.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 本图是恶搞圣诞主题 CTM：剧情、告示牌与成书保持戏谑口吻，保留黑色幽默、谐音梗与粗口的力度，脏话照常译出、不作净化。
+- 告示牌是四行整块：先通读全句再意译，每行控制在 10 个全角字以内，宁可精简也不逐词硬对原行。
+- 歌曲、诗歌与名句用中文通行译法（Dancing Queen→《舞会女王》、Deck the Halls→装饰大厅、《哈姆雷特》引文用经典汉译）。
+- 专名统一：Santa Claus→圣诞老人、North Pole→北极、Festivus→费斯图斯节、Gerry→格里；贡献者 ID（Fangride、Krose、Hybran、Dani_F、mirrorwolf9、xnx）保留原文。
+- 物品名简洁直译，保留 § 颜色码与词序结构；戏仿名称（Knockoff Dancer、Budget Dasher 等）用对应的中文戏仿译法。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
