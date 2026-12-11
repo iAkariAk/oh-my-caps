@@ -1,0 +1,56 @@
+name = "Forgotten Crevice"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Forgotten Crevice"
+    description = '''
+
+'''
+    authors = ["Chiefwiggy"]
+    source = "https://www.ctmmaps.com/map/forgotten_crevice"
+    minecraft_version = ""
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、俏皮，保留作者惯用的 >:D、<3 等颜文字与玩笑语气。
+- 告示牌按 4 行短句重排，单行不超过 10 个全角字，合并整句后再断行，不逐词直译。
+- 区域与关卡名用「XX区域/矿坑/深渊/高地」式意译：Uplifting Mines→振奋矿坑、Booming Depths→轰鸣深渊。
+- 物品名保持「修饰+品类」结构；等级写作「等级 N」或「第 N 级」，罗马数字保留。
+- 作者的错拼与梗（Feeshing、Lewt、DayZ、Seriosly）按语义意译，不照搬拼写。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
