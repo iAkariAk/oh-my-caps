@@ -1,0 +1,56 @@
+name = "森の羊館からの脱出２"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "逃离森林羊馆2"
+    description = "从森林羊馆脱出的解谜地图续作。探索羊馆与地下的古代城市，收集九色羊毛，解读传说并击退恶魔。"
+    authors = ["ttt1204"]
+    source = "https://minecraft-mcworld.com/135683/"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然、轻松，保留原作者颜文字(*'▽')与俏皮语气，避免翻译腔。
+- 博士（羊馆主人）自称「老夫」，句末带「啊/呀/呢」，略带古风与慈祥；探索者J为青年第一人称，内心独白干脆利落。
+- 红色系统播报使用冷淡、机械式的敬语（如「您」「予以排除」），与博士形成语气对比。
+- 告示牌、物品名、按钮提示力求简短，告示牌每行不超过10个全角字。
+- 专名统一：森林羊馆、奥克德博士、主人面具、主人之证、秘剑、真之秘宝。
+'''
+
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
