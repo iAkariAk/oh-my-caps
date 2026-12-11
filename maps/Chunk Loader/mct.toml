@@ -1,0 +1,66 @@
+name = "Chunk Loader"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Chunk Loader"
+    description = '''
+Welcome to Chunk Loader, a Complete the Monument map in which the land you gather resources from is randomly selected for a list of possible chunks at the start of each new day.
+
+A Complete the Monument map by Diamond Hunter Zero mixing in elements of adventure, PVE and randomness for good measure.
+
+The world has been shattered, and the Gods are in ruins. The presence of a dark being is felt across the realms and chaos descends on the surviving people. The world has been erased and the only remaining pieces of matter exist in a structure known as the Chunk Loader......
+
+Welcome to Chunk Loader, a Complete the Monument map in which the land you gather resources from is randomly selected for a list of possible chunks at the start of each new day. Combining elements of Captive Minecraft, Skyblocks and Dungeon Crawlers, Chunk Loader allows players to explore new lands each dawn in order to complete the monument, restore the Gods and battle the evil responsible for the destruction of the world.
+
+The player must present a series of blocks to the monument chamber, which requires them to search and explore a range of loaded chunks, craft items and fight off mobs. Each Monument block will bring the player closer to the final boss and their mission to restore the Overworld!
+'''
+    authors = ["Diamond Hunter Zero"]
+    source = "https://www.ctmmaps.com/map/chunk_loader"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免逐字直译与翻译腔；句子以中文语序重组，不保留英文语序。
+- 剧情文本为旅人第一人称日记，语气古旧、忧郁而克制，多用“我”的内心独白，避免口语化网络用语。
+- 游戏提示、告示牌、按钮使用简短祈使句（如“先读这本书”“按下此键”），不堆砌标点，不使用“请务必”等冗词。
+- 系统反馈用陈述句，句末用全角句号；省略号统一用“……”。
+- CTM 术语统一：monument→纪念碑、chunk→区块、tick speed→刻速、keep inventory→保留物品栏、deed→方块功绩、Everspace→永域。
+- 专名统一：Warlock→术士、Under Dragon→深渊巨龙、Under Rider→深渊骑手、Mercury→墨丘利、Pan→潘、Thor→托尔、Durin→都灵；作者名 Diamond Hunter Zero 保留原文。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
