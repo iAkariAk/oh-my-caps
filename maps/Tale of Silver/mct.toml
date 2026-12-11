@@ -1,0 +1,56 @@
+name = "Tale of Silver"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Tale of Silver"
+    description = '''
+Introducing a new spin on the Complete-the-Monument genre, Quest-based CTM! Explore a vast terrain, fight fearsome custom monsters, complete quests, and even travel through time itself in this new map created as a birthday gift to my youngest brother, Pokesilver1!
+'''
+    authors = ["derpymuffin24"]
+    source = "https://www.ctmmaps.com/map/tale_of_silver"
+    minecraft_version = "1.5.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语自然、符合中文阅读习惯，避免翻译腔；标牌按行断句，行宽尽量与原行相近。
+- 对话保留角色语气：云宝爽快跳脱，萍琪派欢快絮叨，店主与村民直白简短。
+- 剧情书籍（如《纸杯蛋糕》）保持原文的阴暗、戏谑与黑色幽默，不弱化描写，也不额外渲染。
+- 专名全文统一，参照 terms.json：云宝·黛西、萍琪派、小马镇、特雷多尼亚、桑塔尼亚、恩内斯泰等。
+- Minecraft/CTM 术语用中文社区惯用译法：羊毛、胜利纪念碑、刷怪笼、战利品、区域、保留物品。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
