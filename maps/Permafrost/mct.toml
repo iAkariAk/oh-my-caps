@@ -1,0 +1,66 @@
+name = "Permafrost"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Permafrost"
+    description = '''
+Chosen Explorer, the Relic is shattered... A seal broken, it must be repaired. Find the Hallowtree. End the Torment.
+
+Explore a vast procedural maze filled with traps and challenges where every heart, block and item matters. To succeed you will need to manage your resources carefully, exploit the environment and invent new tricks and strategies.
+
+- 1-3 hours for a winning attempt
+- Medium to Very Hard depending on difficulty
+- Multiplayer compatible, but requires very good teamwork
+- For Vanilla Minecraft 1.21.4, Sodium and Fullbright breaks shaders
+- Roguelike, requires multiple saves
+'''
+    authors = ["Gizmo", "Codzilla"]
+    source = "https://www.ctmmaps.com/map/permafrost"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔；硬核 Roguelike CTM 语境下语气克制、直接。
+- 系统提示与调试信息用短句，标签后统一用全角冒号「：」，保留 $(roomId) 等宏占位符与 § 控制码原样。
+- 计分板显示名用简洁名词性短语（Choose Recipe→选择配方、Range→射程、Bow Aiming→弓瞄准）。
+- 阵亡提示保留 @s 选择器与分数组件，只译其间的说明文字，句末用中文省略号。
+- 专名与术语沿用资源包既有译名：Permafrost→永霜、Hallowtree→圣树、Relic→圣物、Scourge→灾厄、Gezegians→格泽吉亚人、Aurelia→奥蕾莉娅、Talisman→护身符。
+- 机器标识不译：房间/区段模板 ID（rooms:...）、结构旋转与翻转枚举（none/front_back/clockwise_90）、命令方块内命令与函数 ID。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
