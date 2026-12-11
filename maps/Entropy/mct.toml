@@ -1,0 +1,58 @@
+name = "Entropy"
+data_version = 1139
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Entropy"
+    description = '''
+O nameless sailor, are you ready for one final journey? Sail away to the ends of the world, where the derelict of tremendous grandeur awaits. Abandoned in horror, it stands in deafening silence, waiting for the moment when it is at last washed away into the dunes of gray, unremarkable dust...
+'''
+    authors = ["Tikaro"]
+    source = "https://www.ctmmaps.com/map/entropy"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 基调为阴郁、沉重、挽歌式的黑暗奇幻（近《黑暗之魂》《血源诅咒》）；物品与文献用第三人称叙述，克制、留白，不添原文没有的解释，也不用说教式的“你”。
+- 物品传说以“它低语着……”引出；短句为主，单行不超过 24 个汉字，换行顺着原文语义断，不逐词硬译，相邻行要能连读成句。
+- 被拆成多行或多段的同一句话（告示、提示、命令注释）先按拼接后的整句翻译再切分，保证各行合起来通顺；§ 颜色码、箭头与符号原样保留。
+- 专名固定：Entropy→熵、Apogee→穹极、Ghedagot→盖达戈特、Geheel→格黑尔、Citadel→要塞、Auberon→奥伯龙、Yoght→约格特、Blightworm→疫虫、Prismarine→海晶石、Trinket→饰品、Third of a Trinket→饰品残片；称号意译（Great Errant→游荡骑士）。
+- UI 与提示语简短直白，每条每行不超过 10 个汉字；传送、门锁、倒计时用“按下”“已锁”等干脆说法，编号与括号格式随原文。
+- 数值与状态沿用 1.12.2 官方译名（Haste→急迫、Saturation→饱和、Weakness→虚弱、Slowness→缓慢、Poison→中毒、Wither→凋零、Absorption→伤害吸收）；标点全角，书名用《》，引语用“”，省略号用……，句末不留英文标点。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
