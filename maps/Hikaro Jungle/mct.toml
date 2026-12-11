@@ -1,0 +1,56 @@
+name = "Hikaro Jungle"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Hikaro Jungle"
+    description = '''
+You have escaped Dekara, the origin of the Storm. You completed the monument and are now in a whole new section of Chimaria, more dangerous than the first. The Hikaro Jungle has been around for millions of years, but something seems to be awaking the entire jungle. Could the Storm have made it to the Hikaro already? You must again find the Chimarian Monument, you must defeat the Hikaro, and possibly the Storm
+'''
+    authors = ["Chipmunk"]
+    source = "https://www.ctmmaps.com/map/hikaro_jungle"
+    minecraft_version = "1.7.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 告示牌与提示保留原作者顽皮、自嘲和黑色幽默的语气，短句按自然语义断行。
+- 装备、药水与敌人名称用紧凑的“意象/属性+名词”译法，保留 § 颜色码及首尾空格。
+- 专名全文统一：Hikaro→希卡罗、Chimarian→奇玛利亚、Stormrider→御风者；作者名 Chipmunk 与玩家账号保留原文。
+- 成书正文保留原文分页、空行与吐槽口吻，不额外增删内容。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
