@@ -1,0 +1,58 @@
+name = "Deific Fear"
+data_version = 3463
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Deific Fear"
+    description = '''
+Enter the mind of a scared god in the finale of the vanilla-styled Deific series! Explore a shattered mind and uncover more of it by finding Hope and Courage within it. Dress up with the flashy armor-trimmed armor found as loot, and defend yourself against powerful custom mobs mixed with vanilla ones. Now with 100% less forced cutscenes!
+'''
+    authors = ["SlimeKing77777"]
+    source = "https://www.ctmmaps.com/map/deific_fear"
+    minecraft_version = "1.20"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔与逐词直译。
+- 主角伊瑟尔是胆怯的恐惧之神，口吻迟疑结巴、多用省略号；译作「我、我」「……」保留其怯懦与自嘲，不美化。
+- 区域与章节名一律意译，取四字或短语式标题，与彩色羊毛主题呼应（Pink Hope→粉色希望、Dried Tears→干涸之泪）。
+- 生物名沿用 Minecraft 官方中文译名；自制变体在原名前加颜色/特性前缀，特性之间用「·」分隔（Orange KR Skele→橙色击退骷髅、Metalphobia KR→金属恐惧·击退抗性）。
+- BGM 条目统一写作「BGM：曲名 - 作品名」，曲名意译，作品名用通行中文译名（Genshin Impact→原神、Rain World→雨世界），链接与样式原样保留。
+- 成书与告示牌按显示单元整体翻译，语气口语化，保留原文的玩笑、吐槽与俏皮感；段间用单个换行，不沿用英文断行。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
