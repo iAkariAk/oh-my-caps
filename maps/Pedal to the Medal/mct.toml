@@ -1,0 +1,71 @@
+name = "Pedal to the Medal"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Pedal to the Medal"
+    description = '''
+The 4th installment of the Cycler Series from the CTMC's Mapping Events. This time, we've got a few gameplay gimmicks for you:
+
+Fast Swords: In this map, swords will have faster attack speed, allowing you to spam click as if you were playing in 1.8 or earlier!
+
+Custom Healing: In this map, you will heal half a heart every 4 seconds if you are above 8 hunger points. You will also heal half a heart on each mob kill.
+
+Custom Death Systems: In this map, you will drop your items on death. However, they will be protected and your armor/hotbar will be auto-sorted. A subsequent death will remove item protection on your active death pile. Try not to make too many mistakes!
+
+Custom Shops: Spawners will drop coins that can be used in the Monument's Shop. Some items can be recycled for more coins if you have them in excess.
+
+Custom Teleporters: In this map you will have access to a teleporter in your inventory. It can be used to teleport to dungeons & players. You must be out of monster range to teleport to dungeons. You may teleport to players once per life for the 1st five minutes after respawning.
+
+Builders: Sandur_, 128_NyKi, Enderayo, SARYNEVERCLEAR, gizmo90704, WillSylveon, ImSheol, KVT, Torskzilla, DINOCREATOR, ConeOfSnow, saihoku_hiroppi, vertagen, Matt_97, & Phoraxe
+
+Datapacks from: KVT, renderXR, & Forite
+'''
+    authors = ["The CTMC"]
+    source = "https://www.ctmmaps.com/map/pedal_to_the_medal"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
