@@ -1,0 +1,61 @@
+name = "Caverns & Chaos"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Caverns & Chaos"
+    description = '''
+A full length, vanilla CTM for Minecraft JE, Caverns & Chaos is an almost entirely subterranean map inspired by Vechs' Super Hostile maps I made for my best friend. We had a blast, and hopefully you do too!
+
+Including large custom caves, structures, items & hostile mobs, this map's most unique feature is its 6 custom classes, each with 3 tiers. Scattered throughout the levels, these 18 "Class Tomes" can be found, each applying gameplay-enhancing abilities to the player. Designed to create a unique experience of strengths and weaknesses, this map is best played with multiple players, each adopting different classes.
+But be warned, it might take some effort and teamwork to complete!
+'''
+    authors = ["Obi_Keep_Kenobi"]
+    source = "https://www.ctmmaps.com/map/caverns_chaos"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，避免翻译腔；叙述用书面语，路牌与提示用短句、口语化。
+- 告示牌与短标签优先短译，单行尽量不超过 10 个全角字，不为凑原文分行而硬拆。
+- 装备名按「某甲之某」结构统一，如 Ashen Guard's Boots → 灰烬守卫之靴；同一套装前缀保持一致。
+- 职业与组织名固定：Scout 斥候、Paladin 圣骑士、Cleric 牧师、Warrior 战士、Scavenger 拾荒者、Demolitions 爆破专家；Ordo Alchemiae 炼金修会。
+- 古埃及风人名音译从简（Kiddmudari → 基德穆达里），地名、称号、区域名意译；同一专名全文统一。
+- 数值、§ 颜色码、Level/Mk. 编号、玩家 ID、命令关键字与资源 ID 原样保留；英文双关无法保留时取自然等义。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
