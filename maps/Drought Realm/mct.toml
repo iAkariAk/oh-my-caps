@@ -1,0 +1,56 @@
+name = "Drought Realm"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Drought Realm"
+    description = '''
+This is a small, but quite challenging CTM map for 1-4 players. This is also my first map, and my aspect was not the landscape and beautiful design, but actual dungeon difficulty and diversity. I tried as many ideas as I could to check out my dungeon understanding. Being fair, land spacing isn't the main idea here, so I'd say it's quite simple and there's almost 0 details. From mid- to endgame it gets really tough for beginners. It took me more time than it could to complete it all alone, and same for my beta-tester. :) Includes some joke wool moments as well :)
+'''
+    authors = ["Tsobak"]
+    source = "https://www.ctmmaps.com/map/drought_realm"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然口语，避免翻译腔；保留原图俏皮、恶搞、整蛊玩家（troll）的调侃语气。
+- 告示牌短句简洁有力；成书与笔记按角色语体区分：教团文书庄重阴森，村民笔记平实，橙色狂人连篇重复“橙色”以保留疯癫感。
+- 萨满的原始部落语用短句、断句与省略营造生涩感，不写成通顺书面语。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、末影箱、下界、胜利纪念碑等）；附魔名用官方译名，等级保留罗马数字。
+- 专名统一：地名与建筑名意译，人名音译；作者名 Tsobak 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
