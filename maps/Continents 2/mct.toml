@@ -1,0 +1,57 @@
+name = "Continents 2"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Continents 2"
+    description = '''
+۩ MULTIPLAYER (May cause lag and use a lot of RAM on the server!)
+This map is for version 1.8.1. It was created for Singleplayer. If you play Multiplayer, you may encounter errors and significant lag. It is recommended to use more than 10 GB of RAM on the server. I repeat: I did not make this for Multiplayer, but I know some will play it despite my warning. If you play multiplayer, install the texture pack included in the map folder, named: resources.
+'''
+    authors = ["Killercreeper55"]
+    source = "https://www.ctmmaps.com/map/continents_2"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅、口语化，避免翻译腔；告示牌与全息字幕每行尽量压缩到 12 个全角字符内，并与原文分行对齐。
+- 专名保留拉丁写法：大陆名（DUNE、BEAZEL、TYGORE、NEBRÚM、DAMNED、INIDRIA、STONEKAR、BURIED、ADEMA、MORMUL，及旧名 Nigue、Beasle、Yelovec、Greevec、Affir、Danadier、Cadmur、Milick、Mylion、Dracarys）与人名（Brian、Fred、Blast、Miki、Ann）；生物群系提示意译：Desierto→沙漠、Jungla→丛林、Clay→黏土、Nether→下界、Agua→水域、Hielo→冰雪、Mycelium→菌丝、EndStone→末地石、Gravilla→沙砾、Arena→沙地。
+- CTM/Minecraft 术语统一：Altar→祭坛、Trofeo→奖杯、Huevo de dragón→龙蛋、cabeza→头颅、cofre→箱子、NORMAS→规则、SCORE→得分、MEJORAS→强化、Fuerza/Resistencia/Regeneración/Velocidad/Salto→力量/抗性/再生/速度/跳跃、KeepInventory→保留物品栏。
+- 传说、诗歌与 Boss 台词保持书面语和抒情节奏；菜单、按钮、操作提示用短促祈使句（「按下按钮」「把奖杯放到对应祭坛上」）。
+- 命令、NBT 键名、记分板目标名、玩家 ID 与皮肤头颅所有者名一律不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
