@@ -1,0 +1,56 @@
+name = "The Lava Sea"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Lava Sea"
+    description = '''
+A very unbalanced mess I mean map made by a younger me! This map has a lot to offer in terms of mob spam, unbalanced loot, lots of ghasts and my first use of command blocks! I'm happy this map was finally published and has made it out of my archives! This map is a very serious map and very serious map at the same time. I took a lot of inspiration from the SH series and was proud of what I made when I was younger. Looking at it now, it's cool to see how far my skills have come! Enjoy the map for whatever it is worth. Just have fun with it! Think of it as a nostalgia trip to early ctm days.
+'''
+    authors = ["GayBigma"]
+    source = "https://www.ctmmaps.com/map/the_lava_sea"
+    minecraft_version = "1.5.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，口语化，避免翻译腔。
+- 这张图是作者早年作品，语气调皮、爱用感叹号和省略号，标牌提示保留这种夸张口吻，颜文字照抄。
+- 地牢标题统一为「地下城 N」，区域牌统一为「区域：名称」，区域名意译（如 Death Sphere→死亡球体）。
+- 标牌按原有行拆分，每行译文须能上下连读成自然句，单行不超过 10 个全角字。
+- 装备与武器名短促有力（如 Axe Of Fives→五连斧），颜色与羊毛沿用原版译名。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
