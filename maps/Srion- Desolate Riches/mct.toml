@@ -1,0 +1,56 @@
+name = "Srion- Desolate Riches"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Srion: Desolate Riches"
+    description = '''
+Srion is a CTM and/or Survival map. A map where you can complete the objectives and afterwards keep playing it and building (if you wanted). Explore, rebuild, collect loot, unlock resources, defeat bosses, restore life to the land, and more.
+'''
+    authors = ["R3DWING"]
+    source = "https://www.ctmmaps.com/map/srion_desolate_riches"
+    minecraft_version = "1.8.x"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文；荒废都市与 CTM 探索题材，文献叙述偏冷峻末世纪实，NPC 台词粗鲁、夸张、带黑色幽默。
+- 地名与设施名简洁统一：Srion→斯里昂、Harbor Mines→港湾矿场、Srion Spire→斯里昂尖塔、Power Core→能量核心。
+- 告示牌、路牌与按钮用短词，尽量贴合原行数与行宽，不加多余标点；书籍与展板用完整书面语，保留原文分段。
+- 梗与双关（BADASS、PIGtroleum、H2O Yeah、商店招牌等）优先保留笑点，可改写或音译，不硬直译。
+- Minecraft 机制词沿用中文社区惯用译法：刷怪笼、刷怪蛋、经验、附魔、末影箱、信标等。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
