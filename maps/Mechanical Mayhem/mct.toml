@@ -1,0 +1,65 @@
+name = "Mechanical Mayhem"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Mechanical Mayhem"
+    description = '''
+Bienvenidos a Mechanical Mayhem! Un nuevo mapa Complete the Monument creado en la versión 1.8.9
+Esta lana fue creado originalmente para el mapa Titan's Revolt y ahora os lo traemos de forma individual con todos las características.
+Es un mapa DIFÍCIL por lo que tú decides en que versión jugarlo: fácil/normal/difícil
+Recuerda romper todos los spawners que te encuentres!
+El mapa está en inglés, pero puedes jugarlo perfectamente! El objetivo, como cualquier Complete the Monument, es conseguir la lana rosa y colocarla en el Mechanical Monument.
+Tiene una duración de 3-5 horas, dependiendo de tu estilo de juego! Tiene 4 zonas grandes! 
+Este mapa fue creado en 2014-2015.
+Mapa creado por: @ElRichMC y @KillerCreeper55.
+Letras creadas por: @MisakiByakko
+'''
+    authors = ["ElRichMC", "KillerCreeper55"]
+    source = "https://www.ctmmaps.com/map/mechanical_mayhem"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、简洁有力，符合中文阅读习惯，避免翻译腔与逐词直译。
+- 1.8.9 CTM 语境：spawner→刷怪笼、checkpoint→检查点、loot→战利品、monument→纪念碑、area→区域。
+- 装备等级统一：Ancient→远古、Average→普通、Unusual→珍稀、Experimental→实验性、Hyper→顶级、Master→大师、Legendary→传说。
+- 效果与属性行保留颜色码和数值，用官方译名（Speed→速度、Haste→急迫、Wither→凋零、Knockback Resistance→击退抗性）。
+- 告示牌与成书按中文短句重新断行，单行不超宽，不沿用英文换行位置。
+- 整蛊与猪圈区保留玩笑口吻；专名简短音译或以绰号意译（José Mostacho→何塞·大胡子），全文统一。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
