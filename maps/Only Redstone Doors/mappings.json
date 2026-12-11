@@ -1,0 +1,13 @@
+{
+  "{extra:[{color:\"red\",extra:[{translate:\"argument.entity.notfound.entity\"}],text:\"\"}],text:\"[22:30:25] \"}": null,
+  "{\"bold\":true,\"color\":\"dark_red\",\"italic\":true,\"text\":\"GOAL!\",\"underlined\":true}": "{\"bold\":true,\"color\":\"dark_red\",\"italic\":true,\"text\":\"通关！\",\"underlined\":true}",
+  "{extra:[{with:[{insertion:\"YUUUDOU\",text:\"YUUUDOU\"}],translate:\"commands.title.show.title.single\"}],text:\"[18:51:47] \"}": null,
+  "{extra:[{with:[{insertion:\"YUUUDOU\",text:\"YUUUDOU\"},{\"\":\"22.500000\"},{\"\":\"58.000000\"},{\"\":\"15.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[18:51:47] \"}": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"\",\"spectator\",\"\",\"\"]": "[\"\",\"旁观模式\",\"\",\"\"]",
+  "{extra:[{with:[15b],translate:\"commands.fill.success\"}],text:\"[18:51:47] \"}": null,
+  "{extra:[{with:[{insertion:\"7bf3da46-dc19-4f68-9acc-c2fa2111040a\",translate:\"entity.minecraft.firework_rocket\"}],translate:\"commands.summon.success\"}],text:\"[18:51:47] \"}": null,
+  "{extra:[{with:[{insertion:\"d39950ec-9bf1-47d0-8469-5a063156218e\",translate:\"entity.minecraft.firework_rocket\"}],translate:\"commands.summon.success\"}],text:\"[18:51:47] \"}": null,
+  "YUUUDOU": null,
+  "{extra:[{color:\"red\",extra:[{translate:\"argument.entity.notfound.player\"}],text:\"\"}],text:\"[22:30:25] \"}": null
+}
