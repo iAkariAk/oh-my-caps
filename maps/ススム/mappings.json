@@ -1,0 +1,18 @@
+{
+  "{extra:[{with:[{with:[{translate:\"block.minecraft.sand\"}],insertion:\"137b94e8-4cba-471f-b108-6dbdb4030172\",hover_event:{name:{with:[{translate:\"block.minecraft.sand\"}],translate:\"entity.minecraft.falling_block_type\"},action:\"show_entity\",id:\"minecraft:falling_block\",uuid:[I;326866152,1287276319,-1324847683,-1274871438]},translate:\"entity.minecraft.falling_block_type\"}],translate:\"commands.kill.success.single\"}],text:\"[16:55:54] \"}": null,
+  "{extra:[{with:[18000],translate:\"commands.time.set\"}],text:\"[16:57:05] \"}": null,
+  "{extra:[{color:\"red\",extra:[{with:[\"fuun_unlucky\"],translate:\"clear.failed.single\"}],text:\"\"}],text:\"[16:57:05] \"}": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"スタート\",\"\",\"\",\"\"]": "[\"开始\",\"\",\"\",\"\"]",
+  "{extra:[{color:\"red\",extra:[{translate:\"commands.effect.give.failed\"}],text:\"\"}],text:\"[17:03:39] \"}": null,
+  "[\"]:/f@@fwr\",\"\",\"\",\"\"]": null,
+  "{extra:[{with:[{insertion:\"8ff70d4c-c8dc-401f-9abd-5772dc906310\",hover_event:{name:{translate:\"entity.minecraft.tnt\"},action:\"show_entity\",id:\"minecraft:tnt\",uuid:[I;-1879634612,-925089761,-1698867342,-594517232]},translate:\"entity.minecraft.tnt\"}],translate:\"commands.summon.success\"}],text:\"[17:02:27] \"}": null,
+  "{extra:[{with:[{with:[{translate:\"block.minecraft.sand\"}],insertion:\"9661344e-b34a-4620-b178-3fb4fcad3191\",hover_event:{name:{with:[{translate:\"block.minecraft.sand\"}],translate:\"entity.minecraft.falling_block_type\"},action:\"show_entity\",id:\"minecraft:falling_block\",uuid:[I;-1772014514,-1286978016,-1317519436,-55758447]},translate:\"entity.minecraft.falling_block_type\"}],translate:\"commands.summon.success\"}],text:\"[17:03:39] \"}": null,
+  "{extra:[{with:[{translate:\"effect.minecraft.speed\"},{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":1}],translate:\"commands.effect.give.success.single\"}],text:\"[17:02:15] \"}": null,
+  "{extra:[{with:[{translate:\"effect.minecraft.speed\"},{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}},{\"\":1}],translate:\"commands.effect.give.success.single\"}],text:\"[16:45:11] \"}": null,
+  "[\"立ち入り禁止\",\"\",\"\",\"\"]": "[\"禁止入内\",\"\",\"\",\"\"]",
+  "{extra:[{translate:\"commands.weather.set.thunder\"}],text:\"[17:03:39] \"}": null,
+  "[\"クリア!\",\"\",\"\",\"\"]": "[\"通关!\",\"\",\"\",\"\"]",
+  "\"タスケテ...\"": "\"救救我...\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell fuun_unlucky \"},insertion:\"fuun_unlucky\",text:\"fuun_unlucky\",hover_event:{name:\"fuun_unlucky\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;1010989689,1534347185,-1413854576,-1512304154]}}],translate:\"commands.title.show.title.single\"}],text:\"[16:54:37] \"}": null
+}
