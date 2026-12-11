@@ -1,0 +1,58 @@
+name = "Roasted Caves"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Roasted Caves"
+    description = '''
+炙烤洞穴是一张经典老派 CTM 地图。穿过被岩浆烤得滚烫的洞窟，在各处区域翻箱倒柜寻找羊毛，最后点亮纪念碑。
+沿途的告示牌会给出路线提示，也少不了作者夹带的吐槽与冷笑话。
+'''
+    authors = ["slayer13k"]
+    source = "https://www.ctmmaps.com/map/roasted_caves"
+    minecraft_version = "1.4.7?"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 告示牌按原分行逐行翻译，保持纵向阅读通顺；每行尽量控制在 8 个汉字内，避免文字溢出牌面。
+- 整体语气轻松俏皮，作者的吐槽、玩笑用口语表达（如“别太得意”“就这？”），规则与导航提示则简洁明确。
+- 区域名与物品名用简短中文短语并全文统一（Roasted Rocks→炙烤岩石、Slayer Monument→屠魔者纪念碑、Corruption Bow→腐化之弓）。
+- 颜色名采用 Minecraft 官方中文译名（黄绿、淡蓝、品红等），wool 统一译作“羊毛”。
+- 数字、箭号、表情符号（XD、:)）以及玩家 ID 保留原文不译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
