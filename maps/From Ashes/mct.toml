@@ -1,0 +1,57 @@
+name = "From Ashes"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "From Ashes"
+    description = '''
+        核战之后，纪念碑岛满目疮痍。你从一艘残破的帆船出发，穿过辐射废土、变异生物与邪教徒的地盘，收集 16 种羊毛并完成纪念碑，最终打开未来公司遗留的「铁壁避难所」。
+    '''
+    authors = ["Gustavo Team"]
+    source = "https://www.ctmmaps.com/map/from_ashes"
+    version = "1.4"
+    minecraft_version = "1.4.7"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 末世 CTM 语境：书页、录音日志用第一人称口语化的幸存者口吻，保留绝望、黑色幽默与夸张语气，不写成书面报告。
+- 告示牌与物品说明从简：整块理解后再断行，每行尽量短，避免行首标点与悬空的虚词。
+- 地名与设施名意译且全文统一（Monument Island→纪念碑岛、Iron Shelter→铁壁避难所、Cryo Sphere→冷冻球舱）。
+- 书名、歌名、影视及游戏戏仿标题一律译出并加《》；真实作者名、乐队名与品牌名保留原文。
+- 完整保留 § 格式码、全大写强调与原文段落空行，不擅自增删信息。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
