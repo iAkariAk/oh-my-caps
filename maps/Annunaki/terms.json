@@ -1,0 +1,42 @@
+[
+ {
+  "source": "Annunaki Warrior",
+  "target": "阿努纳奇战士",
+  "type": "name"
+ },
+ {
+  "source": "Reptilian",
+  "target": "蜥蜴人",
+  "type": "name"
+ },
+ {
+  "source": "Vulcano Titan",
+  "target": "火山泰坦",
+  "type": "name"
+ },
+ {
+  "source": "Sun Guardian",
+  "target": "太阳守护者",
+  "type": "name"
+ },
+ {
+  "source": "Tribal Wool",
+  "target": "部落羊毛",
+  "type": "item"
+ },
+ {
+  "source": "Vulcano Wool",
+  "target": "火山羊毛",
+  "type": "item"
+ },
+ {
+  "source": "Sun Wool",
+  "target": "太阳羊毛",
+  "type": "item"
+ },
+ {
+  "source": "Helpful Potion",
+  "target": "有益药水",
+  "type": "item"
+ }
+]
