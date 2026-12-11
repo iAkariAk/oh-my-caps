@@ -1,0 +1,57 @@
+name = "The Thirteen Wonders"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Thirteen Wonders"
+    description = """
+CTM 冒险地图，作者 DrSnap23。穿越十三片风格各异的区域，收集十三块青金石，最终完成奇迹之墙。
+"""
+    authors = ["DrSnap23"]
+    source = "https://www.ctmmaps.com/map/the_thirteen_wonders"
+    minecraft_version = "1.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = """
+- 简体中文，口语化吐槽风格，符合中文阅读习惯，不保留法语语序，避免翻译腔。
+- 木牌内容按原分行逐行翻译，每行独立可读，尽量短（不超过约 14 个汉字），不硬凑字数。
+- 脏话与黄段子用中文口语的对应力度表达（putain→妈的/靠，merde→操/狗屎），点到为止，不额外露骨。
+- 游戏术语沿用中文社区译法：Creeper→苦力怕、Enderman→末影人、Nether→下界、Blaze→烈焰人、Lapis Lazuli→青金石、Moss Stone→苔石。
+- 专名统一：Bob Lennon、Fanta、Shao、Bry、Erwan、Snap 等法语圈主播名保留原文；地名与称号意译（Wall of Wonders→奇迹之墙）。
+- 歌名、乐队名保留原文（Highway to Hell、AC/DC、Thunderstruck）；歌词意译。
+"""
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺，符合中文口语表达；同一专名在不同条目中保持译名一致；纯数字、罗马数字、颜文字、箭头等无自然语言的条目保留原文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
