@@ -1,0 +1,57 @@
+name = "Anguish"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Anguish"
+    description = '''
+
+'''
+    authors = ["LordOfLagiacrus"]
+    source = "https://www.ctmmaps.com/map/anguish"
+    minecraft_version = "1.4.7?"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 告示牌按原文分行翻译，每行简短，跨行连读仍要通顺；提示语口语化，可保留 Vechs 式吐槽和玩笑。
+- 双关、梗与流行文化梗优先意译成中文读者熟悉的说法（The cake is a lie、Wilhelm Scream、Frogger 等），不强留英文。
+- 玩家名与主播名（Vechs、Zisteau、Guude、DJdude97 等）保留原文；区域名、装备名与羊毛名用中文社区惯用译法。
+- Minecraft 物品采用官方译名：苦力怕、凋灵、末影珍珠、抗火药水、淡蓝色羊毛等。
+- 成书背景故事保持叙事文学性，长句自然拆分，不逐词硬译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
