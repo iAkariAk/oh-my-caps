@@ -1,0 +1,22 @@
+{
+  "\"\\n\\n\\n\\n\\n\\n 　　　  クリア\\n　おめでとうございます！\"": "\"\\n\\n\\n\\n\\n\\n 　　　  通关\\n　恭喜您通关！\"",
+  "\"\\n\\n\\n このマップが面白かったら\\n\\n　　チャンネル登録とか\\n\\n　 してやってください！\"": "\"\\n\\n\\n 如果觉得这张地图有趣\\n\\n　　就订阅一下频道\\n\\n　 之类的吧！\"",
+  "\"      \\n     \\n\\n\\n      White Cradle\\n\\n  Made by TechKnight\"": "\"      \\n     \\n\\n\\n      纯白摇篮\\n\\n  TechKnight 制作\"",
+  "31_TechKnight_38": null,
+  "{\"text\":\"[15:13:14] \",\"extra\":[{\"text\":\"\",\"extra\":[{\"translate\":\"argument.entity.notfound.player\"}],\"color\":\"red\"}]}": null,
+  "[\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": null,
+  "[\"\\\"コピー用チェスト①\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"\\\"复制用箱子①\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]",
+  "[\"\\\"出口は貴方のすぐそばに...\\\"\"]": "[\"\\\"出口就在您身边……\\\"\"]",
+  "\"擦れたメモ\"": "\"磨损的纸条\"",
+  "[\"\\\"コピー用チェスト②\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"\\\"复制用箱子②\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]",
+  "{\"text\":\"[15:12:56] \",\"extra\":[{\"text\":\"\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"color\":\"red\"}]}": null,
+  "[\"\\\"リセット\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"\\\"重置\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]",
+  "{\"text\":\"[23:23:33] \",\"extra\":[{\"translate\":\"commands.scoreboard.players.set.success.single\",\"with\":[{\"translate\":\"chat.square_brackets\",\"with\":[{\"text\":\"block_count\",\"hoverEvent\":{\"contents\":\"block_count\",\"action\":\"show_text\"}}]},{\"text\":\"31_TechKnight_38\",\"hoverEvent\":{\"contents\":\"31_TechKnight_38\",\"action\":\"show_text\"},\"insertion\":\"31_TechKnight_38\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell 31_TechKnight_38 \"}},0]}]}": null,
+  "{\"text\":\"[23:23:33] \",\"extra\":[{\"translate\":\"commands.function.scheduled.single\",\"with\":[\"block:block_section/setblock\"]}]}": null,
+  "{\"text\":\"[23:12:11] \",\"extra\":[{\"translate\":\"commands.function.scheduled.single\",\"with\":[\"block:break\"]}]}": null,
+  "{\"text\":\"[15:13:16] \",\"extra\":[{\"translate\":\"commands.function.scheduled.single\",\"with\":[\"block:position\"]}]}": null,
+  "{\"text\":\"[15:13:16] \",\"extra\":[{\"translate\":\"commands.particle.success\",\"with\":[\"minecraft:dust\"]}]}": null,
+  "[{\"text\":\"...すべてを疑え。\",\"color\":\"black\",\"bold\":true}]": "[{\"text\":\"...怀疑一切。\",\"color\":\"black\",\"bold\":true}]",
+  "[{\"text\":\"この「晴天の下に在るその純白の揺籠」で。\",\"color\":\"black\",\"bold\":true}]": "[{\"text\":\"在这座「晴空之下的纯白摇篮」中。\",\"color\":\"black\",\"bold\":true}]",
+  "[{\"text\":\"White Cradle\",\"bold\":true}]": "[{\"text\":\"纯白摇篮\",\"bold\":true}]"
+}
