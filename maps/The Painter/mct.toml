@@ -1,0 +1,56 @@
+name = "The Painter"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Painter"
+    description = '''
+Brought into a realm of raging war and set off with nothing but questions in your head, your endeavor to create a painting for the Gods themselves will require you to navigate, loot, and fight through a variety of war-torn, infested environments. But is this simply a deadly commissioning, or is there something else being hid from you?
+'''
+    authors = ["Sketch"]
+    source = "https://www.ctmmaps.com/map/the_painter"
+    minecraft_version = "1.7.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文。众神与泰坦的台词保持傲慢、戏剧化的史诗口吻；玩家的日志与内心独白用口语化第一人称，句子短促。
+- 告示牌为全图主要叙事载体：单行不超过 10 个全角字符，优先在标点处断行，不出现行首标点，不为凑宽增删标点。
+- 专名统一：众神、泰坦、画布、黑色核心、塔尔塔罗斯之坑、灰烬王座、巅峰洞穴、巅峰墓窟、对比洞窟、冰封断层、气动枢纽、弹幕港湾、创世瀑布、悬空公路、伊甸园、冥河、蔓生前哨、画廊、色彩工坊。
+- 战利品沿用「阶位 + 修饰词 + 材质 + 类型」命名，如「一阶·木剑」「稳固木剑」；颜料颜色用原版译名。
+- 保留原文的幽默与游戏梗（如「效果拔群」「就决定是你了」），但不得添加原文没有的信息。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
