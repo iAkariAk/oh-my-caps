@@ -1,0 +1,15 @@
+{
+  "{\"text\":\"@\"}": null,
+  "[\"ワァ！見つかったァ！\"]": "[\"哇啊！被找到啦！\"]",
+  "隠された本": "隐藏的书",
+  "Unknown": "未知",
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[21:48:37] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.item.entity.set.success.single\",\"with\":[{\"insertion\":\"tamagomata\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell tamagomata \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"0659e354-7739-464a-bcc7-d7a21cc0ad8a\",\"name\":{\"text\":\"tamagomata\"}}},\"text\":\"tamagomata\"},{\"color\":\"yellow\",\"hoverEvent\":{\"action\":\"show_item\",\"contents\":{\"id\":\"minecraft:elytra\",\"tag\":\"{Damage:0}\"}},\"translate\":\"chat.square_brackets\",\"with\":[{\"extra\":[{\"translate\":\"item.minecraft.elytra\"}],\"text\":\"\"}]}]}],\"text\":\"[18:25:13] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.item.entity.set.success.single\",\"with\":[{\"insertion\":\"tamagomata\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell tamagomata \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"0659e354-7739-464a-bcc7-d7a21cc0ad8a\",\"name\":{\"text\":\"tamagomata\"}}},\"text\":\"tamagomata\"},{\"color\":\"white\",\"hoverEvent\":{\"action\":\"show_item\",\"contents\":{\"id\":\"minecraft:written_book\",\"tag\":\"{HideFlags:32,author:\\\"Unknown\\\",pages:[\\\"ワァ！見つかったァ！\\\"],title:\\\"隠された本\\\"}\"}},\"translate\":\"chat.square_brackets\",\"with\":[{\"extra\":[{\"text\":\"隠された本\"}],\"text\":\"\"}]}]}],\"text\":\"[18:50:24] \"}": "{\"extra\":[{\"translate\":\"commands.item.entity.set.success.single\",\"with\":[{\"insertion\":\"tamagomata\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell tamagomata \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"0659e354-7739-464a-bcc7-d7a21cc0ad8a\",\"name\":{\"text\":\"tamagomata\"}}},\"text\":\"tamagomata\"},{\"color\":\"white\",\"hoverEvent\":{\"action\":\"show_item\",\"contents\":{\"id\":\"minecraft:written_book\",\"tag\":\"{HideFlags:32,author:\\\"未知\\\",pages:[\\\"哇啊！被找到啦！\\\"],title:\\\"隐藏的书\\\"}\"}},\"translate\":\"chat.square_brackets\",\"with\":[{\"extra\":[{\"text\":\"隐藏的书\"}],\"text\":\"\"}]}]}],\"text\":\"[18:50:24] \"}",
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[21:04:05] \"}": null,
+  "{\"text\":\"Plus Ultra\",\"bold\":true,\"italic\":true,\"color\":\"dark_blue\"}": null,
+  "{\"text\":\"Crafted by\",\"bold\":true,\"italic\":true,\"color\":\"blue\"}": "{\"text\":\"制作\",\"bold\":true,\"italic\":true,\"color\":\"blue\"}",
+  "{\"text\":\"You have made progress!\",\"color\":\"red\"}": "{\"text\":\"你取得了进展！\",\"color\":\"red\"}",
+  "{\"text\":\"Congratulations!\",\"bold\":true,\"color\":\"dark_red\"}": "{\"text\":\"恭喜！\",\"bold\":true,\"color\":\"dark_red\"}",
+  "{\"text\":\"tamagomata\",\"bold\":false,\"italic\":true,\"color\":\"blue\"}": null
+}
