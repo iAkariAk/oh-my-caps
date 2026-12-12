@@ -1,0 +1,57 @@
+name = "たぶん、なに？"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "たぶん、なに？"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/114166/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，口语化、轻快，带作者惯用的颜文字 (*'▽') 与自嘲调侃语气。
+- 解谜说明与提示条理清晰、用词简洁，多用“提示”“答案”“拉杆”等短句。
+- 剧情与解说文本保留日式解谜地图的亲切叙述感，称玩家为“你/大家”。
+- 日文谐音、五十音、行星名等谜面核心保持原假名并加引号，不音译、不意译。
+- 术语全文统一：レバー→拉杆、ドロッパー→投掷器、ヒント→提示、救済→救济、エンディング→结局、おまけ要素→附加要素。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
