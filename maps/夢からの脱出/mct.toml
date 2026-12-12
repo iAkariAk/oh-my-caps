@@ -1,0 +1,57 @@
+name = "夢からの脱出"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "夢からの脱出"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/76375/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，整体基调治愈、梦幻而温柔；说明性文本简洁直白，消除翻译腔。
+- 动物角色（兔子、狐狸、鹦鹉、羊驼、猫）与店主台词口语化、可爱，句尾可少量保留「喵」等语气词。
+- 书页、告示牌、提示与解答保持原文的居中与分行排版，逐行控制宽度，避免行首标点。
+- Minecraft 术语采用中文社区惯用译法（羊毛、镐、粗金块、潜影盒、带釉陶瓦、进度、跑酷、告示牌）。
+- 专名全文统一：コツコ→小津子、コッコ→小可子、いぶ→伊布、アレイ→悦灵；同一源串同译。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
