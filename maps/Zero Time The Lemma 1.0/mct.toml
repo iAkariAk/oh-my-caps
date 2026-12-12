@@ -1,0 +1,58 @@
+name = "Zero Time The Lemma 1.0"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Zero Time The Lemma 1.0"
+    description = '''
+Welcome to Zero Time The Lemma. Set in the year 316 and 1972, the map is a dating simulator - you date with Sharon whilst collecting 128 proofs called lemmata finishing your Ultimate Theorem. Traverse through Sans Francisco four exceptionally beautiful areas as well as four distinct bridges when collecting lemmata. In this map you also need to save and defeat a bunch of people, including four very different boss fights, to collect 7 theorems in total. There are also a whole bunch of side quests so check them out.
+'''
+    authors = ["SMA", "co"]
+    source = "https://www.ctmmaps.com/map/zero_time_the_lemma_10"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，荒诞幽默与冷面吐槽并重，保留原作粗口与冒犯性玩笑的力度，不净化、不解释。
+- 对话短促口语化；旁白、成书、告示牌与剧情文本沿用原分段，保持一本正经的书面叙事腔。
+- 数学与游戏术语统一：lemma 译「引理」，theorem 译「定理」，Ultimate Proof 译「终极证明」，softlock 译「软锁」，Pillar Quartz 译「石英柱」。
+- 专名统一：Terry/Terrence 译「泰瑞」，Sharon 译「莎伦」，Emperor Norton 译「诺顿皇帝」，San/Sans/Avec Francisco 分别译「旧金山/无金山/有金山」。
+- 原文把 bisexual 的 bi 恶搞成 buy，对应译作「买性恋」，相关维基体段落保持严肃学术腔以制造反差。
+- 告示牌按整块语义重排为 4 行且避免行首标点；成书保持原页数；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
