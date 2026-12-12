@@ -1,0 +1,5 @@
+{
+  "\"クリアおめでとう\"": "\"恭喜通关\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell sasou55236 \"},insertion:\"sasou55236\",text:\"sasou55236\",hover_event:{name:\"sasou55236\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-2027839067,-1284290578,-1468029856,-1330822464]}}],translate:\"commands.title.show.title.single\"}],text:\"[07:49:45] \"}": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell sasou55236 \"},insertion:\"sasou55236\",text:\"sasou55236\",hover_event:{name:\"sasou55236\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-2027839067,-1284290578,-1468029856,-1330822464]}}],translate:\"commands.title.show.title.single\"}],text:\"[07:33:18] \"}": null
+}
