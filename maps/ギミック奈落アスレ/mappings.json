@@ -1,0 +1,9 @@
+{
+  "\n\n\n\n\n   始まりの地の先にある\n\n 輝く浮島まで飛んでいこう": "\"超越开始的地方\\n\\n 让我们飞向闪亮的浮岛吧\"",
+  "{\"text\":\"クリア！\",\"color\":\"gold\",\"bold\":true}": "{\"text\": \"清除！\", \"color\": \"gold\", \"bold\": true}",
+  "{\"text\":\"プレイしてくれてありがとう！\",\"color\":\"gold\"}": "{\"text\": \"感谢您的参与！\", \"color\": \"gold\"}",
+  "{\"italic\":false,\"text\":\"スポーン地点\"}": "{\"italic\": false, \"text\": \"重生点\"}",
+  "{\"text\":\"スポーン地点を変更しました\",\"color\":\"gold\"}": "{\"text\": \"改变了生成点\", \"color\": \"gold\"}",
+  "{\"text\":\"スポーン地点を変更できません\",\"color\":\"gray\"}": "{\"text\": \"无法更改生成点\", \"color\": \"gray\"}",
+  "{\"text\":\"ポータルガン\",\"color\":\"light_purple\",\"italic\":false}": "{\"text\": \"门户枪\", \"color\": \"light_purple\", \"italic\": false}"
+}
