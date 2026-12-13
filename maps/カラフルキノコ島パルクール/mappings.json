@@ -1,0 +1,21 @@
+{
+  "{\"italic\":false,\"color\":\"aqua\",\"translate\":\"item.minecraft.potion.effect.levitation\"}": "{\"italic\": false, \"color\": \"aqua\", \"translate\": \"item.minecraft.potion.effect.levitation\"}",
+  "{\"score\":{\"objective\": \"Var\",\"name\": \"$debug_timer\"},\"color\": \"gold\"}": "{\"score\": {\"objective\": \"Var\", \"name\": \"$debug_timer\"}, \"color\": \"gold\"}",
+  "\"\"": "\"\"",
+  "[{\"nbt\":\"Debug.Motion\",\"storage\":\"parkour:\"}]": "[{\"nbt\": \"Debug.Motion\", \"storage\": \"parkour:\"}]",
+  "{\"text\":\"==========================================\"}": "{\"text\": \"=============================================\"}",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"リセット用紙補充\"}": "{\"text\": \"补充重置纸\"}",
+  "{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/loot replace entity @s inventory.8 loot parkour:_paper\"},\"text\":\"==========================================\"}": "{\"clickEvent\": {\"action\": \"run_command\", \"value\": \"/loot replace entity @s inventory.8 loot parkour:_paper\"}, \"text\": \"=============================================\"}",
+  "['\"(+NBT)\"']": "['\"(+NBT)\"']",
+  "{\"text\":\"洞窟エリアから\"}": "{\"text\": \"从洞穴区\"}",
+  "{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/function parkour:course/012.checkpoint_1\"},\"text\":\"==========================================\"}": "{\"clickEvent\": {\"action\": \"run_command\", \"value\": \"/function parkour:course/012.checkpoint_1\"}, \"text\": \"=============================================\"}",
+  "'locked'": "\"‘锁定’\"",
+  "{\"text\":\"戻る\",\"color\":\"aqua\",\"italic\":false}": "{\"text\": \"返回\", \"color\": \"aqua\", \"italic\": false}",
+  "[{\"text\":\"捨てるとスタート地点へ戻る\",\"color\":\"gold\",\"italic\":false}]": "[{\"text\": \"如果你扔掉它，你就会回到起点。\", \"color\": \"gold\", \"italic\": false}]",
+  "{\"translate\":\"item.minecraft.potion.effect.levitation\",\"color\":\"aqua\",\"italic\":false}": "{\"translate\": \"item.minecraft.potion.effect.levitation\", \"color\": \"aqua\", \"italic\": false}",
+  "[{\"nbt\":\"Debug.Motion\",\"storage\":\"prison:\"}]": "[{\"nbt\": \"Debug.Motion\", \"storage\": \"prison:\"}]",
+  "'[{\"storage\":\"tr_util:\",\"nbt\":\"Debug.Pos[-1][0]\"},{\"text\": \" \"},{\"storage\":\"tr_util:\",\"nbt\":\"Debug.Pos[-1][1]\"},{\"text\": \" \"},{\"storage\":\"tr_util:\",\"nbt\":\"Debug.Pos[-1][2]\"}]'": "\"'[{\\\"storage\\\":\\\"tr_util:\\\",\\\"nbt\\\":\\\"Debug.Pos[-1][0]\\\"},{\\\"text\\\": \\\" \\\"},{\\\"storage\\\":\\\"tr_util:\\\",\\\"nbt\\\":\\\"Debug.Pos[-1][1]\\\"},{\\\"text\\\": \\\" \\\"},{\\\"storage\\\":\\\"tr_util:\\\",\\\"nbt\\\":\\\"Debug.Pos[-1][2]\\\"}]'\"",
+  "[{\"storage\":\"tr_util:\",\"nbt\":\"Debug.Display.CMD\",\"interpret\": true},{\"text\": \" \"},{\"storage\":\"tr_util:\",\"nbt\":\"Debug.Pos[-1]\"},{\"text\": \" \"},{\"storage\":\"tr_util:\",\"nbt\":\"Debug.Pos\"}]": "[{\"storage\": \"tr_util:\", \"nbt\": \"Debug.Display.CMD\", \"interpret\": true}, {\"text\": \" \"}, {\"storage\": \"tr_util:\", \"nbt\": \"Debug.Pos[-1]\"}, {\"text\": \" \"}, {\"storage\": \"tr_util:\", \"nbt\": \"Debug.Pos\"}]",
+  "{\"score\":{\"objective\": \"Var\",\"name\": \"#debug_timer\"},\"color\": \"gold\"}": "{\"score\": {\"objective\": \"Var\", \"name\": \"#debug_timer\"}, \"color\": \"gold\"}"
+}
