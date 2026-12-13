@@ -1,0 +1,5 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"1000\"]}],\"text\":\"[22:06:56] \"}": "{\"extra\": [{\"translate\": \"commands.time.set\", \"with\": [\"1000\"]}], \"text\": \"[22:06:56]\"}",
+  "{\"extra\":[{\"translate\":\"commands.weather.set.clear\"}],\"text\":\"[22:06:56] \"}": "{\"extra\": [{\"translate\": \"commands.weather.set.clear\"}], \"text\": \"[22:06:56]\"}"
+}
