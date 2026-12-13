@@ -15,11 +15,11 @@ pretty_json = true
 
 [map_info]
     name = "Insanity athletic I ベータ版v1"
-    description = '''以收集 40 颗下界之星为目标的跑酷地图，沿途设置大量关卡与隐藏要素，整体难度较高。Java 版 1.20.1。'''
-    authors = ["NANAice"]
+    description = '''以探索与跑酷为核心的高难度运动地图，作者仍在开发中，当前关卡数量有限但可正常游玩。Java 版 1.19.4。'''
+    authors = ["ナナコオ"]
     source = "https://minecraft-mcworld.com/43969/"
     version = "1.0"
-    minecraft_version = "1.20.1"
+    minecraft_version = "1.19.4"
 
 [ai]
     api_url = "@mct_api_url"
