@@ -1,0 +1,18 @@
+{
+  "[\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"””\", \"””\", \"””\", \"””\"]",
+  "[\"\\\"制作・ほだし\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"“制作/Hodashi”\", \"””\", \"””\", \"””\"]",
+  "[\"\\\"初心者エリア\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"「新手区」\", \"””\", \"””\", \"””\"]",
+  "{\"text\":\"[21:44:51] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-27,2,0.0]}]}": "{\"text\": \"[21:44:51]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -27, 2, 0.0]}]}",
+  "{\"text\":\"[21:43:23] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-27,44,0.0]}]}": "{\"text\": \"[21:43:23]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -27, 44, 0.0]}]}",
+  "{\"text\":\"[21:43:13] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-27,61,0.0]}]}": "{\"text\": \"[21:43:13]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -27, 61, 0.0]}]}",
+  "{\"text\":\"[21:42:55] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-27,86,0.0]}]}": "{\"text\": \"[21:42:55]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -27, 86, 0.0]}]}",
+  "[\"\\\"中級者エリア\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"「中间区域」\", \"””\", \"””\", \"””\"]",
+  "{\"text\":\"[21:40:03] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-26,109,0.0]}]}": "{\"text\": \"[21:40:03]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -26, 109, 0.0]}]}",
+  "{\"text\":\"[21:40:29] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-26,134,0.0]}]}": "{\"text\": \"[21:40:29]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -26, 134, 0.0]}]}",
+  "{\"text\":\"[21:40:56] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-26,172,0.0]}]}": "{\"text\": \"[21:40:56]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -26, 172, 0.0]}]}",
+  "{\"text\":\"[21:41:09] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-26,202,0.0]}]}": "{\"text\": \"[21:41:09]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -26, 202, 0.0]}]}",
+  "[\"\\\"上級者エリア\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"「高级区」\", \"””\", \"””\", \"””\"]",
+  "{\"text\":\"[21:41:32] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-26,231,0.0]}]}": "{\"text\": \"[21:41:32]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -26, 231, 0.0]}]}",
+  "{\"text\":\"[21:41:58] \",\"extra\":[{\"translate\":\"commands.setworldspawn.success\",\"with\":[0,-26,254,0.0]}]}": "{\"text\": \"[21:41:58]\", \"extra\": [{\"translate\": \"commands.setworldspawn.success\", \"with\": [0, -26, 254, 0.0]}]}",
+  "[\"\\\"ゴール！！！\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"“目标！！！”\", \"””\", \"””\", \"””\"]"
+}
