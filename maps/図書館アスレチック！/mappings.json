@@ -1,0 +1,7 @@
+{
+  "{\"text\":\"スタートに戻る\",\"color\":\"gold\",\"bold\":true}": "{\"text\": \"返回开始\", \"color\": \"gold\", \"bold\": true}",
+  "[\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"””\", \"””\", \"””\", \"””\"]",
+  "[\"\\\"\\\"\",\"\\\"制作者:\\\"\",\"\\\"Mem_egu\\\"\",\"\\\"\\\"\"]": "[\"””\", \"“创建者：”\", \"“Mem_egu”\", \"””\"]",
+  "[\"\\\"！ゴール！\\\"\",\"\\\"\\\"\",\"\\\"楽しかった？\\\"\",\"\\\"やってくれてありがと\\\"\"]": "[\"“！目标！”\", \"””\", \"“好玩吗？”\", \"“谢谢你做这件事。”\"]",
+  "{\"text\":\"[11:39:28] \",\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"text\":\"Mem_egu\",\"hoverEvent\":{\"contents\":{\"type\":\"minecraft:player\",\"id\":[-117200208,-1484764314,-1936048245,551634833],\"name\":\"Mem_egu\"},\"action\":\"show_entity\"},\"insertion\":\"Mem_egu\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Mem_egu \"}},\"54.500000\",\"-41.000000\",\"-53.500000\"]}]}": "{\"text\": \"[11:39:28]\", \"extra\": [{\"translate\": \"commands.teleport.success.location.single\", \"with\": [{\"text\": \"内存_egu\", \"hoverEvent\": {\"contents\": {\"type\": \"minecraft:player\", \"id\": [-117200208, -1484764314, -1936048245, 551634833], \"name\": \"Mem_egu\"}, \"action\": \"show_entity\"}, \"insertion\": \"Mem_egu\", \"clickEvent\": {\"action\": \"suggest_command\", \"value\": \"/tell Mem_egu \"}}, \"54.500000\", \"-41.000000\", \"-53.500000\"]}]}"
+}
