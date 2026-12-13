@@ -1,0 +1,6 @@
+{
+  "Don't move!": "\"别动！\"",
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[{click_event:{action:\"run_command\",command:\"/gamemode spectator @p\"},text:\"spectator\"},{\"\":\"\"},{\"\":\"\"},{\"\":\"\"}]": "[{click_event:{action:\"run_command\",command:\"/gamemode spectator @p\"},text:\"旁观者\"},{\"\":\"\"},{\"\":\"\"},{\"\":\"\"}]",
+  "{\"text\":\"CLEAR\\uff01\",\"color\":\"blue\"}": "{\"text\": \"清除！\", \"color\": \"blue\"}"
+}
