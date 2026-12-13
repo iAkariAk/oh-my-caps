@@ -16,9 +16,9 @@ pretty_json = true
 [map_info]
     name = "Sans Hotel"
     description = '''
-
+以 Undertale 中的旅馆为原型建造的建筑探索地图，需要安装配套 MOD。内含餐厅菜单、住宿指南等成书内容，并可使用 key card 前往屋顶。支持 Java 版 1.12.2。
 '''
-    authors = []
+    authors = ["SSTU0725"]
     source = "https://minecraft-mcworld.com/23248/"
     minecraft_version = "1.12.2"
 
