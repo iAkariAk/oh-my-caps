@@ -1,0 +1,15 @@
+{
+  "{\"text\":\"一郎\"}": "{\"text\": \"一郎\"}",
+  "{\"text\":\"二郎\"}": "{\"text\": \"二郎\"}",
+  "{\"text\":\"三郎\"}": "{\"text\": \"三郎\"}",
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"extra\":[{\"translate\":\"commands.effect.give.success.single\",\"with\":[{\"translate\":\"effect.minecraft.night_vision\"},{\"insertion\":\"creepermax004\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell creepermax004 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"8a4b6374-8e91-4aa5-b411-9e40f6cb256d\",\"name\":{\"text\":\"creepermax004\"}}},\"text\":\"creepermax004\"},\"100\"]}],\"text\":\"[21:04:46] \"}": "{\"extra\": [{\"translate\": \"commands.effect.give.success.single\", \"with\": [{\"translate\": \"effect.minecraft.night_vision\"}, {\"insertion\": \"creepermax004\", \"clickEvent\": {\"action\": \"suggest_command\", \"value\": \"/tell creepermax004 \"}, \"hoverEvent\": {\"action\": \"show_entity\", \"contents\": {\"type\": \"minecraft:player\", \"id\": \"8a4b6374-8e91-4aa5-b411-9e40f6cb256d\", \"name\": {\"text\": \"爬行者004\"}}}, \"text\": \"爬行者004\"}, \"100\"]}], \"text\": \"[21:04:46]\"}",
+  "{\"extra\":[{\"translate\":\"commands.setblock.success\",\"with\":[\"37\",\"-59\",\"20\"]}],\"text\":\"[21:09:19] \"}": "{\"extra\": [{\"translate\": \"commands.setblock.success\", \"with\": [\"37\", \"-59\", \"20\"]}], \"text\": \"[21:09:19]\"}",
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"creepermax004\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell creepermax004 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"8a4b6374-8e91-4aa5-b411-9e40f6cb256d\",\"name\":{\"text\":\"creepermax004\"}}},\"text\":\"creepermax004\"},\"16.500000\",\"-58.000000\",\"42.500000\"]}],\"text\":\"[21:09:21] \"}": "{\"extra\": [{\"translate\": \"commands.teleport.success.location.single\", \"with\": [{\"insertion\": \"creepermax004\", \"clickEvent\": {\"action\": \"suggest_command\", \"value\": \"/tell creepermax004 \"}, \"hoverEvent\": {\"action\": \"show_entity\", \"contents\": {\"type\": \"minecraft:player\", \"id\": \"8a4b6374-8e91-4aa5-b411-9e40f6cb256d\", \"name\": {\"text\": \"爬行者004\"}}}, \"text\": \"爬行者004\"}, \"16.500000\", \"-58.000000\", \"42.500000\"]}], \"text\": \"[21:09:21]\"}",
+  "{\"extra\":[{\"translate\":\"commands.setblock.success\",\"with\":[\"37\",\"-59\",\"22\"]}],\"text\":\"[21:09:21] \"}": "{\"extra\": [{\"translate\": \"commands.setblock.success\", \"with\": [\"37\", \"-59\", \"22\"]}], \"text\": \"[21:09:21]\"}",
+  "[\"{\\\"text\\\":\\\"赤→青→黄\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\nヒントです\\\"}\"]": "[\"{“text”：“红色→蓝色→黄色\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n这里有一个提示”}\"]",
+  "レンガからの脱出": "\"逃离砖头\"",
+  "creepermax004": "creepermax004",
+  "{\"text\":\"コード投入口\"}": "{\"text\": \"码槽\"}",
+  "{\"text\":\"312\"}": "{\"text\": \"第312章\"}"
+}
