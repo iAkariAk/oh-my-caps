@@ -16,9 +16,9 @@ pretty_json = true
 [map_info]
     name = "からくり城パルクール"
     description = '''
-
+由「おんりー」在视频中游玩的机关城跑酷地图。在巨大的城堡中解开各种机关一路前进，途中设有可传送回检查点的按钮。支持 Java 版 1.19.4。
 '''
-    authors = []
+    authors = ["ドズル社"]
     source = "https://minecraft-mcworld.com/39442/"
     minecraft_version = "1.19.4"
 
