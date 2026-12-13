@@ -1,0 +1,17 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "\"す、すごすぎる！！\"": "\"哇，太棒了！ ！\"",
+  "\"普通\"": "\"通常\"",
+  "\"このチキン野郎が！\"": "\"这个鸡家伙！\"",
+  "\"え、引くわ…\"": "\"呃，我拉一下...\"",
+  "\"Congratulations!\"": "\"恭喜！\"",
+  "{\"extra\":[{\"translate\":\"commands.stopsound.success.sourceless.any\"}],\"text\":\"[22:08:37] \"}": "{\"extra\": [{\"translate\": \"commands.stopsound.success.sourceless.any\"}], \"text\": \"[22:08:37]\"}",
+  "{\"extra\":[{\"translate\":\"commands.clear.success.single\",\"with\":[\"1\",{\"insertion\":\"sun63\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell sun63 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"45ee33f6-54ce-483a-9273-2352beeb0b93\",\"name\":{\"text\":\"sun63\"}}},\"text\":\"sun63\"}]}],\"text\":\"[22:08:37] \"}": "{\"extra\": [{\"translate\": \"commands.clear.success.single\", \"with\": [\"1\", {\"insertion\": \"sun63\", \"clickEvent\": {\"action\": \"suggest_command\", \"value\": \"/tell sun63 \"}, \"hoverEvent\": {\"action\": \"show_entity\", \"contents\": {\"type\": \"minecraft:player\", \"id\": \"45ee33f6-54ce-483a-9273-2352beeb0b93\", \"name\": {\"text\": \"太阳63\"}}}, \"text\": \"太阳63\"}]}], \"text\": \"[22:08:37]\"}",
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[22:08:37] \"}": "{\"extra\": [{\"color\": \"red\", \"extra\": [{\"translate\": \"argument.entity.notfound.entity\"}], \"text\": \"\"}], \"text\": \"[22:08:37]\"}",
+  "{Fuse:0.1s,ignited:true,ExplosionRadius:30b,Rotation:[180.0f,0.0f]}": "{Fuse:0.1s,ignited:true,ExplosionRadius:30b,Rotation:[180.0f,0.0f]}",
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[20:02:44] \"}": "{\"extra\": [{\"color\": \"red\", \"extra\": [{\"translate\": \"commands.fill.failed\"}], \"text\": \"\"}], \"text\": \"[20:02:44]\"}",
+  "\"start\"": "\"开始\"",
+  "[\"{\\\"extra\\\":[{\\\"bold\\\":true,\\\"text\\\":\\\"       ～ルール～\\\"},{\\\"text\\\":\\\"\\\\n・スタートからゴールまで一直線に進んでください\\\\n・後ろを向いている時以外は空腹状態になります\\\\n・後ろを向くと食料（難易度によって異なる）が手に入ります\\\\n・前を向くとリセットされて、再度食料を手に入れられるようになります\\\"}],\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"・後ろを向いたときにクリーパーがいたらゲームオーバーです\\\\n・クリーパーはランダムで出現し、ランダムで消えます\\\\n・満腹度のゲージが0になってもゲームオーバーです（※HPではありません）\\\"}\",\"{\\\"extra\\\":[{\\\"bold\\\":true,\\\"text\\\":\\\"       ～注意～\\\"},{\\\"text\\\":\\\"\\\\n・右手にある難易度を選択するところで難易度を設定してください\\\\n・FPS視点で始めてください（F5で変えられます）\\\\n・後ろを見たときに鳴る音は天候の項目で調節可能です（設定→サウンド設定→天候）\\\"}],\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"extra\\\":[{\\\"bold\\\":true,\\\"text\\\":\\\" ~Rules~\\\"},{\\\"text\\\":\\\"\\\\n・请从起点到终点直线前进。\\\\n・不向后看就会感到饥饿。\\\\n・向后转时会得到食物（取决于难度）。\\\\n・向前转时会重置并可以再次获取食物。\\\"}],\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"・如果你转身时出现苦力怕，游戏就结束\\\\n・苦力怕随机出现并随机消失\\\\n・即使饥饿值达到0，游戏也结束（*不是HP）\\\"}\", \"{\\\"extra\\\":[{\\\"bold\\\":true,\\\"text\\\":\\\" ～警告～\\\"},{\\\"text\\\":\\\"\\\\n・请通过选择右侧的难度级别来设置难度级别。\\\\n・从 FPS 视角开始（可以使用 F5 更改）\\\\n・向后看时播放的声音可以在天气项目中调整（设置 → 声音设置 → 天气）\\\"}],\\\"text\\\":\\\"\\\"}\"]",
+  "ルールブック": "\"规则书\"",
+  "ねこのおきて": "\"猫醒了\""
+}
