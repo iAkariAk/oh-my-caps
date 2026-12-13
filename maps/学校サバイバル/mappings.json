@@ -1,0 +1,14 @@
+{
+  "{\"text\":\"鍵置き場\"}": "{\"text\": \"密钥存储\"}",
+  "{\"text\":\"門の鍵\"}": "{\"text\": \"门钥匙\"}",
+  "{\"text\":\"音楽室の鍵\"}": "{\"text\": \"音乐室钥匙\"}",
+  "{\"text\":\"FUjiTSU LifeBook S Series\"}": "{\"text\": \"富士通 LifeBook S 系列\"}",
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"11\"]}],\"text\":\"[15:29:06] \"}": "{\"extra\": [{\"translate\": \"commands.fill.success\", \"with\": [\"11\"]}], \"text\": \"[15:29:06]\"}",
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"100\"]}],\"text\":\"[15:29:02] \"}": "{\"extra\": [{\"translate\": \"commands.fill.success\", \"with\": [\"100\"]}], \"text\": \"[15:29:02]\"}",
+  "{\"extra\":[{\"translate\":\"commands.setblock.success\",\"with\":[\"180\",\"64\",\"181\"]}],\"text\":\"[18:21:42] \"}": "{\"extra\": [{\"translate\": \"commands.setblock.success\", \"with\": [\"180\", \"64\", \"181\"]}], \"text\": \"[18:21:42]\"}",
+  "{\"extra\":[{\"translate\":\"commands.setblock.success\",\"with\":[\"180\",\"64\",\"181\"]}],\"text\":\"[18:21:34] \"}": "{\"extra\": [{\"translate\": \"commands.setblock.success\", \"with\": [\"180\", \"64\", \"181\"]}], \"text\": \"[18:21:34]\"}",
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"180\"]}],\"text\":\"[18:27:04] \"}": "{\"extra\": [{\"translate\": \"commands.fill.success\", \"with\": [\"180\"]}], \"text\": \"[18:27:04]\"}",
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"180\"]}],\"text\":\"[18:26:43] \"}": "{\"extra\": [{\"translate\": \"commands.fill.success\", \"with\": [\"180\"]}], \"text\": \"[18:26:43]\"}",
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"12\"]}],\"text\":\"[15:29:02] \"}": "{\"extra\": [{\"translate\": \"commands.fill.success\", \"with\": [\"12\"]}], \"text\": \"[15:29:02]\"}"
+}
