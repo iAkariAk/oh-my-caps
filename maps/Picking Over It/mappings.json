@@ -1,0 +1,19 @@
+{
+  "{extra:[{with:[\"system:main/repeat\"],translate:\"commands.function.scheduled.single\"}],text:\"[12:08:27] \"}": "{extra:[{with:[\"system:main/repeat\"],translate:\"commands.function.scheduled.single\"}],text:\"[12:08:27] \"}",
+  "[\"\",\"\",\"\",\"\"]": "[\"\",\"\",\"\",\"\"]",
+  "[\"\",\"スタート\",\"\",\"\"]": "[\"\",\"开始\",\"\",\"\"]",
+  "{color:\"black\",extra:[{color:\"dark_purple\",text:\"「壺男」をマインクラフト内で再現\"},{color:\"black\",text:\"したマップです。\n\n視点移動で長いツルハシを操作して、\"},{color:\"dark_purple\",text:\"頂上を目指しましょう\"},{color:\"black\",text:\"。\"}],text:\"このマップは、壺にはまった男がハンマー一本で山を登るゲーム「Getting Over It with Bennett Foddy」、いわゆる\"}": "{color:\"black\",extra:[{color:\"dark_purple\",text:\"「壶男」在 Minecraft 中的玩法\"},{color:\"black\",text:\"。\\n\\n移动视角操控长镐，\"},{color:\"dark_purple\",text:\"向着顶峰前进吧\"},{color:\"black\",text:\"！\"}],text:\"这张地图还原了壶中之人仅凭一把锤子爬山的游戏《Getting Over It with Bennett Foddy》——也就是\"}",
+  "{extra:[{color:\"black\",text:\"プレイ時間：\"},{color:\"dark_purple\",text:\"1時間程度\"},{\"\":\"\n\n\"},{color:\"black\",text:\"マルチプレイ：\"},{color:\"dark_purple\",text:\"部分的に対応\"},{\"\":\"\n\"},{color:\"black\",text:\"(プレイできるのは一人ずつですが、プレイヤーの交代ができます)\"}],text:\"\"}": "{extra:[{color:\"black\",text:\"游玩时间：\"},{color:\"dark_purple\",text:\"约 1 小时\"},{\"\":\"\\n\\n\"},{color:\"black\",text:\"多人游戏：\"},{color:\"dark_purple\",text:\"部分支持\"},{\"\":\"\\n\"},{color:\"black\",text:\"（同一时间只能一人游玩，但可以轮换玩家）\"}],text:\"\"}",
+  "Picking Over It": "Picking Over It",
+  "[\"\",\"このマップについて\",\"\",\"\"]": "[\"\",\"关于本地图\",\"\",\"\"]",
+  "{\"text\":\"ツルハシを短く持つ\",\"color\":\"white\",\"italic\":false}": "{\"text\":\"短握长镐\",\"color\":\"white\",\"italic\":false}",
+  "[{text:\"右クリック中ツルハシを短く持つ\"}]": "[{text:\"按住右键可短握长镐\"}]",
+  "[[[\"\",{\"text\":\"ゲームを終了\",\"underlined\":true,\"color\":\"dark_purple\",\"click_event\":{\"action\":\"run_command\",\"command\":\"trigger trigger set 1\"}},\"\\n\\n\",{\"text\":\"初期位置に戻る\",\"underlined\":true,\"color\":\"dark_purple\",\"click_event\":{\"action\":\"run_command\",\"command\":\"trigger trigger set 2\"}},\"\\n\\n\",{\"text\":\"プレイヤー交代(マルチプレイ)\",\"underlined\":true,\"color\":\"dark_purple\",\"click_event\":{\"action\":\"run_command\",\"command\":\"trigger trigger set 3\"}}]]]": "[[[\"\", {\"text\": \"结束游戏\", \"underlined\": true, \"color\": \"dark_purple\", \"click_event\": {\"action\": \"run_command\", \"command\": \"trigger trigger set 1\"}}, \"\\n\\n\", {\"text\": \"返回初始位置\", \"underlined\": true, \"color\": \"dark_purple\", \"click_event\": {\"action\": \"run_command\", \"command\": \"trigger trigger set 2\"}}, \"\\n\\n\", {\"text\": \"更换玩家（多人游戏）\", \"underlined\": true, \"color\": \"dark_purple\", \"click_event\": {\"action\": \"run_command\", \"command\": \"trigger trigger set 3\"}}]]]",
+  "メニュー": "菜单",
+  "[{\"text\":\"クリアタイム：\"},{\"score\":{\"name\":\"@e[tag=scores]\",\"objective\":\"time_minute\"}},{\"text\":\"分\"},{\"score\":{\"name\":\"@e[tag=scores]\",\"objective\":\"time_second\"}},{\"text\":\"秒\"}]": "[{\"text\": \"通关时间：\"}, {\"score\": {\"name\": \"@e[tag=scores]\", \"objective\": \"time_minute\"}}, {\"text\": \"分\"}, {\"score\": {\"name\": \"@e[tag=scores]\", \"objective\": \"time_second\"}}, {\"text\": \"秒\"}]",
+  "\"クリア\"": "\"重置\"",
+  "\"初期位置に戻りました\"": "\"已返回初始位置\"",
+  "\"ゲームを終了しました\"": "\"已结束游戏\"",
+  "\"交代可能なプレイヤーがいませんでした\"": "\"没有可更换的玩家\"",
+  "\"ランダムにプレイヤーを交代しました\"": "\"已随机更换玩家\""
+}
