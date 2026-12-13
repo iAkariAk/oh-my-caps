@@ -16,11 +16,12 @@ pretty_json = true
 [map_info]
     name = "ホラーパルクール"
     description = '''
-
+恐怖跑酷地图，在阴森隧道中躲避怪物的追击，跑向出口。
+冒险模式，体力与饥饿度会自动回复，起点设有传送至检查点的按钮。适用于 Java 1.20.1。
 '''
-    authors = []
+    authors = ["沖田一門", "おんりー"]
     source = "https://minecraft-mcworld.com/41138/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.20.1"
 
 [ai]
     api_url = "@mct_api_url"
