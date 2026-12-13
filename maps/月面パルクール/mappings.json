@@ -1,0 +1,12 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"text\":\"ぐんぐんにるにる\",\"color\":\"aqua\",\"bold\":true,\"italic\":true}": "{\"text\": \"越来越强了\", \"color\": \"aqua\", \"bold\": true, \"italic\": true}",
+  "['{\"text\":\"なんでこんなとこにグングニルが？\",\"color\":\"dark_purple\",\"bold\":true}']": "['{\"text\":\"なんでこんなとこにグングニルが？\",\"color\":\"dark_purple\",\"bold\":true}']",
+  "{\"text\":\"バケツ・ミズ\",\"color\":\"aqua\",\"bold\":true,\"italic\":true}": "{\"text\": \"桶米兹\", \"color\": \"aqua\", \"bold\": true, \"italic\": true}",
+  "['{\"text\":\"ばっしゃー！！\",\"color\":\"dark_purple\",\"bold\":true,\"italic\":true}']": "['{\"text\":\"ばっしゃー！！\",\"color\":\"dark_purple\",\"bold\":true,\"italic\":true}']",
+  "{\"text\":\"スライムブロック\",\"color\":\"aqua\",\"bold\":true,\"italic\":true}": "{\"text\": \"粘液块\", \"color\": \"aqua\", \"bold\": true, \"italic\": true}",
+  "['{\"text\":\"ぽよぽよ～ん\",\"color\":\"dark_purple\",\"bold\":true,\"italic\":true}']": "['{\"text\":\"ぽよぽよ～ん\",\"color\":\"dark_purple\",\"bold\":true,\"italic\":true}']",
+  "{\"text\":\"スイッチ\",\"color\":\"aqua\",\"bold\":true,\"italic\":true}": "{\"text\": \"转变\", \"color\": \"aqua\", \"bold\": true, \"italic\": true}",
+  "['{\"text\":\"がしゃこん\",\"color\":\"dark_purple\",\"bold\":true,\"italic\":true}']": "['{\"text\":\"がしゃこん\",\"color\":\"dark_purple\",\"bold\":true,\"italic\":true}']",
+  "Reloaded!": "\"重装上阵！\""
+}
