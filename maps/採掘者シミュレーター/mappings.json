@@ -1,0 +1,11 @@
+{
+  "{color:\"gold\",text:\"コイン\",bold:1b,italic:0b}": "{color:\"gold\",text:\"硬币\",bold:1b,italic:0b}",
+  "{color:\"#FF6600\",text:\"マグマピッケルのレシピ\",italic:0b}": "{color:\"#FF6600\",text:\"岩浆冰斧配方\",italic:0b}",
+  "{color:\"#FF6600\",text:\"マグマピッケル\",italic:0b}": "{color:\"#FF6600\",text:\"岩浆冰镐\",italic:0b}",
+  "{color:\"black\",text:\"レシピ&ツール\",bold:1b,italic:0b}": "{color:\"black\",text:\"食谱和工具\",bold:1b,italic:0b}",
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[{\"\":\"\"},{click_event:{action:\"run_command\",command:\"/tp 0 63 1\"},text:\"戻る\"},{\"\":\"\"},{\"\":\"\"}]": "[{\"\":\"\"},{click_event:{action:\"run_command\",command:\"/tp 0 63 1\"},text:\"返回\"},{\"\":\"\"},{\"\":\"\"}]",
+  "{color:\"gold\",text:\"売却\",bold:1b,italic:0b}": "{color:\"gold\",text:\"销售\",bold:1b,italic:0b}",
+  "{color:\"dark_gray\",text:\"ツール\",bold:1b,italic:0b}": "{color:\"dark_gray\",text:\"工具\",bold:1b,italic:0b}",
+  "Reloaded!": "\"重装上阵！\""
+}
