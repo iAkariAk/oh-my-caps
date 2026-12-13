@@ -1,0 +1,57 @@
+name = "インパル刑務所 - inpulPrison"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "インパル刑務所 - inpulPrison"
+    description = '''
+
+'''
+    authors = []
+    source = "https://minecraft-mcworld.com/50348/"
+    minecraft_version = "1.0"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 原作为日文监狱题材：日记、报告书用冷峻的书面语，狱警口令与系统播报用简短生硬的命令体，囚犯自述用带点痞气的口语，三种语体需明确区分。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数，避免行首标点与拆词。
+- Minecraft 术语采用中文社区惯用译法（潜行、主手、快捷栏、计分板、旁观者）；监狱设施统一为牢房区、禁闭室、操场、狱警、典狱长。
+- 专名统一：人名音译（仁・安仁、安柏），地名与称号意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
