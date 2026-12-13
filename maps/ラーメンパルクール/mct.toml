@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "ラーメンパルクール"
     description = '''
-
+以拉面为主题的跑酷地图，由ドズル社的おんりー在视频中游玩。冒险模式，丢弃随身携带的重置用纸即可重置；出生点固定在起点，体力与饱食度会自动恢复，起点设有传送到检查点的按钮。
 '''
-    authors = []
+    authors = ["ドズル社", "おんりー"]
     source = "https://minecraft-mcworld.com/13614/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.18.2"
 
 [ai]
     api_url = "@mct_api_url"
