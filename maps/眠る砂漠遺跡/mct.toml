@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "眠る砂漠遺跡"
     description = '''
-
+长年无人踏足的沙漠遗迹。一旦踏入，植物的墙壁便不再允许你返回出口，而脱出的钥匙仍沉睡在遗迹最深处。本作原为『解谜地图 Boss Rush』企划作品，企划中止后作为单张地图发布。
 '''
-    authors = []
+    authors = ["ぬーんの民"]
     source = "https://minecraft-mcworld.com/2975/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.16.5"
 
 [ai]
     api_url = "@mct_api_url"
