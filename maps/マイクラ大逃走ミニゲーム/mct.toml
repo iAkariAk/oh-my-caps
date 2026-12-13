@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "マイクラ大逃走ミニゲーム"
     description = '''
-
+馆内大逃杀迷你游戏：翻找馆内的箱子、使用道具妨碍对手，率先找到钥匙并从玄关逃离即可获胜。单局约 5 分钟，支持单人及多人游玩。
 '''
-    authors = []
+    authors = ["Sharo_map"]
     source = "https://minecraft-mcworld.com/11544/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.18.2"
 
 [ai]
     api_url = "@mct_api_url"
