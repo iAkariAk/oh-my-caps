@@ -1,0 +1,12 @@
+{
+  "{extra:[{with:[{click_event:{command:\"/tell nekonolo \",action:\"suggest_command\"},hover_event:{action:\"show_entity\",uuid:[I;730580731,-897104290,-1076030843,-671577204],name:\"nekonolo\",id:\"minecraft:player\"},text:\"nekonolo\",insertion:\"nekonolo\"},{\"\":\"80.500000\"},{\"\":\"-16.000000\"},{\"\":\"295.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[10:23:45] \"}": "{extra:[{with:[{click_event:{command:\"/tell nekonolo \",action:\"suggest_command\"},hover_event:{action:\"show_entity\",uuid:[I;730580731,-897104290,-1076030843,-671577204],name:\"nekonolo\",id:\"minecraft:player\"},text:\"内科诺洛\",insertion:\"nekonolo\"},{\"\":\"80.500000\"},{\"\":\"-16.000000\"},{\"\":\"295.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[10:23:45]\"}",
+  "[\"\",\"Bulk Storage\",\"\",\"\"]": "[\"\", \"大容量存储\", \"\", \"\"]",
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "a": "\"a\"",
+  "{extra:[{with:[{translate:\"options.difficulty.hard\"}],translate:\"commands.difficulty.success\"}],text:\"[10:25:15] \"}": "{extra:[{with:[{translate:\"options.difficulty.hard\"}],translate:\"commands.difficulty.success\"}],text:\"[10:25:15]\"}",
+  "\n\n  General Mob Farm": "\"普通怪物农场\"",
+  "\n\n装置は4基あります。\n右の音符ブロックで動かせます。\n効率に関しては差異あり。\n\n効率 80000/h\n矢　: 18000/h\n骨　: 18000/h\n火薬: 17500/h\n腐肉: 16000/h\n糸　: 6400/h\nその他: 3100/h": "\"有 4 台设备。\\n您可以使用右侧的注释块移动它。\\n效率方面存在差异。\\n\\n效率80000/h\\n箭头：18000/小时\\n骨：18000/小时\\n火药：17500/h\\n腐肉：16000/小时\\n线程：6400/小时\\n其他：3100/小时\"",
+  "nekonolo": "\"内科诺洛\"",
+  "[\"\",\"/difficulty hard\",\"Click here\",\"\"]": "[\"\", \"/困难困难\", \"点击这里\", \"\"]",
+  "[\"\",\"Over flow\",\"\",\"\"]": "[\"\", \"溢出\", \"\", \"\"]"
+}
