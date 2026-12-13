@@ -1,7 +1,9 @@
 name = "Hadal"
+data_version = 4671
 mappings = "mappings.json"
 terms = "terms.json"
 pretty_json = true
+
 [patterns]
     nbt = { patterns = [ ], has_builtin = true }
     mcjson = { patterns = [ ], has_builtin = true }
@@ -10,41 +12,45 @@ pretty_json = true
     command_component = { patterns = [ ], has_builtin = true }
     command_regex = [ ]
     cext = [ ]
+
 [map_info]
     name = "Hadal"
-    descrption = """
-As the empire's royal historian, you found yourself in hot waters after publicly revealing that the Great Emperor's past deeds were not as spectacular as everyone thought. Two weeks later, the day of your death sentence has arrived. And yet, not all is lost... as you approach death's door, you find a glimmer of hope at the bottom of the ocean.
-
-⚓︎ Map Features ⚓︎
-
-Hadal is a medium-sized CTM in which you attempt to conquer 16 water-based areas. Each area plays around a different mechanic in order to keep your playthrough engaging. The map features a simple story with multiple endings, environmental storytelling, detailed environments and plenty of custom items with descriptions that allow players to immerse themselves into the mysterious history of this merciless world."""
-    authors = [ "Xhen_CTM", "其他语境下特别鸣谢人员、工具等" ]
+    description = """
+沉没之狱（Hadal）是一张中型 CTM 地图，玩家需要征服 16 个与水相关的区域。每个区域围绕不同的机制设计，并包含多结局剧情、环境叙事、细致场景与大量带有描述的自定义物品。
+"""
+    authors = [ "Xhen_CTM" ]
     source = "https://www.ctmmaps.com/map/hadal"
+    version = "1.1"
     minecraft_version = "1.21.11"
+
 [ai]
     api_url = "@mct_api_url"
     token = "@mct_token"
     model = "@mct_model"
     use_stream_api = true
-    token_threshold = 20240
+    token_threshold = 20480
     literature_style = """
-- 使用简洁自然的语言，轻小说风格。
-- 保持原文的情感色彩和语气。
-- 不要过度意译，忠实于原文含义。
-- 人名、地名使用目标语言中通行、自然且符合世界观的译名。
+- 使用简洁自然的语言，轻小说风格
+- 保持原文的情感色彩和语气
+- 不要过度意译，忠实于原文含义
+- 人名、地名使用目标语言中通行、自然且符合世界观的译名
 """
     target_language = "简体中文"
     static_check = false
-    temperature = 1.2
-    handle_gradient = true
+    temperature = 1.0
+    handle_gradient = false
     http_logging = false
-    thinking_output = true
+    thinking_output = false
+
 [translation]
     concurrency = 10
     concurrent_by_kind = true
     [translation.engine]
         type = "ai"
-
         [translation.engine.value]
+
 [patch]
     kind = "immediate"
+
+[mct]
+    parallelism = 128
