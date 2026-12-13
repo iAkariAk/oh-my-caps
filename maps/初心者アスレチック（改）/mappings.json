@@ -1,0 +1,12 @@
+{
+  "[\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": null,
+  "[\"\\\"ダウンロード\\\"\",\"\\\"ありがとうございます\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"\\\"下载\\\"\",\"\\\"感谢下载\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]",
+  "[\"\\\"ダイヤモンド\\\"\",\"\\\"ブロックをふむと\\\"\",\"\\\"リスポーン地点が\\\"\",\"\\\"設定されます。\\\"\"]": "[\"\\\"钻石\\\"\",\"\\\"踩下钻石块\\\"\",\"\\\"重生点就会\\\"\",\"\\\"被设定。\\\"\"]",
+  "[{\"text\":\"GOAL!!\",\"color\":\"gold\"}]": "[{\"text\":\"终点!!\",\"color\":\"gold\"}]",
+  "[\"\\\"\\\"\",\"\\\"クリアおめでとう\\\"\",\"\\\"Congratulations\\\"\",\"\\\"on clearing !\\\"\"]": "[\"\\\"\\\"\",\"\\\"恭喜通关！\\\"\",\"\\\"Congratulations\\\"\",\"\\\"on clearing !\\\"\"]",
+  "{\"text\":\"[15:04:52] \",\"extra\":[{\"translate\":\"commands.give.success.single\",\"with\":[1,{\"translate\":\"chat.square_brackets\",\"with\":[{\"text\":\"\",\"extra\":[{\"translate\":\"item.minecraft.minecart\"}]}],\"hoverEvent\":{\"contents\":{\"id\":\"minecraft:minecart\",\"count\":1},\"action\":\"show_item\"},\"color\":\"white\"},{\"text\":\"tomokichi1657\",\"hoverEvent\":{\"contents\":{\"type\":\"minecraft:player\",\"id\":[453116687,-1345304677,-1340058063,658857291],\"name\":\"tomokichi1657\"},\"action\":\"show_entity\"},\"insertion\":\"tomokichi1657\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell tomokichi1657 \"}}]}]}": null,
+  "[\"\\\"←おまけ[中級者向け]\\\"\",\"\\\"Bonus stage\\\"\",\"\\\"[Intermediate]\\\"\",\"\\\"\\\"\"]": "[\"\\\"←附赠[中级向]\\\"\",\"\\\"Bonus stage\\\"\",\"\\\"[Intermediate]\\\"\",\"\\\"\\\"\"]",
+  "[\"\\\"↑\\\"\",\"\\\"初期地点へ戻る\\\"\",\"\\\"Return to\\\"\",\"\\\"first point\\\"\"]": "[\"\\\"↑\\\"\",\"\\\"返回起点\\\"\",\"\\\"Return to\\\"\",\"\\\"first point\\\"\"]",
+  "[\"\\\"初期地点へ戻る\\\"\",\"\\\"Return to\\\"\",\"\\\"first point.\\\"\",\"\\\"↓\\\"\"]": "[\"\\\"返回起点\\\"\",\"\\\"Return to\\\"\",\"\\\"first point.\\\"\",\"\\\"↓\\\"\"]",
+  "{\"text\":\"[15:34:40] \",\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"text\":\"tomokichi1657\",\"hoverEvent\":{\"contents\":{\"type\":\"minecraft:player\",\"id\":[453116687,-1345304677,-1340058063,658857291],\"name\":\"tomokichi1657\"},\"action\":\"show_entity\"},\"insertion\":\"tomokichi1657\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell tomokichi1657 \"}},\"-1.500000\",\"1.000000\",\"0.500000\"]}]}": null
+}
