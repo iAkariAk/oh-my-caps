@@ -16,11 +16,12 @@ pretty_json = true
 [map_info]
     name = "画質チェンジパルクール"
     description = '''
-
+跑酷地图，随着关卡推进世界画质会出现戏剧性的变化。
+冒险模式，推荐渲染距离 12，并关闭 OptiFine / Sodium 以免模型渲染异常。适用于 Java 1.20.1。
 '''
-    authors = []
+    authors = ["undefined_4", "おんりー"]
     source = "https://minecraft-mcworld.com/52200/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.20.1"
 
 [ai]
     api_url = "@mct_api_url"
