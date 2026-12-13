@@ -16,11 +16,12 @@ pretty_json = true
 [map_info]
     name = "命がけの雪合戦(Java v1.20.x)"
     description = '''
-
+以雪仗为主题的 PvP 地图，2 人以上即可游玩；挖掘雪块时有机会获得特殊道具。
+可通过计分板指令调整挖雪时间（默认 30）与两队共享生命值（默认 150）。适用于 Java 1.20.2。
 '''
-    authors = []
+    authors = ["aatomu", "0Edamame0", "SIGES_sssplide", "Shibanyaan", "mlt3110_katen"]
     source = "https://minecraft-mcworld.com/55272/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.20.2"
 
 [ai]
     api_url = "@mct_api_url"
