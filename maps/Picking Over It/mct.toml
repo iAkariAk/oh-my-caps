@@ -19,6 +19,7 @@ pretty_json = true
     authors = ["うえまつ"]
     source = "https://minecraft-mcworld.com/239093/"
     minecraft_version = "26.2"
+    version = "1.0"
 
 [ai]
     api_url = "@mct_api_url"
