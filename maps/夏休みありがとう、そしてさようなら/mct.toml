@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "夏休みありがとう、そしてさようなら"
     description = '''
-
+以“夏日结束”为主题的建筑／造形作品，在 Minecraft 中重现悠长而怀念的夏日风景。适用于 Java 1.13.2。
 '''
-    authors = []
+    authors = ["butamaru36"]
     source = "https://minecraft-mcworld.com/45493/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.13.2"
 
 [ai]
     api_url = "@mct_api_url"
