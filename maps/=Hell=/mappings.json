@@ -1,0 +1,22 @@
+{
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"NonStop!!!\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"马不停蹄！！！\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"South\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"南\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"Go to Slime\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"前往史莱姆\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"FIGHT.\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"斗争。\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"The Last Sky!!\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"最后的天空！！\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"staff only\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"只供职员使用\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"goal\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"目标\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"start\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"开始\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"West\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"西方\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"WEST\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"西方\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"NORTH\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"北\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"here!\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"这里！\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"Back\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"后退\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"3 JUMPS.....\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"3 跳....\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"Last\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"最后的\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"here\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"这里\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"Go to Stone Slab\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"前往石板\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"Here\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"这里\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"Go to slime\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"前往史莱姆\"}], \"text\": \"\"}"
+}
