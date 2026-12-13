@@ -1,0 +1,4 @@
+{
+  "GORL": "\"戈尔\"",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell trtrtrtr927 \"},insertion:\"trtrtrtr927\",text:\"trtrtrtr927\",hover_event:{name:\"trtrtrtr927\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1269804716,-717205825,-2029927290,-979230947]}}],translate:\"commands.title.show.title.single\"}],text:\"[18:36:11] \"}": "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell trtrtrtr927 \"},insertion:\"trtrtrtr927\",text:\"trtrtrtr927\",hover_event:{name:\"trtrtrtr927\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-1269804716,-717205825,-2029927290,-979230947]}}],translate:\"commands.title.show.title.single\"}],text:\"[18:36:11] \"}"
+}
