@@ -1,0 +1,7 @@
+{
+  "{\"text\":\"もう一度挑戦しますか？\",\"color\":\"green\"}": "{\"text\": \"您想再试一次吗？\", \"color\": \"green\"}",
+  "{\"text\":\"nice clear\",\"color\":\"gold\"}": "{\"text\": \"干得漂亮！\", \"color\": \"gold\"}",
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[\"↑\",\"ボタンを押してゲーム\",\"\",\"\"]": "[\"↑\", \"按下按钮开始游戏\", \"\", \"\"]",
+  "[{\"text\":\"???\",\"obfuscated\":true,\"color\":red},{\"text\":\"ようこそ！\",\"color\":\"green\",\"obfuscated\":false},{\"text\":\"???\",\"obfuscated\":true,\"color\":red}]": "[{\"text\":\"???\",\"obfuscated\":true,\"color\":red},{\"text\":\"欢迎！\",\"color\":\"green\",\"obfuscated\":false},{\"text\":\"???\",\"obfuscated\":true,\"color\":red}]"
+}
