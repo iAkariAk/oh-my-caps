@@ -1,0 +1,5 @@
+{
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell kinako_mocchi \"},insertion:\"kinako_mocchi\",text:\"kinako_mocchi\",hover_event:{name:\"kinako_mocchi\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-332679506,-517586492,-1854774127,-1371329427]}},{\"\":\"940.500000\"},{\"\":\"-16.000000\"},{\"\":\"-126.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[21:18:06] \"}": "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell kinako_mocchi \"},insertion:\"kinako_mocchi\",text:\"kinako_mocchi\",hover_event:{name:\"kinako_mocchi\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-332679506,-517586492,-1854774127,-1371329427]}},{\"\":\"940.500000\"},{\"\":\"-16.000000\"},{\"\":\"-126.500000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[21:18:06]\"}",
+  "[\"ボタンを押して部屋の\",\"中へtp\",\"\",\"\"]": "[\"按下按钮传送到\", \"房间内\", \"\", \"\"]"
+}
