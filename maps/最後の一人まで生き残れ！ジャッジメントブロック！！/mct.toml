@@ -15,12 +15,10 @@ pretty_json = true
 
 [map_info]
     name = "最後の一人まで生き残れ！ジャッジメントブロック！！"
-    description = '''
-
-'''
-    authors = []
+    description = "通过抽卡守护并强化自身平台、坚持到最后一人存活的卡牌 PvP 小游戏，收录约 100 种卡牌，仅支持多人游玩。适用于 Java 版 1.19.4。"
+    authors = ["ちゅー / TYN Chunnel"]
     source = "https://minecraft-mcworld.com/89177/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.19.4"
 
 [ai]
     api_url = "@mct_api_url"
