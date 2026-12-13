@@ -1,0 +1,14 @@
+{
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[\"\",\"最初から\",\"やりなおす\",\"👇\"]": "[\"\", \"从一开始\", \"重新开始\", \"👇\"]",
+  "[\"制作\",\"\",\"NeoDelta\",\"@NeoDelta_YT\"]": "[\"生产\", \"\", \"新三角洲\", \"@NeoDelta_YT\"]",
+  "[\"\",\"ゴール!!!\",\"10,000m走破\",\"おめでとう！！\"]": "[\"\", \"目标！！！\", \"10,000米跑\", \"恭喜！ ！\"]",
+  "{text:\"Youtubeチャンネル登録よろしくお願いします！！\",click_event:{action:\"open_url\",url:\"https://www.youtube.com/@NeoDelta_youtube?sub_confirmation=1\"}}": "{text:\"请订阅我们的 YouTube 频道！ ！\",click_event:{action:\"open_url\",url:\"https://www.youtube.com/@NeoDelta_youtube?sub_confirmation=1\"}}",
+  "[\"どこまでも続く\",\"この無限の円環に\",\"\",\"貴方は耐えられる？\"]": "[\"永远持续下去\", \"在这无限的循环里\", \"\", \"你能忍受吗？\"]",
+  "[\"製作者\",\"\",\"NeoDelta\",\"@NeoDelta_YT\"]": "[\"制片人\", \"\", \"新三角洲\", \"@NeoDelta_YT\"]",
+  "{text:\"Xフォローよろしくお願いします！\",click_event:{action:\"open_url\",url:\"https://x.com/NeoDelta_YT\"}}": "{text:\"请关注X！\",click_event:{action:\"open_url\",url:\"https://x.com/NeoDelta_YT\"}}",
+  "[\"ただの暇つぶしMAP\",\"です\",\"ゴールしても\",\"何もありません！！\"]": "[\"只是一张地图来消磨时间\", \"是\", \"就算我达到了目标\", \"没有什么！ ！\"]",
+  "{extra:[{color:\"red\",extra:[{translate:\"commands.data.block.invalid\"}],text:\"\"}],text:\"[23:45:44] \"}": "{extra:[{color:\"red\",extra:[{translate:\"commands.data.block.invalid\"}],text:\"\"}],text:\"[23:45:44]\"}",
+  "[\"\",\"この先\",\"10,000m後ゴール\",\"覚悟の準備は良いか？\"]": "[\"\", \"前面\", \"10,000m后完成\", \"你准备好了吗？\"]",
+  "[\"ようこそ\",\"\\\"どこまでもドア\\\"へ\",\"\",\"\"]": "[\"欢迎\", \"到“一路之门”\", \"\", \"\"]"
+}
