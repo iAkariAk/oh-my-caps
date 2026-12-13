@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "学校テンプレート"
     description = '''
-
+Java版学校建筑模板，包含教室、校长室、广播室、音乐室等完整校舍，可自由改造，适合制作 PvP 或逃脱地图。
 '''
-    authors = []
+    authors = ["Kirino"]
     source = "https://minecraft-mcworld.com/205432/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.21.11"
 
 [ai]
     api_url = "@mct_api_url"
