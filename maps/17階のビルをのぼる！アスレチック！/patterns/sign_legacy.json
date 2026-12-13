@@ -1,0 +1,6 @@
+[
+  {
+    "type": "regex",
+    "regex": ">#block_entities>\\d+>#Text\\d$"
+  }
+]
