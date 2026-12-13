@@ -1,0 +1,5 @@
+{
+  "{\"color\":\"light_purple\",\"text\":\"CLEAR！\"}": "{\"color\": \"light_purple\", \"text\": \"清除！\"}",
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[{click_event:{action:\"run_command\",command:\"/tp @a 0 58 0\"},text:\"gamemode\"},{click_event:{action:\"run_command\",command:\"/gamemode spectator @a\"},text:\"spectator\"},{\"\":\"\"},{\"\":\"\"}]": "[{click_event:{action:\"run_command\",command:\"/tp @a 0 58 0\"},text:\"游戏模式\"},{click_event:{action:\"run_command\",command:\"/gamemode spectator @a\"},text:\"旁观者\"},{\"\":\"\"},{\"\":\"\"}]"
+}
