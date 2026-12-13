@@ -5,7 +5,7 @@ terms = "terms.json"
 pretty_json = true
 
 [patterns]
-    nbt = { patterns = [ ], has_builtin = true }
+    nbt = { patterns = [ "patterns/nbt.json" ], has_builtin = true }
     mcjson = { patterns = [ ], has_builtin = true }
     command = { patterns = [ ], has_builtin = true }
     command_data = { patterns = [ ], has_builtin = true }
