@@ -1,0 +1,11 @@
+{
+  "somito116": "\"索米托116\"",
+  "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{“文本”：””}\", \"{“文本”：””}\", \"{“文本”：””}\", \"{“文本”：””}\"]",
+  "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"後半戦スタート!!\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{“文本”：””}\", \"{\\\"text\\\":\\\"下半场开始！！\\\"}\", \"{“文本”：””}\", \"{“文本”：””}\"]",
+  "[\"{\\\"bold\\\":true,\\\"strikethrough\\\":true,\\\"color\\\":\\\"dark_red\\\",\\\"text\\\":\\\"==============\\\"}\",\"{\\\"bold\\\":true,\\\"color\\\":\\\"dark_red\\\",\\\"text\\\":\\\"coming soon...\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"bold\\\":true,\\\"strikethrough\\\":true,\\\"color\\\":\\\"dark_red\\\",\\\"text\\\":\\\"==============\\\"}\"]": "[\"{\\\"bold\\\":true,\\\"strikethrough\\\":true,\\\"color\\\":\\\"dark_red\\\",\\\"text\\\":\\\"==============\\\"}\", \"{\\\"bold\\\":true,\\\"color\\\":\\\"dark_red\\\",\\\"text\\\":\\\"即将推出...\\\"}\", \"{“文本”：””}\", \"{\\\"bold\\\":true,\\\"strikethrough\\\":true,\\\"color\\\":\\\"dark_red\\\",\\\"text\\\":\\\"==============\\\"}\"]",
+  "{\"text\":\"Restart Rod\",\"color\":\"gold\",\"bold\":true}": "{\"text\": \"重启棒\", \"color\": \"gold\", \"bold\": true}",
+  "['{\"text\":\"offhand to restart\",\"color\":\"white\",\"italic\":true}']": "['{\"text\":\"offhand to restart\",\"color\":\"white\",\"italic\":true}']",
+  "{\"text\":\"Night Vision\",\"color\":\"blue\",\"bold\":true}": "{\"text\": \"夜视仪\", \"color\": \"blue\", \"bold\": true}",
+  "['{\"text\":\"use to offhand\",\"color\":\"white\"}']": "['{\"text\":\"use to offhand\",\"color\":\"white\"}']",
+  "{\"text\":\"Night Vision off\",\"color\":\"blue\",\"bold\":true}": "{\"text\": \"夜视功能关闭\", \"color\": \"blue\", \"bold\": true}"
+}
