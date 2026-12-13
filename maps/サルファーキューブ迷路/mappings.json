@@ -1,0 +1,5 @@
+{
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[\"\",\"<----\",\"---->\",\"\"]": "[\"\", \"<----\", \"---->\", \"\"]",
+  "{extra:[{with:[\"minecraft:overworld\",\"minecraft:day\"],translate:\"commands.time.set.time_marker\"}],text:\"[07:29:34] \"}": "{extra:[{with:[\"minecraft:overworld\",\"minecraft:day\"],translate:\"commands.time.set.time_marker\"}],text:\"[07:29:34]\"}"
+}
