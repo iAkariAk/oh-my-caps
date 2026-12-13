@@ -16,9 +16,9 @@ pretty_json = true
 [map_info]
     name = "魔女の村 Witch Village"
     description = '''
-
+以异世界风格的魔女之村为主题的建筑地图，适合观光与拍摄。推荐 Java 版 1.12.2～1.19。
 '''
-    authors = []
+    authors = ["まったりねこつき"]
     source = "https://minecraft-mcworld.com/20566/"
     minecraft_version = "1.19"
 
