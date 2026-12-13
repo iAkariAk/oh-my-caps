@@ -1,0 +1,15 @@
+{
+  "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
+  "[\"\",\"高温注意\",\"\",\"死亡のおそれあり\"]": "[\"\", \"小心高温\", \"\", \"有死亡危险\"]",
+  "殺虫剤「ムシキラー」": "杀虫剂「虫害杀手」",
+  "・＠￥。￥」＠「￥＠・「歸": "・＠￥。￥」＠「￥＠・「歸",
+  "ペンダント": "吊坠",
+  "洗剤": "洗涤剂",
+  "メモ帳": "记事本",
+  "クラコーラ": "库拉可乐",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Homarle0415 \"},insertion:\"Homarle0415\",text:\"Homarle0415\",hover_event:{name:\"Homarle0415\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-46870433,-1674753440,-1336225593,-88891462]}},{\"\":\"28.060000\"},{\"\":\"2.560000\"},{\"\":\"22.450000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[20:02:23] \"}": "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Homarle0415 \"},insertion:\"Homarle0415\",text:\"Homarle0415\",hover_event:{name:\"Homarle0415\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-46870433,-1674753440,-1336225593,-88891462]}},{\"\":\"28.060000\"},{\"\":\"2.560000\"},{\"\":\"22.450000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[20:02:23] \"}",
+  "[\"keep out\",\"関係者以外\",\"\",\"立ち入り禁止区域\"]": "[\"禁止入内\", \"无关人员\", \"\", \"禁止进入区域\"]",
+  "[\"\",\"ポーション室\",\"\",\"\"]": "[\"\", \"药水室\", \"\", \"\"]",
+  "[\"\",\"お帰りは\",\"\",\"こちら\"]": "[\"\", \"返回请走\", \"\", \"这边\"]",
+  "{translate:\"block.minecraft.ominous_banner\"}": "{translate:\"block.minecraft.ominous_banner\"}"
+}
