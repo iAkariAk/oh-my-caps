@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "ワンルーム脱出 #1"
     description = '''
-
+从 3×3 格单间中脱出的短篇逃脱解谜地图，共 5 个房间，可按任意顺序挑战；含「缝隙」要素、无跑酷，预计通关时间 10～30 分钟。
 '''
-    authors = []
+    authors = ["いらす音"]
     source = "https://minecraft-mcworld.com/13130/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.18.2"
 
 [ai]
     api_url = "@mct_api_url"
