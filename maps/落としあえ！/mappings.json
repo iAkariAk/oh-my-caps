@@ -1,13 +1,13 @@
 {
   "[{\"\":\"\"},{bold:1b,text:\"スタート\"},{\"\":\"\"},{\"\":\"\"}]": "[{\"\":\"\"},{bold:1b,text:\"开始\"},{\"\":\"\"},{\"\":\"\"}]",
   "[\"\",\"\",\"\",\"\"]": "[\"\", \"\", \"\", \"\"]",
-  "{extra:[{with:[\"deathgame2:notch\"],translate:\"commands.function.scheduled.single\"}],text:\"[20:46:46] \"}": "{extra:[{with:[\"deathgame2:notch\"],translate:\"commands.function.scheduled.single\"}],text:\"[20:46:46]\"}",
+  "{extra:[{with:[\"deathgame2:notch\"],translate:\"commands.function.scheduled.single\"}],text:\"[20:46:46] \"}": "{extra:[{with:[\"deathgame2:notch\"],translate:\"commands.function.scheduled.single\"}],text:\"[20:46:46] \"}",
   "[\"\",{\"text\":\">>>\",\"bold\":true,\"color\":\"yellow\"},{\"text\":\" 3 \",\"bold\":true,\"color\":\"gold\"},{\"text\":\"<<<\",\"bold\":true,\"color\":\"yellow\"}]": "[\"\", {\"text\": \">>>\", \"bold\": true, \"color\": \"yellow\"}, {\"text\": \" 3 \", \"bold\": true, \"color\": \"gold\"}, {\"text\": \"<<<\", \"bold\": true, \"color\": \"yellow\"}]",
   "[\"\",{\"text\":\">>\",\"bold\":true,\"color\":\"yellow\"},{\"text\":\" 2 \",\"bold\":true,\"color\":\"gold\"},{\"text\":\"<<\",\"bold\":true,\"color\":\"yellow\"}]": "[\"\", {\"text\": \">>\", \"bold\": true, \"color\": \"yellow\"}, {\"text\": \" 2 \", \"bold\": true, \"color\": \"gold\"}, {\"text\": \"<<\", \"bold\": true, \"color\": \"yellow\"}]",
   "[\"\",{\"text\":\">\",\"bold\":true,\"color\":\"yellow\"},{\"text\":\" 1 \",\"bold\":true,\"color\":\"gold\"},{\"text\":\"<\",\"bold\":true,\"color\":\"yellow\"}]": "[\"\", {\"text\": \">\", \"bold\": true, \"color\": \"yellow\"}, {\"text\": \" 1 \", \"bold\": true, \"color\": \"gold\"}, {\"text\": \"<\", \"bold\": true, \"color\": \"yellow\"}]",
   "[\"\",{\"text\":\" START \",\"bold\":true,\"color\":\"red\"}]": "[\"\", {\"text\": \"开始\", \"bold\": true, \"color\": \"red\"}]",
   "{\"text\":\"\\u52dd\\u5229\",\"bold\":true,\"color\":\"red\"}": "{\"text\": \"胜利\", \"bold\": true, \"color\": \"red\"}",
   "[{\"selector\":\"@a[tag=player]\",\"color\":\"yellow\",\"bold\" : true}]": "[{\"selector\": \"@a[tag=player]\", \"color\": \"yellow\", \"bold\": true}]",
-  "導入成功!": "\"实施成功！\"",
+  "導入成功!": "\"导入成功！\"",
   "\"sp\"": "\"sp\""
 }
