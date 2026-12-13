@@ -1,0 +1,15 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"text\":\"トライデント\",\"color\":\"aqua\",\"bold\":true}": "{\"text\": \"三叉戟\", \"color\": \"aqua\", \"bold\": true}",
+  "['{\"text\":\"なんでこんなところに？\",\"color\":\"dark_purple\"}']": "['{\"text\": \"怎么会在这种地方？\", \"color\": \"dark_purple\"}']",
+  "{\"text\":\"水バケツ\",\"color\":\"aqua\",\"bold\":true}": "{\"text\": \"水桶\", \"color\": \"aqua\", \"bold\": true}",
+  "['{\"text\":\"ばっしゃーん\",\"color\":\"dark_purple\"}']": "['{\"text\": \"噗通——\", \"color\": \"dark_purple\"}']",
+  "{\"text\":\"スライムブロック\",\"color\":\"aqua\",\"bold\":true}": "{\"text\": \"粘液块\", \"color\": \"aqua\", \"bold\": true}",
+  "['{\"text\":\"ぽよ～ん\",\"color\":\"dark_purple\"}']": "['{\"text\": \"弹～\", \"color\": \"dark_purple\"}']",
+  "['{\"text\":\"なんでこんなとこに？\",\"color\":\"dark_purple\"}']": "['{\"text\": \"怎么会在这种地方？\", \"color\": \"dark_purple\"}']",
+  "{\"text\":\"クロスボウ\",\"color\":\"aqua\",\"bold\":true}": "{\"text\": \"弩\", \"color\": \"aqua\", \"bold\": true}",
+  "['{\"text\":\"よ～く構えて～\",\"color\":\"dark_purple\"}']": "['{\"text\": \"好好瞄准～\", \"color\": \"dark_purple\"}']",
+  "{\"text\":\"スイレンの葉\",\"color\":\"aqua\",\"bold\":true}": "{\"text\": \"睡莲叶\", \"color\": \"aqua\", \"bold\": true}",
+  "['{\"text\":\"水柱の上に置けそうだ\",\"color\":\"dark_purple\"}']": "['{\"text\": \"好像能放在水柱上\", \"color\": \"dark_purple\"}']",
+  "Reloaded!": "\"已重新加载！\""
+}
