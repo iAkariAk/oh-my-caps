@@ -1,0 +1,8 @@
+{
+  "{\"text\":\"中心に数字を書いた紙を入れてください\"}": "{\"text\": \"请插入一张纸，中间写有数字。\"}",
+  "{\"text\":\"8980\"}": "{\"text\": \"8980\"}",
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"extra\":[{\"translate\":\"commands.experience.add.points.success.single\",\"with\":[\"10000\",{\"insertion\":\"ototo1102\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell ototo1102 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"a65042ef-5f71-44fc-90a3-f6fc7b1e352f\",\"name\":{\"text\":\"ototo1102\"}}},\"text\":\"ototo1102\"}]}],\"text\":\"[16:00:59] \"}": "{\"extra\": [{\"translate\": \"commands.experience.add.points.success.single\", \"with\": [\"10000\", {\"insertion\": \"ototo1102\", \"clickEvent\": {\"action\": \"suggest_command\", \"value\": \"/tell ototo1102 \"}, \"hoverEvent\": {\"action\": \"show_entity\", \"contents\": {\"type\": \"minecraft:player\", \"id\": \"a65042ef-5f71-44fc-90a3-f6fc7b1e352f\", \"name\": {\"text\": \"奥托托1102\"}}}, \"text\": \"奥托托1102\"}]}], \"text\": \"[16:00:59]\"}",
+  "{\"text\":\"強化ガラス\",\"color\":\"#FF0000\",\"bold\":true}": "{\"text\": \"钢化玻璃\", \"color\": \"#FF0000\", \"bold\": true}",
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"8\"]}],\"text\":\"[15:46:41] \"}": "{\"extra\": [{\"translate\": \"commands.fill.success\", \"with\": [\"8\"]}], \"text\": \"[15:46:41]\"}"
+}
