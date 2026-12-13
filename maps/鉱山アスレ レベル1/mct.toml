@@ -16,11 +16,11 @@ pretty_json = true
 [map_info]
     name = "鉱山アスレ レベル1"
     description = '''
-
+作者与小学二年级的儿子合力制作的矿山主题跑酷地图，为儿子作品的第三弹。
 '''
-    authors = []
+    authors = ["tntkazu"]
     source = "https://minecraft-mcworld.com/5817/"
-    minecraft_version = "1.0"
+    minecraft_version = "1.18.2"
 
 [ai]
     api_url = "@mct_api_url"
