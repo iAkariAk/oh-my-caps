@@ -20,7 +20,7 @@ pretty_json = true
 '''
     authors = ["ラスフィルツ"]
     source = "https://minecraft-mcworld.com/111034/"
-    minecraft_version = ""
+    minecraft_version = "1.21.1"
 
 [ai]
     api_url = "@mct_api_url"
