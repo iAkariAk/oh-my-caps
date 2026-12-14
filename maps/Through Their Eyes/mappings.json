@@ -1,0 +1,20 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"Probably not. Many things we see are out of our control.\",\"color\":\"gray\"}": "{\"text\": \"大概不会。我们看到的许多事物都不受我们控制。\", \"color\": \"gray\"}",
+  "{\"text\":\"The weather, anything living, buildings...\",\"color\":\"gray\"}": "{\"text\": \"天气、任何生物、建筑物……\", \"color\": \"gray\"}",
+  "{\"text\":\"We can't affect them even though we might be able to see them\",\"color\":\"gray\"}": "{\"text\": \"即便能看见，我们也无法左右它们\", \"color\": \"gray\"}",
+  "{\"text\":\"Even so, would it not be nice to know?\",\"color\":\"gray\"}": "{\"text\": \"即便如此，能知道不也很好吗？\", \"color\": \"gray\"}",
+  "{\"text\":\"Thanks for playing!\",\"color\":\"gray\"}": "{\"text\": \"感谢游玩！\", \"color\": \"gray\"}",
+  "{\"text\":\"Through Their Eyes by CrazyCowMM\",\"color\":\"gray\"}": "{\"text\": \"《透过他们的眼睛》 作者：CrazyCowMM\", \"color\": \"gray\"}",
+  "{\"text\":\"If you're interested in replaying the map, you can hit the birch button again to restart!\",\"color\":\"gray\"}": "{\"text\": \"如果你想重玩这张地图，可以再次按下桦木按钮重新开始！\", \"color\": \"gray\"}",
+  "{\"text\":\"what they saw. Would it change anything?\",\"color\":\"gray\"}": "{\"text\": \"他们所见的一切。这会改变什么吗？\", \"color\": \"gray\"}",
+  "{\"text\":\"to see the world through their eyes.\",\"color\":\"gray\"}": "{\"text\": \"透过他们的眼睛看世界。\", \"color\": \"gray\"}",
+  "{\"text\":\"Have you ever wondered what it might be like...\",\"color\":\"gray\"}": "{\"text\": \"你可曾想过，那会是怎样的景象……\", \"color\": \"gray\"}",
+  "{\"text\":\"The eyes of the mad, and broken.\",\"color\":\"gray\"}": "{\"text\": \"疯狂者与破碎者的眼睛。\", \"color\": \"gray\"}",
+  "{\"text\":\"Would the world be a better place if we could see...\",\"color\":\"gray\"}": "{\"text\": \"如果我们能看见……世界会变得更美好吗？\", \"color\": \"gray\"}",
+  "{\"text\":\"Or is everything so bright they can't see.\",\"color\":\"gray\"}": "{\"text\": \"又或者一切太过明亮，令他们无法看见。\", \"color\": \"gray\"}",
+  "{\"text\":\"Is everything dark for them?\",\"color\":\"gray\"}": "{\"text\": \"对他们而言，一切都是黑暗的吗？\", \"color\": \"gray\"}",
+  "{\"text\":\"Do they see the world differently than we do?\",\"color\":\"gray\"}": "{\"text\": \"他们眼中的世界，与我们不同吗？\", \"color\": \"gray\"}",
+  "{\"text\":\"Of the destroyed and beaten. Lost and missing.\",\"color\":\"gray\"}": "{\"text\": \"被摧毁者与被击垮者的。迷失者与失踪者的。\", \"color\": \"gray\"}"
+}
