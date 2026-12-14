@@ -1,0 +1,19 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"---->\"}": "{\"text\": \"---->\"}",
+  "{\"text\":\"LIGHT MODE\"}": "{\"text\": \"亮色模式\"}",
+  "{\"text\":\"<----\"}": "{\"text\": \"<----\"}",
+  "{\"text\":\"DARK MODE\"}": "{\"text\": \"深色模式\"}",
+  "{\"text\":\"BLIND PARKOUR\"}": "{\"text\": \"盲人跑酷\"}",
+  "{\"text\":\"Welcome to\"}": "{\"text\": \"欢迎来到\"}",
+  "{\"text\":\"LESHAGLOOM\"}": "{\"text\": \"勒沙格卢姆\"}",
+  "{\"text\":\"a map by\"}": "{\"text\": \"地图作者\"}",
+  "{\"text\":\"MAP!\"}": "{\"text\": \"地图！\"}",
+  "{\"text\":\"COMPLETED THE\"}": "{\"text\": \"完成了\"}",
+  "{\"text\":\"YOU HAVE\"}": "{\"text\": \"你已\"}",
+  "{\"text\":\"CONGRADULATIONS\"}": "{\"text\": \"恭喜\"}",
+  "{\"text\":\"MAP BY\"}": "{\"text\": \"地图作者\"}",
+  "{\"text\":\"PLAYING\"}": "{\"text\": \"游玩\"}",
+  "{\"text\":\"THANKS FOR\"}": "{\"text\": \"感谢\"}"
+}
