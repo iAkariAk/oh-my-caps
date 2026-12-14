@@ -1,0 +1,19 @@
+{
+  "@": null,
+  "{Item:{id:minecraft:light_weighted_pressure_plate}}": "{Item:{id:minecraft:light_weighted_pressure_plate}}",
+  "Golden Key": "金钥匙",
+  "{Item:{id:minecraft:heavy_weighted_pressure_plate}}": "{Item:{id:minecraft:heavy_weighted_pressure_plate}}",
+  "Iron Key": "铁钥匙",
+  "Rules:": "规则：",
+  "Play in Minecraft 1.9": "在《我的世界》1.9 中游玩",
+  "Both Singleplayer & Multiplayer allowed": "支持单人游戏与多人游戏",
+  "No texture pack required": "无需材质包",
+  "Made by ElectraMiner": "由 ElectraMiner 制作",
+  "Thinking is Key": "思考是关键",
+  "Beware of the pit!": "小心深坑！",
+  "{\"text\":\"The 15 Buttons\",\"color\":\"light_purple\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://www.minecraftmaps.com/puzzle-maps/the-15-buttons\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"Play The 15 Buttons\"},\"extra\":[{\"text\":\"       Warp: Teleportation Gone Wrong\",\"color\":\"blue\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://www.minecraftmaps.com/puzzle-maps/warp-teleportation-gone-wrong\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"Play Warp: Teleportation Gone Wrong\"}}]}": "{\"text\":\"15 个按钮\",\"color\":\"light_purple\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://www.minecraftmaps.com/puzzle-maps/the-15-buttons\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"游玩《15 个按钮》\"},\"extra\":[{\"text\":\"       跃迁：传送出了岔子\",\"color\":\"blue\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://www.minecraftmaps.com/puzzle-maps/warp-teleportation-gone-wrong\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"游玩《跃迁：传送出了岔子》\"}}]}",
+  "You win!": "你赢了！",
+  "Thanks for playing!": "感谢游玩！",
+  "Other maps": "其他地图",
+  "View map": "查看地图"
+}
