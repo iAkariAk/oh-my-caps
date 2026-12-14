@@ -1,0 +1,11 @@
+{
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"Dustbowl Drought\"}": "{\"text\": \"尘暴干旱\"}",
+  "{\"text\":\"Reed Sea\"}": "{\"text\": \"芦苇海\"}",
+  "{\"text\":\"Forest\"}": "{\"text\": \"森林\"}",
+  "{\"text\":\"Thornbush\"}": "{\"text\": \"荆棘丛\"}",
+  "[\"{\\\"text\\\":\\\"Way to go!\\\",\\\"italic\\\":false}\"]": "[\"{\\\"text\\\":\\\"干得好！\\\",\\\"italic\\\":false}\"]",
+  "{\"text\":\"Easter Egg\",\"italic\":false}": "{\"text\": \"复活节彩蛋\", \"italic\": false}",
+  "{\"text\":\"Emerald Isle\"}": "{\"text\": \"翡翠岛\"}",
+  "{\"italic\":false,\"color\":\"dark_purple\",\"text\":\"Sky Merchant\"}": "{\"italic\": false, \"color\": \"dark_purple\", \"text\": \"天空商人\"}"
+}
