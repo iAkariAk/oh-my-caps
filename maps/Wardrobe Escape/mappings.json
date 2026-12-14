@@ -1,0 +1,23 @@
+{
+  "@": "@",
+  "{\"text\":\"Escape the room!\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"逃离房间！\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"Your objective: \",\"color\":\"red\",\"bold\":true}": "{\"text\": \"您的目标： \", \"color\": \"red\", \"bold\": true}",
+  "[{\"text\":\"PRO TIP: \",\"color\":\"dark_red\",\"bold\":true},{\"text\":\"Go to Computer to watch your progress!\"}]": "[{\"text\": \"专业提示： \", \"color\": \"dark_red\", \"bold\": true}, {\"text\": \"前往电脑查看您的进度！\"}]",
+  "[\"(+NBT)\"]": "[\"(+NBT)\"]",
+  "{\"text\":\"* Ehm... It doesn't really look it works.\",\"bold\":true}": "{\"text\": \"* 嗯...它看起来并没有真正起作用。\", \"bold\": true}",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"---\\u003e\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"--->\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"RULES\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"规则\"}], \"text\": \"\"}",
+  "{\"extra\":[{\"text\":\"\\u003c---\"}],\"text\":\"\"}": "{\"extra\": [{\"text\": \"<---\"}], \"text\": \"\"}",
+  "{\"text\":\"Your objective:\",\"color\":\"red\",\"bold\":true}": "{\"text\": \"您的目标：\", \"color\": \"red\", \"bold\": true}",
+  "{\"text\":\"Get out of wardrobe!\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"走出衣柜！\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"Here are the rules: \",\"color\":\"green\",\"bold\":true}": "{\"text\": \"规则如下： \", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"VERY special thanks to: janjoro, vadikus, RICO2005 and DJMaster33!\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"非常特别感谢：janjoro、vadikus、RICO2005 和 DJMaster33！\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"Special thanks to: Mauzer and everybody who recorded our previous map!\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"特别感谢：Mauzer 和所有记录我们之前地图的人！\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"2. Never be in gamemode 0,1,3!\",\"color\":\"red\",\"bold\":true}": "{\"text\": \"2. 切勿处于游戏模式 0、1、3！\", \"color\": \"red\", \"bold\": true}",
+  "{\"text\":\"1. Never cheat!\",\"color\":\"red\",\"bold\":true}": "{\"text\": \"1. 绝不作弊！\", \"color\": \"red\", \"bold\": true}",
+  "{\"text\":\"3. Always easy difficult!\",\"color\":\"red\",\"bold\":true}": "{\"text\": \"3. 始终选择简单难度！\", \"color\": \"red\", \"bold\": true}",
+  "{\"text\":\"Creators: DJ_Povar and moonmaniac24.\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"创作者：DJ_Povar 和 moonmaniac24。\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"Thanks for playing!\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"感谢您的参与！\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"Hope you enjoyed!\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"希望您喜欢！\", \"color\": \"green\", \"bold\": true}"
+}
