@@ -1,0 +1,11 @@
+[
+  {
+    "regex": "nbt=\\{CustomName:('[^']*')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString",
+        "format": "json_str"
+      }
+    }
+  }
+]
