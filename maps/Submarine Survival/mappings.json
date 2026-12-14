@@ -1,0 +1,18 @@
+{
+  "[{color:\"gray\",text:\"Custom Head ID: 125718\",italic:0b},{color:\"blue\",text:\"www.minecraft-heads.com\",italic:0b}]": "[{color:\"gray\",text:\"自定义头颅 ID：125718\",italic:0b},{color:\"blue\",text:\"www.minecraft-heads.com\",italic:0b}]",
+  "{color:\"gold\",underlined:1b,text:\"Boy\",bold:1b,italic:0b}": "{color:\"gold\",underlined:1b,text:\"男孩\",bold:1b,italic:0b}",
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"Begin Decent\",\"<---\",\"\",\"\"]": "[\"开始下潜\",\"<---\",\"\",\"\"]",
+  "[\"Open Airlock\",\"|\",\"|\",\"\\\\/\"]": "[\"打开气闸\",\"|\",\"|\",\"\\\\/\"]",
+  "[\"bye!\",\"\",\"\",\"\"]": "[\"再见！\",\"\",\"\",\"\"]",
+  "[\"welcome to\",\"my command\",\"centre\",\"\"]": "[\"欢迎来到\",\"我的命令中心\",\"\",\"\"]",
+  "[\"You are allowed\",\"to take whats\",\"necessary\",\"inside the sub\"]": "[\"潜艇内所需的物品\",\"你可以随意取用\",\"\",\"\"]",
+  "[\"instant game over\",\"\",\"\",\"\"]": "[\"立即游戏结束\",\"\",\"\",\"\"]",
+  "[\"Do not exit\",\"the sub once\",\"inside as this\",\"results in\"]": "[\"进入潜艇后切勿离开\",\"否则会导致\",\"\",\"\"]",
+  "[\"Rules:\",\"\",\"\",\"\"]": "[\"规则：\",\"\",\"\",\"\"]",
+  "[\"Welcome to\",\"\",\"Submarine\",\"Survival!\"]": "[\"欢迎来到\",\"潜艇生存！\",\"\",\"\"]",
+  "[\"Play\",\"--->\",\"\",\"\"]": "[\"开始游戏\",\"--->\",\"\",\"\"]",
+  "[\"and you are able\",\"to break blocks,\",\"just never exit\",\"the sub once in.\"]": "[\"你可以破坏方块，\",\"但进入潜艇后\",\"绝不要离开\",\"\"]",
+  "{text:\"Submarine Survival\", color:\"aqua\",bold:true}": "{text:\"潜艇生存\", color:\"aqua\",bold:true}",
+  "{text:\"By Joshzenic\", color:\"gray\"}": "{text:\"By Joshzenic\", color:\"gray\"}"
+}
