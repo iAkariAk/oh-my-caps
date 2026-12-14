@@ -1,0 +1,23 @@
+{
+  "\"\"": "\"\"",
+  "\"n\"": "\"n\"",
+  "\"Difficulty\"": "\"难度\"",
+  "\"A\"": "\"A\"",
+  "\"Gamemode\"": "\"游戏模式\"",
+  "\"Rules\"": "\"规则\"",
+  "\"Glitch\"": "\"漏洞\"",
+  "\"Don\\u0027t Try To\"": "\"不要试图\"",
+  "\"Blocks\"": "\"方块\"",
+  "\"Allow Command\"": "\"允许命令\"",
+  "\"Start\"": "\"开始\"",
+  "@": "@",
+  "\"Single Player\"": "\"单人游戏\"",
+  "\"Created By\"": "\"作者\"",
+  "\"Brenden_MC\"": "\"Brenden_MC\"",
+  "\"YouTube\"": "\"YouTube\"",
+  "\"Productions\"": "\"出品\"",
+  "\"Mine 52\"": "\"Mine 52\"",
+  "[\"\",{\"text\":\"Thanks For Playing!\",\"color\":\"dark_green\",\"bold\":true}]": "[\"\",{\"text\":\"感谢游玩！\",\"color\":\"dark_green\",\"bold\":true}]",
+  "[\"\",{\"text\":\"Un\",\"color\":\"dark_red\",\"bold\":true},{\"text\":\"Reachable\",\"color\":\"dark_green\",\"bold\":true}]": "[\"\",{\"text\":\"无法\",\"color\":\"dark_red\",\"bold\":true},{\"text\":\"到达\",\"color\":\"dark_green\",\"bold\":true}]",
+  "[\"\",{\"text\":\"System\",\"color\":\"dark_green\",\"bold\":true},{\"text\":\" Restored\",\"color\":\"dark_green\",\"bold\":true}]": "[\"\",{\"text\":\"系统\",\"color\":\"dark_green\",\"bold\":true},{\"text\":\"已恢复\",\"color\":\"dark_green\",\"bold\":true}]"
+}
