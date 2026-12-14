@@ -1,0 +1,14 @@
+{
+  "{\"text\":\"Herobrine\"}": "{\"text\":\"赫罗布林\"}",
+  "{\"text\":\"@\"}": "{\"text\":\"@\"}",
+  "{\"extra\":[{\"translate\":\"commands.playsound.success.single\",\"with\":[\"minecraft:entity.pig.death\",{\"insertion\":\"JCT0115\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell JCT0115 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"97e34683-b9bf-11ec-b2ce-f02f74958c02\",\"name\":{\"text\":\"JCT0115\"}}},\"text\":\"JCT0115\"}]}],\"text\":\"[00:14:56] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"JCT0115\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell JCT0115 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"97e34683-b9bf-11ec-b2ce-f02f74958c02\",\"name\":{\"text\":\"JCT0115\"}}},\"text\":\"JCT0115\"},\"14.500000\",\"-60.000000\",\"13.500000\"]}],\"text\":\"[00:14:56] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[01:12:03] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"JCT0115\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell JCT0115 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"97e34683-b9bf-11ec-b2ce-f02f74958c02\",\"name\":{\"text\":\"JCT0115\"}}},\"text\":\"JCT0115\"},\"12.470498\",\"-34.000000\",\"-28.884954\"]}],\"text\":\"[00:47:56] \"}": null,
+  "{\"text\":\"DARK CONFUSION\",\"color\":\"dark_red\",\"bold\":\"true\"}": "{\"text\":\"黑暗混乱\",\"color\":\"dark_red\",\"bold\":\"true\"}",
+  "{\"text\":\"By JCT0115\",\"color\":\"green\",\"bold\":\"true\"}": "{\"text\":\"作者：JCT0115\",\"color\":\"green\",\"bold\":\"true\"}",
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[01:13:34] \"}": null,
+  "Herobrine": "赫罗布林",
+  "\"Thanks for Playing :D\"": "\"感谢游玩 :D\"",
+  "\"THE END\"": "\"终幕\""
+}
