@@ -1,0 +1,21 @@
+{
+  "Resistance Potion": "抗性药水",
+  "[\"(+NBT)\"]": "[\"(+NBT)\"]",
+  "@": null,
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Think\"}": "{\"text\":\"思考\"}",
+  "{\"text\":\"Proceeding\"}": "{\"text\":\"继续前进\"}",
+  "{\"text\":\"Before\"}": "{\"text\":\"之前\"}",
+  "{\"text\":\"This\"}": "{\"text\":\"此\"}",
+  "{\"text\":\"RESET\"}": "{\"text\":\"重置\"}",
+  "{\"text\":\"Restore\"}": "{\"text\":\"恢复\"}",
+  "{\"text\":\"TurtleJawz\"}": null,
+  "{\"text\":\"A Map by\"}": "{\"text\":\"地图作者\"}",
+  "{\"text\":\"Crumbling\"}": "{\"text\":\"摇摇欲坠\"}",
+  "{\"text\":\"items here\"}": "{\"text\":\"合成物品\"}",
+  "{\"text\":\"Place crafted\"}": "{\"text\":\"在此放置\"}",
+  "{\"text\":\"faith\"}": "{\"text\":\"纵身一跃\"}",
+  "{\"text\":\"Take a leap of\"}": "{\"text\":\"凭信念\"}",
+  "{\"text\":\"Think Harder\"}": "{\"text\":\"再好好想想\"}",
+  "{\"text\":\"To be continued\"}": "{\"text\":\"未完待续\"}"
+}
