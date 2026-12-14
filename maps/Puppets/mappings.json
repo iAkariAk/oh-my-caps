@@ -1,0 +1,15 @@
+{
+  "§eA": "§eA",
+  "§eB": "§eB",
+  "§8Storage": "§8存储",
+  "§aGreen": "§a绿色",
+  "§eC": "§eC",
+  "§7Door requires §r§e§lC": "§7门需要§r§e§lC",
+  "@": "@",
+  "{\"text\":\"Welcome to\",\"color\":\"red\"}": "{\"text\":\"欢迎来到\",\"color\":\"red\"}",
+  "[\"\",{\"text\":\"Pu\",\"color\":\"yellow\"},{\"text\":\"p\",\"color\":\"blue\"},{\"text\":\"pe\",\"color\":\"red\"},{\"text\":\"ts\",\"color\":\"dark_green\"}]": "[\"\",{\"text\":\"傀\",\"color\":\"yellow\"},{\"text\":\"儡\",\"color\":\"blue\"},{\"text\":\"\",\"color\":\"red\"},{\"text\":\"\",\"color\":\"dark_green\"}]",
+  "{\"text\":\"by Instance\",\"italic\":\"true\",\"color\":\"white\"}": "{\"text\":\"作者：Instance\",\"italic\":\"true\",\"color\":\"white\"}",
+  "Mobile": "移动",
+  "Reset": "重置",
+  "{\"text\":\"Error: NoStoryFoundException\",\"color\":\"red\"}": "{\"text\":\"错误：NoStoryFoundException\",\"color\":\"red\"}"
+}
