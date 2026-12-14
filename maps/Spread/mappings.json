@@ -1,0 +1,12 @@
+{
+  "@": "@",
+  "TUTORIAL": "教程",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"extra\":[{\"color\":\"gray\",\"text\":\"Tasty!\"}],\"text\":\"\"}": "{\"extra\":[{\"color\":\"gray\",\"text\":\"可口！\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"easter egg\"},{\"bold\":false,\"color\":\"gray\",\"text\":\"!\"}],\"text\":\"\"}": "{\"extra\":[{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"彩蛋\"},{\"bold\":false,\"color\":\"gray\",\"text\":\"!\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"color\":\"gray\",\"text\":\"You found the\"}],\"text\":\"\"}": "{\"extra\":[{\"color\":\"gray\",\"text\":\"你找到了\"}],\"text\":\"\"}",
+  "{\"color\":\"gray\",\"text\":\"- -:- -\"}": "{\"color\":\"gray\",\"text\":\"- -:- -\"}",
+  "{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"Discord server!\"}": "{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"Discord 服务器！\"}",
+  "{\"color\":\"gray\",\"text\":\"to join our\"}": "{\"color\":\"gray\",\"text\":\"加入我们的\"}",
+  "{\"bold\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"trigger discord set 1\"},\"text\":\"Right click\"}": "{\"bold\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"trigger discord set 1\"},\"text\":\"右键点击\"}"
+}
