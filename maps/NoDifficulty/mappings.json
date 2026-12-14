@@ -1,0 +1,7 @@
+{
+  "@": "@",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"color\":\"green\",\"text\":\"Click me\"}": "{\"color\": \"green\", \"text\": \"点我\"}",
+  "{\"bold\":true,\"color\":\"gold\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/summon FireworksRocketEntity ~ ~ ~ {LifeTime:20,FireworksItem:{id:fireworks,Count:1,tag:{Fireworks:{Explosions:[{Type:3,Flicker:1,Trail:1,Colors:[8847145],FadeColors:[9532304]},{Type:1,Flicker:1,Trail:1,Colors:[16711774],FadeColors:[16750912]},{Type:1,Flicker:1,Trail:1,Colors:[2413567],FadeColors:[4365055]},{Type:2,Flicker:1,Trail:1,Colors:[13631280],FadeColors:[11271997]}]}}}}\"},\"text\":\"You win!!\"}": "{\"bold\": true, \"color\": \"gold\", \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/summon FireworksRocketEntity ~ ~ ~ {LifeTime:20,FireworksItem:{id:fireworks,Count:1,tag:{Fireworks:{Explosions:[{Type:3,Flicker:1,Trail:1,Colors:[8847145],FadeColors:[9532304]},{Type:1,Flicker:1,Trail:1,Colors:[16711774],FadeColors:[16750912]},{Type:1,Flicker:1,Trail:1,Colors:[2413567],FadeColors:[4365055]},{Type:2,Flicker:1,Trail:1,Colors:[13631280],FadeColors:[11271997]}]}}}}\"}, \"text\": \"你赢了！！\"}",
+  "[\"\",{\"score\":{\"name\":\"@a\",\"objective\":\"time\"},\"color\":\"yellow\",\"bold\":true}]": "[\"\", {\"score\": {\"name\": \"@a\", \"objective\": \"time\"}, \"color\": \"yellow\", \"bold\": true}]"
+}
