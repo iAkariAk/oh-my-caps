@@ -1,0 +1,23 @@
+{
+  "{\"color\":\"white\",\"text\":\"Information\"}": "{\"color\":\"white\",\"text\":\"信息\"}",
+  "{\"color\":\"white\",\"text\":\"Rules\"}": "{\"color\":\"white\",\"text\":\"规则\"}",
+  "{\"color\":\"white\",\"text\":\"Credits\"}": "{\"color\":\"white\",\"text\":\"鸣谢\"}",
+  "{\"text\":\"@\"}": null,
+  "\"------------------------------------------\"": null,
+  "\"Just like No Input 1... Everything done by me! criii!\"": "\"就像《无输入1》一样……全是我一个人做的！criii！\"",
+  "\"Check your inventory... carefully\"": "\"仔细检查你的物品栏……\"",
+  "{\"text\":\"! DO NOT TAKE !\",\"color\":\"red\",\"bold\":\"true\"}": "{\"text\":\"！请勿拿走！\",\"color\":\"red\",\"bold\":\"true\"}",
+  "\"If you look closely at the walls, you can see barrels inside of them, each barrel has a specific amount of candles infront of it, place as much gold ingots in the barrel in each barrel as the amount of candles infront of it.\"": "\"仔细观察墙壁，你会发现墙里嵌着木桶。每个木桶前都摆着一定数量的蜡烛，请在每个木桶里放入与它前方蜡烛数量相同的金锭。\"",
+  "\"Bump into the middle of the southern wall...\"": "\"撞向南墙的正中央……\"",
+  "{\"extra\":[{\"translate\":\"commands.gamemode.success.other\",\"with\":[{\"insertion\":\"criii\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell criii \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"838ad347-2acd-434c-bd87-b5b348e70c2b\",\"name\":{\"text\":\"criii\"}}},\"text\":\"criii\"},{\"translate\":\"gameMode.adventure\"}]}],\"text\":\"[15:20:26] \"}": null,
+  "\"----------------------------------------------------\"": null,
+  "\"You will now be able to click on the button on the northern wall of the room for the COMPLETE way to solve the puzzle!\"": "\"现在你可以点击房间北墙上的按钮，查看破解谜题的完整方法！\"",
+  "\"-----------------------------\"": null,
+  "\"Try your hardest not to mess up...\"": "\"尽全力别搞砸……\"",
+  "[\"{\\\"text\\\":\\\"Not here!\\\"}\"]": "[\"{\\\"text\\\":\\\"不在这里！\\\"}\"]",
+  "Wrong place!": "走错地方了！",
+  "criii": null,
+  "{\"extra\":[{\"translate\":\"commands.setblock.success\",\"with\":[\"48\",\"-59\",\"9\"]}],\"text\":\"[18:39:13] \"}": null,
+  "[\"{\\\"text\\\":\\\"I want to thank anybody who left a comment or uploaded a video playing No input 1, As they were the main reason i was motivated enough to make No input 2, Forgot to congratulate you on finishing this short map! again, there will probably be a part 3 if i get motivated\\\"}\",\"{\\\"text\\\":\\\"enough again, Thanks for playing!\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"            ---\\\\ncongratulations ;]\\\\nyou've found the secret page, The reason my maps are always so short is because im trying my hardest to respect the player's time, i often dislike maps that take 50 years to complete.\\\"}\"]": "[\"{\\\"text\\\":\\\"感谢所有在《无输入1》下留言或上传游戏视频的人，你们是我有动力做出《无输入2》的主要原因。都忘了祝贺你通关这张短地图了！如果我有动力，大概还会有第3部。\\\"}\", \"{\\\"text\\\":\\\"再次感谢，祝你玩得开心！\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"            ---\\\\n恭喜 ;]\\\\n你找到了隐藏页面。我的地图总是这么短，是因为我在尽最大努力尊重玩家的时间，我常常不喜欢那些要花 50 年才能通关的地图。\\\"}\"]",
+  "Congratulations": "恭喜"
+}
