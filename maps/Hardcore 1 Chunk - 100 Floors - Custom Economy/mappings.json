@@ -1,0 +1,13 @@
+{
+  "{\"bold\":true,\"color\":\"green\",\"text\":\"your trader\"}": "{\"bold\":true,\"color\":\"green\",\"text\":\"你的商人\"}",
+  "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"the \\\"}\",\"{\\\"text\\\":\\\"hardcore\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"硬核\\\"}\",\"{\\\"text\\\":\\\"模式\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"Bu dunyo 1chunk va 100 qavatdan iborat har bir qavatda 16x16 choylashgan har hil blocklar bor eng tagida end portal bor \\\\n\\\\nSenga topshiriq hardcoreda 100 kun omon qol va ajdarni o'ldir\\\\n\\\\nbunda yordam beradigan narsa .....\\\"}\",\"{\\\"text\\\":\\\"Seni sotuvching u orqali ozinga kerakli narsalarni sotib olasan\\\"}\"]": "[\"{\\\"text\\\":\\\"这个世界由 1 个区块和 100 层组成，每层都有 16x16 的各种方块，最底部是末地传送门。\\\\n\\\\n你的任务是在硬核模式下生存 100 天，并击杀末影龙。\\\\n\\\\n能帮上忙的是……\\\"}\",\"{\\\"text\\\":\\\"你可以通过你的商人购买自己需要的东西。\\\"}\"]",
+  "mr_criperman737": null,
+  "{\"text\":\"uzbekcha qolama\"}": "{\"text\":\"乌兹别克语铅笔\"}",
+  "1": "1",
+  "[\"{\\\"text\\\":\\\"This world consists of 1 chunk and 100 floors. Each floor has 16x16 blocks of various types, and at the bottom there is an end portal.\\\\n\\\\nYour mission is to survive 100 days in hardcore and kill the dragon.\\\\n\\\\nto be continued\\\"}\",\"{\\\"text\\\":\\\"What helps with this is that you are the one who sells you, through whom you can buy what you need.\\\"}\"]": "[\"{\\\"text\\\":\\\"这个世界由 1 个区块和 100 层组成。每层都有 16x16 的各种方块，最底部是末地传送门。\\\\n\\\\n你的任务是在硬核模式下生存 100 天，并击杀末影龙。\\\\n\\\\n未完待续\\\"}\",\"{\\\"text\\\":\\\"能帮上忙的是你的商人，你可以通过他购买自己需要的东西。\\\"}\"]",
+  "{\"text\":\"English pencil\"}": "{\"text\":\"英语铅笔\"}",
+  "[\"{\\\"text\\\":\\\"Этот мир состоит из 1 чанка и 100 этажей. Каждый этаж состоит из блоков размером 16x16 различных типов, а внизу находится портал в Край.\\\\n\\\\nВаша миссия — выжить 100 дней в режиме хардкора и убить дракона.\\\"}\",\"{\\\"text\\\":\\\"В этом вам поможет следующее:\\\\nВы являетесь продавцом, через которого можете приобрести необходимые вам товары.\\\"}\"]": "[\"{\\\"text\\\":\\\"这个世界由 1 个区块和 100 层组成。每层由 16x16 的不同类型方块构成，最下方是末地传送门。\\\\n\\\\n你的任务是在硬核模式下生存 100 天，并击杀末影龙。\\\"}\",\"{\\\"text\\\":\\\"你的商人会帮到你，你可以通过他购买所需的物品。\\\"}\"]",
+  "{\"text\":\"русская ручка\"}": "{\"text\":\"俄语钢笔\"}"
+}
