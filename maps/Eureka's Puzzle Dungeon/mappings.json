@@ -1,0 +1,18 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"spawn\"}": "{\"text\":\"出生点\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"ready!\"}": "{\"text\":\"准备！\"}",
+  "{\"text\":\"get\"}": "{\"text\":\"做好\"}",
+  "{\"text\":\"shooty mc shootface\"}": "{\"text\":\"神射手麦克射脸\"}",
+  "{\"text\":\"CONGRATS YOU WIN\"}": "{\"text\":\"恭喜你赢了！\"}",
+  "{\"text\":\"adventure\"}": "{\"text\":\"冒险\"}",
+  "{\"text\":\"Begin\"}": "{\"text\":\"开始\"}",
+  "{\"text\":\"take this!\"}": "{\"text\":\"拿着这个！\"}",
+  "{\"text\":\"to go alone\"}": "{\"text\":\"太危险了！\"}",
+  "{\"text\":\"It's dangerous\"}": "{\"text\":\"独自冒险\"}",
+  "{\"text\":\"door lock\"}": "{\"text\":\"门锁\"}",
+  "{\"text\":\"zombie\"}": "{\"text\":\"僵尸\"}",
+  "{\"text\":\"creative\"}": "{\"text\":\"创造模式\"}",
+  "{\"text\":\"checkpoint\"}": "{\"text\":\"检查点\"}"
+}
