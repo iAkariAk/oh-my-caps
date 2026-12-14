@@ -1,0 +1,20 @@
+{
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"Start\"}": "{\"text\": \"开始\"}",
+  "@": "@",
+  "Lever Breaker": "杠杆断路器",
+  "Stone Button Breaker": "石按钮破坏器",
+  "Glowstone Exploder": "萤石爆炸器",
+  "{\"text\":\"5\"}": "{\"text\": \"5\"}",
+  "MinecartTP": "矿车传送",
+  "{\"text\":\" \"}": "{\"text\": \" \"}",
+  "{\"text\":\"10\"}": "{\"text\": \"10\"}",
+  "{\"text\":\"15\"}": "{\"text\": \"15\"}",
+  "{\"text\":\"Map made by Karott2000\"}": "{\"text\": \"Karott2000 制作的地图\"}",
+  "{\"text\":\"reward.\"}": "{\"text\": \"奖励。\"}",
+  "{\"text\":\"Here\\u0027s a\"}": "{\"text\": \"这是你的\"}",
+  "{\"text\":\"playing!\"}": "{\"text\": \"游玩！\"}",
+  "{\"text\":\"Thanks for\"}": "{\"text\": \"谢谢\"}",
+  "Gold Ingot": "金锭",
+  "{\"text\":\"Click Here to Subscribe to Karott2000 on YouTube\",\"color\":\"red\",\"underlined\":\"true\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://www.youtube.com/subscription_center?add_user=Karott2000\"}}": "{\"text\": \"单击此处订阅 Karott2000 的 YouTube 频道\", \"color\": \"red\", \"underlined\": \"true\", \"clickEvent\": {\"action\": \"open_url\", \"value\": \"http://www.youtube.com/subscription_center?add_user=Karott2000\"}}"
+}
