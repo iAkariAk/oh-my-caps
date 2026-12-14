@@ -1,0 +1,23 @@
+{
+  "@": "@",
+  "Right": "右",
+  "Pawn": "Pawn",
+  "Forward": "向前",
+  "Backwards": "向后",
+  "Left": "向左",
+  "{\"text\":\"X_GuitarHero_X\",\"color\":\"green\",\"bold\":\"true\"}": "{\"text\": \"X_GuitarHero_X\", \"color\": \"green\", \"bold\": \"true\"}",
+  "{\"text\":\"TIP: You can go over unpolished andesite blocks as many times as you want.\",\"color\":\"gold\"}": "{\"text\": \"提示：你可以任意多次走过未抛光的安山岩方块。\", \"color\": \"gold\"}",
+  "{\"text\":\"A Map By:\",\"color\":\"aqua\",\"bold\":\"true\"}": "{\"text\": \"地图作者：\", \"color\": \"aqua\", \"bold\": \"true\"}",
+  "{\"text\":\"The map is over, you can go explore the redstone!\",\"color\":\"gold\"}": "{\"text\": \"地图结束了，你可以去探索红石了！\", \"color\": \"gold\"}",
+  "Congratulations!": "恭喜！",
+  "{\"text\":\"Overcross\",\"color\":\"aqua\",\"bold\":\"true\"}": "{\"text\": \"OverCross\", \"color\": \"aqua\", \"bold\": \"true\"}",
+  "{\"text\":\"Finale! Use everything you know to complete the level, ad then you win the game!\"color\":\"gold\"}": "{\"text\":\"终章！运用你所知道的一切来完成这一关，然后你就赢得游戏了！\"color\":\"gold\"}",
+  "{\"text\":\"TIP: Some blocks you may not be able to use some forces, like on a gold block, you can not use left (the gold block).\",\"color\":\"gold\"}": "{\"text\": \"提示：在某些方块上，你可能无法使用某些方向，例如在金块上不能使用“左”（金块）。\", \"color\": \"gold\"}",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"X_GuitarHero_X\"}": "{\"text\": \"X_GuitarHero_X\"}",
+  "{\"text\":\"Map By:\"}": "{\"text\": \"地图作者：\"}",
+  "{\"text\":\"TIP: Double up figures to super-jump, each figure adds an extra block.\",\"color\":\"gold\"}": "{\"text\": \"提示：叠加人物即可进行超级跳跃，每个人物都会额外增加一个方块。\", \"color\": \"gold\"}",
+  "{\"text\":\"WARNING: Double-up levels are somewhat glitchy\",\"color\":\"gold\",\"italic\":\"true\"}": "{\"text\": \"警告：叠加关卡可能会有一些小故障\", \"color\": \"gold\", \"italic\": \"true\"}",
+  "{\"text\":\"TIP: You can control multiple figures at once.\",\"color\":\"gold\"}": "{\"text\": \"提示：你可以同时控制多个人物。\", \"color\": \"gold\"}",
+  "{\"text\":\"TIP: Granite blocks will turn into Diorite, and Diorite turns into Andesite, which gives you more chances to go over it.\",\"color\":\"gold\"}": "{\"text\": \"提示：花岗岩块会变成闪长岩，闪长岩又会变成安山岩，这让你有更多机会越过它。\", \"color\": \"gold\"}"
+}
