@@ -1,0 +1,13 @@
+{
+  "Ctarron": "\"卡塔隆\"",
+  "Tecno80": "\"特克诺80\"",
+  "Ivan2lc": "\"伊万2lc\"",
+  "{extra:[{color:\"blue\",underlined:1b,fallback:\"\nResource Pack\",translate:\"ctarron.setup.resourcepack\"},{fallback:\"\nChange your game language\nto either english or spanish\",translate:\"ctarron.setup.language\"}],fallback:\"Install the \",translate:\"ctarron.setup.install\"}": "{extra:[{color:\"blue\",underlined:1b,fallback:\"\\n资源包\",translate:\"ctarron.setup.resourcepack\"},{fallback:\"\\n请将游戏语言\\n切换为英语或西班牙语\",translate:\"ctarron.setup.language\"}],fallback:\"请安装\",translate:\"ctarron.setup.install\"}",
+  "Resource Pack": "\"资源包\"",
+  "[{\"color\":\"blue\",\"text\":\"Play\"},{\"color\":\"red\",\"text\":\"ing\"}]": "[{\"color\":\"blue\",\"text\":\"游\"},{\"color\":\"red\",\"text\":\"玩\"}]",
+  "[{\"color\":\"blue\",\"text\":\"Thank\"},{\"color\":\"red\",\"text\":\"s for\"}]": "[{\"color\":\"blue\",\"text\":\"感谢\"},{\"color\":\"red\",\"text\":\"您的\"}]",
+  "{\"color\":\"gray\",\"fallback\":\"We found it...\",\"italic\":true,\"translate\":\"ctarron.setup.comment.p1\"}": "{\"color\":\"gray\",\"fallback\":\"我们找到它了……\",\"italic\":true,\"translate\":\"ctarron.setup.comment.p1\"}",
+  "{\"color\":\"gray\",\"fallback\":\"On the altar, finally...\",\"italic\":true,\"translate\":\"ctarron.setup.comment.p2\"}": "{\"color\":\"gray\",\"fallback\":\"终于，在祭坛上……\",\"italic\":true,\"translate\":\"ctarron.setup.comment.p2\"}",
+  "{\"fallback\":\"Vertical slab\",\"translate\":\"ctarron.slab\"}": "{\"fallback\":\"竖直台阶\",\"translate\":\"ctarron.slab\"}",
+  "[{\"fallback\":\"Install the \",\"translate\":\"ctarron.setup.install\"},{\"fallback\":\"\\nResource Pack\",\"color\":\"blue\",\"translate\":\"ctarron.setup.resourcepack\",\"underlined\":true},{\"fallback\":\"\\nChange your game language\\nto either english or spanish\",\"translate\":\"ctarron.setup.language\"}]": "[{\"fallback\":\"请安装\",\"translate\":\"ctarron.setup.install\"},{\"fallback\":\"\\n资源包\",\"color\":\"blue\",\"translate\":\"ctarron.setup.resourcepack\",\"underlined\":true},{\"fallback\":\"\\n请将游戏语言\\n切换为英语或西班牙语\",\"translate\":\"ctarron.setup.language\"}]"
+}
