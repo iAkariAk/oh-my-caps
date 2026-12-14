@@ -1,0 +1,22 @@
+{
+  "{\"text\":\"@\"}": "{\"text\":\"@\"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"2.5\",\"19.0\",\"2.5\"]}],\"text\":\"[13:58:54] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"2.5\",\"19.0\",\"2.5\"]}],\"text\":\"[13:58:54] \"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1001.5155523470817\",\"60.0\",\"998.8589796896781\"]}],\"text\":\"[12:55:08] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1001.5155523470817\",\"60.0\",\"998.8589796896781\"]}],\"text\":\"[12:55:08] \"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1014.5\",\"77.0\",\"998.5\"]}],\"text\":\"[14:00:48] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1014.5\",\"77.0\",\"998.5\"]}],\"text\":\"[14:00:48] \"}",
+  "{\"text\":\"Wrong!\",\"bold\":true,\"color\":\"dark_red\"}": "{\"text\":\"错误！\",\"bold\":true,\"color\":\"dark_red\"}",
+  "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[12:55:08] \"}": "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[12:55:08] \"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1001.0086815305988\",\"60.0\",\"998.7926981021945\"]}],\"text\":\"[12:55:38] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1001.0086815305988\",\"60.0\",\"998.7926981021945\"]}],\"text\":\"[12:55:38] \"}",
+  "{\"text\":\"Correct!\",\"bold\":true,\"color\":\"dark_green\"}": "{\"text\":\"正确！\",\"bold\":true,\"color\":\"dark_green\"}",
+  "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[14:00:48] \"}": "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[14:00:48] \"}",
+  "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[12:55:38] \"}": "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[12:55:38] \"}",
+  "{\"extra\":[{\"translate\":\"commands.spawnpoint.success\",\"with\":[\"Computernaut\",\"1014\",\"77\",\"998\"]}],\"text\":\"[14:00:48] \"}": "{\"extra\":[{\"translate\":\"commands.spawnpoint.success\",\"with\":[\"Computernaut\",\"1014\",\"77\",\"998\"]}],\"text\":\"[14:00:48] \"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1014.5\",\"77.0\",\"998.5\"]}],\"text\":\"[16:54:30] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"1014.5\",\"77.0\",\"998.5\"]}],\"text\":\"[16:54:30] \"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"andro_games\",\"1014.5\",\"77.0\",\"998.5\"]}],\"text\":\"[11:38:37] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"andro_games\",\"1014.5\",\"77.0\",\"998.5\"]}],\"text\":\"[11:38:37] \"}",
+  "{\"extra\":[{\"color\":\"red\",\"translate\":\"commands.generic.num.invalid\",\"with\":[\"@a\"]}],\"text\":\"[11:38:37] \"}": "{\"extra\":[{\"color\":\"red\",\"translate\":\"commands.generic.num.invalid\",\"with\":[\"@a\"]}],\"text\":\"[11:38:37] \"}",
+  "{\"text\":\"Welcome.\",\"bold\":true,\"color\":\"dark_blue\"}": "{\"text\":\"欢迎。\",\"bold\":true,\"color\":\"dark_blue\"}",
+  "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[11:38:37] \"}": "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[11:38:37] \"}",
+  "{\"extra\":[{\"translate\":\"commands.spawnpoint.success\",\"with\":[\"Computernaut\",\"1004\",\"70\",\"998\"]}],\"text\":\"[14:00:39] \"}": "{\"extra\":[{\"translate\":\"commands.spawnpoint.success\",\"with\":[\"Computernaut\",\"1004\",\"70\",\"998\"]}],\"text\":\"[14:00:39] \"}",
+  "{\"text\":\"Haha, LOL!\",\"bold\":true,\"color\":\"dark_red\"}": "{\"text\":\"哈哈，笑死！\",\"bold\":true,\"color\":\"dark_red\"}",
+  "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[14:00:39] \"}": "{\"extra\":[{\"translate\":\"commands.title.success\"}],\"text\":\"[14:00:39] \"}",
+  "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"66.72403316431843\",\"120.0\",\"76.34830350291267\"]}],\"text\":\"[14:00:39] \"}": "{\"extra\":[{\"translate\":\"commands.tp.success.coordinates\",\"with\":[\"Computernaut\",\"66.72403316431843\",\"120.0\",\"76.34830350291267\"]}],\"text\":\"[14:00:39] \"}"
+}
