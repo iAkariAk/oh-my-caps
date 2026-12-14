@@ -1,0 +1,16 @@
+{
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"このエリア\",\"クリア\",\"おめでとう‼\",\"\"]": null,
+  "[\"スタート位置\",\"戻るボタン\",\"\",\"\"]": "[\"起点位置\", \"返回按钮\", \"\", \"\"]",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Mase0803 \"},insertion:\"Mase0803\",text:\"Mase0803\",hover_event:{name:\"Mase0803\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;971720210,-1585166278,-1837748722,-1932939251]}},{\"\":\"-8.369000\"},{\"\":\"72.000000\"},{\"\":\"-8.435000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[21:24:10] \"}": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Mase0803 \"},insertion:\"Mase0803\",text:\"Mase0803\",hover_event:{name:\"Mase0803\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;971720210,-1585166278,-1837748722,-1932939251]}}],translate:\"commands.kill.success.single\"}],text:\"[21:19:13] \"}": null,
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Mase0803 \"},insertion:\"Mase0803\",text:\"Mase0803\",hover_event:{name:\"Mase0803\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;971720210,-1585166278,-1837748722,-1932939251]}}],translate:\"commands.kill.success.single\"}],text:\"[20:56:29] \"}": null,
+  "[\"入口➡\",\"\",\"\",\"\"]": "[\"入口➡\", \"\", \"\", \"\"]",
+  "[\"お楽しみに！\",\"\",\"\",\"\"]": "[\"敬请期待！\", \"\", \"\", \"\"]",
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell Mase0803 \"},insertion:\"Mase0803\",text:\"Mase0803\",hover_event:{name:\"Mase0803\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;971720210,-1585166278,-1837748722,-1932939251]}},{\"\":\"-11.517000\"},{\"\":\"97.000000\"},{\"\":\"-8.510000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[20:55:54] \"}": null,
+  "[\"←入口\",\"\",\"\",\"\"]": "[\"←入口\", \"\", \"\", \"\"]",
+  "[\"コース★★★\",\"ムズイカモネ\",\"\",\"\"]": "[\"路线★★★\", \"可能有点难\", \"\", \"\"]",
+  "[\"外にスポーン\",\"したとき用\",\"\",\"\"]": "[\"在外侧出生\", \"时使用\", \"\", \"\"]",
+  "[\"リスポーン位置固定\",\"してね‼\",\"↓\",\"\"]": "[\"重生点固定\", \"请照做哦‼\", \"↓\", \"\"]",
+  "[\"入口\",\"\",\"\",\"\"]": "[\"入口\", \"\", \"\", \"\"]"
+}
