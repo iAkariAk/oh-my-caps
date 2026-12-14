@@ -1,0 +1,6 @@
+{
+  "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell FlintFifty \"},insertion:\"FlintFifty\",text:\"FlintFifty\",hover_event:{name:\"FlintFifty\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-101489640,-954446428,-1075957139,-1150876934]}},{\"\":\"26.283000\"},{\"\":\"-28.000000\"},{\"\":\"7.012000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[18:48:30] \"}": "{extra:[{with:[{click_event:{action:\"suggest_command\",command:\"/tell FlintFifty \"},insertion:\"FlintFifty\",text:\"FlintFifty\",hover_event:{name:\"FlintFifty\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-101489640,-954446428,-1075957139,-1150876934]}},{\"\":\"26.283000\"},{\"\":\"-28.000000\"},{\"\":\"7.012000\"}],translate:\"commands.teleport.success.location.single\"}],text:\"[18:48:30] \"}",
+  "[\"\",\"\",\"\",\"\"]": "[\"\",\"\",\"\",\"\"]",
+  "[\"Hello.\",\"Welcome to\",\"the map.\",\"Take a look!\"]": "[\"你好。\",\"欢迎来到\",\"这张地图。\",\"四处看看吧！\"]",
+  "[\"TELEPORT\",\"TO THE\",\"SKYWARS\",\"MAP.\"]": "[\"传送\",\"到\",\"空岛战争\",\"地图。\"]"
+}
