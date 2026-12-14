@@ -1,0 +1,21 @@
+{
+  "@": "@",
+  "{text:\"There is a command block there... but no button! Weird...\",color:\"gold\",italic:true}": "{text:\"那里有一个命令方块……但没有按钮！真奇怪……\",color:\"gold\",italic:true}",
+  "{text:\"Yes I'm not joking... (I did this ugly on purpose, but still if you're using optifine the command blocks look cool)\",color:\"gold\",italic:true,clickEvent:{action:\"run_command\",value:\"/setblock 700 100 701 minecraft:barrier\"},hoverEvent:{action:\"show_text\",value:\"Uhm...\"}}": "{text:\"是的，我没开玩笑……（我是故意做得这么丑的，不过如果你用 OptiFine，命令方块看起来还是很酷的）\",color:\"gold\",italic:true,clickEvent:{action:\"run_command\",value:\"/setblock 700 100 701 minecraft:barrier\"},hoverEvent:{action:\"show_text\",value:\"呃……\"}}",
+  "{text:\"This is the easiest!\",color:\"gold\",italic:true}": "{text:\"这是最简单的！\",color:\"gold\",italic:true}",
+  "{text:\"Only one is the right one... but it is a bit different...\",color:\"gold\",italic:true}": "{text:\"只有一个是正确的……但它有点不一样……\",color:\"gold\",italic:true}",
+  "\"\"": "\"\"",
+  "{text:\"This is the last level! \",color:\"gold\",italic:true}": "{text:\"这是最后一关！ \",color:\"gold\",italic:true}",
+  "Take me": "带我去",
+  "{text:\"Thank you \",color:\"gold\",bold:false,italic:true,extra:[{text:\"for playing! \",color:\"green\",italic:true},{text:\"I hope you had fun!                                     \",color:\"gold\",italic:false},{text:\"Escape me by NICO_THE_PRO\",color:\"dark_blue\",bold:true}]}": "{text:\"谢谢\",color:\"gold\",bold:false,italic:true,extra:[{text:\"你的游玩！ \",color:\"green\",italic:true},{text:\"希望你玩得开心！\",color:\"gold\",italic:false},{text:\"《逃离我》 作者：NICO_THE_PRO\",color:\"dark_blue\",bold:true}]}",
+  "{text:\"Find a way to exit this room\",color:\"green\",bold:true,clickEvent:{action:\"run_command\",value:\"/tp @p 200 100 200\"},hoverEvent:{action:\"show_text\",value:\"Come on... you're near the solution!\"}}": "{text:\"找到离开这个房间的方法\",color:\"green\",bold:true,clickEvent:{action:\"run_command\",value:\"/tp @p 200 100 200\"},hoverEvent:{action:\"show_text\",value:\"拜托……你离答案不远了！\"}}",
+  "{text:\"Hi, and welcome in my map! Your mission? Escape in every room! Can you do it? Just one way to find out!\",color:\"gold\",italic:false}": "{text:\"你好，欢迎来到我的地图！你的任务是？逃出每个房间！你能做到吗？只有亲自试试才知道！\",color:\"gold\",italic:false}",
+  "{text:\"a map by NICO_THE_PRO\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:false}": "{text:\"NICO_THE_PRO 制作的地图\",color:gold,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:false}",
+  "{text:\"Escape me\",color:dark_blue,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:false}": "{text:\"逃离我\",color:dark_blue,bold:true,underlined:false,italic:false,strikethrough:false,obfuscated:false}",
+  "{text:\"Nice job... but now you're in a dark room... uhm.... \",color:\"green\",bold:true,clickEvent:{action:\"run_command\",value:\"/tellraw @p {text:\\\"Are you serious? It is not that easy!\\\",color:\\\"yellow\\\",italic:true}\"},hoverEvent:{action:\"show_text\",value:\"Press me!\"}}": "{text:\"干得漂亮……但现在你身处一间黑暗的房间……呃…… \",color:\"green\",bold:true,clickEvent:{action:\"run_command\",value:\"/tellraw @p {text:\\\"你是认真的吗？可没那么简单！\\\",color:\\\"yellow\\\",italic:true}\"},hoverEvent:{action:\"show_text\",value:\"点我！\"}}",
+  "{text:\"Woah this is really the ugliest house in the story of minecraft! Even you could do better!\",color:\"gold\",italic:true}": "{text:\"哇，这真是《我的世界》历史上最丑的房子！连你都能造得比这更好！\",color:\"gold\",italic:true}",
+  "{text:\"3x3x2 space... It won't be that hard, right?\",color:\"gold\",italic:true}": "{text:\"3x3x2 的空间……应该不会太难吧？\",color:\"gold\",italic:true}",
+  "\"Uhmmm...\"": "\"呃……\"",
+  "\"Snow vs Fire\"": "\"雪与火\"",
+  "{text:\"Oh... the nether... SPOOKY!\",color:\"gold\",clickEvent:{action:\"run_command\",value:\"/give @p minecraft:diamond_pickaxe 1 0 {CanDestroy:[\\\"minecraft:quartz_ore\\\"]}\"},hoverEvent:{action:\"show_text\",value:\"Let me give you a present\"}}": "{text:\"哦……下界……真恐怖！\",color:\"gold\",clickEvent:{action:\"run_command\",value:\"/give @p minecraft:diamond_pickaxe 1 0 {CanDestroy:[\\\"minecraft:quartz_ore\\\"]}\"},hoverEvent:{action:\"show_text\",value:\"让我送你一个礼物\"}}"
+}
