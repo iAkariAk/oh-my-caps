@@ -1,0 +1,14 @@
+{
+  "Saplings": "树苗",
+  "Fire and Water": "火与水",
+  "{color:\"gold\",text:\"Pot Sword\",bold:1b}": "{color:\"gold\",text:\"陶罐剑\",bold:1b}",
+  "{color:\"gold\",text:\"Pot Spear\",bold:1b}": "{color:\"gold\",text:\"陶罐矛\",bold:1b}",
+  "{color:\"gold\",text:\"Pot Bow\",bold:1b}": "{color:\"gold\",text:\"陶罐弓\",bold:1b}",
+  "{color:\"gold\",text:\"Pot Crossbow\",bold:1b}": "{color:\"gold\",text:\"陶罐弩\",bold:1b}",
+  "Weapons": "武器",
+  "Progress": "进阶",
+  "Brewing": "酿造",
+  "Exotic": "奇珍",
+  "Food": "食物",
+  "Spawning": "刷怪"
+}
