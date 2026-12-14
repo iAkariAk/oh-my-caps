@@ -1,0 +1,19 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "[\"\",{\"selector\":\"@p\",\"color\":\"red\"},{\"text\":\" has collected \",\"color\":\"red\"},{\"score\":{\"name\":\"@p\",\"objective\":\"items\"},\"color\":\"red\"},{\"text\":\" unique items.\\n-------------------------------------\",\"color\":\"red\"}]": "[\"\", {\"selector\": \"@p\", \"color\": \"red\"}, {\"text\": \" 已收集 \", \"color\": \"red\"}, {\"score\": {\"name\": \"@p\", \"objective\": \"items\"}, \"color\": \"red\"}, {\"text\": \" 种独特物品。\\n-------------------------------------\", \"color\": \"red\"}]",
+  "\"This map is pretty simple. Here's the rundown. You have to collect as many unique items as possible. That's it. Every time a new item enters your inventory, your item count will go up. Not every item is obtainable, but a lot are. There are achievements for getting higher and higher numbers, so try to see how high you can go! To start, try breaking that dirt in the entrance, and go get stuff!\"": "\"这张地图非常简单，下面是简要说明。你需要收集尽可能多的独特物品，仅此而已。每当有新物品进入你的物品栏，物品数量就会增加。并非所有物品都能获得，但大多数都可以。达到越来越高的数量会解锁成就，所以试着看看你能达到多高吧！首先，试着打碎入口处的泥土，然后去收集物品吧！\"",
+  "{\"text\":\"Getting Somewhere\",\"bold\":true}": "{\"text\": \"渐入佳境\", \"bold\": true}",
+  "{\"text\":\"Obtain 50 Items\"}": "{\"text\": \"获得 50 件物品\"}",
+  "{\"text\":\"Centurian\",\"bold\":true}": "{\"text\": \"百夫长\", \"bold\": true}",
+  "{\"text\":\"Obtain 100 Items\"}": "{\"text\": \"获得 100 件物品\"}",
+  "{\"text\":\"Explorer\",\"bold\":true}": "{\"text\": \"探险家\", \"bold\": true}",
+  "{\"text\":\"Obtain 200 Items\"}": "{\"text\": \"获得 200 件物品\"}",
+  "{\"text\":\"High Flyer\",\"bold\":true}": "{\"text\": \"壮志凌云\", \"bold\": true}",
+  "{\"text\":\"Obtain 300 Items\"}": "{\"text\": \"获得 300 件物品\"}",
+  "{\"text\":\"Craftmaster General\",\"bold\":true}": "{\"text\": \"合成大师\", \"bold\": true}",
+  "{\"text\":\"Obtain 400 Items\"}": "{\"text\": \"获得 400 件物品\"}",
+  "{\"text\":\"Completionist\",\"bold\":true}": "{\"text\": \"完美主义者\", \"bold\": true}",
+  "{\"text\":\"Obtain 500 Items\"}": "{\"text\": \"获得 500 件物品\"}",
+  "{\"text\":\"Beginner\"}": "{\"text\": \"初学者\"}",
+  "{\"text\":\"Obtain 25 Items\",\"bold\":false}": "{\"text\": \"获得 25 件物品\", \"bold\": false}"
+}
