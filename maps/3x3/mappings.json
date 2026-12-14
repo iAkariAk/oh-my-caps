@@ -1,0 +1,13 @@
+{
+  "{\"text\":\"@\"}": null,
+  "[\"\",{\"text\":\"Part 2 coming soon...\",\"color\":\"green\"}]": "[\"\", {\"text\": \"第 2 部分即将推出……\", \"color\": \"green\"}]",
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"GoneGrim\"}": null,
+  "{\"text\":\"GoneGrimm\"}": null,
+  "[\"\",{\"text\":\"Final Five!\",\"color\":\"red\"}]": "[\"\", {\"text\": \"最终五强！\", \"color\": \"red\"}]",
+  "[\"\",{\"text\":\"Last Recipe\",\"color\":\"dark_red\"}]": "[\"\", {\"text\": \"最后的配方\", \"color\": \"dark_red\"}]",
+  "[\"\",{\"text\":\"Thanks For Playing!\",\"color\":\"green\"}]": "[\"\", {\"text\": \"感谢游玩！\", \"color\": \"green\"}]",
+  "[\"\",{\"text\":\"Craft!\",\"color\":\"green\"}]": "[\"\", {\"text\": \"合成！\", \"color\": \"green\"}]",
+  "{\"text\":\"Reset\"}": "{\"text\": \"重置\"}",
+  "{\"text\":\"Start\"}": "{\"text\": \"开始\"}"
+}
