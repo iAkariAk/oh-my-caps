@@ -1,0 +1,16 @@
+{
+  "{\"text\":\"Level 1 Key\",\"italic\":false}": "{\"text\": \"1 级钥匙\", \"italic\": false}",
+  "{\"text\":\"End\",\"italic\":false}": "{\"text\": \"终章\", \"italic\": false}",
+  "{\"text\":\"Level 3 Key\",\"italic\":false}": "{\"text\": \"3 级钥匙\", \"italic\": false}",
+  "{\"text\":\"Tutiorial Key\",\"italic\":false}": "{\"text\": \"教程钥匙\", \"italic\": false}",
+  "{\"text\":\"Level 2 Key\",\"italic\":false}": "{\"text\": \"2 级钥匙\", \"italic\": false}",
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"text\": \"also you can turn off smooth lighting in your video settings to make it look much better (recomended)\",\"color\": \"white\"}": "{\"text\": \"你也可以在视频设置中关闭平滑光照，让画面效果更好（推荐）\", \"color\": \"white\"}",
+  "{\"text\": \"\",\"color\": \"white\"}": "{\"text\": \"\", \"color\": \"white\"}",
+  "{\"text\": \"To make the map look better there is a rescource pack (everything should look white if the rescource pack is working)\",\"color\": \"white\"}": "{\"text\": \"为了让地图呈现更好的效果，请使用资源包（如果资源包生效，所有东西都应该是白色的）\", \"color\": \"white\"}",
+  "{\"text\": \"No going into 3rd person it breaks some illusions\",\"color\": \"white\"}": "{\"text\": \"不要切换到第三人称，这会破坏部分幻象\", \"color\": \"white\"}",
+  "{\"text\": \"Rules:\",\"color\": \"white\"}": "{\"text\": \"规则：\", \"color\": \"white\"}",
+  "[{\"text\": \"Warning\",\"color\": \"red\"},{\"text\": \": This map is Single Player \",\"color\": \"white\"},{\"text\": \"ONLY!!!\",\"color\": \"red\"}]": "[{\"text\": \"警告\", \"color\": \"red\"}, {\"text\": \"：这张地图仅支持单人游戏\", \"color\": \"white\"}, {\"text\": \"！！！\", \"color\": \"red\"}]",
+  "{\"text\": \"Thanks For Playing\",\"color\": \"gold\"}": "{\"text\": \"感谢游玩\", \"color\": \"gold\"}",
+  "{\"text\": \"Inception\",\"color\": \"green\"}": "{\"text\": \"盗梦空间\", \"color\": \"green\"}"
+}
