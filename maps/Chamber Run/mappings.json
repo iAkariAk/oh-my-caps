@@ -1,0 +1,18 @@
+{
+  "{\"text\":\"@\"}": "{\"text\": \"@\"}",
+  "{\"text\":\"LEVEL 1\",\"color\":\"dark_aqua\",\"bold\":true}": "{\"text\": \"第 1 关\", \"color\": \"dark_aqua\", \"bold\": true}",
+  "{\"text\":\"Time left\",\"color\":\"dark_aqua\"}": "{\"text\": \"剩余时间\", \"color\": \"dark_aqua\"}",
+  "{\"text\":\"www.cubicteam.eu\",\"color\":\"dark_purple\",\"bold\":true,\"hoverEvent\":{\"action\":\"show_text\",\"contents\":[{\"text\":\"Open Website\"}]},\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.cubicteam.eu\"}}": "{\"text\": \"www.cubicteam.eu\", \"color\": \"dark_purple\", \"bold\": true, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": [{\"text\": \"打开网站\"}]}, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"https://www.cubicteam.eu\"}}",
+  "{\"text\":\"Welcome to the tutorial.\\n\\nRight next to you is a button. If you\\npress it, a cube will be dropped on the\\npurpur pillar.\",\"color\":\"pink\",\"bold\":true}": "{\"text\": \"欢迎来到教程。\\n\\n你的旁边有一个按钮。如果你\\n按下它，一个立方体将掉落在\\n紫珀柱上。\", \"color\": \"pink\", \"bold\": true}",
+  "{\"text\":\"TUTORIAL\",\"color\":\"light_purple\",\"bold\":true}": "{\"text\": \"教程\", \"color\": \"light_purple\", \"bold\": true}",
+  "{\"text\":\"SETTINGS :\\n--------------\\n-Block sounds = 50-100%\\n-Renderdistance = 8-16\",\"color\":\"dark_aqua\",\"bold\":true}": "{\"text\": \"设置：\\n--------------\\n-方块音量 = 50-100%\\n-渲染距离 = 8-16\", \"color\": \"dark_aqua\", \"bold\": true}",
+  "{\"text\":\"CREDITS :\\n---------\\nMap made by the_only_max\",\"color\":\"aqua\",\"bold\":true}": "{\"text\": \"制作人员：\\n---------\\n地图由 the_only_max 制作\", \"color\": \"aqua\", \"bold\": true}",
+  "{\"text\":\"LEVEL 3\",\"color\":\"green\",\"bold\":true}": "{\"text\": \"第 3 关\", \"color\": \"green\", \"bold\": true}",
+  "{\"text\":\"Time left\",\"color\":\"green\"}": "{\"text\": \"剩余时间\", \"color\": \"green\"}",
+  "{\"text\":\"LEVEL 2\",\"color\":\"red\",\"bold\":true}": "{\"text\": \"第 2 关\", \"color\": \"red\", \"bold\": true}",
+  "{\"text\":\"Time left\",\"color\":\"red\"}": "{\"text\": \"剩余时间\", \"color\": \"red\"}",
+  "{\"text\":\"The red lines cant be crossed,\\nwith any item in your inventory\\nor else it will be deleted.\\nItems on the ground also get deleted.\",\"color\":\"pink\",\"bold\":true}": "{\"text\": \"红线不可穿越，\\n物品栏中不得携带任何物品，\\n否则该物品将被删除。\\n地面上的物品也会被删除。\", \"color\": \"pink\", \"bold\": true}",
+  "{\"text\":\"\\nOk. Now throw your red cube\\non to the golden pressure plate.\\nIt will activate the waterpipe and\\nyou can swim up and go\\nover the barrier.\",\"color\":\"pink\",\"bold\":true}": "{\"text\": \"\\n好的。现在把你的红色立方体扔到\\n金色的压力板上。\\n它会启动水管，\\n你可以游上去，\\n越过屏障。\", \"color\": \"pink\", \"bold\": true}",
+  "{\"text\":\"Now get the second cube.\\nEverytime you get yourself a new cube,\\nall the other ones will despawn.\\n\\nNow try to go through\\nthe red line with a cube in your inventory.\",\"color\":\"pink\",\"bold\":true}": "{\"text\": \"现在去拿第二个立方体。\\n每当你获得一个新的立方体时，\\n其他所有立方体都会消失。\\n\\n现在试着带着物品栏中的立方体\\n穿过红线。\", \"color\": \"pink\", \"bold\": true}",
+  "{\"text\":\"\\nGreat Job !\\n\\nThere is another button right next to you.\\nIf you press it, a little parcour will start.\\nBut be fast, or else you will fall down.\",\"color\":\"pink\",\"bold\":true}": "{\"text\": \"\\n干得好！\\n\\n你旁边还有一个按钮。\\n按下它，一段小跑酷就会开始。\\n但要快，否则你会掉下去。\", \"color\": \"pink\", \"bold\": true}"
+}
