@@ -1,0 +1,17 @@
+{
+  "{\"text\":\"tpactivator\"}": null,
+  "Captey": null,
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Checkpoint set!\",\"color\":\"dark_green\",\"bold\":true}": "{\"text\":\"检查点已设置！\",\"color\":\"dark_green\",\"bold\":true}",
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Peaceful\"}": "{\"text\":\"和平\"}",
+  "{\"text\":\"Difficulty:\"}": "{\"text\":\"难度：\"}",
+  "{\"text\":\"Captey\"}": null,
+  "{\"text\":\"Map by:\"}": "{\"text\":\"地图作者：\"}",
+  "{\"text\":\"Adventure\"}": "{\"text\":\"冒险\"}",
+  "{\"text\":\"Gamemode:\"}": "{\"text\":\"游戏模式：\"}",
+  "{\"text\":\"Hope you enjoyed! :)\",\"color\":\"green\"}": "{\"text\":\"希望你喜欢！ :)\",\"color\":\"green\"}",
+  "{\"text\":\"Thanks for playing The Snow Globe Parkour\",\"color\":\"green\"}": "{\"text\":\"感谢游玩《雪花球跑酷》\",\"color\":\"green\"}",
+  "{\"text\":\"You Finished!\",\"color\":\"dark_green\"}": "{\"text\":\"你通关了！\",\"color\":\"dark_green\"}",
+  "tpactivator": null
+}
