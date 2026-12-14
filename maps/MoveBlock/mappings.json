@@ -1,0 +1,18 @@
+{
+  "{\"text\":\" \"}": "{\"text\":\" \"}",
+  "{\"bold\":true,\"underlined\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"setblock -976 5 -4 minecraft:redstone_block\"},\"text\":\"START\"}": "{\"bold\":true,\"underlined\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"setblock -976 5 -4 minecraft:redstone_block\"},\"text\":\"开始\"}",
+  "{\"bold\":true,\"italic\":true,\"color\":\"red\",\"text\":\"666_Satanist_666\"}": null,
+  "{\"bold\":true,\"underlined\":true,\"color\":\"dark_green\",\"text\":\"Creator\"}": "{\"bold\":true,\"underlined\":true,\"color\":\"dark_green\",\"text\":\"创作者\"}",
+  "{\"bold\":true,\"underlined\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"say RULES --\\u003e Gamemode 2 \\u003c--- ---\\u003e gold block is a restart level \\u003c--- ---\\u003e To move the blocks go up to him in the middle of the hand \\u003c--- ---\\u003e You need to find ways out of rooms \\u003c--- ---\\u003e Good luck \\u003c---\"},\"text\":\"RULES\"}": "{\"bold\":true,\"underlined\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"say RULES --> Gamemode 2 <--- ---> gold block is a restart level <--- ---> To move the blocks go up to him in the middle of the hand <--- ---> You need to find ways out of rooms <--- ---> Good luck <---\"},\"text\":\"规则\"}",
+  "@": null,
+  "z5": null,
+  "z1": null,
+  "z4": null,
+  "z2": null,
+  "z3": null,
+  "Cosmonaut": null,
+  "govno": null,
+  "LOL": null,
+  "Frick": null,
+  "Try to move the block to the side": "尝试将方块移到一边"
+}
