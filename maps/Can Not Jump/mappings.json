@@ -1,0 +1,14 @@
+{
+  "@": "@",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"Creator:\"}": "{\"text\": \"创建者：\"}",
+  "{\"text\":\"called:\"}": "{\"text\": \"称为：\"}",
+  "{\"text\":\"Card is\"}": "{\"text\":\"???\"}",
+  "{\"text\":\"NoVa_nOvA\"}": "{\"text\":\"NoVa_nOvA\"}",
+  "{\"text\":\"jump.\"}": "{\"text\":\"???\"}",
+  "{\"text\":\"not\"}": "{\"text\": \"不是\"}",
+  "{\"text\":\"Can\"}": "{\"text\": \"能\"}",
+  "{\"text\":\"Rules:\"}": "{\"text\": \"规则：\"}",
+  "{\"text\":\"Don\\u0027t Jump\"}": "{\"text\": \"不要跳\"}",
+  "[\"\",{\"text\":\"Thanks for Playing\",\"color\":\"dark_gray\",\"bold\":true,\"italic\":true}]": "[\"\", {\"text\": \"感谢您的参与\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": true}]"
+}
