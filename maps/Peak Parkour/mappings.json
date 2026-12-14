@@ -1,0 +1,15 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"be.com/c/NovaHS\"}": null,
+  "{\"text\":\"https://www.youtu\"}": null,
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Credits\"}": "{\"text\": \"制作人员\"}",
+  "{\"text\":\"To find my YT\"}": "{\"text\": \"找到我的 YouTube\"}",
+  "{\"text\":\"Ok\"}": "{\"text\": \"好的\"}",
+  "{\"text\":\"Start\"}": "{\"text\": \"开始\"}",
+  "{\"text\":\"Peak Parkour\",\"bold\":true,\"color\":\"dark_blue\"}": "{\"text\": \"巅峰跑酷\", \"bold\": true, \"color\": \"dark_blue\"}",
+  "[{\"text\":\"Creator: ThatOneSlimeGuy\\nYoutube: NovaHS\",\"color\":\"white\"}]": "[{\"text\": \"创建者：ThatOneSlimeGuy\\nYouTube：NovaHS\", \"color\": \"white\"}]",
+  "[{\"text\":\"Ok\",\"color\":\"white\"}]": "[{\"text\": \"好的\", \"color\": \"white\"}]",
+  "{\"text\":\"YAY\"}": "{\"text\": \"耶\"}",
+  "{\"text\":\"COMPLETED\"}": "{\"text\": \"已完成\"}"
+}
