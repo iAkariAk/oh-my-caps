@@ -20,6 +20,7 @@ All you need to do is Sit in a Cube and Do Nothing. Simple and boring, right? Th
 '''
     authors = ["NoahsterNP"]
     source = "https://www.minecraftmaps.com/37912-sit-in-a-cube-and-do-nothing"
+    version = "1.0"
     minecraft_version = "1.13.1"
 
 [ai]
