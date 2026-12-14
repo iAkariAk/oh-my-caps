@@ -1,0 +1,10 @@
+{
+  "{\"text\":\"E$ Trader\",\"color\":\"green\",\"bold\":true}": "{\"text\":\"E$ 商人\",\"color\":\"green\",\"bold\":true}",
+  "{extra:[{with:[{\"\":6},{\"\":-32},{\"\":1},{\"\":0.0f},{\"\":0.0f},{\"\":\"minecraft:overworld\"},{click_event:{action:\"suggest_command\",command:\"/tell red_criperman \"},insertion:\"red_criperman\",text:\"red_criperman\",hover_event:{name:\"red_criperman\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-708186378,1907626480,-1898013589,4656744]}}],translate:\"commands.spawnpoint.success.single\"}],text:\"[21:39:35] \"}": "{extra:[{with:[{\"\":6},{\"\":-32},{\"\":1},{\"\":0.0f},{\"\":0.0f},{\"\":\"minecraft:overworld\"},{click_event:{action:\"suggest_command\",command:\"/tell red_criperman \"},insertion:\"red_criperman\",text:\"red_criperman\",hover_event:{name:\"red_criperman\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;-708186378,1907626480,-1898013589,4656744]}}],translate:\"commands.spawnpoint.success.single\"}],text:\"[21:39:35] \"}",
+  "[\"\",\"\",\"\",\"\"]": "[\"\",\"\",\"\",\"\"]",
+  "[\"beware\",\"\",\"\",\"\"]": "[\"小心\",\"\",\"\",\"\"]",
+  "bu xarita hardcore rejmda extiyot bo'ling va pastni 3% randon lavadan iborat 5ta zumrat qoying iltimos\n \nyaratuchi:\ncriperman737": "本图为硬核模式，请务必小心；底部由 3% 的随机熔岩构成，请在底部放置 5 颗绿宝石。\n \n作者：\ncriperman737",
+  "red_criperman": "red_criperman",
+  "Be careful in hardcore mode on this map and please place 5 emeralds in the bottom, which is made up of 3% random lava.\n\nCreator:\ncriperman737": "在本图的硬核模式中请务必小心；请在底部放置 5 颗绿宝石，底部由 3% 的随机熔岩构成。\n\n作者：\ncriperman737",
+  "[\"extiyot bo'ling\",\"\",\"\",\"\"]": "[\"小心\",\"\",\"\",\"\"]"
+}
