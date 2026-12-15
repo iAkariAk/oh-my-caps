@@ -1,0 +1,10 @@
+{
+  "@": "@",
+  "[\"\",{\"text\":\"Let's\",\"color\":\"green\"},{\"text\":\" Go\",\"color\":\"yellow\"}]": "[\"\", {\"text\": \"走吧\", \"color\": \"green\"}, {\"text\": \"！\", \"color\": \"yellow\"}]",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"Start Game\"}": "{\"text\": \"开始游戏\"}",
+  "[\"\",{\"text\":\"You're \",\"color\":\"green\"},{\"text\":\"Winner!\",\"color\":\"yellow\"}]": "[\"\", {\"text\": \"你\", \"color\": \"green\"}, {\"text\": \"赢了！\", \"color\": \"yellow\"}]",
+  "{\"text\":\"Game\"}": "{\"text\": \"游戏\"}",
+  "{\"text\":\"Restart\"}": "{\"text\": \"重新开始\"}",
+  "{\"text\":\"Congratulions!\",\"color\":\"red\"}": "{\"text\": \"恭喜！\", \"color\": \"red\"}"
+}
