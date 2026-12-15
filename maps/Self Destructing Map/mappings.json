@@ -1,0 +1,20 @@
+{
+  "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\", \"{\\\"text\\\":\\\"\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"Welcome to the\\\"}\",\"{\\\"text\\\":\\\"Self Destructing\\\"}\",\"{\\\"text\\\":\\\"Map! The rules:\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"欢迎来到\\\"}\", \"{\\\"text\\\":\\\"自毁\\\"}\", \"{\\\"text\\\":\\\"地图！规则：\\\"}\", \"{\\\"text\\\":\\\"\\\"}\"]",
+  "{\"text\":\"@\"}": "{\"text\":\"@\"}",
+  "{\"text\":\"1-) The world will be self-destruct if you do anything you shouldn't do. \\n2-) If the world is self-destructed, you need to load a backup or download the map again to try again.\\n3-) The goal is to prevent the map from self-destruct.\\n4-) Play on 1.20.2\",\"color\":\"green\"}": "{\"text\":\"1-) 如果你做了任何不该做的事，世界就会自毁。\\n2-) 如果世界已自毁，你需要加载备份或重新下载地图再试一次。\\n3-) 目标是阻止地图自毁。\\n4-) 请在 1.20.2 版本游玩\",\"color\":\"green\"}",
+  "[{\"text\":\"Self Destruct in: \",\"extra\":[{\"score\":{\"name\":\"minutes\",\"objective\":\"time\"}},{\"text\":\":\"},{\"score\":{\"name\":\"seconds\",\"objective\":\"time\"}}]}]": "[{\"text\":\"自毁倒计时：\",\"extra\":[{\"score\":{\"name\":\"minutes\",\"objective\":\"time\"}},{\"text\":\":\"},{\"score\":{\"name\":\"seconds\",\"objective\":\"time\"}}]}]",
+  "{\"text\":\"Her Zaman Etkin\"}": "{\"text\":\"始终激活\"}",
+  "[{\"text\":\"Self Destruct in: \",\"extra\":[{\"score\":{\"name\":\"minutes\",\"objective\":\"time\"}},{\"text\":\":0\"},{\"score\":{\"name\":\"seconds\",\"objective\":\"time\"}}]}]": "[{\"text\":\"自毁倒计时：\",\"extra\":[{\"score\":{\"name\":\"minutes\",\"objective\":\"time\"}},{\"text\":\":0\"},{\"score\":{\"name\":\"seconds\",\"objective\":\"time\"}}]}]",
+  "[{\"text\":\"Self Destruct in: 1 second\"}]": "[{\"text\":\"自毁倒计时：1 秒\"}]",
+  "[{\"text\":\"Self Destruct in: \",\"extra\":[{\"score\":{\"name\":\"seconds\",\"objective\":\"time\"}},{\"text\":\" seconds\"}]}]": "[{\"text\":\"自毁倒计时：\",\"extra\":[{\"score\":{\"name\":\"seconds\",\"objective\":\"time\"}},{\"text\":\" 秒\"}]}]",
+  "[\"{\\\"text\\\":\\\"The command\\\"}\",\"{\\\"text\\\":\\\"block needs to be\\\"}\",\"{\\\"text\\\":\\\"activated to stop\\\"}\",\"{\\\"text\\\":\\\"self-destruct\\\"}\"]": "[\"{\\\"text\\\":\\\"命令\\\"}\", \"{\\\"text\\\":\\\"方块需要\\\"}\", \"{\\\"text\\\":\\\"激活以停止\\\"}\", \"{\\\"text\\\":\\\"自毁\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"This fall will\\\"}\",\"{\\\"text\\\":\\\"make you take\\\"}\",\"{\\\"text\\\":\\\"9.5 hearths of\\\"}\",\"{\\\"text\\\":\\\"damage\\\"}\"]": "[\"{\\\"text\\\":\\\"这次坠落会\\\"}\", \"{\\\"text\\\":\\\"让你受到\\\"}\", \"{\\\"text\\\":\\\"9.5 颗心的\\\"}\", \"{\\\"text\\\":\\\"伤害\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"Things that\\\"}\",\"{\\\"text\\\":\\\"self-destruct\\\"}\",\"{\\\"text\\\":\\\"the world:\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"会让世界\\\"}\", \"{\\\"text\\\":\\\"自毁的\\\"}\", \"{\\\"text\\\":\\\"事情：\\\"}\", \"{\\\"text\\\":\\\"\\\"}\"]",
+  "{\"text\":\"1-) Timer on the top reaches 0\\n2-) Death \\n3-) Quitting this world \\n4-) Having paper in your inventory \\n5-) Trying to cheat by going to creative or survival or spectator mode\",\"color\":\"green\"}": "{\"text\":\"1-) 顶部计时器归零\\n2-) 死亡\\n3-) 退出这个世界\\n4-) 物品栏中持有纸张\\n5-) 试图通过切换到创造、生存或旁观模式来作弊\",\"color\":\"green\"}",
+  "[\"{\\\"text\\\":\\\"How to troll an\\\"}\",\"{\\\"text\\\":\\\"idiot? Press this\\\"}\",\"{\\\"text\\\":\\\"button to find out\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"如何戏弄\\\"}\", \"{\\\"text\\\":\\\"白痴？按下\\\"}\", \"{\\\"text\\\":\\\"按钮揭晓\\\"}\", \"{\\\"text\\\":\\\"\\\"}\"]",
+  "{\"text\":\"Congratulations!\"}": "{\"text\":\"恭喜！\"}",
+  "{\"text\":\"You disabled self-destruct and finished the map!\",\"color\":\"green\"}": "{\"text\":\"你成功解除了自毁并完成了地图！\",\"color\":\"green\"}",
+  "{\"text\":\"Self Destruct Activated\",\"color\":\"red\"}": "{\"text\":\"自毁已激活\",\"color\":\"red\"}",
+  "{\"text\":\"Load a backup or re-download the map if you want to try again\"}": "{\"text\":\"如果想再试一次，请加载备份或重新下载地图\"}"
+}
