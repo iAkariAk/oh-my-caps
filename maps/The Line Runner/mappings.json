@@ -1,0 +1,8 @@
+{
+  "@": null,
+  "{text:\"You Won!\",color:green}": "{text:\"你赢了！\",color:green}",
+  "{text:\"Play on peaceful - Render distance 12 chunks or more - Have fun!\",color:aqua}": "{text:\"在和平难度下游玩 - 渲染距离调至 12 区块或更高 - 玩得开心！\",color:aqua}",
+  "{text:\"How to play:\",color:gold}": "{text:\"玩法说明：\",color:gold}",
+  "{text:\"Follow the line to the next checkpoint, the clay there will set your spawn.\",color:aqua}": "{text:\"沿着线路前往下一个检查点，那里的粘土会设置你的重生点。\",color:aqua}",
+  "{text:\"Rules:\",color:gold}": "{text:\"规则：\",color:gold}"
+}
