@@ -1,0 +1,19 @@
+{
+  "{\"text\":\"@\"}": "{\"text\":\"@\"}",
+  "{\"extra\":[{\"text\":\" :D\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\" :D\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"last level\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"最后一关\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"remember the\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"记住\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"u should \"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"你应该\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\":)\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\":)\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"the \"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"就是\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"Yep,this is \"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"是的，这\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"|\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"|\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"^\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"^\"}],\"text\":\"\"}",
+  "[\"\",{\"text\":\"Congratulations!\",\"bold\":true,\"color\":\"blue\"}]": "[\"\",{\"text\":\"恭喜！\",\"bold\":true,\"color\":\"blue\"}]",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"chose way\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"选择路线\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"look up\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"向上看\"}],\"text\":\"\"}",
+  "[\"\",{\"text\":\"Welcome to my map! I hope you enjoy!\",\"bold\":true,\"color\":\"blue\"},{\"text\":\"\\n\"}]": "[\"\",{\"text\":\"欢迎来到我的地图！希望你喜欢！\",\"bold\":true,\"color\":\"blue\"},{\"text\":\"\\n\"}]",
+  "{\"extra\":[{\"text\":\"bojovodnoto\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"Map creator:\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"地图作者：\"}],\"text\":\"\"}"
+}
