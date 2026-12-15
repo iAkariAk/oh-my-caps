@@ -1,0 +1,19 @@
+{
+  "@": "@",
+  "{\"text\":\"has won the game!\",\"color\":\"blue\"}": "{\"text\": \"赢得了游戏！\", \"color\": \"blue\"}",
+  "{\"selector\":\"@a[score_win_min=1,score_win=1]\"}": null,
+  "{\"text\":\"Sea lanterns\"}": "{\"text\": \"海晶灯\"}",
+  "{\"text\":\"set a checkpoint\"}": "{\"text\": \"设置检查点\"}",
+  "{\"text\":\"when you ride\"}": "{\"text\": \"当你乘船驶过\"}",
+  "{\"text\":\"over them.\"}": "{\"text\": \"它们上方时。\"}",
+  "start": "start",
+  "{\"text\":\"Stay in your boat!\",\"color\":\"red\"}": "{\"text\": \"留在你的船上！\", \"color\": \"red\"}",
+  "{\"text\":\"Play this map\",\"color\":\"aqua\"}": "{\"text\": \"游玩本地图\", \"color\": \"aqua\"}",
+  "{\"text\":\"in third person mode!\",\"color\":\"aqua\"}": "{\"text\": \"请使用第三人称模式！\", \"color\": \"aqua\"}",
+  "[\"\",{\"text\":\"Click \",\"color\":\"red\"},{\"text\":\"bit.ly/mirotech\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://bit.ly/mirotech\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":{\"text\":\"\",\"extra\":[{\"text\":\";)\"}]}}},{\"text\":\" to go to MiroTech Software's YouTube page\",\"color\":\"red\",\"underlined\":false}]": "[\"\", {\"text\": \"点击 \", \"color\": \"red\"}, {\"text\": \"bit.ly/mirotech\", \"color\": \"dark_red\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"http://bit.ly/mirotech\"}, \"hoverEvent\": {\"action\": \"show_text\", \"value\": {\"text\": \"\", \"extra\": [{\"text\": \";)\"}]}}}, {\"text\": \" 前往 MiroTech Software 的 YouTube 页面\", \"color\": \"red\", \"underlined\": false}]",
+  "[{\"text\":\"Welcome to \",\"color\":\"white\"},{\"text\":\"Iceboat\",\"color\":\"aqua\",\"bold\":true}]": "[{\"text\": \"欢迎来到\", \"color\": \"white\"}, {\"text\": \"冰船\", \"color\": \"aqua\", \"bold\": true}]",
+  "{\"strikethrough\":true,\"color\":\"dark_blue\",\"text\":\"\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\"}": "{\"strikethrough\": true, \"color\": \"dark_blue\", \"text\": \"===============\"}",
+  "{\"bold\":true,\"color\":\"red\",\"text\":\"Map made by\"}": "{\"bold\": true, \"color\": \"red\", \"text\": \"地图制作者\"}",
+  "{\"bold\":true,\"color\":\"dark_red\",\"text\":\"MiroTech\"}": "{\"bold\": true, \"color\": \"dark_red\", \"text\": \"MiroTech\"}",
+  "[{\"text\":\"Map created by \",\"color\":\"red\"},{\"text\":\"MiroTech Software\",\"color\":\"dark_red\"}]": "[{\"text\": \"地图制作者：\", \"color\": \"red\"}, {\"text\": \"MiroTech Software\", \"color\": \"dark_red\"}]"
+}
