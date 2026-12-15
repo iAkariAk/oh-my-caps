@@ -1,0 +1,22 @@
+{
+  "@": "@",
+  "Congrats!!!": "恭喜！！！",
+  "{\"text\":\"\"}": "{\"text\": \"\"}",
+  "{\"text\":\"Bye\"}": "{\"text\": \"再见\"}",
+  "{\"text\":\"Hi\"}": "{\"text\": \"你好\"}",
+  "{\"text\":\"It\\u0027s my bones\"}": "{\"text\": \"这是我的骨头\"}",
+  "{\"bold\":true,\"color\":\"gold\",\"text\":\"tested.\"}": "{\"bold\": true, \"color\": \"gold\", \"text\": \"已测试。\"}",
+  "{\"bold\":true,\"color\":\"gold\",\"text\":\"All jumps\"}": "{\"bold\": true, \"color\": \"gold\", \"text\": \"所有跳跃\"}",
+  "null": "null",
+  "{\"bold\":true,\"color\":\"green\",\"text\":\"YONGA\"}": "{\"bold\":true,\"color\":\"green\",\"text\":\"YONGA\"}",
+  "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"Map author:\"}": "{\"bold\": true, \"color\": \"dark_green\", \"text\": \"地图作者：\"}",
+  "{\"bold\":true,\"text\":\"\\u003d)\"}": "{\"bold\": true, \"text\": \"=)\"}",
+  "{\"bold\":true,\"text\":\"on that sign\"}": "{\"bold\":true,\"text\":\"在那个告示牌上\"}",
+  "{\"bold\":true,\"text\":\"what to write\"}": "{\"bold\": true, \"text\": \"写什么\"}",
+  "{\"bold\":true,\"text\":\"I don\\u0027t know\"}": "{\"bold\": true, \"text\": \"我不知道\"}",
+  "{\"color\":\"dark_blue\",\"text\":\"Click, please\"}": "{\"color\": \"dark_blue\", \"text\": \"请点击\"}",
+  "{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"tellraw @a [\\\"\\\",{\\\"text\\\":\\\"Welcome to the map \\\\\\\"Chunks Jumper\\\\\\\". Your task - move by parkour from one chunk to another. There are 10 different levels-chunks.\\\",\\\"color\\\":\\\"dark_green\\\"},{\\\"text\\\":\\\"\\\\n\\\\n\\\"},{\\\"text\\\":\\\"Rules:\\\",\\\"underlined\\\":true,\\\"color\\\":\\\"dark_red\\\"},{\\\"text\\\":\\\"\\\\n\\\"},{\\\"text\\\":\\\"- Play in /gamemode 2\\\\n- Don\\u0027t use /spawnpoint. But if you\\u0027re stuck, you can\\\\n- Don\\u0027t use /gamemode 1\\\\n- Don\\u0027t rage\\\",\\\"color\\\":\\\"dark_red\\\"}]\"},\"text\":\"\"}": "{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"tellraw @a [\\\"\\\",{\\\"text\\\":\\\"欢迎来到地图 \\\\\\\"Chunks Jumper\\\\\\\"。你的任务——通过跑酷从一个区块移动到另一个区块。共有 10 个不同的关卡区块。\\\",\\\"color\\\":\\\"dark_green\\\"},{\\\"text\\\":\\\"\\\\n\\\\n\\\"},{\\\"text\\\":\\\"规则：\\\",\\\"underlined\\\":true,\\\"color\\\":\\\"dark_red\\\"},{\\\"text\\\":\\\"\\\\n\\\"},{\\\"text\\\":\\\"- 请在 /gamemode 2 下游玩\\\\n- 不要使用 /spawnpoint。但如果卡住了，可以用\\\\n- 不要使用 /gamemode 1\\\\n- 不要发怒\\\",\\\"color\\\":\\\"dark_red\\\"}]\"},\"text\":\"\"}",
+  "{\"text\":\"Fly stright\"}": "{\"text\":\"笔直飞行\"}",
+  "{\"text\":\"secret :D\"}": "{\"text\":\"秘密 :D\"}",
+  "{\"text\":\"You found a\"}": "{\"text\": \"你找到了一个\"}"
+}
