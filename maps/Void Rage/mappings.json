@@ -1,0 +1,21 @@
+{
+  "@": "@",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"Harry's Cloak\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"哈里的斗篷\", \"italic\": true, \"color\": \"none\"}]",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"Lefties\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"左撇子\", \"italic\": true, \"color\": \"none\"}]",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"Righties\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"右撇子\", \"italic\": true, \"color\": \"none\"}]",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"Better Call The Ghostbusters\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"快叫捉鬼敢死队\", \"italic\": true, \"color\": \"none\"}]",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"Four Corners\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"四面八方\", \"italic\": true, \"color\": \"none\"}]",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"(most of the time)\"}": "{\"text\": \"（大多数时候）\"}",
+  "{\"text\":\"Sign \\u003d Block\"}": "{\"text\": \"告示牌 = 方块\"}",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"Off The Beaten Path\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"不走寻常路\", \"italic\": true, \"color\": \"none\"}]",
+  "{\"text\":\"\\\\/\"}": "{\"text\":\"\\\\/\"}",
+  "{\"text\":\"Now blow it up!\"}": "{\"text\": \"现在把它炸掉！\"}",
+  "{\"text\":\"Congratulations!\"}": "{\"text\": \"恭喜！\"}",
+  "{\"text\":\"checkpoint there..\"}": "{\"text\": \"那里的检查点..\"}",
+  "{\"text\":\"I hope you set a\"}": "{\"text\": \"我希望你设了\"}",
+  "{\"text\":\"Use your head!\"}": "{\"text\": \"动动脑子！\"}",
+  "{\"text\":\"by TR Creations\"}": "{\"text\": \"由 TR Creations 制作\"}",
+  "{\"text\":\"Void Rage\"}": "{\"text\": \"虚空之怒\"}",
+  "[\"\",{\"text\":\"ACHIEVEMENT - \",\"color\":\"gold\"},{\"text\":\"The Useless Achievement\",\"italic\":true,\"color\":\"none\"}]": "[\"\", {\"text\": \"成就 - \", \"color\": \"gold\"}, {\"text\": \"无用的成就\", \"italic\": true, \"color\": \"none\"}]"
+}
