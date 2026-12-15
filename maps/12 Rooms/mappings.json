@@ -1,0 +1,13 @@
+{
+  "@": "@",
+  "[\"\",{\"text\":\"by \",\"italic\":true},{\"text\":\"potentate\",\"bold\":true,\"italic\":true,\"color\":\"dark_aqua\"}]": "[\"\", {\"text\": \"作者：\", \"italic\": true}, {\"text\": \"potentate\", \"bold\": true, \"italic\": true, \"color\": \"dark_aqua\"}]",
+  "[\"\",{\"text\":\"a_sd\",\"bold\":true,\"obfuscated\":true,\"color\":\"gold\"},{\"text\":\" 12\",\"bold\":true,\"color\":\"dark_purple\"},{\"text\":\" Rooms \",\"bold\":true,\"color\":\"dark_red\"},{\"text\":\"a_sd\",\"bold\":true,\"obfuscated\":true,\"color\":\"gold\"}]": "[\"\", {\"text\": \"a_sd\", \"bold\": true, \"obfuscated\": true, \"color\": \"gold\"}, {\"text\": \" 12\", \"bold\": true, \"color\": \"dark_purple\"}, {\"text\": \"个房间 \", \"bold\": true, \"color\": \"dark_red\"}, {\"text\": \"a_sd\", \"bold\": true, \"obfuscated\": true, \"color\": \"gold\"}]",
+  "stop looking in chests": "别再看箱子了",
+  "srsly stop it": "真的别翻了",
+  "ok fine...": "好吧……",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"potentate\"}": "{\"text\":\"potentate\"}",
+  "{\"text\":\"map made by\"}": "{\"text\":\"地图作者\"}",
+  "Shinned": "Shinned",
+  "Cow": "Cow"
+}
