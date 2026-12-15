@@ -1,0 +1,19 @@
+{
+  "{\"text\":\"@\"}": "{\"text\":\"@\"}",
+  "{\"color\":\"dark_purple\",\"text\":\"Purple is completed\"}": "{\"color\":\"dark_purple\",\"text\":\"紫色已完成\"}",
+  "{\"color\":\"red\",\"text\":\"Red is completed\"}": "{\"color\":\"red\",\"text\":\"红色已完成\"}",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"Royugen\"}": "{\"text\":\"Royugen\"}",
+  "{\"text\":\"Made by\"}": "{\"text\":\"作者：\"}",
+  "{\"text\":\"Made by Royugen\",\"color\":\"red\"}": "{\"text\":\"由 Royugen 制作\",\"color\":\"red\"}",
+  "{\"text\":\"Congratulations\",\"color\":\"white\"}": "{\"text\":\"恭喜你\",\"color\":\"white\"}",
+  "{\"text\":\"You Finished the Map!\",\"color\":\"gold\"}": "{\"text\":\"你完成了地图！\",\"color\":\"gold\"}",
+  "{\"color\":\"blue\",\"text\":\"Blue is completed\"}": "{\"color\":\"blue\",\"text\":\"蓝色已完成\"}",
+  "{\"color\":\"light_purple\",\"text\":\"Pink is completed\"}": "{\"color\":\"light_purple\",\"text\":\"粉色已完成\"}",
+  "Royugen": "Royugen",
+  "[\"\",{\"text\":\"Perfect Parkour\",\"color\":\"gold\"},{\"text\":\"\\nMade by Royugen\",\"color\":\"red\"},{\"text\":\"\\n\\nJust a simple parkour map\",\"color\":\"light_purple\"},{\"text\":\"\\nStep on the special blocks\",\"color\":\"yellow\"},{\"text\":\"\\nTo see special effects\",\"color\":\"green\"},{\"text\":\"\\nAnd complete all colours!\",\"color\":\"aqua\"}]": "[\"\",{\"text\":\"完美跑酷\",\"color\":\"gold\"},{\"text\":\"\\n由 Royugen 制作\",\"color\":\"red\"},{\"text\":\"\\n\\n只是一张简单的跑酷地图\",\"color\":\"light_purple\"},{\"text\":\"\\n踩上特殊的方块\",\"color\":\"yellow\"},{\"text\":\"\\n即可看到特殊效果\",\"color\":\"green\"},{\"text\":\"\\n并集齐所有颜色！\",\"color\":\"aqua\"}]",
+  "{\"color\":\"gold\",\"text\":\"Orange is completed\"}": "{\"color\":\"gold\",\"text\":\"橙色已完成\"}",
+  "{\"color\":\"yellow\",\"text\":\"Yellow is completed\"}": "{\"color\":\"yellow\",\"text\":\"黄色已完成\"}",
+  "{\"color\":\"gray\",\"text\":\"Gray is completed\"}": "{\"color\":\"gray\",\"text\":\"灰色已完成\"}",
+  "{\"color\":\"green\",\"text\":\"Green is completed\"}": "{\"color\":\"green\",\"text\":\"绿色已完成\"}"
+}
