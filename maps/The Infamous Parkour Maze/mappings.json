@@ -1,0 +1,17 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Spawnpoint\"}": "{\"text\":\"出生点\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Checkpoint\"}": "{\"text\":\"检查点\"}",
+  "{\"text\":\"HEHE\"}": "{\"text\":\"嘿嘿\"}",
+  "{\"text\":\";D\"}": null,
+  "{\"text\":\"jump in\"}": "{\"text\":\"跳进去\"}",
+  "{\"text\":\":P\"}": null,
+  "{\"text\":\"Good Luck\"}": "{\"text\":\"祝你好运\"}",
+  "{\"text\":\"The Maze\"}": "{\"text\":\"迷宫\"}",
+  "{\"text\":\"Press to Enter\"}": "{\"text\":\"按下进入\"}",
+  "Welcome, @a, to the Infamous Parkour Maze! If you're dull or have shaky eyesight, this map is a maze entirely made up of parkour based paths. If you haven't already please make sure your render distance is set to 8 or above, and once you are ready, you may press the button to enter the maze. Please note, there is no turning back.": "欢迎 @a 来到臭名昭著的跑酷迷宫！如果你反应迟钝或眼神不好，这张地图是一座完全由跑酷路径组成的迷宫。如果尚未设置，请确保将渲染距离调到 8 或以上；准备好后，按下按钮即可进入迷宫。请注意，一旦进入便没有回头路。",
+  "[\"{\\\"text\\\":\\\"Rules and Suggestions\\\\n\\\\nPlay In:\\\\n\\\\n• Minecraft 1.13 +\\\\n\\\\n• Adventure Mode\\\\n\\\\n• Difficulty: Peaceful\\\\n\\\\nMake sure command blocks are on, and your render distance is greater than 8.\\\"}\",\"{\\\"text\\\":\\\"\\\\nCreated By:\\\\n\\\\n       •  Vitusaa  •\\\\n\\\\n\\\"}\"]": "[\"{\\\"text\\\":\\\"规则与建议\\\\n\\\\n游玩环境：\\\\n\\\\n• Minecraft 1.13 +\\\\n\\\\n• 冒险模式\\\\n\\\\n• 难度：和平\\\\n\\\\n请确保命令方块已开启，并且渲染距离大于 8。\\\"}\",\"{\\\"text\\\":\\\"\\\\n创建者：\\\\n\\\\n       •  Vitusaa  •\\\\n\\\\n\\\"}\"]",
+  "Vitusaa": null,
+  "Rules/Settings": "规则/设置"
+}
