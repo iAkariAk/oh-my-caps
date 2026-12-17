@@ -1,0 +1,16 @@
+{
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"Disclaimer\"}": "{\"text\":\"免责声明\"}",
+  "{\"text\":\"@\"}": "{\"text\":\"@\"}",
+  "{\"text\":\"Disclaimer: This map is NOT easy! It was created for pros who complete other hard parkour maps super easily. Do not get mad at me if you are stuck or can't complete the map.\",\"color\":\"red\",\"bold\":\"true\"}": "{\"text\":\"免责声明：这张地图可不容易！它是为那些能轻松通关其他高难度跑酷地图的高手打造的。如果你卡关了或无法通关，请别生我的气。\",\"color\":\"red\",\"bold\":\"true\"}",
+  "{\"text\":\"For PrestonPlayz\"}": "{\"text\":\"献给普雷斯顿Playz\"}",
+  "{\"text\":\"Wait! Preston is playing my map?!? Thank you! Btw this map is so difficult even you will not complete it without cheating. Imagine every hard parkour you've ever done combined with no checkpoints. That is this.\",\"color\":\"red\"}": "{\"text\":\"等等！普雷斯顿在玩我的地图？！？谢谢你！顺便说一句，这张地图难到连你不作弊都通不了关。想象一下，把你玩过的所有高难度跑酷合在一起，还没有检查点——这就是这张地图。\",\"color\":\"red\"}",
+  "{\"text\":\"checkpoint.\"}": "{\"text\":\"检查点。\"}",
+  "{\"text\":\"This is NOT a\"}": "{\"text\":\"这不是一个\"}",
+  "{\"text\":\"No using /gamemode creative. No using /spawnpoint. No using /fill, /setblock, or /tp.\",\"color\":\"blue\"}": "{\"text\":\"禁止使用 /gamemode creative。禁止使用 /spawnpoint。禁止使用 /fill、/setblock 或 /tp。\",\"color\":\"blue\"}",
+  "{\"text\":\"Rules\"}": "{\"text\":\"规则\"}",
+  "{\"text\":\"No\"}": "{\"text\":\"否\"}",
+  "{\"text\":\"Yes\"}": "{\"text\":\"是\"}",
+  "{\"text\":\"If you did not: 1. Cheat, then... CONGRATS!!! You just beat the world's hardest parkour map! If you haven't already, go to minecraftmaps.com and look for my world's hardest puzzle map.\",\"color\":\"red\"}": "{\"text\":\"如果你没有：1. 作弊，那么……恭喜！！！你刚刚通关了世界上最难的跑酷地图！如果你还没去过，快去 minecraftmaps.com 找找我做的世界上最难的解谜地图吧。\",\"color\":\"red\"}",
+  "{\"text\":\"Ah, Preston! So you beat it after all! Good job! Thank's for playing and check out my world's hardest puzzle map if you have not yet done so.\",\"color\":\"red\"}": "{\"text\":\"啊，普雷斯顿！你终究还是通关了！干得好！感谢游玩，如果还没看过，也请去看看我做的世界上最难的解谜地图吧。\",\"color\":\"red\"}"
+}
