@@ -1,0 +1,14 @@
+{
+  "@": "@",
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"by ShinyZ\"}": "{\"text\":\"作者：ShinyZ\"}",
+  "{\"text\":\"Map Made\"}": "{\"text\":\"地图制作\"}",
+  "Start": "开始",
+  "{\"text\":\"Find a button\"}": "{\"text\":\"找到一个按钮\"}",
+  "{\"text\":\":\\u003e\"}": "{\"text\":\":>\"}",
+  "{\"text\":\"here.\"}": "{\"text\":\"这里。\"}",
+  "{\"text\":\"Nothing to see\"}": "{\"text\":\"这里没什么可看的\"}",
+  "{\"text\":\"Congratulations!\",\"bold\":true,\"italic\":true,\"color\":\"yellow\"}": "{\"text\":\"恭喜！\",\"bold\":true,\"italic\":true,\"color\":\"yellow\"}",
+  "{\"text\":\"You Beat the map.\",\"bold\":true,\"color\":\"gold\"}": "{\"text\":\"你通关了这张地图。\",\"bold\":true,\"color\":\"gold\"}",
+  "[\"\",{\"text\":\"Thanks\",\"bold\":true,\"italic\":true,\"color\":\"dark_red\"},{\"text\":\" for\",\"bold\":true,\"italic\":true,\"color\":\"gold\"},{\"text\":\" playing\",\"bold\":true,\"italic\":true,\"color\":\"yellow\"},{\"text\":\" and\",\"bold\":true,\"italic\":true,\"color\":\"green\"},{\"text\":\" i\",\"bold\":true,\"italic\":true,\"color\":\"dark_green\"},{\"text\":\" hope\",\"bold\":true,\"italic\":true,\"color\":\"dark_aqua\"},{\"text\":\" you\",\"bold\":true,\"italic\":true,\"color\":\"aqua\"},{\"text\":\" enjoyed!\",\"bold\":true,\"italic\":true,\"color\":\"dark_purple\"}]": "[\"\",{\"text\":\"感谢\",\"bold\":true,\"italic\":true,\"color\":\"dark_red\"},{\"text\":\"你\",\"bold\":true,\"italic\":true,\"color\":\"gold\"},{\"text\":\"游玩\",\"bold\":true,\"italic\":true,\"color\":\"yellow\"},{\"text\":\"，\",\"bold\":true,\"italic\":true,\"color\":\"green\"},{\"text\":\"我\",\"bold\":true,\"italic\":true,\"color\":\"dark_green\"},{\"text\":\"希望\",\"bold\":true,\"italic\":true,\"color\":\"dark_aqua\"},{\"text\":\"你\",\"bold\":true,\"italic\":true,\"color\":\"aqua\"},{\"text\":\"玩得开心！\",\"bold\":true,\"italic\":true,\"color\":\"dark_purple\"}]"
+}
