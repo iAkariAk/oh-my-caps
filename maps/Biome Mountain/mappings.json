@@ -1,0 +1,14 @@
+{
+  "§e§lMap Made By": "§e§l地图作者",
+  "{color:\"gold\",text:\"Cookie_O3O\",bold:1b}": null,
+  "§e§lStart Parkour": "§e§l开始跑酷",
+  "@": null,
+  "\"1b\"": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "{\"text\":\"Checkpoint Set!\",\"color\":\"gold\"}": "{\"text\":\"检查点已设置！\",\"color\":\"gold\"}",
+  "{\"text\":\"Time Paused!\",\"color\":\"gold\"}": "{\"text\":\"计时已暂停！\",\"color\":\"gold\"}",
+  "[{\"text\":\"You had finished Parkour in \",\"bold\":false,\"color\":\"green\"},{\"score\":{\"name\":\"@s\",\"objective\":\"timer_min\"},\"color\":\"gold\",\"bold\":true},{\"text\":\" min and \",\"bold\":false,\"color\":\"green\"},{\"score\":{\"name\":\"@s\",\"objective\":\"timer_sec\"},\"color\":\"gold\",\"bold\":true},{\"text\":\" seconds!\",\"color\":\"green\",\"bold\":false}]": "[{\"text\":\"你已完成跑酷，用时 \",\"bold\":false,\"color\":\"green\"},{\"score\":{\"name\":\"@s\",\"objective\":\"timer_min\"},\"color\":\"gold\",\"bold\":true},{\"text\":\" 分钟 \",\"bold\":false,\"color\":\"green\"},{\"score\":{\"name\":\"@s\",\"objective\":\"timer_sec\"},\"color\":\"gold\",\"bold\":true},{\"text\":\" 秒！\",\"color\":\"green\",\"bold\":false}]",
+  "{\"text\":\"Time started!\",\"color\":\"gold\"}": "{\"text\":\"计时开始！\",\"color\":\"gold\"}",
+  "[{\"text\":\"Back to Checkpoint\",\"bold\":true,\"italic\":false,\"color\":\"red\"}]": "[{\"text\":\"返回检查点\",\"bold\":true,\"italic\":false,\"color\":\"red\"}]",
+  "[{\"text\":\"Reset Game\",\"bold\":true,\"italic\":false,\"color\":\"green\"}]": "[{\"text\":\"重置游戏\",\"bold\":true,\"italic\":false,\"color\":\"green\"}]"
+}
