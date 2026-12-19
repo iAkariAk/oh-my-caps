@@ -1,0 +1,17 @@
+{
+  "@": null,
+  "{text:\"Thank you for playing\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"感谢游玩\",color:green,extra:[{text:\" \",color:green}]}",
+  "{text:\"and Varaft\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"以及瓦拉夫特\",color:green,extra:[{text:\" \",color:green}]}",
+  "{text:\"Map by:Adjack123\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"地图作者：Adjack123\",color:green,extra:[{text:\" \",color:green}]}",
+  "{text:\"Parkour Map\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"跑酷地图\",color:green,extra:[{text:\" \",color:green}]}",
+  "{text:\"Correct\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"正确\",color:green,extra:[{text:\" \",color:green}]}",
+  "{text:\"Find the diamond\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"寻找钻石\",color:green,extra:[{text:\" \",color:green}]}",
+  "\"\"": null,
+  "\"No cheat\"": "\"禁止作弊\"",
+  "\"Start\"": "\"开始\"",
+  "{text:\"Welcome to Parkour Map\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"欢迎来到跑酷地图\",color:green,extra:[{text:\" \",color:green}]}",
+  "\"gamemode 0\"": "\"游玩本图\"",
+  "\"play in \"": "\"请以生存模式\"",
+  "{text:\"and varaft\",color:green,extra:[{text:\" \",color:green}]}": "{text:\"以及瓦拉夫特\",color:green,extra:[{text:\" \",color:green}]}",
+  "\"Author:\"": "\"作者：\""
+}
