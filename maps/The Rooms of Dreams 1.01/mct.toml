@@ -1,0 +1,58 @@
+name = "The Rooms of Dreams 1.01"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Rooms of Dreams 1.01"
+    description = '''
+Embark on a mind-bending adventure through five enthralling levels in this Minecraft Escape Room Map! Immerse yourself in the enigmatic challenges that await in the Room of Dreams. From the serenity of a bedroom to the ancient mysteries of the Stronghold, the enchanted Woodland, and the infernal Nether, each level presents a unique set of riddles and conundrums to put your wit to the test. Level 1: Bedroom Escape As you step into the Room of Dreams, you find yourself surrounded by a tranquil atmosphere. Your task is to meticulously search for six different wooden pieces, each cleverly hidden amidst the room's furnishings. But beware, these wooden pieces alone will not be enough to unlock the next level; you must also locate four hidden levers that will pave the way forward. Will you have the keen eye needed to escape this seemingly peaceful but intricately designed room? Level 2: Stronghold Enigma Prepare to journey into the depths of an ancient Stronghold, where untold secrets lie in wait. This level presents an even greater challenge as you must now decipher not only ancient symbols and mechanisms but also confront formidable guardians. Your team's combined intelligence will be the key to unlocking the hidden truths that the Stronghold conceals. Level 3: Woodland Quest Welcome to the bewitching Woodland, where illusions and enchantments abound. In this level, your keen sense of observation will be put to the test once more. Scattered throughout the woodland glade are six distinct pieces of wood, each representing a unique type of tree. To advance, you must collect all six pieces and combine them in the correct order to reveal the path forward. Alongside this, you must seek out four elusive levers concealed amidst the natural beauty. Only by understanding the harmony of the forest can you hope to unravel its mysteries. Level 4: Journey to the Nether Prepare for a fiery ordeal as you find yourself in the treacherous Nether's realm. Amidst the intense heat and hostile environment, you are tasked with locating all the valuable mineral blocks: iron, gold, diamond, emerald, and netherite. Each block will be hidden in cunningly disguised caches, adding a layer of challenge to your quest. Utilize your ingenuity and tenacity to gather the precious resources needed to break free from this infernal landscape. Level 5: Descend to the Mineshaft The final level delves deep into the darkness of a foreboding Mineshaft. With adrenaline pumping, you must navigate through narrow tunnels and abandoned shafts, searching for hidden clues that lead to the grand finale. This ultimate trial will test your ability to solve intricate puzzles under pressure. Can you muster the courage to face the Mineshaft's chilling secrets and secure your escape from the depths below? Easter Eggs and Surprises As you progress through each level, keep your senses sharp to discover delightful Easter eggs hidden throughout the map. These bonuses might hold the key to solving more complex puzzles or uncovering secret passages that could aid your journey. Be prepared for the unexpected, as not everything is as straightforward as it seems in the Room of Dreams. Future Updates: The Mysteries Await! The adventure does not end with the fifth level! We are thrilled to announce that the Room of Dreams Escape Room Map is an ongoing project, and our creative team is already hard at work on the highly-anticipated sixth level. Prepare yourself for a brand-new challenge set in a thrilling Center Commercial, where cunning merchants and curious mysteries await your exploration. Stay tuned for future updates as we continue to expand the boundaries of this captivating escape room experience. Conclusion Are you ready to unleash your puzzle-solving prowess in this exhilarating Minecraft Escape Room Map? Each level has been meticulously crafted to challenge and captivate players, providing an unforgettable experience for both puzzle enthusiasts and Minecraft adventurers. Gather your friends, pool your collective brainpower, and embark on this epic quest today! Download the Room of Dreams Escape Room Map now and immerse yourself in an unparalleled adventure filled with mystery, excitement, and mind-bending puzzles! Only the most resilient and astute players will emerge victorious, claiming the coveted title of Minecraft Escape Master. The Rooms of Dreams awaits your arrival, and even more surprises await on the horizon! Now in 1.0.1 we have done more bug fixes and the map is now a little easier but more long to complish, good luck and have fun!
+'''
+    authors = ["MrMelon"]
+    source = "https://mapcraft.me/escape-maps/the-rooms-of-dreams-1-01"
+    version = "1.01"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
