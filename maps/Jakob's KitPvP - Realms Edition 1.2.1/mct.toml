@@ -1,0 +1,57 @@
+name = "Jakob's KitPvP - Realms Edition 1.2.1"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Jakob's KitPvP - Realms Edition 1.2.1"
+    description = '''
+This map was released on Realms for Minecraft: Java Edition on the 27th of January, 2023. KitPvP is a classic genre of PvP in which you select a set of items from a pre-determined set of loadouts ("kits") and use these items to battle your friends in the arena! With more than 30 kits to choose from, this map is a great way to have fun fighting your friends! Image Gallery: https://imgur.com/a/ThfNqeV Features: - 32 unique kits - Detailed descriptions of every kit - Market feature that allows you to unlock kits after making kills - Tracking and easy view of personal statistics - An easy-to-follow, interactive tutorial to get you started - Killstreak tracking - Several custom abilities - Eight cosmetic ranks unlocked through kills - Custom terrain, buildings and trees - A lovely Main Lobby, a grand Kit Selection Area and a beautiful Market - No pay-to-win - everything is unlocked through gameplay - The ability for server operators to unlock everything for everyone - see the lectern in the Main Lobby - Definitely no easter eggs Rules & Recommendations: A good PvP experience means different things to different people. For this reason, feel free to adapt these rules to your personal preferences. That being said, though, if you run any commands or similar, the map is at risk of breaking. No guarantees. - Do not use any hacked clients. - Do not abuse any bugs. - Do not log out in combat. - Do not run any commands. - Feel free to team and camp. Recommended settings: The following settings will make the most out of the map: - Minecraft version: 1.19.3 - Player count: 2+ (you can't play PvP alone) - Render distance: 8-20 (the higher the better, especially for ranged classes, but anything is technically possible) - Smooth lighting: Maximum - Brightness: Bright Credits: If you make a YouTube video or similar from this map, leaving a link to this page and crediting appropriately in the video is greatly appreciated. DO NOT pretend like this map was your own work. Main credits: - Map creator: Jakobrigtrup . This includes terrain, buildings and commands. - Playtesting: The Elkia Community - In the making of the map, Jakobrigtrup used WorldPainter brushes published on PlanetMinecraft by TylerTimoJ . Please see the credits book in the main lobby for additional credits (external programs and online generators). A Final Comment: Thank you for reading through the description of the overhauled version of this map. Jakob's KitPvP is the first map I've ever published, and I'm over the moon about how many people have downloaded and played it. It's been a couple of years since the first installment, but I've always wanted to give it an overhaul - and here it is. I've changed some of the things that I and others weren't so fond of, and I've added a tonne of new features in addition to updating the map to Minecraft version 1.19.3. Please let me know in the comments or on Reddit (see link above) if you have any feedback or if you've found an unexpected bug! It's greatly appreciated, and I'll do my very best to fix any issues! Other than that, there's only one thing left to say: Whether you've just stumbled upon this map for the first time, or you've played the original version, I sincerely hope you'll enjoy it! Have fun, and best of luck in the arena!
+'''
+    authors = ["Jakobrigtrup"]
+    source = "https://mapcraft.me/pvp-maps/jakob-s-kitpvp-realms-edition-1-2-1"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
