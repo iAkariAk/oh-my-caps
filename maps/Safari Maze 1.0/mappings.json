@@ -1,0 +1,19 @@
+{
+  "{\"bold\":true,\"color\":\"gray\",\"text\":\"Safari Maze - DasCraft Album\"}": "{\"bold\":true,\"color\":\"gray\",\"text\":\"野生动物园迷宫 - DasCraft 专辑\"}",
+  "{\"text\":\"DasCraft Boots\"}": "{\"text\":\"DasCraft 靴子\"}",
+  "{\"text\":\"DasCraft Pants\"}": "{\"text\":\"DasCraft 裤子\"}",
+  "{\"text\":\"DasCraft Tunic\"}": "{\"text\":\"DasCraft 上衣\"}",
+  "{\"text\":\"DasCraft Cap\"}": "{\"text\":\"DasCraft 帽子\"}",
+  "{\"text\":\"Hook\"}": "{\"text\":\"胡克\"}",
+  "{\"text\":\"LEVER\"}": "{\"text\":\"拉杆\"}",
+  "{\"bold\":true,\"color\":\"dark_gray\",\"text\":\"Thanks for playing\"}": "{\"bold\":true,\"color\":\"dark_gray\",\"text\":\"感谢游玩\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Game Rules\\n-------------\\n\\n\\u25b6 Only for Adventure Mode\\n\\u25b6 Both for Single-Payer and\\nMultiplayer\\n\\u25b6 Do not cheat ;)\",\"bold\":true,\"color\":\"dark_blue\"}": "{\"text\":\"游戏规则\\n-------------\\n\\n▶ 仅限冒险模式\\n▶ 单人游戏与\\n多人游戏均可\\n▶ 请勿作弊 ;)\",\"bold\":true,\"color\":\"dark_blue\"}",
+  "{\"text\":\"Gameplay\\n-------------\\n\\n\\u25ba \\u200bSafari Maze is a Maze/Puzzle map.\\nYou spawn in your house, which contains\\nyour bedroom, your kitchen/dinning room\\nand the puzzle room. The puzzle room is\\nthe main room of the house where you have\\nto complete the puzzle, you need 5 LEVERS\\nto complete the puzzle. The labyrinth has\\n4 destinations and many deadlocks. LEVERS\\ncan be found: In your House (1), In the Well\\n(1), In the Horse Stable (1), In the Windmill (1),\\nIn the Farm(1)\",\"bold\":true,\"color\":\"dark_blue\"}": "{\"text\":\"玩法说明\\n-------------\\n\\n► ​野生动物园迷宫是一张迷宫/解谜地图。\\n你出生在自己的房子里，屋内有\\n卧室、厨房/餐厅和解谜室。解谜室是\\n房子的主房间，你需要在里面完成谜题，\\n集齐 5 个拉杆才能解开谜题。\\n迷宫有 4 个目的地和许多死胡同。\\n拉杆可以在以下位置找到：\\n房屋 (1)、水井 (1)、马厩 (1)、\\n风车 (1)、农场 (1)\",\"bold\":true,\"color\":\"dark_blue\"}",
+  "[\"\",{\"text\":\"!\",\"bold\":true,\"italic\":true,\"obfuscated\":true,\"color\":\"blue\"},{\"text\":\" Starting... Good Luck! \",\"bold\":true,\"italic\":true,\"color\":\"blue\"},{\"text\":\"!\",\"bold\":true,\"italic\":true,\"obfuscated\":true,\"color\":\"blue\"}]": "[\"\",{\"text\":\"!\",\"bold\":true,\"italic\":true,\"obfuscated\":true,\"color\":\"blue\"},{\"text\":\" 开始……祝你好运！ \",\"bold\":true,\"italic\":true,\"color\":\"blue\"},{\"text\":\"!\",\"bold\":true,\"italic\":true,\"obfuscated\":true,\"color\":\"blue\"}]",
+  "['[\"\",{\"text\":\"LEVERS Locations\",\"bold\":true,\"italic\":true,\"color\":\"gold\"},{\"text\":\"\\\\n-----------------\",\"color\":\"gold\",\"bold\":true},{\"text\":\"\\\\n\\\\n\",\"color\":\"reset\"},{\"text\":\"\\\\u25b6 House (1)\\\\n\\\\u25b6 Well (1)\\\\n\\\\u25b6 Farm (1)\\\\n\\\\u25b6 Horse Stable (1)\\\\n\\\\u25b6 Windmill (1)\\\\n---------------------\",\"bold\":true,\"color\":\"gold\"},{\"text\":\"\\\\n \",\"color\":\"reset\"}]']": "['[\"\",{\"text\":\"拉杆位置\",\"bold\":true,\"italic\":true,\"color\":\"gold\"},{\"text\":\"\\\\n-----------------\",\"color\":\"gold\",\"bold\":true},{\"text\":\"\\\\n\\\\n\",\"color\":\"reset\"},{\"text\":\"\\\\u25b6 房屋 (1)\\\\n\\\\u25b6 水井 (1)\\\\n\\\\u25b6 农场 (1)\\\\n\\\\u25b6 马厩 (1)\\\\n\\\\u25b6 风车 (1)\\\\n---------------------\",\"bold\":true,\"color\":\"gold\"},{\"text\":\"\\\\n \",\"color\":\"reset\"}]']",
+  "LEVERS Locations": "拉杆位置",
+  "Das_Skou": null,
+  "{\"text\":\"<Villager Hook> Hello friend! How's your day going???\",\"bold\":true,\"color\":\"dark_green\"}": "{\"text\":\"<村民 胡克> 你好，朋友！今天过得怎么样？？？\",\"bold\":true,\"color\":\"dark_green\"}",
+  "[\"\",{\"text\":\"\\u2733\",\"bold\":true,\"obfuscated\":true,\"color\":\"dark_aqua\"},{\"text\":\" Well Done !! \",\"bold\":true,\"color\":\"dark_aqua\"},{\"text\":\"\\u2733\",\"bold\":true,\"obfuscated\":true,\"color\":\"dark_aqua\"}]": "[\"\",{\"text\":\"✳\",\"bold\":true,\"obfuscated\":true,\"color\":\"dark_aqua\"},{\"text\":\" 干得漂亮！！ \",\"bold\":true,\"color\":\"dark_aqua\"},{\"text\":\"✳\",\"bold\":true,\"obfuscated\":true,\"color\":\"dark_aqua\"}]"
+}
