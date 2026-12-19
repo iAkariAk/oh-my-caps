@@ -1,0 +1,57 @@
+name = "Spinkour 1.0"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Spinkour 1.0"
+    description = '''
+Single player parkour CoOp parkour Party system Puzzles Trolls & rage Java 1.15.2 More Details: Spinkour used to be a parkour server, but after 7 years it closed forever. Now, some of the courses have been revamped, and 6 of Spinkour's courses are available as a downloadable map. The map is meant to be played in 1.15.2, as that is the last version the server ran in, and the last version all the jumps were tested in. There are 6 different parkour courses on the map for you to try. 4 of them are solo courses you can do by yourself in singleplayer, or in a party if you upload the map to a server. 2 of the courses are designed to be CoOp, so they can only be done on a server. Oddly enough the CoOp courses cannot be joined while in a party. These courses are designed to force at least 2 people to help each other complete every checkpoint without the benefits of a party. ------------------------------- Yellow Course: (Solo/Party course) (20 sections long with 19 checkpoints) This is an easy level course. It's recommended that you test yourself here before trying one of the difficult courses. Despite being an easy level course, you'll find a few trolls along the way. Blue & Orange Courses: (Solo/Party courses) (20 sections long with 19 checkpoints) These are difficult level courses. There are no medium level courses, so the difficulty really ramps up compared to the Yellow course. You will fail a lot. Red Course: (CoOp) (20 sections long with 19 checkpoints) This course is an easy level course. If you have a friend who is bad at parkour, this is the course for them. It requires one person to be running the course, while another person helps them from the relative safety of a viewing pathway. The person on the course will need their friends help on every single checkpoint to have a chance at advancing. Good communication will be key. Green Course: (CoOp) (20 sections long with 19 checkpoints) This is a difficult level course. If your friend isn't very good at parkour, get a new friend because you won't stand much of a chance. Every checkpoint will require you to help each other to advance. This course has a number of puzzles along the way, so not only will you have some difficult jumps to make, but you'll need your thinking caps. Christmas Course: (Solo/Party courses) (12 sections long with 11 checkpoints) This is a difficult level course, even if it is a bit shorter. What makes this course different is that it's decorated from start to finish with seasonal goodness. If you look around enough, you'll be able to discover a number of Easter Eggs hidden along the way. Viewing Paths: Each course has it's own viewing pathway. Just in case you have friends who want to watch you suffer, while avoiding any suffering of their own. The viewing path for the Red Course actually allows viewers to interact with the people on the course & help them. All the other viewing paths are strictly for watching. ------------------------------- Joining Courses & General Course Info: To join a course you simply walk over to the wall in from of spawn, and click the button for whatever course you want. All courses (except the Christmas Course) have 20 sections & 19 checkpoints. Checkpoints will always be golden pressure plates. You might see other types of pressure plates on the course at various times, but only the golden ones save your progress. Viewing Paths are always right next to the courses. To get to those a player will have to walk down the spawn area until they reach the start of the path & then jump on. Party Info: To create a party with everyone on the map you simply click on the "Party Button" at spawn. Whoever clicks the button becomes the party leader. To disband the party, you simply click the "Party Button" again. Whoever is the party leader can join a course, and everyone else will join with them. The party leader will also have control over certain things like skips & restarting (see Parkour Tools). The big advantage of being in a party is that it only takes one person in the party to reach a checkpoint to update EVERYONE'S checkpoint in the party. So if your friend does a checkpoint that you're stuck on, don't worry, the next time you die you'll be teleported up to him so you can continue on together. Parkour Tools: Arrow: This will instantly kill you. So if you get stuck somewhere, you can click it to be teleported back to your most recent checkpoint. You can also use it while you fall into the void to speed up your respawn. Bone: You can use this to turn players invisible. It very useful when things get a little crowded & difficult to see where you're going. Noteblock: If you need a little motivation, you can click this to hear some sick beats. Don't worry the song is owned by me, and you don't have to worry about copyright claims. It's the instrumental version of the Spinkour Theme song. Golden Hoe: If you're stuck on a checkpoint, you can use this item to skip to the next checkpoint. Don't worry, this isn't cheating. A
+'''
+    authors = ["SpintownData Pack Coder: EzeparBuilders: HHaz", "GreatBit", "Jaedso", "lolijuice", "EntityWolf", "7777Alex7777", "Suoermario", "AManNamedMarkSpecial Thanks: Lmac77", "Stuntjai", "unifox", "A5H73Y", "MajoolwipMC", "Bench3", "Mwia Pictures"]
+    source = "https://mapcraft.me/parkour-maps/spinkour-1-0"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
