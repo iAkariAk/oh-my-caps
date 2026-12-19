@@ -1,0 +1,57 @@
+name = "nCounters Mixed Jump Adventure 2.8.2"
+data_version = 2975
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "nCounters Mixed Jump Adventure 2.8.2"
+    description = '''
+English Type: Jump and run with a few puzzles Difficulty: Hard Completed: 100% Players: 1 - 4 (but more possible) Languages: English and German This is a fully automated Minecraft jump and run adventure map. It will take you through different varied rooms. Can you complete it without cheating? The origin of this map is many years ago when many options did not exist. Nevertheless, it was very popular and many players cursed about the map (to my delight :D). I've redesigned it a lot and added many comfort features (quick reset, automatic spawn points and more). For these functions, command blocks must be activated. However, the map is also fully playable without. Made a video of the map? Feel free to let me know, I'll definitely check it out! Deutsch Art: Jump and Run mit ein paar Rätseln Schweierigkeit: Schwer Fertiggestellt: 100 % Spieler: 1 - 4 (aber auch mehr möglich) Sprachen: Deutsch und Englisch Dies ist eine voll automatisierte Minecraft jump and run Adventure map. Sie führt euch durch unterschiedliche abwechlungsreiche Räume. Könnt Ihr sie schaffen ohne zu schummeln? Der Ursprung dieser Map liegt viele Jahre zurück, als es viele Möglichkeiten noch nicht gab. Trotzdem war sie sehr beliebt und viele Spieler haben über die Karte geflucht (zu meiner Freude :D). Ich habe Sie optisch stark überarbeitet und viele Komfortfunktionen hinzugefügt (schneller Reset, automatische Spawnpunkte uvm.) Für diese Funktionen müssen Kommandoblöcke aktiviert sein. Die Map ist jedoch auch ohne voll spielbar. Ihr macht ein Video von der Map? Lasst es mich gerne wissen, ich schaue auf jedenfall vorbei!
+'''
+    authors = ["nCounter (SocietyIgnore)"]
+    source = "https://mapcraft.me/parkour-maps/ncounters-mixed-jump-adventure-2-8-2"
+    minecraft_version = "1.18.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
