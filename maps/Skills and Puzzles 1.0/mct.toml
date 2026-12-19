@@ -1,0 +1,57 @@
+name = "Skills and Puzzles 1.0"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Skills and Puzzles 1.0"
+    description = '''
+In This Map There Are Many Levels, that go from a simple find the button, to a trivia and even a horror map. There are from 30 to 60 minutes to play, so enjoy it. This map is a good YouTube content, so if you do a video please say your YouTube name in the comments 1st level: parkour It's not a parkour, it's "like" a parkour. The firt level is a normal parkour, but there is a catch, the blocks are invisible, but at the roof and at the wall there are some blocks that show you where you must go. When the parkour is finished there will be a simple math question. 2nd level: find the button This level is in the nether, the room isn't that big, but there are many holes, so many places to hide the button... 3rd level: maze Just a normal maze, find the button 4th level: bow In this level there are 3 parts, in the firts two you must shot to a button and in the third to a moving target 5th level: questions In this level you must answer to some questions 6th level: potions In this level you must do some potions: Speed II (Make a 5 blocks jump), Jumpo boost II (Jump up to 2 bllocks), Harming-Instant damage (Kill the villager) 7th level: Parkour This is a simple parkour and it's also short, but there arent checkpoints Bonus level: horror map (demo) This final level is a horror map. You must escape the hause, but be carefull, becouse there is also a jumpscare.
+'''
+    authors = ["Headphones_69_"]
+    source = "https://mapcraft.me/variety-maps/skills-and-puzzles-1-0"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
