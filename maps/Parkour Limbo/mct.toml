@@ -1,0 +1,57 @@
+name = "Parkour Limbo"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Parkour Limbo"
+    description = '''
+Prepare yourself for Parkour Limbo, a massive and extremely difficult parkour map designed to push your skills to the limit. With rage-inducing obstacles and mind-bending mechanics, only the most persistent players will conquer it all! Features: ✔ 100 Unique Levels – Each with its own style and challenge. ✔ 20 Distinct Themes – Explore diverse environments, from futuristic cities to surreal landscapes. ✔ Innovative Mechanics – Including a working metro system and physics-based puzzles. ✔ Multiplayer Support – Team up or compete with friends (if you dare). ✔ Automatic Checkpoints – No manual saves, progress is tracked for you. ✔ Hidden Power-Ups – Discover secret boosts to aid your journey. ✔ Light Adventure Elements – A blend of parkour and storytelling. ✔ Immersive Cutscenes – Enhancing the atmosphere and narrative. ✔ Easter Eggs Galore – Including a full in-game museum dedicated to the map’s creation. ✔ Shader-Optimized Visuals – Stunning aesthetics for those who want extra flair. Rules and Guidelines: Gamemode : Play in Adventure Mode. Cheats Enabled – Due to the map’s complexity, cheats remain active in case of game-breaking bugs. Use /kill if stuck – The /kill command is allowed to use in case you got yourself stuck somehow Checkpoints are automatic – Do not set manual waypoints. Version Compatibility : Built for Minecraft Java 1.19.2—other versions may work but are not officially supported. Before You Begin: Don’t skip the starter book in the spawn area! It contains essential rules, tips, and lore to enhance your experience. YouTube : https://youtu.be/PUCFc6Gnz8o
+'''
+    authors = ["LimboMaps"]
+    source = "https://mapcraft.me/parkour-maps/parkour-limbo"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
