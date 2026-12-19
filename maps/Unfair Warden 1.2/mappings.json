@@ -1,0 +1,20 @@
+{
+  "{\"bold\":true,\"color\":\"white\",\"text\":\"Map by TheHappywheels1\"}": "{\"bold\":true,\"color\":\"white\",\"text\":\"地图作者：TheHappywheels1\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[09:36:49] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.effect.clear.everything.failed\"}],\"text\":\"\"}],\"text\":\"[08:47:28] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[22:58:19] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[22:58:19] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[09:41:31] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[22:58:17] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[22:59:20] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[09:40:25] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"clear.failed.single\",\"with\":[{\"text\":\"TheHappywheels1\"}]}],\"text\":\"\"}],\"text\":\"[09:40:25] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[09:40:29] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.setblock.failed\"}],\"text\":\"\"}],\"text\":\"[09:40:25] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.data.merge.failed\"}],\"text\":\"\"}],\"text\":\"[09:40:25] \"}": null,
+  "\"You win!\"": "\"你赢了！\"",
+  "[\"\",{\"text\":\"Thanks for playing Unfair Warden!\",\"bold\":true,\"color\":\"yellow\"},{\"text\":\"\\n\\n\"},{\"text\":\"This map was made for \",\"color\":\"white\"},{\"text\":\"LordHunterPlayz\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://lhp.bio.link/\"}},{\"text\":\" by \",\"color\":\"white\"},{\"text\":\"TheHappywheels1\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://bio.link/Happy\"}},{\"text\":\". You can commission him on his \",\"color\":\"white\"},{\"text\":\"Ko-fi page\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://ko-fi.com/thehappywheels1/commissions\"}},{\"text\":\".\",\"color\":\"white\"}]": "[\"\",{\"text\":\"感谢游玩《不公平的监守者》！\",\"bold\":true,\"color\":\"yellow\"},{\"text\":\"\\n\\n\"},{\"text\":\"本地图专为 \",\"color\":\"white\"},{\"text\":\"LordHunterPlayz\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://lhp.bio.link/\"}},{\"text\":\" 打造，由 \",\"color\":\"white\"},{\"text\":\"TheHappywheels1\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://bio.link/Happy\"}},{\"text\":\" 制作。你可以在他的 \",\"color\":\"white\"},{\"text\":\"Ko-fi 页面\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://ko-fi.com/thehappywheels1/commissions\"}},{\"text\":\"上委托他。\",\"color\":\"white\"}]",
+  "[\"{\\\"text\\\":\\\"Use this to get to the next section of the main area!\\\"}\"]": "[\"{\\\"text\\\":\\\"使用它前往主区域的下一部分！\\\"}\"]",
+  "{\"text\":\"Find the Iron Pickaxe\",\"color\":\"white\",\"bold\":true}": "{\"text\":\"找到铁镐\",\"color\":\"white\",\"bold\":true}"
+}
