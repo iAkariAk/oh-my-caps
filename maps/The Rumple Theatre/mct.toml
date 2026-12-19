@@ -1,0 +1,56 @@
+name = "The Rumple Theatre"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Rumple Theatre"
+    description = '''
+Map Info: Welcome! The Rumple Theatre is an amazing Theatre inside of Minecraft, using redstone and commands! Designed and built by someone who practically lives on the stage, this map is filled with awesome features! Below is a full list of features! Full redstone stage lighting Customizable sets, curtains and backdrops to fit your needs and shows Hidden trapdoors Confetti cannons 355 seats, including Tiered and Balcony Seats Sound desk Piston-raised section of Auditorium Cafe with inside and outside seating Ice cream and snack huts Box office Car Park Outside Cafe Seating Hangout Area 12 Dressing Rooms Props Room, containing props from 8 famous shows, plus other props such as swords, tools and food Costumes Room, containing costumes from 8 famous shows, plus coloured leather costumes and gold, diamond, iron and chainmail costumes Plus, the Rumple Theatre is fully customizable! The Rumple Theatre lets you design your stage, including its sets and backdrops, to whatever you want, so you can perform not only the 8 famous shows that costumes/props have been pre-set for- but anything you want! There is a custom recource pack for the map (based off Modern HD by mikeyto1o) too, which is used in paintings and important stage features (the pack is highly recommended for the map, and works badly without). This map has been built by Rumplepusscat (Lead Builder) and CavoTheCat (Assistant Builder). In this video (click the link), Cavo and I tour the map. Thank you so much for visiting this page! Feedback is greatly appreciated! This is my first map, so I am very excited for the release, and am looking forward to releasing the Rumple Hotel in the near future! -Rumplepusscat
+'''
+    authors = ["Rumplepusscat"]
+    source = "https://mapcraft.me/creation-maps/the-rumple-theatre"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
