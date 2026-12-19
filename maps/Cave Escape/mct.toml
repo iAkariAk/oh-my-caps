@@ -1,0 +1,57 @@
+name = "Cave Escape"
+data_version = 169
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cave Escape"
+    description = '''
+This map has multiple types of parkour in it: Normal parkour, ladder, glass pane, end rod, ice, invisible block and more. It isn't too hard, and it is estimated to take 5-15 minutes, depending on the skill level of the player(s). This is made for 1-6 players, if there are more than 6 then the map won't work properly. Story You find yourself abandoned in a dark cave. You don't remember much, but apparently you were mining and the mine collapsed. The only possible way to get out of this cave is a parkour course that lies in front of you. The objective is one: Escape Mechanics Unlike some other maps, where you fall in the lava and wait for the burn to kill you, in this map you get teleported to your checkpoint some milliseconds before you touch the lava, preventing the slow painful death. Each player has his/her own checkpoint. Checkpoints are actually Armor Stands, that's why you must never use the /kill command. There are custom death messages, which you can disable from the "Settings" book. The map has an integrated Anti-Cheat system, which prevents you from using /gamemode 0 and /gamemode 1. You can disable it from your "Settings" book. Settings Book From the "Settings" book you can toggle various options: Special Blocks TnT: Explodes. Redstone block: Summons a lightning bolt. Barrier: Makes you completely invisible. Soul Sand: Gives you the Slowness II effect for 10 seconds. End Bricks: Appear and disappear every 1 second. Glass: Checkpoint. (Notice: The tnt, redstone block and soul sand don't do what they're supposed to do the moment you step on them; there is a small delay, enabling the player to run above them without being affected by them.) Extras In this map, there are 4 achievements and 4 easter eggs. Achievements Musician: Secret. Easter Bunny: Find all the easter eggs. Escapist: Escape the cave. Achievement Hunter: Unlock all the other achievements.
+'''
+    authors = ["NickGamerGR"]
+    source = "https://mapcraft.me/parkour-maps/cave-escape"
+    minecraft_version = "1.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
