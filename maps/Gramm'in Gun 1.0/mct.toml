@@ -1,0 +1,57 @@
+name = "Gramm'in Gun 1.0"
+data_version = 3337
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Gramm'in Gun 1.0"
+    description = '''
+In this PvE Horde Shooter you, as a GRANDMA work with your elderly home to d escend into the pits of Heck and rescue lost souls by killing glowing enemies! Select a kit and special (more can be unlocked by saving souls and gaining gold), then press start. Kill all enemies, but especially the glowing ones, they drop souls. You can only carry 1 soul at a time, after which you must throw it on the beacon at the center to deposit. Save as many as you can in one match! Players: 1-10, recommended 2-4 Important: The resource pack and optifine will be required for the map, if you do not like optifine or it isn't compatible with your modset a combination of CITResewn and Custom Model Entities (CEM) will work just fine as well. Clarifications: - Each Soul Saved gives you 5 gold - You need to gain access to Bear #7 to start to unlock the boss fight - Most items have custom lore to them, feel free to read - The Lobby has TONS of secrets so feel free to explore and try to find them - You can sit in chairs -If for whatever reason you need to change game mode, do /tag @s add dev, then you should be able to Enemy Bosses: - Soul Reigner: Invulnerable until 3 cubes around her are dead - Meat Shield: Provides heavy resistance to everyone around it except itself - Buford: Buford - Lava Caster: Summons lava on the player with some warning - Fissler: Summons an explosion on the player with some warning - Taskmaster: Summons silverfish every so often All music is ok to play in youtube videos except the lobby music which is started by pressing the button at the top of the jukebox. Music Credit: Final Boss Music: So, Boss Music Artist: RealBlargMaster Download: https://www.newgrounds.com/audio/listen/879629 Main Fight Music: Moment of Descent Artist: Djjaner Download: https://www.newgrounds.com/audio/listen/1124215
+'''
+    authors = ["TheSwagUnicorn"]
+    source = "https://mapcraft.me/pve-maps/gramm-in-gun-1-0"
+    minecraft_version = "1.19.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
