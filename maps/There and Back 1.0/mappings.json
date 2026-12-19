@@ -1,0 +1,9 @@
+{
+  "{\"text\":\"Behind :)\"}": "{\"text\":\"在后面 :)\"}",
+  "{\"text\":\"@\"}": null,
+  "\"Congrats!! You Win!!\"": "\"恭喜！！你赢了！！\"",
+  "{\"extra\":[{\"translate\":\"commands.title.show.title.single\",\"with\":[{\"insertion\":\"oza2000\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell oza2000 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"da44b596-245d-47ff-aae7-df0dbdffbee0\",\"name\":{\"text\":\"oza2000\"}}},\"text\":\"oza2000\"}]}],\"text\":\"[23:32:44] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.summon.success\",\"with\":[{\"insertion\":\"696b703a-bc21-429f-b06f-38e1f6561a60\",\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:firework_rocket\",\"id\":\"696b703a-bc21-429f-b06f-38e1f6561a60\",\"name\":{\"translate\":\"entity.minecraft.firework_rocket\"}}},\"translate\":\"entity.minecraft.firework_rocket\"}]}],\"text\":\"[23:32:44] \"}": null,
+  "\"Thanks for playing\"": "\"感谢游玩\"",
+  "{\"extra\":[{\"translate\":\"commands.title.show.subtitle.single\",\"with\":[{\"insertion\":\"oza2000\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell oza2000 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"da44b596-245d-47ff-aae7-df0dbdffbee0\",\"name\":{\"text\":\"oza2000\"}}},\"text\":\"oza2000\"}]}],\"text\":\"[23:32:44] \"}": null
+}
