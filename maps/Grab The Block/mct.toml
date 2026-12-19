@@ -1,0 +1,57 @@
+name = "Grab The Block"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Grab The Block"
+    description = '''
+Grab The Block is a Team-Based PvP Survival map for Minecraft 1.8+ The goal of the game is to try and collect 9 Emerald Blocks before the opposing team and store them in your safe-house. If you are interested in playing our map, then please read the entirety of this post, for you may need to know some information that will help the game run smoothly without any problems! While it is technically possible to play this on your own, it is highly recommended that you play with at least one other person. This map is not built for one person to play and things (such as redstone) might start acting weird. I would say that this map should be played with two people on each team, but will function normally with one on each team. As the subtitle says, you have to collect 9 Emerald Blocks before the enemy team collects them and stores them away. These Emerald Blocks spawn on floating blocks of bedrock between you and the enemy team. In this map, you can join one of two teams: Team Purple or Team Green There are no advantages or disadvantages in choice of team. The islands, and the items that spawn in the chest of the islands, are completely equal except for their color (or colour, if you're British.) The islands are completely equal. You can also see where the Emerald Blocks spawn in this screenshot. Behind the islands, there is a safe-house where you can place your Emerald Blocks. Whenever you do this, it will tell everyone in the game when you place a block and how many blocks you have placed. (Note: Please wait one second before adding or removing blocks from your safe-house. This only affects people who manage to craft a diamond pickaxe, for the mining speed may crash the redstone. People using any other pickaxe *should* be fine. Also, at the moment, it should not possible to create a gold pickaxe. This is deliberate.) This is your safe-house. Notice the holes? You put your Emerald Blocks in there. If you get stuck inside of the safe-house, you can mine/build your way out. You can use /kill as well if you want. This is not a good idea for you may lose your inventory down one of the holes. Using /kill will not affect your score, however. For this map, I do not recommend using default textures, as it can look a bit basic at times. In the screenshots, I use a lovely resource pack called OzoCraft. This is a rustic resource pack that changes textures and some audio but still manages to keep the 'feel' of original Minecraft. (Everything is recognisable, but not the same.) I also recommend using either OzoCraft, DokuCraft or Sphax BDcraft. Here are the download links for those packs: -OzoCraft http://www.planetminecraft.com/texture_pack/ozos-texture-pack/ -DokuCraft (Not dokucraft.com) http://dokucraft.co.uk/ -Sphax BDcraft http://bdcraft.net/ (This map has only been tested on a server environment. It may not work using the in-built LAN server option, but it should work. Just make sure to set your render distance to above or around 12.) IMPORTANT NOTES FOR PEOPLE WHO WANT TO RUN THIS MAP ON A SERVER: Make sure that in your server.properties that the following parameters are met: (Important = Green) view-distance=10 difficulty=1 gamemode=2 broadcast-console-to-ops=false force-gamemode=false spawn-animals=true spawn-monsters=true pvp=true enable-command-block=true spawn-npcs=true allow-flight=false level-name=[NAME OF UNPACKED WORLD.] (By default, the unpacked world is "Grab The Block" without quotation marks.) generate-structures=false It is recommended that all of the criteria above is met. These settings will improve performance as the map is very light to run in some cases. The map will not function properly if some of the settings are different. If you have any burning questions, want to let us know about a problem or have any suggestions, we will try to read them all as soon as we can! -The 7A Crew
+'''
+    authors = ["The 7A Crew"]
+    source = "https://mapcraft.me/pvp-maps/grab-the-block"
+    version = "1"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
