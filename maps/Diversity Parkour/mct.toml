@@ -1,0 +1,57 @@
+name = "Diversity Parkour"
+data_version = 4790
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Diversity Parkour"
+    description = '''
+Welcome to Diversity Parkour! In this map, you will face a diversified range of challenges across 20 levels in total, each with its own distinct theme and roughly similar difficulty. Every level introduces a new visual style, block palette, or mechanical twist, keeping the experience fresh from start to finish. While the themes change, the challenge level remains consistent — so you'll need to stay sharp and adapt quickly to each new environment. This map is not designed for beginners. Expect to encounter frequent 4-block jumps, 3-1s, neos, and other technical movements that require precision, timing, and control. These challenges are very doable for experienced players and even for somewhat trained beginners who are ready to push their limits. The difficulty is carefully balanced — tough enough to feel rewarding, but never unfair. Key Features: — 20 unique levels with distinct themes — Consistent difficulty across all levels — Frequent technical jumps: 4-block, 3-1, neo, and more — Enough checkpoints per level to keep gameplay smooth and frustration-free — Thoroughly playtested for quality and balance This map is mainly for players who already have some parkour experience and are looking for a solid, well-paced challenge. Jump in, find your rhythm, and see how far you can go. YouTube : https://youtu.be/bHg3VFVtnrM
+'''
+    authors = ["Tobias"]
+    source = "https://mapcraft.me/parkour-maps/diversity-parkour"
+    minecraft_version = "26.1.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
