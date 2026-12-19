@@ -1,0 +1,56 @@
+name = "A-Maze-Ing PvP"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "A-Maze-Ing PvP"
+    description = '''
+Official YouTube Trailer Map Info: This map is a PvP Map set inside a maze. You have 4 lives only. When you die for the 4th time, you lose your Inventory and get teleported on TOP of the maze to spectate. On Non-LAN Servers, you must have this setting in the Server Properties File: enable-command-block= true For some reason I can only get one person to Spawn in the room, (The rest spawn outside) so you must go to these Spawn Coordinates. X: -660, Y: 4, Z: -732 After that you don't need to do any further commands. Make sure to have the server difficulty set to PEACEFUL! This way you don't need to worry about hunger OR mobs. In return, gamerule naturalRegneration is off, so the only way to regenerate health is to use your items. There are 4 Colors you can choose from. Red, Blue, Yellow, and Green. In this room there is a Small Practice Maze for those who want to use it. These Are the Items you start out with: Full Set of Leather Armor (Of your C o l o r ): Protection 2, Unbreaking 10 Iron Sword: Sharpness 1, Unbreaking 10 Diamond Axe: Knockback 1, Unbreaking 10 3 Splash Potion of Instant Health 1 Potion 3 Splash Potion of Instant Damage 1 Potion 1 Regeneration Potion (0:45) 3 Tier 1 Golden Apples NOTE: You do NOT get new Items on respawn, so use your Potions and Golden Apples wisely. One the second story of the map, there are 5 chests. 1 In the middle, 4 directly above the Spawn areas of players. They contain: Middle: Stone Sword: Fire Aspect 1, Unbreaking 10 Above Spawn: 1 Tier 1 Golden Apple (Each Chest) I give anyone permission to make a YouTube Video(s) of this map. If you are making a YouTube LP of this map, please leave the link in the comments section, and I will do my best to watch it. If you have a Map Suggestion, send me an E-mail here at contact.sean081799@gmail.com Title it "Map Suggestion" and I will read it. Just note that very few maps will get published. I would really appreciate it if you subscribed to me on YouTube: http://www.youtube.com/user/Sean081799 Anyways, thank you for looking at this and I hope you enjoy the map. ;) ~Sean081799
+'''
+    authors = ["Sean081799"]
+    source = "https://mapcraft.me/pvp-maps/a-maze-ing-pvp"
+    minecraft_version = "1.6.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
