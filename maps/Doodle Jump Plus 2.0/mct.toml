@@ -1,0 +1,57 @@
+name = "Doodle Jump Plus 2.0"
+data_version = 3465
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Doodle Jump Plus 2.0"
+    description = '''
+Doodle Jump is a Minecraft parkour/minigame recreation of the original arcade and mobile game you may have seen and played before. In it, players must hop from platform to platform from the bottom of a 2D tower all the way to the top and ring the bell to win, as the ground below crumbles into the void. Doodle Jump Plus is a remastered version of the original release of this map from a few years ago that features new additions and better gameplay mechanics from the original. One important thing to note is that every single block in this map, you can jump through -- with the exception of bedrock and obsidian. You will need this to beat the game. You can also jump on top of slimes as though they're a block, but don't run into them from the side or below, as they will kill you. There are 4 difficulties that control the speed of the crumbling ground, and 5 different maps: Classic, Moving Platforms, Underground, City, and The End. This map is compatible with both singleplayer and multiplayer, but in multiplayer, you can choose between Co-op and Versus modes. In Co-op, players can't hit each other and have to work together to get to the top, and multiple people can win. In Versus, players must race each other to the top and only the first to ring the bell will win, while players can also hit each other and even use items on each other if they want. If you find any bugs, please report them to me. Thank you for playing and have fun! ~Chhistenn Youtube: https://www.youtube.com/@chhistenn8673/featured
+'''
+    authors = ["chhistenn"]
+    source = "https://mapcraft.me/parkour-maps/doodle-jump-plus-2-0"
+    minecraft_version = "1.20.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
