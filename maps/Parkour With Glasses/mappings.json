@@ -1,0 +1,17 @@
+{
+  "@": null,
+  "Made by Kris_Madas": "作者：Kris_Madas",
+  "[\"\",{\"text\":\"My glasses-less record is 68!\",\"color\":\"gold\",\"bold\":true}]": "[\"\",{\"text\":\"我不戴眼镜的纪录是 68！\",\"color\":\"gold\",\"bold\":true}]",
+  "Golden Carrot": "金胡萝卜",
+  "[\"Eat me to replay without glasses!\"]": "[\"吃掉我就能不戴眼镜重玩！\"]",
+  "[\"\",{\"text\":\"Eat the carrot to play without glasses or step on the gold to replay normally. \",\"color\":\"yellow\",\"bold\":true}]": "[\"\",{\"text\":\"吃掉胡萝卜即可不戴眼镜游玩，或者踩上金块正常重玩。 \",\"color\":\"yellow\",\"bold\":true}]",
+  "...": null,
+  "[\"\",{\"text\":\" - YouTube\",\"color\":\"red\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://www.youtube.com/channel/UCNXaWwdAsIPlo9PXrIa8Thg?sub_confirmation=1\"}}]": null,
+  "[\"\",{\"text\":\"You finished with \",\"color\":\"gold\",\"bold\":true},{\"score\":{\"name\":\"@a\",\"objective\":\"Fails\"},\"color\":\"gold\",\"bold\":true,\"underlined\":true},{\"text\":\" fails\",\"color\":\"gold\",\"bold\":true,\"underlined\":true},{\"text\":\"!\",\"color\":\"gold\",\"bold\":true,\"underlined\":false}]": "[\"\",{\"text\":\"你完成了，共有 \",\"color\":\"gold\",\"bold\":true},{\"score\":{\"name\":\"@a\",\"objective\":\"Fails\"},\"color\":\"gold\",\"bold\":true,\"underlined\":true},{\"text\":\" 次失败\",\"color\":\"gold\",\"bold\":true,\"underlined\":true},{\"text\":\"！\",\"color\":\"gold\",\"bold\":true,\"underlined\":false}]",
+  "[\"\",{\"text\":\" - Twitter\",\"color\":\"aqua\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://twitter.com/Kris_Madas\"}}]": null,
+  "{auto:1b,Command:/replaceitem entity @a slot.armor.head minecraft:pumpkin 1 0 {display:{Name:\"Glasses\"},HideFlags:7,Unbreakable:1}}": "{auto:1b,Command:/replaceitem entity @a slot.armor.head minecraft:pumpkin 1 0 {display:{Name:\"眼镜\"},HideFlags:7,Unbreakable:1}}",
+  "[\"\",{\"text\":\" - My Other Maps\",\"color\":\"dark_green\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://docs.google.com/document/d/1KzH4QP8yq1f7x1ZehGLZoF0m5BogNkHHbcHor2VlOTI/edit\"}}]": "[\"\",{\"text\":\" - 我的其他地图\",\"color\":\"dark_green\",\"bold\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://docs.google.com/document/d/1KzH4QP8yq1f7x1ZehGLZoF0m5BogNkHHbcHor2VlOTI/edit\"}}]",
+  "[\"\",{\"text\":\"Click for\",\"color\":\"gray\",\"bold\":true}]": "[\"\",{\"text\":\"点击前往\",\"color\":\"gray\",\"bold\":true}]",
+  "[\"\",{\"text\":\"You've conquered Parkour With Glasses!\",\"color\":\"gold\",\"bold\":true}]": "[\"\",{\"text\":\"你征服了《戴眼镜跑酷》！\",\"color\":\"gold\",\"bold\":true}]",
+  "Step Here To Start": "踩这里开始"
+}
