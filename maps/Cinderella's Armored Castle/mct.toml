@@ -1,0 +1,56 @@
+name = "Cinderella's Armored Castle"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Cinderella's Armored Castle"
+    description = '''
+Map Trailer Welcome to Cinderella's Armored Castle! Instructions: 1.) First make sure that you have a backup of this Map! (its important because some of the mechanisms causes heavy land damage). 2.) Also make sure that you have the correct minecraft version: 1.7.10 and older versions works perfectly, on 1.8 version some mechanisms, cannons e.t.c does not work perfect. 3.) If your PC is very weak, you probably have lag and FPS drops: do not panic the lag is usually periodic, if the lag continues reduce your chunks (low graphics) for better performance. (Note that some weapons causes lag when you use them). 4.) You can play this Map in two different ways: A.) FREESTYLE You can fly, you can activate all weapons, you can play free with your friends or alone, you can place the map on the internet e.t.c everything for your satisfaction !!! B.) EMERALD QUESTLINE For this type of gameplay you must play on survival mode, do not activate the weapons (firing weapons like tnt, fire charges, heavy cannons e.t.c) because the whole map and some emeralds will be destroyed !!! There are 4000 emeralds in total. Some chests have 10, 20 or even more, according to the difficulty. If you are alone try to collect them all and celebrate your victory, or you can play this with friends and make teams, the team with the most emeralds wins. Do not forget to place all emeralds into the initial spawn chests (too many to hold them). Also there are some deadly traps so be careful or you gonna lose your life and the emeralds. (Optional quest: find, activate and defeat wither bosses) INFORMATION ABOUT THIS PROJECT Creators: RAMBO 1989 & GR.KOSTAS Programs used: Minecraft 1.7.10 and MC Editor 0.1.8 Starting position: X: -1206 Z: 1978 Y: 64 Blocks used total: ~196387840 (with air and water) Have fun discovering our map, hope you enjoy !!!
+'''
+    authors = ["RAMBO 1989"]
+    source = "https://mapcraft.me/castle-maps/cinderella-s-armored-castle"
+    minecraft_version = "1.7.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
