@@ -1,0 +1,18 @@
+{
+  "AmirKaka": null,
+  "Tyyper": null,
+  "Js_Revenge": null,
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Deaths\",\"color\":\"gold\",\"bold\":true}": "{\"text\":\"死亡次数\",\"color\":\"gold\",\"bold\":true}",
+  "{\"text\":\"Congratulations\",\"color\":\"gold\"}": "{\"text\":\"恭喜\",\"color\":\"gold\"}",
+  "{\"text\":\"You fell, yet you succeeded!\",\"color\":\"red\"}": "{\"text\":\"你虽然摔落了，但依然成功了！\",\"color\":\"red\"}",
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[14:08:37] \"}": null,
+  "[{\"text\":\"Welcome to \"},{\"text\":\"Half-Hearted\",\"color\":\"dark_red\"},{\"text\":\" mode by \"},{\"text\":\"slicedlime\",\"color\":\"yellow\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://youtube.com/slicedlime\"}}]": "[{\"text\":\"欢迎来到 \"},{\"text\":\"半心\",\"color\":\"dark_red\"},{\"text\":\" 模式，作者 \"},{\"text\":\"slicedlime\",\"color\":\"yellow\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://youtube.com/slicedlime\"}}]",
+  "[{\"text\":\"Your maximum health is now half a heart. Due to a UI glitch, you may need to relog for it to show correctly.\"}]": "[{\"text\":\"你的最大生命值现在为半颗心。由于界面显示问题，你可能需要重新登录才能正确显示。\"}]",
+  "{\"text\":\"Half-way through \",\"color\":\"dark_purple\",\"bold\":true,\"italic\":false,\"underlined\":false}": "{\"text\":\"已过半程 \",\"color\":\"dark_purple\",\"bold\":true,\"italic\":false,\"underlined\":false}",
+  "{\"text\":\"You have reached at the mid-point of this map\",\"color\":\"dark_purple\",\"italic\":true,\"underlined\":false}": "{\"text\":\"你已经到达了这张地图的中点\",\"color\":\"dark_purple\",\"italic\":true,\"underlined\":false}",
+  "{\"text\":\"Stay Hydrated \",\"color\":\"gold\",\"bold\":true,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false}": "{\"text\":\"保持水分 \",\"color\":\"gold\",\"bold\":true,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false}",
+  "{\"text\":\"Drink a glass of water\",\"color\":\"dark_aqua\",\"bold\":true}": "{\"text\":\"喝一杯水\",\"color\":\"dark_aqua\",\"bold\":true}",
+  "{\"text\":\"Good Luck!\",\"color\":\"dark_green\",\"bold\":true,\"italic\":false}": "{\"text\":\"祝你好运！\",\"color\":\"dark_green\",\"bold\":true,\"italic\":false}",
+  "{\"text\":\"Start of the Map!\",\"color\":\"dark_green\",\"italic\":true}": "{\"text\":\"地图起点！\",\"color\":\"dark_green\",\"italic\":true}"
+}
