@@ -1,0 +1,57 @@
+name = "Villager Defense Vol.2"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Villager Defense Vol.2"
+    description = '''
+Villager Defense Vol.2 is an intense PvE Minecraft map where your main objective is to protect 12 villagers from endless waves of zombies and other dangerous mobs. With each new wave, enemies become stronger, faster, and more aggressive — and powerful bosses will truly test your skills! Defend the Village at All Costs Players spawn inside a fortified village surrounded by defensive walls and strategic positions. Your mission is simple: do not let the zombies reach the villagers. If all 12 villagers die — the game is over. Each wave: — Increases the number of enemies — Introduces new mob types — Strengthens enemy abilities Improved Combat System In Villager Defense Vol.2, snowballs have been replaced with arrows, making combat more precise and tactical. Accuracy, positioning, and resource management now play a major role. 1. Use bows for ranged combat 2. Control key entrances to the village 3. Coordinate with your teammates Enchantment System Upgrade your gear and grow stronger with every wave: — Enchant your armor to increase defense — Improve your weapons for higher damage — Unlock special effects to defeat bosses The right enchantments can make the difference between victory and defeat in later stages. Epic BOSSES At certain stages, powerful bosses will appear with unique abilities: 1. Massive health pools 2. Special attacks 3. Ability to summon additional mobs Defeating a boss rewards players with valuable upgrades and unlocks new progression options. Economy & Trading Villagers are not only your objective — they are also your merchants! * Buy weapons and armor * Purchase arrows and useful items * Upgrade your equipment between waves Smart resource management is the key to survival. Summon Iron Golems In critical moments, you can summon Iron Golems to help defend the village. They serve as powerful frontline defenders and can hold back large groups of enemies. Variety of Enemies The map features: 1\ Regular zombies 2\ Fast mutant mobs 3\ Armored enemies 4\ Mini-bosses 5\ A final super boss Each enemy type requires a different strategy. Recommended For 1–4 players (team play highly recommended) PvE and survival enthusiasts Players who enjoy strategy and character progression
+'''
+    authors = ["IronboundMaps"]
+    source = "https://mapcraft.me/pve-maps/villager-defense-vol-2"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
