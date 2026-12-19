@@ -1,0 +1,23 @@
+{
+  "{\"text\":\"Made by Anoctaveabove\"}": "{\"text\":\"由 Anoctaveabove 制作\"}",
+  "anoctaveabove": null,
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"anoctaveabove\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell anoctaveabove \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"57528765-7c47-4787-bfd2-797f8978a09b\",\"name\":{\"text\":\"anoctaveabove\"}}},\"text\":\"anoctaveabove\"},\"137.500000\",\"57.000000\",\"-129.500000\"]}],\"text\":\"[09:08:07] \"}": null,
+  "{\"text\":\"Nothing's in here\"}": "{\"text\":\"这里什么都没有\"}",
+  "{\"text\":\"Scary Button\"}": "{\"text\":\"恐怖按钮\"}",
+  "{\"extra\":[{\"translate\":\"commands.gamemode.success.other\",\"with\":[{\"insertion\":\"anoctaveabove\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell anoctaveabove \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"57528765-7c47-4787-bfd2-797f8978a09b\",\"name\":{\"text\":\"anoctaveabove\"}}},\"text\":\"anoctaveabove\"},{\"translate\":\"gameMode.spectator\"}]}],\"text\":\"[09:09:06] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.kill.success.single\",\"with\":[{\"insertion\":\"anoctaveabove\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell anoctaveabove \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"57528765-7c47-4787-bfd2-797f8978a09b\",\"name\":{\"text\":\"anoctaveabove\"}}},\"text\":\"anoctaveabove\"}]}],\"text\":\"[08:20:35] \"}": null,
+  "{\"text\":\"Slime Button\"}": "{\"text\":\"史莱姆按钮\"}",
+  "{\"extra\":[{\"translate\":\"commands.clone.success\",\"with\":[\"1\"]}],\"text\":\"[16:07:21] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.summon.success\",\"with\":[{\"insertion\":\"ab075f8a-7388-499d-b3d7-409a9ca1325e\",\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:zombie\",\"id\":\"ab075f8a-7388-499d-b3d7-409a9ca1325e\",\"name\":{\"translate\":\"entity.minecraft.zombie\"}}},\"translate\":\"entity.minecraft.zombie\"}]}],\"text\":\"[08:56:49] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"18000\"]}],\"text\":\"[18:15:50] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.tag.add.failed\"}],\"text\":\"\"}],\"text\":\"[16:07:16] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.scoreboard.players.set.success.single\",\"with\":[{\"translate\":\"chat.square_brackets\",\"with\":[{\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"text\":\"reset\"}},\"text\":\"reset\"}]},\"anoctaveabove\",\"0\"]}],\"text\":\"[16:07:15] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.data.block.modified\",\"with\":[\"135\",\"56\",\"-54\"]}],\"text\":\"[16:07:15] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.clone.success\",\"with\":[\"2627\"]}],\"text\":\"[16:07:15] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.clone.success\",\"with\":[\"2186\"]}],\"text\":\"[16:07:15] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.clone.success\",\"with\":[\"3168\"]}],\"text\":\"[16:07:16] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"anoctaveabove\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell anoctaveabove \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"57528765-7c47-4787-bfd2-797f8978a09b\",\"name\":{\"text\":\"anoctaveabove\"}}},\"text\":\"anoctaveabove\"},\"137.500000\",\"56.000000\",\"-141.500000\"]}],\"text\":\"[16:07:16] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[16:07:16] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"6000\"]}],\"text\":\"[16:07:16] \"}": null
+}
