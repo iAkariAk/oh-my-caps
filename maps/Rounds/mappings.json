@@ -1,0 +1,17 @@
+{
+  "{\"extra\":[{\"bold\":true,\"color\":\"#5555FF\",\"text\":\"Blue\"},{\"bold\":true,\"color\":\"#5555FF\",\"text\":\"\\nteam\"}],\"text\":\"\"}": "{\"extra\":[{\"bold\":true,\"color\":\"#5555FF\",\"text\":\"蓝色\"},{\"bold\":true,\"color\":\"#5555FF\",\"text\":\"\\n队伍\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"Green\"},{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"\\nteam\"}],\"text\":\"\"}": "{\"extra\":[{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"绿色\"},{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"\\n队伍\"}],\"text\":\"\"}",
+  "{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"Map from 1 to 8 players\"}": "{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"支持 1 至 8 名玩家的地图\"}",
+  "{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"The team needs to score 5 wins\"}": "{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"队伍需要取得 5 场胜利\"}",
+  "{\"bold\":true,\"color\":\"#FFAA00\",\"text\":\"By Ifrit\"}": "{\"bold\":true,\"color\":\"#FFAA00\",\"text\":\"作者：Ifrit\"}",
+  "{\"bold\":true,\"color\":\"#FFAA00\",\"text\":\"Start\"}": "{\"bold\":true,\"color\":\"#FFAA00\",\"text\":\"开始\"}",
+  "{\"extra\":[{\"bold\":true,\"color\":\"#FFFF55\",\"text\":\"Yellow\"},{\"bold\":true,\"color\":\"#FFFF55\",\"text\":\"\\nTeam\"}],\"text\":\"\"}": "{\"extra\":[{\"bold\":true,\"color\":\"#FFFF55\",\"text\":\"黄色\"},{\"bold\":true,\"color\":\"#FFFF55\",\"text\":\"\\n队伍\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"bold\":true,\"color\":\"#FF5555\",\"text\":\"Red\"},{\"bold\":true,\"color\":\"#FF5555\",\"text\":\"\\nteam\"}],\"text\":\"\"}": "{\"extra\":[{\"bold\":true,\"color\":\"#FF5555\",\"text\":\"红色\"},{\"bold\":true,\"color\":\"#FF5555\",\"text\":\"\\n队伍\"}],\"text\":\"\"}",
+  "{\"color\":\"#55FF55\",\"text\":\"The sounds of music - the (weather)\"}": "{\"color\":\"#55FF55\",\"text\":\"音乐声——（天气）\"}",
+  "{\"bold\":true,\"color\":\"#FFFF55\",\"text\":\"Rounds In Minecraft\"}": "{\"bold\":true,\"color\":\"#FFFF55\",\"text\":\"Minecraft 中的 Rounds\"}",
+  "{\"extra\":[{\"color\":\"#55FF55\",\"text\":\"Press \"},{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"TAB\"},{\"color\":\"#55FF55\",\"text\":\" to use shield\\n \"}],\"text\":\"\"}": "{\"extra\":[{\"color\":\"#55FF55\",\"text\":\"按 \"},{\"bold\":true,\"color\":\"#55FF55\",\"text\":\"TAB\"},{\"color\":\"#55FF55\",\"text\":\" 使用护盾\\n \"}],\"text\":\"\"}",
+  "{\"color\":\"#00AA00\",\"text\":\"Press R to recharge\"}": "{\"color\":\"#00AA00\",\"text\":\"按 R 键充能\"}",
+  "{\"color\":\"#FFFF55\",\"text\":\"Press the right mouse button to shoot\"}": "{\"color\":\"#FFFF55\",\"text\":\"按鼠标右键射击\"}",
+  "{\"color\":\"#55FF55\",\"text\":\"Sounds of gun are the sounds of (Players)\"}": "{\"color\":\"#55FF55\",\"text\":\"枪声为（玩家）的声音\"}",
+  "{\"text\":\"@\"}": null
+}
