@@ -1,0 +1,56 @@
+name = "aMAZEing Lights"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "aMAZEing Lights"
+    description = '''
+▶ Trailer ◀ ▶Important Information◀ If you are recording this map for YouTube please provide the following information in the video description (copy and paste if you want): Map name: aMAZEing Lights Map author: NateT_Bird (https://www.youtube.com/user/NateTBird) Map download: http:// www.minecraftmaps.com/maze-maps/amazeing-lights ▶Map Description◀ This map is part of the Map Advent Calendar . A special holiday event comprising 24 maps, one everyday until Christmas. Generate a maze by clicking on the “generate” sign. Watch as the map generates a random maze. After a few seconds you will be able to enter the maze. Make it to the end of the maze (the lapis block) as fast as you can. You can complete the maze as many times as you want. Try to solve the maze as fast as you can for the best highscore. You can generate a new maze at any time, but this does reset the highscores. This map is more fun when you race against other players. Best played with: 1 or more players. Average game time: 30 seconds (complete as many mazes as you want as many times as you want). ▶Server Settings◀ If playing on a server, delete the “resources.zip” from the world save file and set the following in the server.properties: resource-pack=http://www.mediafire.com/download/ieom1minav292n2/%C2%A7eaMAZEing_%C2%A7fLights_%C2%A7ePack%C2%A7r.zip enable-command-block=true gamemode=2 ▶Contact Me◀ Found a bug? Have a suggestion? Just want to chat? Email me at: natetunderscorebird@gmail.com Help me make maps by donating: patreon.com/NateT_Bird Learn about map making on my Youtube channel: youtube.com/user/NateTBird Follow me on Twitter @NateT_Bird for news and sneak peaks of upcoming map projects.
+'''
+    authors = ["NateT_Bird"]
+    source = "https://mapcraft.me/maze-maps/amazeing-lights"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
