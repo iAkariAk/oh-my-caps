@@ -1,0 +1,57 @@
+name = "Honey Missile Wars"
+data_version = 4438
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Honey Missile Wars"
+    description = '''
+Honey Missile Wars is a chaotic, explosive twist on the classic Missile Wars minigame — now with over 20 unique missiles, new arenas, and game-changing mechanics that take PvP strategy to a whole new level. Build flying TNT machines, dodge incoming fire, and blast your friends' portal to bits using an arsenal of piston-powered destruction. Whether you’re a veteran of the original or new to the chaos, Honey Missile Wars delivers fast-paced action, teamwork, and a ridiculous amount of explosions. New Missiles: Choose Your Arsenal Honey Missile Wars includes a total of 26 custom missiles across 5 unique sets: 1. Classic – The five original missiles from the classic Missile Wars. 2. Classic Honey – The original five, now rebuilt with honey blocks for new behavior. 3. Explosive – Five destructive new designs including bombers, flat-heads, and TNT launchers. 4. Rush – Fast, risky missiles like bridges, transport capsules, and quick hitters. 5. Switch – Five community-created missiles, submitted via Discord by expert builders. All Missiles Mode – Play with every missile from all sets, plus a bonus Shield Missile. New Arenas: Choose Your Battlefield Fight in 10+ hand-crafted arenas, each with their own layout and tactics: Classic Variants – Play on updated versions of the original flat wall: Hill, Valley, Slope, Cliff. Unique Maps – Try Wall, Island, Towers, Bridge, or Hardcore for something wild. Each arena brings new strategy — will you rush, defend, or trap? New Items: Use the Tools of War 1. Elytra – Soar for 3 seconds with limited-flight wings. Time it right or fall fast. 2. Bow & Arrows – Shoot flaming arrows, or switch on explosive arrows for area denial. 3. Shield – Throw to deploy a temporary, missile-proof shield. 4. Fireball – Launch to destroy incoming missiles or snipe enemy portals. 5. Grenade – A brand new throwable explosive for mid-range destruction. Game Settings: Customize the Chaos Wall Missiles Toggle – Disable placing missiles directly in enemy walls or portals, for fairer gameplay. Custom Modes & Rules – Dozens of options introduced in the 2.0 Update, from item toggles to arena behavior. Whether you're hosting a quick 2v2 or organizing a chaotic 10-player war, tweak the rules to fit your style.
+'''
+    authors = ["Supersette"]
+    source = "https://mapcraft.me/pvp-maps/honey-missile-wars"
+    minecraft_version = "1.20.6"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
