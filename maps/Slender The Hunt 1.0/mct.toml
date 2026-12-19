@@ -1,0 +1,57 @@
+name = "Slender The Hunt 1.0"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Slender The Hunt 1.0"
+    description = '''
+Slender The Hunt is a multiplayer horror mini-game map inspired by the original Slenderman the Eight Pages game. As a survivor, run around searching the map for pages, but most importantly… escape the Slenderman. Use powerups that you find across the map to help you evade the faceless creature. As the Slenderman, do not let your prey collect all of the pages. Kill every person you see. As more pages are collected, the stronger Slenderman becomes and the more abilities it unlocks. RESOURCE PACK INCLUDED WITH DOWNLOAD - Download Here if needed. HOW TO PLAY Survivor Run around the map searching for papers. Paper count will vary between 7, 14 & 20 depending on amount of players. Evade the Slenderman at all costs, including the lives of your teammates... Once all papers have been collected, the game ends. Use powerups to help progress the game. Slenderman Kill all the survivors. As papers are collected, you will gain powerups - becoming stronger. When only you remain... the game ends. Powerups - Survivor Smoke bomb: Smoke surrounds you and nearby teammates temporarily turn invisible. Second wind: You gain a temporary speed and health boost. All seeing eye: Reveal the Slenderman's position to everyone in the map temporarily. Powerups - Slenderman Reality jump: Warp 10 blocks forward Tentacle sprint: Speed up for 5 seconds Nightmare: Jumpscare a random survivor, revealing their location to you temporarily. No eyes: See without darkness for a short time. Rage: Gain temporary strength to obliterate opponents. This game works with 2+ players but 3-8 is recommended. 1 player will be the Slenderman while the rest can be a survivor or spectator. We recommend using Optifine (and BSL v8.2) as it adds to the atmosphere with its dynamic lighting. Also, if you want to make the game even more fun, proximity chat is also a way to spice it up. IMPORTANT The game works on 1.19.2 and on multiplayer servers. If the game doesn’t start or the teams stop working, just right click on the Repair Map sign that’s at the spawn. MAKE SURE YOU ENABLE COMMAND BLOCKS IN SERVER CONFIG If you find any bugs please report them, Type a comment on the map - or the yt trailer! CREDITS Map Build: FaintBow, MyDragonBreath, ChickenSqlt, oMove, Saxafrog, PilkyPi Resource Pack: oMove, MyDragonBreath, FaintBow Commands: MyDragonBreath, FaintBow Map Idea: FaintBow Thanks to - Fancy Suits - Calibold Download the original here We do not own or claim to own the rights to the Slenderman IP. No profit is being made from this project and we have no intention of violating copyright.
+'''
+    authors = ["FaintBow", "MyDragonBreath"]
+    source = "https://mapcraft.me/pvp-maps/slender-the-hunt-1-0"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
