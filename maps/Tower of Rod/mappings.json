@@ -1,0 +1,21 @@
+{
+  "{color:\"yellow\",text:\"Restart From Checkpoint\",italic:0b}": "{color:\"yellow\",text:\"从检查点重新开始\",italic:0b}",
+  "[{color:\"white\",text:\"(Right-Click Restart From Checkpoint)\",italic:0b}]": "[{color:\"white\",text:\"(右键从检查点重新开始)\",italic:0b}]",
+  "[\"Checkpoints\",\"Are Represented\",\"As These Copper\",\"Platforms!\"]": "[\"检查点由这些\",\"铜制平台\",\"来表示！\",\"\"]",
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_purple\",text:\"Tower Of Rod\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"(Right-Click\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"To Start)\"},{\"\":\"\"}]": "[{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_purple\",text:\"罗德之塔\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"(右键\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"开始)\"},{\"\":\"\"}]",
+  "[{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"(Right-Click)\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"To Start\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"A New Run\"},{\"\":\"\"}]": "[{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"(右键点击)\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"开始新一轮\"},{click_event:{action:\"run_command\",command:\"/trigger start\"},color:\"dark_green\",text:\"挑战\"},{\"\":\"\"}]",
+  "[{click_event:{action:\"run_command\",command:\"/trigger clpb\"},color:\"aqua\",text:\"(Right-Click)\"},{click_event:{action:\"run_command\",command:\"/trigger clpb\"},color:\"aqua\",text:\"To Clear\"},{click_event:{action:\"run_command\",command:\"/trigger clpb\"},color:\"aqua\",text:\"Personal Best\"},{\"\":\"\"}]": "[{click_event:{action:\"run_command\",command:\"/trigger clpb\"},color:\"aqua\",text:\"(右键点击)\"},{click_event:{action:\"run_command\",command:\"/trigger clpb\"},color:\"aqua\",text:\"清除\"},{click_event:{action:\"run_command\",command:\"/trigger clpb\"},color:\"aqua\",text:\"个人最佳成绩\"},{\"\":\"\"}]",
+  "[{click_event:{action:\"run_command\",command:\"/trigger rst\"},color:\"dark_purple\",text:\"(Right-Click)\"},{click_event:{action:\"run_command\",command:\"/trigger rst\"},color:\"dark_purple\",text:\"To Reset\"},{click_event:{action:\"run_command\",command:\"/trigger rst\"},color:\"dark_purple\",text:\"The Game\"},{\"\":\"\"}]": "[{click_event:{action:\"run_command\",command:\"/trigger rst\"},color:\"dark_purple\",text:\"(右键点击)\"},{click_event:{action:\"run_command\",command:\"/trigger rst\"},color:\"dark_purple\",text:\"重置\"},{click_event:{action:\"run_command\",command:\"/trigger rst\"},color:\"dark_purple\",text:\"游戏\"},{\"\":\"\"}]",
+  "Chat Junk Is On!": "聊天消息已开启！",
+  "{\"text\":\"Personal Best has been reset!\",\"color\":\"gold\"}": "{\"text\":\"个人最佳成绩已重置！\",\"color\":\"gold\"}",
+  "[\"\",{\"text\":\"Map\",\"color\":\"light_purple\"},{\"text\":\" Has Reloaded!\",\"color\":\"yellow\"}]": "[\"\",{\"text\":\"地图\",\"color\":\"light_purple\"},{\"text\":\"已重新加载！\",\"color\":\"yellow\"}]",
+  "Chat Junk Is Off!": "聊天消息已关闭！",
+  "{\"text\":\"The Game has been reset!\",\"color\":\"dark_aqua\"}": "{\"text\":\"游戏已重置！\",\"color\":\"dark_aqua\"}",
+  "[{\"text\":\"Restart From Checkpoint\",\"italic\":false,\"color\":\"yellow\"}]": "[{\"text\":\"从检查点重新开始\",\"italic\":false,\"color\":\"yellow\"}]",
+  "[[{\"text\":\"(Right-Click Restart From Checkpoint)\",\"italic\":false,\"color\":\"white\"}]]": "[[{\"text\":\"(右键从检查点重新开始)\",\"italic\":false,\"color\":\"white\"}]]",
+  "{\"text\":\"You Have Conquered:\",\"color\":\"gold\"}": "{\"text\":\"你已征服：\",\"color\":\"gold\"}",
+  "{\"text\":\"The Tower Of Rod\",\"color\":\"aqua\"}": "{\"text\":\"罗德之塔\",\"color\":\"aqua\"}",
+  "[ \\": null,
+  "[ \\  ": null
+}
