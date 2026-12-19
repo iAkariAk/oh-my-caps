@@ -1,0 +1,57 @@
+name = "An Amazing Delivery 1.0"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "An Amazing Delivery 1.0"
+    description = '''
+This small map was created in 3 days as part of a Yeggs map jam competition. For my map, I had chosen the themes "2 dimensions" and "delivery". It consists of the following: One small maze, which must be navigated through 4 different ways Some story bits Runs in 1.20.4 (use earlier or later versions at your own risk) Can be completed in about... 10 to 20 minutes? 13-page manual (I crammed in instructions, lore, and helpful advice) By the end of the competition, my map didn't rank well. In their reviews, the random testers from the community basically stated that they didn't like reading or solving mazes in Minecraft. Gee, I guess I picked the wrong time to be the guy who specifically puts lots of text and mazes in his maps. To be fair, there was some valid criticism. Someone pointed out that hunger was an issue throughout the map and that the map wasn't visually appealing. These are things I either forgot to take care of or simply didn't have time to implement. Also, I think I got some recognition from the hosts that I did put effort into my map and I got a, uh... pity prize. Anyway, this version of the map has been slightly updated from the original submitted to the contest. These are the following changes from the original: Hunger is no longer an issue. I've added just a few visual and audio elements to make the map a little more interesting. I corrected a tiny non-game-breaking bug that appears at the very end of the map. Please enjoy the map and let me know if you spot any Farscape references. I won't be updating this map any further so if you spot any bugs, simply try to navigate around them.
+'''
+    authors = ["TheZaius"]
+    source = "https://mapcraft.me/maze-maps/an-amazing-delivery-1-0"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
