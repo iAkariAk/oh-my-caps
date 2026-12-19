@@ -1,0 +1,16 @@
+{
+  "@": null,
+  "Remember To Get All 6 Ladders In The Maze Before You Get To The Top. There Is 2 Ladders On Each Floor.": "在到达塔顶之前，请记住收集迷宫里的全部 6 架梯子。每层各有 2 架梯子。",
+  "{\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"TheWilsta\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"Waatson\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"A Map Made By\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"地图作者\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"Pyramid Maze\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"金字塔迷宫\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"Lolkid893\"}],\"text\":\"\"}": null,
+  "\"\"": null,
+  "{\"extra\":[\"lies here\"],\"text\":\"\"}": "{\"extra\":[\"长眠于此\"],\"text\":\"\"}",
+  "{\"extra\":[\"Valan conoseys\"],\"text\":\"\"}": "{\"extra\":[\"瓦兰·科诺塞斯\"],\"text\":\"\"}",
+  "{\"extra\":[\"King \"],\"text\":\"\"}": "{\"extra\":[\"国王 \"],\"text\":\"\"}",
+  "{text:\"You Have Beaten The Maze!\",color:\"blue\",bold:true}": "{text:\"你已通关迷宫！\",color:\"blue\",bold:true}",
+  "{text:\"Congratulations!\",color:\"blue\",bold:true}": "{text:\"恭喜！\",color:\"blue\",bold:true}"
+}
