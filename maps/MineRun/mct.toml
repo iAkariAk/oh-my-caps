@@ -1,0 +1,56 @@
+name = "MineRun"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "MineRun"
+    description = '''
+Map Info: Hello! This is our first map! It is a PvP map called MineRun. This fast paced, fun, enjoyable and exciting map is brilliant on a server and is a good size for 4 to 20 players however there is no limit so it is up to you. Check out the trailer here: Trailer: http://youtu.be/9TN9yxfbg1g This is our trailer and our YouTube channel so make sure to check us out and subscribe for more map trailers! Back to the map. The map is basically 2 abandoned mine shafts that we have joined together and then added: *Takes deep breath* Chests, items, traps, TnT cannons, Admins wrath, Blue team, Red team, Leaderboard, Blue team base, Red team base, spawn area, admin area, more platforms, buildings and ladders. Making this a very fun and fast paced map. This map uses a fair amount of redstone and command blocks meaning everything is set up by pressing buttons. This map is easy to set up for the admin and fun for the players. You have permission to use this map how you like as long as you credit: GreenShakeGaming for the creation of the map. This can be putting our name in the description of the server/video/whatever or mentioning us before the game starts. Thank you for downloading. Check out our channel for other videos of this map!
+'''
+    authors = ["GreenShakeGaming"]
+    source = "https://mapcraft.me/pvp-maps/minerun"
+    minecraft_version = "1.5.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
