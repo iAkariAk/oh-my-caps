@@ -1,0 +1,56 @@
+name = "VANISHED"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "VANISHED"
+    description = '''
+Map Trailer Map Info: VANISHED is a 1v4 pvp mini game where one person plays as the powerful Ghost, who has many different ability's and four people play as the Humans who have four different unique game changing classes. The Ghost leaves footprints behind and doesn't regenerate health, while the Humans must stick together to avoid being easily picked off. I have been working on this for a year so I have added almost anything I could think of to player possessing to particles following you in the lobby. I suggest watching the trailer for a better image of this map. This map is a 5 player pvp game, with 3 gamemodes, 4 completely different Human classes and 2 Ghost classes. I don't know where to really begin on explaining this map but I'll start here. The Ghost is always invisible, however the Ghost leaves a trail of footprints where it goes. The Ghost cannot regenerate health besides it's 4 golden hearts, and the Ghost's current health is displayed as a boss bar. The main ability the Ghost has is the ability to go into Transparent Form (Gamemode 3) which allows you to go through walls, highlight players, run away from fights, ect. Secondly the Ghost has 2 ability's unique to each class. For example, summoning Demons (Silverfish) and being able to lock doors for certain time periods is one class, while the other is summoning Clones (More controlled and damaging) and possessing players to attack other players. Humans on the other hand rely on being in a group to avoid being killed off easily. The Fighter class is the damage dealer with the Rage ability that enables him to do significant more damage. The Medic class is the healer and has the ability to give nearby players regeneration 2, and as well as that the Medic has a fully working (1.8) shield! The Ghost Tracker class is the tank and tracker. Ghost Tracker has a tracker device (a map) that shows where the Ghost tracker is and where the Ghost is. The Hunter class is a hybrid of tracking and damage. The Hunters dog, Dug can follow the Ghost once argoed to it, the Hunter also has Ghost Sensors which will show where the Ghost is within a short range. The Hunters compass also points towards the Ghost. There are a total of 3 gamemodes, what I just told you was the Classic Gamemode, however there is Hide & Seek (pretty self-explanatory) and Ghost Hunters. In Ghost Hunters every time one of the 5 Citizens (Villagers) die, the Ghost will become stronger until. The Ghost starts off really weak and can't really damage the Humans even, but after about 3 to 4 dead Citizens the Ghost could probably take down a lone Human, after 5 dead Citizens it is very very unlikely the Humans will still win.
+'''
+    authors = ["reck829"]
+    source = "https://mapcraft.me/pvp-maps/vanished"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
