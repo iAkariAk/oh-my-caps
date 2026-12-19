@@ -1,0 +1,8 @@
+{
+  "[\"Treasure,Vanilla Block,Inner Layer Block\"]": "[\"宝藏,原版方块,内层方块\"]",
+  "{text:\"Raw Gold Block\",italic:0b}": "{text:\"粗金块\",italic:0b}",
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[{color:\"gray\",text:\"Custom Head ID: ---\",italic:0b},{color:\"blue\",text:\"www.minecraft-heads.com\",italic:0b}]": "[{color:\"gray\",text:\"自定义头颅 ID: ---\",italic:0b},{color:\"blue\",text:\"www.minecraft-heads.com\",italic:0b}]",
+  "[\"Wood,Wynncraft,Inner Layer Block\"]": "[\"木材,Wynncraft,内层方块\"]",
+  "[\"Vanilla Block,Desert,Inner Layer Block,Trails and Tales\"]": "[\"原版方块,沙漠,内层方块,足迹与故事\"]"
+}
