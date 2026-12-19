@@ -1,0 +1,57 @@
+name = "Protect the Scientist 1.0.0"
+data_version = 3578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Protect the Scientist 1.0.0"
+    description = '''
+Welcome to this new Minecraft tower defense experience! In this 2D tower defense map, you'll be put to the test as you fend off relentless hordes of enemies across 50 challenging waves. Strategically place and upgrade a variety of turrets, each with its unique abilities: archers deliver precise ranged damage, fierce foxes engage foes in melee combat, ice mages halt enemy advances, thunder mages clear clusters, and helpful fairies heal your allies. Your ability to upgrade turret health, attack power, and speed will be crucial in this battle for survival. Flex your tactical prowess as you relocate turrets to adapt to evolving threats. Prepare for an onslaught of diverse foes, including slimes, bats, mummies, and more. And be ready for the ultimate challenge on boss waves, where your skills will truly be put to the test. Do you have what it takes to emerge victorious in this epic Minecraft tower defense map? Credit Testers Spooky_NG TheBelal beiyao520 Jase0n Liontack Nutt_J Translators pooky_NG Nutt_J Liontack
+'''
+    authors = ["TheblueMan003"]
+    source = "https://mapcraft.me/pve-maps/protect-the-scientist-1-0-0"
+    minecraft_version = "1.20.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
