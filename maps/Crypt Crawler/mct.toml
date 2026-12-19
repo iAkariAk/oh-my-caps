@@ -1,0 +1,56 @@
+name = "Crypt Crawler"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Crypt Crawler"
+    description = '''
+▶ Trailer ◀ ▶Important Information ◀ If you are recording this map for YouTube please provide the following information in the video description (copy and paste if you want): Map Title: Crypt Crawler Map Author: NateT_Bird Map Download: http://www.minecraftmaps.com/game-maps/crypt-crawler ▶Map Description ◀ Crypt Crawler is a hack and slash dungeon crawler made for vanilla Minecraft v1.8.8. Fight your way through the vast dungeon. Kill monsters to gain treasure and experience. Level up to become even stronger. Find valuable loot in chests scattered throughout the dungeon. Buy powerful items and supplies from the shops. Avoid traps and monsters as you make your way to the end of the dungeon. Defeat the final boss to gain victory. All the important settings and other information is available through the map. Just make sure you read the in game instructions carefully. ▶Map Features ◀ Custom textures and models Customized monster drops Fully customized items Money system Clickable signs and text Difficulty selection Locked chests Gates and keys Spike Traps Shops Leveling Accessories An epic boss fight ▶Server Settings◀ pvp=false enable-command-block=true gamemode=2 ▶Chinese Version◀ You can download and play the map in Chinese. It can be a cool experience if you are learning Chinese, or you just want to see what it is like to play in a different language. Download the Chinese version here: http://forum.gamer.com.tw/C.php?bsn=18673&snA=127089&tnum=1 Thanks to all these people for making the Chinese translation possible: Audiace - translation, contact with map author: https://twitter.com/Audiace0809 小坤 (Kyob) - MCedit filters, translation: https://www.youtube.com/channel/UCUIMdhCN7mFM0BSbwfsr8Qw Mr.P - language pack and unicode numbers font: https://www.facebook.com/MRPCHANNEL?fref=pb&hc_location=profile_browser 水狼 (Mizuokami) - translation for equipment and mob names: https://www.youtube.com/user/mizuokami0417 ▶Other Info◀ Found a bug? Have a suggestion? Just want to chat? Email me at: natetunderscorebird@gmail.com Help me make maps by funding me on: patreon.com/NateT_Bird Watch the behind the scenes for this map on my Youtube channel: youtube.com/user/NateTBird I post sneak peak screenshots of map projects on Twitter @NateT_Bird
+'''
+    authors = ["NateT_Bird"]
+    source = "https://mapcraft.me/pve-maps/crypt-crawler"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
