@@ -1,0 +1,57 @@
+name = "Rush's Hide & Seek 1.1"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Rush's Hide & Seek 1.1"
+    description = '''
+The map is a 16x House including 3 Arenas within this one map (Top Floor, Middle Floor, Basement) This is a fully solo project world that I have been working on for nearly 8 years . During that time I have only played with close friends and I wanted to finally share it with other people, after some pressure my friends to do so. I would be excited to receive any and all feedback , since the only way to find problems is to actually play the map. Have Fun <3. Hunter Kits: Trapper - Droppable Concrete that slows and reveals Runners when picked up Seer - Eyes of Ender that reveal nearest Runner when thrown Sky Diver - Elytra without durablity drawback Soldier - Thorns Armor and Powerful Crossbow Tracker - Gives all Runners a very noticeable trail Wither Aura - Ability to kill any player instantly in a radius of 1 block Runner Kits: Alchemist - Two Turtle Master Potions to use on self or Hunter Snow Border - Spawns world border that can trap Players for ~10 seconds Fortified - Gives Player Extra Health and Shield Rabbit - Gives Player Speed I for entire match w/ Speed II potions Ender - Ender Pearls that give off a more noticeable trail Elytra - Elytra with low durability and 2 Firework rockets (Kinetic Energy still exists) Ghost - Player becomes invisible at far distances + slow fall potions Paranoia - Gains Greater Speed over time when looked at by Hunter (Speed I [0min], Speed II [2min], Speed III [4min]) Squid - Blinds any Hunter within 5 Blocks (distance)
+'''
+    authors = ["Rush"]
+    source = "https://mapcraft.me/hide-and-seek-maps/rush-s-hide-seek-1-1"
+    minecraft_version = "1.19"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
