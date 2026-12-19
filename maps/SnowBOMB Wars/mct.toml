@@ -1,0 +1,56 @@
+name = "SnowBOMB Wars"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "SnowBOMB Wars"
+    description = '''
+Map Trailer FROM THE CREATORS OF ' SnowBOMB Spleef 2' Map Info: SnowBOMB Wars is where 2 teams, Red Team and Blue Team, go head to head in the 'battle of the century'. Each team have to eliminate the opposing team using their SnowBOMBs by destroying the terrain or using the explosive power to damage opponent. Last team standing WINS. 3 Classes: Default Class Receive no upgrades 2x SnowBOMB Class Receive SnowBOMB twice as fast Armor Class Receive a full set of gold armor Minimum number of players per team: 2 Recommended number of players per team: 1-8 Warning: 1. Play on Minecraft Version 1.8.8, other versions may not work! 2. After every game, the arena will reset. During this period of time, your game may lag. The reset may take from 10 seconds to 1 minute. 3. DO NOT start a game with less than 1 player per team. The map will glitch out. 4. Have your render distance to at least 12 chunks. Otherwise, the map may not reset properly. If you have any comments or find bugs please let me know in the comments section of the page and I will get to you as soon as I can. If you post a let's play of this map on YouTube, feel free to comment the link to the video below and I will check it out! Check out my YouTube Channel .
+'''
+    authors = ["EpicElite3"]
+    source = "https://mapcraft.me/pvp-maps/snowbomb-wars"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
