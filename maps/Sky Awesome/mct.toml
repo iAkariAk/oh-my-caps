@@ -1,0 +1,57 @@
+name = "Sky Awesome"
+data_version = 176
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sky Awesome"
+    description = '''
+Welcome to Sky Awesome CTM Challenge Map. This sky-block-esque challenge map requires Minecraft 1.9. Many of the tasks are impossible to complete on earlier versions of the game. The game is running a pretty beefy redstone computer. This computer will check the objectives and build the monument automatically for you. That being said, the redstone might cause slower computers to lag a bit. Rules 1. Have fun. If you find any bugs, please report them to skyawesome@themaskedcrusader.com 2. Do not mine blocks from the spawn zone, That would be cheating. 3. Do not attempt to collect trophy blocks, that would be cheating. 4. There is a block of obsidian on the monument platform. This is the block collector. When a task says to "Place [a block] on the block collector", you must place the block ON TOP of the obsidian. You will receive credit for placing the block when you hear the sound and the associated trophy block is placed into the monument. You will lose the block you placed after receiving credit for it. 5. There is a hopper in the Monument Platform. This is the item collector. When a task says to "deposit [items] into the collector", you must place the items into THE FIRST SLOT of the hopper. You will receive full credit for depositing the items when you hear the sound and the associated trophy block is placed into the monument. You will lose any items placed into the collector hopper. 6. For objectives where multiple deposits are required, do them one at a time so you get credit for them. If you deposit the items too quickly, you may only get partial credit. 7. There is a set of secret tasks. The list will be provided to you when you complete a certain hidden task. You will receive rare or impossible to obtain items for completing secret tasks. 8. Don't cheat. Games aren't fun if you cheat. If you place a cheated block on the collector (a command block, for example) bad things can happen. You have been warned. Best Practices 1. Press control to toss an entire stack of items into the item collector hopper. This will placethe stack of items into the correct position 2. Animals can be spawned into the world without mob eggs. Its a challenge map. It's supposed to be hard. There are some backup mob spawn eggs hidden in the world. 3. If a task seems impossible, think outside the box to complete the task. I've verified that all tasks are doable and that the deposit for eachfunctions properly. Inspiration The inspiration to build a challenge map married to a CTM map came from these people. They are awesome and I highly encourage you to check them out. 1. Thanks to Noobcrew, the author of Skyblock, for the idea. I played sky block a few years ago andit was a lot of fun. 2. SethBling for his Redstone videos geared toward mapmakers. Most of the redstone wiring and tricks for this game came from watching his videos and experimenting. 3. Etho, Guude, PauseUnpause, BDoubleO100, and VintageBeef for their CTM series seasons. I didn't know about CTMs without their videos. I've had a lot of fun watching theirserieses(?), and the coup de gras would be for them to acknowledge and play my map on a series.
+'''
+    authors = ["TheMaskedCrusader"]
+    source = "https://mapcraft.me/ctm-maps/sky-awesome"
+    minecraft_version = "1.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
