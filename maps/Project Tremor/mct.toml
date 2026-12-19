@@ -1,0 +1,56 @@
+name = "Project Tremor"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Project Tremor"
+    description = '''
+Map Trailer LEGAL PERMISSIONS: In order to record Project Tremor , you must give credit to the two Creators , TheDestruc7i0n and Wire Segal and include the map link, in your video description . Thank you for your cooperation. Minecraft Version: This game works best in Minecraft 1.8.1 +. Description: In one world, Smaug was defeated by a well-placed shot. However, the multiverse is a place of possibilities. Here, he still lives. However, in this world, Smaug is too tired to protect his cave any more. So, a bunch of bounty hunters tried to claim it. Smaug wasn't about to leave his treasure with no protection at all, though. A curse of greed made the hunters fight each other, as Smaug watched on with glee. They fought, and more came, with every kind of gun that had been invented. You are one of those hunters, armed with the latest weaponry. Created through experimentation with quantum lines, the weapons never miss where they're aimed. Your weapons were given to you by the government with the intent of capturing Smaug's hoard once and for all. This was a top-secret government project, simply titled... Project Tremor. Players: The game was built for 2 - 4 players, but for the best experience we recommend 4 - 5 or more players. There is NOT a max of players but we have tested 5 players at the most. Features: 10 guns, packed with features and you get one completely random! Beautifully made map by FreakSqueakTV Fast paced action! Requirements: Minecraft 1.8 or later Minimum 8 chunks Render Distance Vanilla Server (Multiplayer) Adjust server.properties (see below) The resource pack included with the map for best experience! Recommendations: Brightness: Full/Bright 64-bit Java Server Information: For Multiplayer, you NEED TO have command blocks enabled. In your server.properties file, make sure you have these settings: enable-command-block=true allow-flight=true spawn-animals=false spawn-monsters=false difficulty=1 resource-pack=https://www.dropbox.com/s/kswzo6097f2bwyk/quake.zip?dl=1 This map is NOT compatible with Bukkit. Please use Vanilla for the moment. Other Info: Thank you for playing this map! If you have any questions, please contact @TheDestruc7i0n or @WireSegal. Also if there’s a bug, please, do not hesitate to contact us, and we'll fix it! Thanks for playing!
+'''
+    authors = ["TheDestruc7i0n/WireSegal"]
+    source = "https://mapcraft.me/pvp-maps/project-tremor"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
