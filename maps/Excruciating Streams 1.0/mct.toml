@@ -1,0 +1,57 @@
+name = "Excruciating Streams 1.0"
+data_version = 3105
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Excruciating Streams 1.0"
+    description = '''
+Hello there, and welcome to my newest map: Excruciating Streams!!!! Look around, marvel at the fact that it's the world's hardest Minecraft maze, take it all in- then leave. Turn around. I've got, what? 23? 24 other maps? You don't have to play this one! In fact, I encourage you not to- it's simply not worth it! This map is a curiosity, something to look at, wonder about, pity the souls who've actually tried it, and move on. It's not meant to be played, that would just be sadistic. It's pretty darn difficult. Okay, look: I know "hardest" is subjective, but I'm pretty sure this one fits just about everyone's definition. It's massive, to start: I accidentally made it bigger than the previous world record for the largest maze, so technically that title fits it as well? I didn't intend to, I only figured that out at the end, with an extra 50 thousand cells on the prior record. Next, it's a water maze- do you know how frustrating those are with their 3-dimensional thinking? And the dead ends, dear lord! They range from small and harmless to branches upon branches of dead ends, spanning large swathes of the map! If you took the main path e x a c t l y , not making a single wrong turn, it would still take you hours to beat this maze. The only kind of person who would enjoy this map is a literal masochist, and I'm willing to bet that even THEY would have doubts! There's not even a point to it! You would gain absolutely nothing from playing this map! No prize awaits you at the end, no experience can be learned here; it's completely pointless! It's a HUGE time sink, it's not fun in the slightest, it's infuriating and painful, and you don't even get anything out of it! I don't expect ANYONE to beat this map, not even one person!! I recommend Library of Babble or Daedalic Atonement: those are good maps, at least! This is anything but. Move on. So, if you decide to play it, I can't stop you. The most I can do is warn you, so: consider yourself warned. And if you do try? Good luck. You'll need it .
+'''
+    authors = ["deuxiemecarlin"]
+    source = "https://mapcraft.me/maze-maps/excruciating-streams-1-0"
+    minecraft_version = "1.19"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
