@@ -1,0 +1,57 @@
+name = "Licht, the Eternal King 1.0"
+data_version = 3105
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Licht, the Eternal King 1.0"
+    description = '''
+Awaken, adventurer, you're at the penultimate room before you'll come face to face with Licht, the demonic Centipede King. You arrive at an ancient tomb upon getting a notice that hikers have gone on an expedition in search of the holy chalice, said to grant the answers to all questions and not returned for weeks. Grab your gear, you'll need them if you wish to stand even the slightest chance against it. You'll be armed with custom weapons , objects that can unleash special abilities upon right-clicking with them. Scarlet Cutter: An everlasting sharp blade that holds the ability to rend enemies with a raging flame. Heavy Axe: A tremendous weapon that can forge the mightiest wall in front of you to block projectiles, as well as increasing your defense. Hazy Gun: A rapid fire gun capable of dealing damage and slowing enemies, as well as disarm bombs. Spacetime Ripper: A handy shear that renders the space between you and a great distance in front obsolete, allowing you to teleport as you please. Frost Orb Wand: Summon a large mass of ice, slowly moving forward, slowing and damaging enemies along the way. Blood Red Rapier: Heal yourself upon using its ability with the blood of your enemies. Licht will not be easy to beat, as he comes with an arsenal of abilities of his own. He will force you by any means to be trapped within the mirror so you will come face to face with his twisted reflection, an invincible clone that can only be shaken by a few means. Defeat Licht and claim your place as the absolute strongest. The Map download comes with a resource pack overlay that will be required to enjoy this game to the fullest. No Mods are Required. Singleplayer Only.
+'''
+    authors = ["chase_r"]
+    source = "https://mapcraft.me/pve-maps/licht-the-eternal-king-1-0"
+    minecraft_version = "1.19"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
