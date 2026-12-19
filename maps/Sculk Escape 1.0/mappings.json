@@ -1,0 +1,6 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.gamemode.success.other\",\"with\":[{\"insertion\":\"MakaMinecraft\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell MakaMinecraft \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"61a0b760-2aa4-420d-acf1-39bc58827c16\",\"name\":{\"text\":\"MakaMinecraft\"}}},\"text\":\"MakaMinecraft\"},{\"translate\":\"gameMode.spectator\"}]}],\"text\":\"[18:07:07] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"clear.failed.single\",\"with\":[{\"text\":\"MakaMinecraft\"}]}],\"text\":\"\"}],\"text\":\"[18:18:48] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"MakaMinecraft\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell MakaMinecraft \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"61a0b760-2aa4-420d-acf1-39bc58827c16\",\"name\":{\"text\":\"MakaMinecraft\"}}},\"text\":\"MakaMinecraft\"},\"12.060000\",\"38.000000\",\"9.600000\"]}],\"text\":\"[18:20:01] \"}": null
+}
