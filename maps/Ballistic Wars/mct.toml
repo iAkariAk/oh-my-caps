@@ -1,0 +1,57 @@
+name = "Ballistic Wars"
+data_version = 184
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ballistic Wars"
+    description = '''
+Map Trailer Ballistic Wars is a game in which you must destroy the enemy team's base and be the last team standing. To do so, you will need to buy special arrows which can either create or destroy. If you are able to reach the middle of the map, you will gain 1 diamond per second. Use diamonds to buy stronger gear and flying mechanisms. The winner of each map is awarded 500 Coins. You can use coins to open random kit chests. Kits allow you to spawn in with certain effects or items which will give you an advantage during the game. This map is completely reset-able and can be played as many times as you want. You can also play with 2 or more players. There are also a few settings which can be altered by players with privileges. Each game can last from 5-45 minutes, depending on skill level. Please Note that at least one player will need to have their render distance set to 15 or more while the map is loading. Otherwise, the map will not reset and spawns will be destroyed. Also, players are removed from the match if they leave the server. Features 300x300 Reset-able Map Many unique Arrow abilities to buy 16 Kits of Varying Rarity Kit Trade-Up System Play with 2 or more players! Lobby Parkour! Many Ant-Break protection systems! More Info If there are any glitches/issues feel free to leave a comment or contact me at dt.deadpool@gmail.com If you make a video, please leave a link in the comments so I can see it.
+'''
+    authors = ["Cloud_Wolf"]
+    source = "https://mapcraft.me/pvp-maps/ballistic-wars"
+    minecraft_version = "1.9.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
