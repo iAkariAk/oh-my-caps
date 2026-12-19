@@ -1,0 +1,12 @@
+{
+  "Follow Me": "跟随我",
+  "0": null,
+  "{bold:1b,color:\"white\",text:\"Attempt\"}": "{bold:1b,color:\"white\",text:\"尝试次数\"}",
+  "[\"\",\"Player Tracking\",\"\",\"\"]": "[\"\",\"玩家追踪\",\"\",\"\"]",
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"\",\"Ouch Detect\",\"\",\"\"]": "[\"\",\"受伤检测\",\"\",\"\"]",
+  "{\"entity\":\"@s\",\"nbt\":\"Tags[]\"}": null,
+  "{\"bold\":true,\"color\":\"white\",\"text\":\"Attempt\"}": "{\"bold\":true,\"color\":\"white\",\"text\":\"尝试次数\"}",
+  "{\"bold\":true,\"color\":\"white\",\"text\":\"1\"}": null,
+  "{\"score\":{\"name\":\"@a\",\"objective\":\"death\"}}": null
+}
