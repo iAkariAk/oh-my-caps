@@ -1,0 +1,63 @@
+name = "Honeycomb Parkour 2"
+data_version = 4671
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Honeycomb Parkour 2"
+    description = '''
+Honeycomb Parkour 2 is a fast-paced parkour map featuring over 70 distinct, thoughtfully designed levels that will test your precision, timing, and adaptability. Each stage introduces fresh obstacles and mechanics, keeping the experience varied and engaging from start to finish. Whether you're a seasoned parkour veteran or looking for a fun challenge, this map offers something for everyone.
+
+The map is packed with unique gameplay elements that set it apart from traditional parkour experiences. You'll encounter snake parkour that weaves through tight spaces, creaking parkour that demands careful movement, and even bee riding sequences that add a playful twist to the climb. Dodge TNT minecarts as they race toward you, adding an extra layer of tension and requiring quick reflexes to survive.
+
+A built-in ranking system tracks your overall completion time, giving you a clear goal to aim for with each run. Finish in under 45 minutes to earn the top ✮✮✮✮ rank. Complete the map within 1 hour 10 minutes for ✮✮✮. A time under 2 hours secures ✮✮, and anything beyond that lands you in ✮ tier — a solid effort for those who take their time to explore every level.
+
+Over 70 levels, diverse mechanics, and a clear path to mastery — Honeycomb Parkour 2 invites you to jump in, improve, and claim your rank.
+'''
+    authors = ["klue"]
+    source = "https://mapcraft.me/parkour-maps/honeycomb-parkour-2"
+    minecraft_version = "1.21.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
