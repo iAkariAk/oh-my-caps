@@ -1,0 +1,57 @@
+name = "TeamUP"
+data_version = 510
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "TeamUP"
+    description = '''
+Not working? Click here to download the map directly. TeamUP is a team based parkour map created by TheApplePie & ObsessiveHugger and is the first official map that they've created. It's made out of 10 levels that gets increasingly difficult as you progress. There is also a finale that has been custom made to challenge even the most skilled parkour player. Once you finish all the 10 levels and complete the finale you will unlock a sandbox mode. In this sandbox mode you can create your own levels using all of the blocks in the campaign. Custom Features A custom, team based checkpoint system that sets your entire teams spawnpoint. PvP between the teams that allows for some rage-enducing trolling :3 Day/Night mode that will affect both the visual and practical part of this map And finally, we've added a cheat-mechanism that allows you to cheat. But only for a limited amount of time. Additional Info We've left all of the commandblocks visible so if you want to check out how the map works. Simply go ahead and check them out once you've completed the map! Just remember that if you choose to change your gamemode it's not our fault if the map breaks <3 Depending on how much you suck, this map should contain at least 30 minutes worth of gameplay. But it's probably going to be a lot more unless you've spent your entire life practising parkour in minecraft. Have fun! /TheApplePie & ObsessiveHugger Screenshot
+'''
+    authors = ["Deviant Maps"]
+    source = "https://mapcraft.me/parkour-maps/teamup"
+    minecraft_version = "1.10"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
