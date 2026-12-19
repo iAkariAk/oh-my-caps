@@ -1,0 +1,57 @@
+name = "The Mob Fight 0.1"
+data_version = 3700
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Mob Fight 0.1"
+    description = '''
+Map Info Welcome to The Mob Fight - What is this? This is a non-direct PvP map. In this competitive game, instead of fighting your opponents to the death directly, you have to collect resources, develop your team's island, and destroy your opponents with an army of mobs. You can obtain some magical items called " Mob Arrows ". These arrows will summon a particular mob when it lands. Your goal is to destroy your enemy by sending custom designed mobs to the right location at the right time with precision, using your crossbow. Of course, there are a lot more mechanisms in the game. - What do I need to play this game? All you need is to download the map, and someone you can play with. The map supports any number of players that is greater or equals to 2. You can join my discord to hang out or try out updates before they get released ( and give me your outputs !! ), and hopefully, find someone to play with. - How to Install ? Install this map like normal. It is currently using Minecraft Version 1.20.4 Vanilla . The map comes with a custom Resource Pack that is required to use. Everyone playing must have it installed. (If you are using LAN to play this map, then host will have the resource pack installed automatically, but everyone else will need a copy of the resource pack). If you do not know how to install Minecraft Maps or Resource Packs, Google. (Or watch this video on map , this video on resource pack ) - How to provide feedback or report a bug? If you want to contact me, you can always comment down below, join the discord , or go the GitHub Repository . This map just got released, and me, as a solo developer, cannot balance all those stats, item prices, and complex mechanisms very well. That is why this map is currently being released as a "Balance Test". If you have any suggestions PLEASE tell me! - Can I Use this map to create content? Yes, always welcome, and a citation would be nice. The only thing prohibited is to claim the map as your own creation. Also, if you want to copy and paste my data pack code, do it with responsibility. Check the Code! - Who made this? Hello, I am Dahesor, and I mostly made all the content this map has to offer. However, I have to say thank you to some other people. Thanks Bovain for helping out on the builds. Bovain also made the entire lobby. Also thanks InQuognito for giving vital suggestions. InQuognito also made the map Monster Industries , which is what inspired me to make this map. The entire credit can be found in game. Hope this map will give you a good time. Pictures
+'''
+    authors = ["dahesor"]
+    source = "https://mapcraft.me/pvp-maps/the-mob-fight-0-1"
+    minecraft_version = "1.20.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
