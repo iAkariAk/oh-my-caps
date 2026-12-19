@@ -1,0 +1,56 @@
+name = "Snow Fort Assault"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Snow Fort Assault"
+    description = '''
+Map Trailer Map Info: This map is part of the Map Advent Calendar . A special holiday event comprising 24 maps, one everyday until Christmas. During the winter, it is very common to have snow ball fights with your friends. Ya know, build a massive fort to protect yourself and then try to destroy the fort of the enemy! Its fun, especially in Minecraft! So its a classic Red versus Blue snowball fight, but the goal of the game is to destroy the enemy core. The core is located in the back of your team's ice plot, so protect it with as much snow as you can! If your core is destroyed, it's game over! You have five minutes to create your award-winning snow fort, and then five minutes to try to destroy the enemy core! Snowballs spawn around your fort in stacks of eight, while the mysterious flame bow spawns out in the frozen creek in between the forts. Use these (as well as your shovel) to reach the enemy core and blow it up! If you are recording this map for YouTube please provide the following information in the video description (copy and paste if you want): Map by NeoMc (https://www.youtube.com/user/LuckyG1514) Map Download: neomccreations.com/maps/snowfortassault or minecraftmaps.com/pvp-maps/snow-fort-assault Credits: Map by NeoMc ! Please consider checking me out on either YouTube or Twitter! YouTube Twitter Website
+'''
+    authors = ["NeoMc"]
+    source = "https://mapcraft.me/pvp-maps/snow-fort-assault"
+    minecraft_version = "1.8.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
