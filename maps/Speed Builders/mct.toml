@@ -1,0 +1,57 @@
+name = "Speed Builders"
+data_version = 5023
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Speed Builders"
+    description = '''
+Speed Builders is a minigame where the main goal is to build the previously shown build within a limited time. Anyone who has played on the servers should be familiar with this minigame — it's a test of memory, speed, and building precision, and now it's available as its own map. Up to 8 players can participate in a single game, making it perfect for parties, friendly competitions, or casual sessions with a group. All builds that appear during the game are assigned to pools. There are 8 pools in total. After purchasing and enabling all of them, 400 different builds can appear, ensuring plenty of variety across every match. At the beginning, all pools and maps are locked, but after collecting enough points, you'll be able to buy more. You can also diversify the gameplay by changing various settings such as Time of Day, Available Time, Overtime, or by enabling one of three Variables I created. Before you start playing, you can also try to complete elytra courses to earn extra points. The map also has Quests — completing them unlocks the previously mentioned Variables and earns additional points. Key Features: 1. Build the shown structure within the time limit 2. Up to 8 players per game 3. 8 build pools — 400 total builds when all are unlocked 4. Unlockable maps and pools via points 5. Customizable settings: Time of Day, Available Time, Overtime, and more 6. Three unique Variables to change gameplay 7. Elytra courses for extra points 8. Quests that unlock Variables and reward points 9. Multiplayer friendly Build fast. Remember well. Beat the clock. Welcome to Speed Builders.
+'''
+    authors = ["FeelsBatMan2137"]
+    source = "https://mapcraft.me/pvp-maps/speed-builders"
+    minecraft_version = "26.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
