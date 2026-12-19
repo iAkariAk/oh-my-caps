@@ -1,0 +1,57 @@
+name = "Ultimate Multiplayer Hide & Seek 1.2"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ultimate Multiplayer Hide & Seek 1.2"
+    description = '''
+This is the Ultimate Multiplayer Hide & Seek map for Minecraft! Play with as many seekers and hiders as you want on the selection of 6 original maps. Use hider and seeker buffs and debuffs in order to balance the teams and make sure to read the rules for special effects. Right click signs to set teams and start games, and most importantly, have fun! This map was made by ViktorMKD12 and RelativeDisquiet, thanks for playing! During gameplay of this map, make sure at least 15 chunks of simulation distance are set so that all 300+ commands work! Seekers and hiders are seen on the scoreboard on the right, and when seekers punch a hider, the number of remaining hiders goes down. When a hider is found, they will be forced to spectate a random seeker , so they can watch the round continue! Each map has plenty of hiding places, so be sure to check every nook and cranny! Some maps have special teleport blocks that are distinguished with a colored particle above it, so use those to your advantage! You're also able to change how long each round goes for in the map selection hallway. Rounds start at 5 minutes but can go up to 7! Lastly, one of the special effects of this map is the Stun Bow . With this enabled, every hider will be given an arrow at the start of a round, and once 150 seconds remain in the round, one random hider will be given the bow. If the hider lands the shot, the seeker will get blindness and slowness for 6 seconds, giving hiders a chance to escape! For any more questions about the map, make sure to click the " How to Play " sign in the lobby!
+'''
+    authors = ["ViktorMKD12", "Relative Disquiet"]
+    source = "https://mapcraft.me/hide-and-seek-maps/ultimate-multiplayer-hide-seek-1-2"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
