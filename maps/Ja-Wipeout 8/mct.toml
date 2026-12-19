@@ -1,0 +1,57 @@
+name = "Ja-Wipeout 8"
+data_version = 4189
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ja-Wipeout 8"
+    description = '''
+The fan-favorite wipeout series returns with its most exciting installment yet - now with a charming Japanese twist! Navigate through adorable yet devilishly tricky obstacles as you race against the clock (or your friends) in this thrilling parkour adventure. Think you can beat the creator's record of 2:22.4? It's time to put your skills to the test! What's New: Japanese-themed course packed with cute but challenging obstacles All-new layout designed to test your precision and speed Multiplayer-ready for competitive races with friends Essential Rules: 1/ Adventure Mode Only (no cheating!) 2/ No block breaking/placing - the course is perfect as is 3/ No commands - pure skill only 4/ Most Important Rule: HAVE FUN! Challenge Objectives: Speedrun Mode: Beat the creator's time of 2:22.4 VS Mode: Race against friends to be first to finish Optimal Settings: 1. Render Distance: 8-16 chunks (8+ required) 2. Game mode: Adventure 3. Command Blocks: Enabled (for multiplayer functionality) 4. Pro Tip: The course gets progressively harder - pace yourself and watch out for those deceptive "cute" obstacles! Are you ready to take on this ultimate test of agility and patience? Download now and see if you have what it takes to conquer Ja-Wipeout 8! YouTube : https://youtu.be/V5n3urB2Klg
+'''
+    authors = ["ItsPungpond98"]
+    source = "https://mapcraft.me/parkour-maps/ja-wipeout-8"
+    minecraft_version = "1.21.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
