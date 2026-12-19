@@ -1,0 +1,56 @@
+name = "Ashwick - The Lonely Isle"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ashwick - The Lonely Isle"
+    description = '''
+Heyo everyone, I started this project around 5 to 6 months ago and I just had an idea about a great concept. But after finishing this I extended the whole island and I got more and more ideas. So I added the huge face. I kinda liked the idea of an open mouth the be the entrance to something. I might add an interior to the whole island and that will be the entrance to it. The clock was supposed to be on top of the waterweel but then something terrible happened. At that moment I knew I reached world height, everys builders struggle ._. I managed to get them next to each other and connect them with the gears. On the back of the island I added a fantasy building which is the home of the mages of the people on this island. You can read more of the lore below :) Cheers, - dennisbuilds My Twitter Lore Over 200 Score ago, somewhere in the seven waters, there once was a hidden island which was called home by a marvelous civilisation, with timewise superb technology and beautiful architectual craftsmanship. This island's name was Ashwick. Upon seing the island for the first time, you would have immediately noticed the grand clock and the gate of the guardian, which marked the entrance of the supreme mountain palace. Unlike any other clock, this special timekeeper registered the arrival of something, which back then was unknown, though expected to be a god to arrive, but was soon to be indentified as the end of this civilisation. The guardian depicts the first emperor's face of the civilisation of ashwick, whom founded the grand city with all its gold-wooden towers and brough glory upon the people by using the ancient celestial arts of magica and combining them with the art of the earthly man - science. His name though remained a mystery to anyone, so his people came to call him "their Guardian". But the manmade constructions where not the only beauty that this now lost island of Ashwick beared, as the nature and the terrain itself were a work of godly art. With its collossal waterfalls and its unique cliff forests, which were formed by the giant trees which are rumored to have been there before man set foot on this world, the island is,or was, unlike any other place on this planet. But as the centuries passed, the island was consumed by the water, and now is lost to the eye of man for eternity. The people on the continents had many names for this legendary place. The greek called it atlantis, nordic tribes named it Alfheim, but we shall call it by its name, given by its guardian - Ashwick ~Chapter 3 - Chronics Of The Lost Worlds
+'''
+    authors = ["dennisbuilds"]
+    source = "https://mapcraft.me/creation-maps/ashwick-the-lonely-isle"
+    minecraft_version = "1.8"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
