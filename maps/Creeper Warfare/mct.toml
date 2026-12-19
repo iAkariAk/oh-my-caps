@@ -1,0 +1,56 @@
+name = "Creeper Warfare"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Creeper Warfare"
+    description = '''
+THIS MAP IS IN BETA!!!!! REPORT ALL BUGS BELOW! Map Trailer ---MAP INFO--- The goal of this map is to defeat the other team, by capturing their flag the amount of times determined in the settings. This map is something I’ve been working on for several months, and I hope you can see how much effort I put into it. A few tips: Read everything at spawn. If you do not spawn in a quartz room, type /kill. If you have items in your inventory when you start, type /clear. If weapons stop working, click F3+A (FN+F3+A for Mac users). I would be careful when going to see the redstone, as there can be major lag when near it. If you are on a server, turn command blocks on. Make sure to check out my YouTube Channel ! Hope you enjoy! ---IMPORTANT--- Play in Minecraft 1.8.1. This map is for 2+ Players, 4 or 6 is recommended. READ EVERYTHING AT SPAWN, JUST PRESS THE BUTTONS! THIS MAP IS IN BETA - REPORT ALL BUGS IN THE COMMENTS! ---RULES--- Don't cheat. Don't use mods (except Optifine). Everything else is explained at spawn. Do not use any exploits you find. If you play this, post a link to the video below. ---FEATURES--- 9 Explosive Weapons. Telepads. Special Armor. And much more! ---HELPERS--- Thanks to… lingkpalm (map tester) boyinmaine (map tester) ZekeroxcleO (map tester/ help with trailer) Foxtracker (map tester) Fyre_ (map tester/ help with trailer) enzosuname (map tester) And all of you guys who supported my first map: SpeedRun!
+'''
+    authors = ["legoscar04"]
+    source = "https://mapcraft.me/pvp-maps/creeper-warfare"
+    minecraft_version = "1.8.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
