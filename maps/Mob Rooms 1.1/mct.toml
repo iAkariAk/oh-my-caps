@@ -1,0 +1,57 @@
+name = "Mob Rooms 1.1"
+data_version = 2865
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Mob Rooms 1.1"
+    description = '''
+Welcome to Mob Rooms by MatosPoljca! Goal is simple: kill mobs, leave the room. With 18 main rooms, 6 bonus rooms and 4 Boss rooms, it will take you quite a while to do so. Once you spawn, you need to take the STARTER KIT. In it, you will be granted a special pickaxe which is used to leave rooms. After taking the kit, on the opposite wall a button for food will appear. You start with apples, but later on your button gets upgraded to better food. In every room there will be some items or upgrades hidden (or visible) for you to collect. Count what you collect, or you might miss some. Food upgrades upgrade your food, speed upgrades give you speed and haste after leaving start room, and teleport upgrades open the teleport room, which makes you skip many rooms after dying. Oh yes, you will be dying, and respawning. After dying, you are brought back to spawn, but you keep all of your items and upgrades. You will be getting gear, weapons and better room leaver pickaxes to make rooms easier. There are only a few blocks that you can break with the room leaver, so keep an eye out for them! There might be an upgrade hidden behind it! Bonus rooms are not mandatory, but they contain special items that might help you further on. After every death, you will have to go trough every room you already beat, but it will be easier every time because of upgrades and items you get. WARNING: The map is NOT easy. In spawn room, there are some levers that will give you permanent boosts or nerfs, like resistance, regeneration or weakness. If you are a good player, try with no boosts and no nerfs first. If you are a mediocre player, I recommend playing with regeneration or strength (or both). You can also adjust game difficulty to any value EXCEPT peaceful. Default is normal. Tip: don't try to speedrun the map. You will not make it far... That's about all I could say, good luck and have fun! :) Cheers
+'''
+    authors = ["Mateja Poljcic"]
+    source = "https://mapcraft.me/pve-maps/mob-rooms-1-1"
+    minecraft_version = "1.18.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
