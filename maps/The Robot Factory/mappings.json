@@ -1,0 +1,14 @@
+{
+  "@": null,
+  "{\"text\":\"\"}": null,
+  "{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"Control\"}": "{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"控制\"}",
+  "{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"Robot arm\"}": "{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"机械臂\"}",
+  "null": null,
+  "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"at a time!\"}": "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"机器人！\"}",
+  "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"ONE robot\"}": "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"制造一台\"}",
+  "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"Only create\"}": "{\"bold\":true,\"color\":\"dark_green\",\"text\":\"每次只能\"}",
+  "{\"bold\":true,\"color\":\"gold\",\"text\":\"Robot Creator\"}": "{\"bold\":true,\"color\":\"gold\",\"text\":\"机器人制造机\"}",
+  "{\"bold\":true,\"color\":\"gray\",\"text\":\"Security Camera\"}": "{\"bold\":true,\"color\":\"gray\",\"text\":\"监控摄像头\"}",
+  "{\"bold\":true,\"color\":\"gray\",\"text\":\"Camera\"}": "{\"bold\":true,\"color\":\"gray\",\"text\":\"摄像头\"}",
+  "{\"bold\":true,\"color\":\"gray\",\"text\":\"Security\"}": "{\"bold\":true,\"color\":\"gray\",\"text\":\"监控\"}"
+}
