@@ -1,0 +1,9 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Miles playz\"}": null,
+  "{\"text\":\"Sub to\"}": "{\"text\":\"订阅\"}",
+  "{\"text\":\"Shift to Start\",\"color\":\"#0EFFA5\"}": "{\"text\":\"按 Shift 开始\",\"color\":\"#0EFFA5\"}",
+  "[\"\",{\"text\":\"You Only Died \",\"color\":\"aqua\"},{\"score\":{\"name\":\"@a[tag=ended,scores={ended=1},limit=1]\",\"objective\":\"death\"},\"color\":\"red\"},{\"text\":\" Times\",\"color\":\"aqua\"}]": "[\"\",{\"text\":\"你只死了\",\"color\":\"aqua\"},{\"score\":{\"name\":\"@a[tag=ended,scores={ended=1},limit=1]\",\"objective\":\"death\"},\"color\":\"red\"},{\"text\":\"次\",\"color\":\"aqua\"}]",
+  "{\"text\":\"Finish!\",\"color\":\"gold\"}": "{\"text\":\"通关！\",\"color\":\"gold\"}"
+}
