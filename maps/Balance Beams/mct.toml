@@ -1,0 +1,57 @@
+name = "Balance Beams"
+data_version = 176
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Balance Beams"
+    description = '''
+This map is centered around the unique mechanic of balance. In each course, you'll have to go across beams to get from checkpoint to checkpoint and ultimately beat the course. There are a total of seven stages. Each stage has a stronger gravitational pull than the last one, meaning it will be harder to balance and easier to fall off. Each course has 4 available medals: Bronze, Silver, Gold, and Diamond. The medals for each course have their own times according to the course's length and difficulty. How to Play There are two blocks you need to be familiar with in this map: light gray stained clay and red stained clay. When you step on light gray stained clay, it will turn dark and set your checkpoint there. When you step on red stained clay, you are teleported up four blocks and automatically turned towards the next balance beam. This means that when you're approaching a red stained clay block, you don't need to turn. Just keep facing straight. Anyways, besides this, there's not much more you need to be familiar with. I can't really explain how to balance on the beams. It's just something you need to practice. Features Progress Tracker: Aside from the main feature of balance, there is also a progress tracker for each course. The progress tracker is displayed through your XP bar. If, for example, it shows the number 72, that means you have completed 72% of the course. Medals and Times: As previously mentioned, each course has its own unique medals. When you complete the map, it will tell you the time it took to complete the course (e.g. 2 min 45.35 seconds). Bronze medals are the easiest to earn and usually don't require much skill. Diamond medals, on the other hand, are near-impossible to get and require little to no errors when running through the course. Varying Gravity: Each stage has its own gravitational strength. Stage fives's gravity, for instance, is 60% stronger than stage two's gravity. This means it will be much harder to balance on the beams in stage five, as you'll be pulled off of them with much greater force. And stage seven, oh man, I don't even want to get into that! Trails: As you complete courses, you're able to get cool looking trails in the "MISC" section of the map. When you earn a Silver medal in a course, that equates to 2 medal points. There are a total of 72 available medal points in the map. Each trail requires a certain amount of medal points to unlock, so make sure you complete those courses quickly! Replay: In this map, you can play any unlocked course at any time, any amount of times. So, if you're unhappy with your time on any of the courses, you can play it over as much as you want until you're either happy with your time or you give up. xD Rules You are not allowed to run, walk, or shift when you're on a balance beam. If you try to do this, you'll be reset to the last checkpoint you were on No changing gamemodes No breaking or placing blocks If you record this map for YouTube, please credit me by linking back to this page This map is for singleplayer only. Notable Things Inspiration: If you've played a lot of parkour maps or watched a lot of videos of people playing parkour maps, you're probably familiar with 5uperTrinity. I really liked the build and interaction style he used for his How2Parkour map, so I decided to replicate it and mix in my own style for this map. He makes really cool maps, and if you'd like to check him out, you can click here . My Times: As the creator of the map, I've had a good run at a lot of the courses. If you'd like to try to beat the times I've gotten on the courses, you can go to my PMC post for the map here and click on "My Course Times" in the description. It shows my times for each course in the map. If you want to try to beat them all, I wish you luck! Creator Info shanewolf38's YouTube (if you make a video on this map, linking to my YouTube channel in the description would be much appreciated) shanewolf38's PMC
+'''
+    authors = ["shanewolf38"]
+    source = "https://mapcraft.me/parkour-maps/balance-beams"
+    minecraft_version = "1.9.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
