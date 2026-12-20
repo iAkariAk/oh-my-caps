@@ -1,0 +1,57 @@
+name = "IvyWood Manor"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "IvyWood Manor"
+    description = '''
+This map started as a survival project, but the idea was moved to a creative world after I realized the build's potential. This grand Manor is based off of old style British Manors/mansions (bonus points if you can find the one that most heavily inspired me), using the ornate detailing, use of depth, and floor plan patterns as the old buildings. The map itself has surrounding mountains, forests and gardens, and a full interior including a library, ballroom, grand lobby, two dining rooms, a kitchen, and many other assorted rooms like bedrooms, bathrooms, offices, lounges, and more. I experimented with some more intricate detailing on this map. and really tried to fill both the exterior and interior with as much detail as possible. I personally really love the aesthetic that was achieved, and hope you do too. To play this map, I would suggest a medium-high render distance, but not quite maximum. I would also HEAVILY SUGGEST turning off command block messages (if you don't turn them off and wait for night time, you will see what I mean). On top of that, I generally encourage shaders to improve the experience, but they are definitely not mandatory. I personally use Sildurs Vibrant Shaders if you would like to download them. When I think of some influences and people who have helped me evolve as a builder, I think of two people in particular. These two individuals are two builders that are both members of a building team I am currently on, named Xoyjaz and MrSpy321. Since joining the team, Xoyjaz has been very accommodating and overall taught me a great deal about building in general. MrSpy321 has taught me about how to establish character in my builds, ornate detailing, and a whole lot of building tricks that are used all over the place. Most all of the interior work is just me re-using things MrSpy321 has taught me, or aspects of his builds that I have noted and stolen :). My heart goes out to both of these incredible people for improving me. Thank you so much for checking out the project! If you like what you see, be sure to leave some love on this post :). Until next map, Impact *Note: Updated map to optimize certain things such as world icon, command block outputs, spawn locations, etc. For Yami <3
+'''
+    authors = ["IMPACTYT"]
+    source = "https://mapcraft.me/house-maps/ivywood-manor"
+    minecraft_version = "1.14.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
