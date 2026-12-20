@@ -1,0 +1,57 @@
+name = "Ultimate TNT Wars"
+data_version = 184
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ultimate TNT Wars"
+    description = '''
+Ultimate TNT Wars was the outcome of an experienced map-maker being challenged by his friends to create a map that would blow his friends minds in less than five days. The map was finished in four days, and has been tested for bugs and glitches. Everything was built from scratch from the ground up, by one person, and no help. Ultimate TNT Wars puts two teams, the Nuclear Terrorists, and the Peace Keepers in a timed battle of wits and reflexes in a TNT War. When the players join, they spawn in a stronghold-like room where they can select their game settings, (Ex. Game Time) and join their desired teams. There is also an option in spawn to "Enable Player Particles." Enabling this gives players specialized decorative particle effects for their team, which look pretty darn cool. You can also be a spectator and watch the game. Dead players respawn as spectators. There is also another set of rules and overview of the game. In the middle of the front wall, is a button where the players can start the game. After a countdown, the players are teleported to their team's side, where they can build for their desired time, 15 or 30 minutes. Once the time is up, the obsidian walls fall, and a deeper wooden wall is shown, and once broken down, exposes the enemy's side. The goal of the game is to destroy to enemy's reactor core, an Ender Crystal. Once broken, the alive enemies are declared the winners, and are awarded a "Win" on the sidebar. Then, everyone is teleported back to spawn. Player kills are displayed on the sidebar during the game, and total round wins are displayed on the sidebar while in spawn. Created by: AMAZ3
+'''
+    authors = ["AMAZ3"]
+    source = "https://mapcraft.me/pvp-maps/ultimate-tnt-wars"
+    minecraft_version = "1.9.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
