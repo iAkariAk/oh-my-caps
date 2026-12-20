@@ -1,0 +1,57 @@
+name = "Ezcape - First Mission 1.0"
+data_version = 2584
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ezcape - First Mission 1.0"
+    description = '''
+Welcome! :) What is it about? Ezcape - First Mission is the first map I ever release. It's kind of like a giant maze filled with challenges. You have to find your way out, beat obstacles and there are many secrets you can find. This map focuses on bow usage and special items which give you effects that help you beat this map. There is a little story involved which you will find on this map. Over 10 Players have already tested this map, making it a very clean one. The feedback I got was very positive and I hope I can give you a fun challenge. This Map is on the MC version 1.16.4 and can take up between 2 and 6 hours, depending on how you play. This Map is for singleplayer only! The map's difficulty is between medium and hard. There are 5 areas to explore, each one increasing the difficulty. Since this map takes place on an unknown planet, the places you will discover can be very unique and interesting. I really hope you give this map a try, I worked on it for 6 months and its a really fun map to play in your free time! If you need any help or have feedback for me, I would love to read your comments! Thanks! -Sunny
+'''
+    authors = ["Sunnyyyyyyyy"]
+    source = "https://mapcraft.me/escape-maps/ezcape-first-mission-1-0"
+    minecraft_version = "1.16.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
