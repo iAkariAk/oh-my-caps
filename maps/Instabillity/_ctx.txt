@@ -1,0 +1,2876 @@
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>0>#Items>8>#tag>#display>#Name
+CT: §eQuartz Helmet
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>1>#Items>0>#tag>#display>#Lore
+CT: ["§7Place on the backup power","§7generator and flip to restore","§7power to the prison..."]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>1>#Items>0>#tag>#display>#Name
+CT: §6Prison Power Switch
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>2>#SpawnData>#CustomName
+CT: Living Root
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>2>#SpawnPotentials>0>#Entity>#CustomName
+CT: Living Root
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>5>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>5>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>12>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>12>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>13>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>13>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>13>#Text2
+CT: {"extra":[{"text":"Adamantite Dust"}],"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>13>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>14>#Items>0>#tag>#pages
+CT: ["{\"text\":\"The Woodland Prison. Its a place where we mages have hidden some of the most dangerous magicians and sorcerers of all time. The most dangerous one, the Illusioner, was freed not too long ago. His followers raided the complex and set free all the\"}","{\"text\":\"prisoners, who disabled the power systems of the prison.§0\\n§0\\n§0They stashed the Orange Wool in the Gauntlet, a firey trial created by us mages to punish those who broke the laws of magic that we hold above all else. They have turned our\"}","{\"text\":\"instrument of justice into a weapon against our hero.§0\\n§0\\n§0There is a backup power lever that can restore the power to the facillity, enabling the lights and some other functionallity. It may be a good idea to find this lever.\"}"]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>14>#Items>0>#tag>#author
+CT: Elbrius the Sage
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>14>#Items>0>#tag>#title
+CT: §aThe Prison
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>15>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>15>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>17>#Items>0>#tag>#pages
+CT: ["{\"text\":\"Ahh yes, the Scalded Caverns. Its quite the magical anomaly, you see. One day, one of our mages decided to mix fire magic with watery magic, and the results were what you are about to see here. The water in this cavern is always boiling, melting the skin\"}","{\"text\":\"off anyone. The mages reverse engineered this strange magic and derived a chestplate, stored somewhere else in this reality. One who wears that chestplate will be able to withstand the temperatures of the water in this cavern.§0\\n\"}","{\"text\":\"The cavern is also home to a Leviathan we captured and brought here. Its quite valuable, but has quite a temper. Could you try and avoid killing it unless you have no other choice? The expenses required to obtain that creature were quite extraordinary...\"}"]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>17>#Items>0>#tag>#author
+CT: Elbrius the Sage
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>17>#Items>0>#tag>#title
+CT: §aThe Scalding
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>20>#Items>4>#tag>#display>#Name
+CT: §eMythril Helmet
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>20>#Items>6>#tag>#display>#Name
+CT: §eShortbow
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>20>#Items>8>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>27>#SpawnData>#CustomName
+CT: Cloudspider
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>27>#SpawnPotentials>0>#Entity>#CustomName
+CT: Cloudspider
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>28>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>28>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>28>#Text2
+CT: {"extra":[{"text":"Bark Belt"}],"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>28>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>30>#Items>3>#tag>#display>#Name
+CT: §eOfficer's Sword
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>31>#SpawnData>#CustomName
+CT: Escaped Prisoner
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>31>#SpawnPotentials>0>#Entity>#CustomName
+CT: Escaped Prisoner
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>32>#Items>1>#tag>#display>#Name
+CT: §eRusty Shield
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>32>#Items>5>#tag>#display>#Name
+CT: §eGlittering Cutlass
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>33>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>33>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>33>#Text2
+CT: {"extra":[{"text":"Hellfire"}],"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>33>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>34>#Items>8>#tag>#display>#Name
+CT: §eQuartz Chestplate
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>39>#Items>0>#tag>#display>#Name
+CT: §aTotem of Immortality
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>48>#Items>13>#tag>#display>#Lore
+CT: ["§fAbility:","Roots","§7Standing on dirt builds a bark shield.","§7Bark Shield: §9Resistance II (0:07)"]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>48>#Items>13>#tag>#display>#Name
+CT: §9Bark Belt
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>50>#SpawnData>#CustomName
+CT: Illusioner's Apprentice
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>50>#SpawnPotentials>0>#Entity>#CustomName
+CT: Illusioner's Apprentice
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>52>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>52>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>53>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>53>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>53>#Text2
+CT: {"extra":[{"text":"Adamantite Dust"}],"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>53>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>54>#Items>1>#tag>#display>#Lore
+CT: ["§8The shield is splintering...","§8It won't last long..."]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>54>#Items>1>#tag>#display>#Name
+CT: §eSplintered Defender
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>55>#Items>5>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>55>#Items>8>#tag>#display>#Name
+CT: §dHellfire
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>55>#Items>10>#tag>#display>#Name
+CT: §dHellfire
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>55>#Items>13>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>57>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>57>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>58>#Items>7>#tag>#display>#Name
+CT: §1§lBlue Wool
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>58>#Items>9>#tag>#display>#Name
+CT: §1§lBlue Wool
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>61>#Items>2>#tag>#display>#Name
+CT: §ePrismarine Buckler
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>61>#Items>4>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>67>#Items>0>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>67>#Items>0>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>69>#Items>3>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>69>#Items>4>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>69>#Items>4>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>69>#Items>5>#tag>#display>#Name
+CT: §eCrossbow
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#TileEntities>69>#Items>7>#tag>#display>#Name
+CT: §eRusty Shield
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#Entities>1>#ArmorItems>0>#tag>#display>#Name
+CT: §eQuartz Boots
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#Entities>1>#ArmorItems>1>#tag>#display>#Name
+CT: §eQuartz Leggings
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#Entities>1>#ArmorItems>2>#tag>#display>#Name
+CT: §eQuartz Chestplate
+
+=== {'x': -1, 'z': 0} idx 31
+PTR: >#>#Level>#Entities>1>#ArmorItems>3>#tag>#display>#Name
+CT: §eQuartz Helmet
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>1>#Items>2>#tag>#display>#Name
+CT: §eViolent Greaves
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>3>#Text4
+CT: {"text":":P"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>3>#Text3
+CT: {"text":"ladders..."}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>3>#Text2
+CT: {"text":"to bring some"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>3>#Text1
+CT: {"text":"You might want"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>4>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>4>#Text3
+CT: {"text":"\u003c---"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>4>#Text2
+CT: {"text":"Cliffsides"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>4>#Text1
+CT: {"text":"Overgrown"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>7>#Items>0>#tag>#display>#Name
+CT: §aGrandsword
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>8>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>8>#Text3
+CT: {"extra":[{"text":"Monument"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>8>#Text2
+CT: {"extra":[{"text":"The Unstable"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>8>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>10>#SpawnData>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>10>#SpawnData>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>10>#SpawnData>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>10>#SpawnPotentials>0>#Entity>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>10>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>10>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>12>#Items>0>#tag>#display>#Name
+CT: §aBiting Belt
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>13>#Items>0>#tag>#display>#Name
+CT: §eQuartz Leggings
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>13>#Items>6>#tag>#display>#Lore
+CT: ["§8It is quite badly fashioned...","§8Someone must have been rushed..."]
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>13>#Items>6>#tag>#display>#Name
+CT: §eDiorite Dagger
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>14>#SpawnData>#CustomName
+CT: Living Root
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>14>#SpawnPotentials>0>#Entity>#CustomName
+CT: Living Root
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>16>#Items>4>#tag>#display>#Name
+CT: §eGlazed Helmet
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>16>#Items>6>#tag>#display>#Name
+CT: §eRusty Shield
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>17>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>17>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>17>#Text2
+CT: {"extra":[{"text":"Oaken Axe"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>17>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>21>#SpawnData>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>21>#SpawnPotentials>0>#Entity>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>22>#Items>3>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>23>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>23>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>24>#SpawnData>#CustomName
+CT: Scalded Creeper
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>24>#SpawnPotentials>0>#Entity>#CustomName
+CT: Scalded Creeper
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>25>#Items>0>#tag>#display>#Name
+CT: §aCap of Illusion
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>30>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>30>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>30>#Text2
+CT: {"text":"Blue Wool"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>30>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>33>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>33>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>33>#Text2
+CT: {"extra":[{"text":"Biting Belt"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>33>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>34>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>34>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>34>#Text2
+CT: {"text":"Orange Wool"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>34>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>35>#Items>6>#tag>#display>#Name
+CT: §aSword of the Blaze
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>35>#Items>11>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>36>#Items>2>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>36>#Items>4>#tag>#display>#Name
+CT: §eOfficer's Leggings
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>36>#Items>5>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>38>#SpawnData>#CustomName
+CT: §cStranded Leviathan
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>38>#SpawnPotentials>0>#Entity>#CustomName
+CT: §cStranded Leviathan
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>39>#Text4
+CT: {"extra":[{"text":"if you have one..."}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>39>#Text3
+CT: {"extra":[{"text":"Iridium Chestplate"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>39>#Text2
+CT: {"extra":[{"text":"time to equip an"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>39>#Text1
+CT: {"extra":[{"text":"This is a good"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>40>#Items>0>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>40>#Items>2>#tag>#display>#Name
+CT: §aOaken Axe
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>40>#Items>4>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>40>#Items>10>#tag>#display>#Name
+CT: §eRusty Shield
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>43>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>43>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>44>#Items>7>#tag>#display>#Name
+CT: §6§lOrange Wool
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>44>#Items>9>#tag>#display>#Name
+CT: §6§lOrange Wool
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>46>#SpawnData>#CustomName
+CT: Escaped Prisoner
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>46>#SpawnPotentials>0>#Entity>#CustomName
+CT: Escaped Prisoner
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>50>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>50>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>50>#Text2
+CT: {"text":"Green Wool"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>50>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>51>#Items>4>#tag>#pages
+CT: ["{\"text\":\"Well, I guess I should have been more upfront with you from the beginning. Yes, the fabric of reality is at stake, but I haven\\u0027t told you the full truth.§0\\n§0\\n§0The complete truth...\"}","{\"text\":\"As you have probably guessed, the \\\"Instabillity\\\" was used as a \\\"magus blacksite\\\" of some sort. Its where we mages could experiment with magic without causing damage to any realm, and where we could hold some of the most dangerous entities in the realms.\"}","{\"text\":\"And then the Illusioner escaped, and all hell broke loose.§0\\n§0He destroyed the monument holding the Instabillity together, and now its tearing the universe apart at the seams of reality.§0\\n§0\\n§0So we really need that Black Wool back. Pronto, or whatever\"}","{\"text\":\"mortals are saying these days.§0\\n§0\\n§0Don\\u0027t let me down, hero. Don\\u0027t let the universe down.§0\\n§0\\n§0Save us all, so we can remedy our mistakes.\"}"]
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>51>#Items>4>#tag>#author
+CT: Elbrius the Sage
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>51>#Items>4>#tag>#title
+CT: §aThe Complete Truth
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>51>#Items>7>#tag>#display>#Name
+CT: §eFlamecaster
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>54>#Items>2>#tag>#display>#Name
+CT: §ePest Controller
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>54>#Items>6>#tag>#display>#Name
+CT: §eOaken Chestplate
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>54>#Items>8>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>55>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>55>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>55>#Text2
+CT: {"extra":[{"text":"Adamantite Dust"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>55>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>56>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>56>#Text3
+CT: {"extra":[{"text":"Blaze"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>56>#Text2
+CT: {"extra":[{"text":"Sword of the"}],"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>56>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>57>#SpawnData>#CustomName
+CT: Volatile Alchemy
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>57>#SpawnPotentials>0>#Entity>#CustomName
+CT: Volatile Alchemy
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>59>#Items>22>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>59>#Items>22>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>60>#SpawnData>#CustomName
+CT: Scalded Creeper
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>60>#SpawnPotentials>0>#Entity>#CustomName
+CT: Scalded Creeper
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>65>#Text4
+CT: {"text":"get better tools..."}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>65>#Text3
+CT: {"text":"armor when you"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>65>#Text2
+CT: {"text":"for some great"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>65>#Text1
+CT: {"text":"These would make"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>68>#SpawnData>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>68>#SpawnPotentials>0>#Entity>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>72>#Items>3>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>72>#Items>3>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>72>#Items>4>#tag>#display>#Name
+CT: §eViolent Pathwalkers
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>74>#SpawnData>#CustomName
+CT: Living Root
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>74>#SpawnPotentials>0>#Entity>#CustomName
+CT: Living Root
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>75>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>75>#Text3
+CT: {"text":"\u003c---"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>75>#Text2
+CT: {"text":"Prison"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>75>#Text1
+CT: {"text":"Woodland"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>76>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>76>#Text3
+CT: {"text":"---\u003e"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>76>#Text2
+CT: {"text":"The Gauntlet"}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#TileEntities>76>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#Entities>2>#ArmorItems>0>#tag>#display>#Name
+CT: §eQuartz Boots
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#Entities>2>#ArmorItems>1>#tag>#display>#Name
+CT: §eQuartz Leggings
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#Entities>2>#ArmorItems>2>#tag>#display>#Name
+CT: §eQuartz Chestplate
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#Entities>2>#ArmorItems>3>#tag>#display>#Name
+CT: §eQuartz Helmet
+
+=== {'x': 0, 'z': -1} idx 992
+PTR: >#>#Level>#Entities>3>#ArmorItems>3>#tag>#SkullOwner>#Name
+CT: PearUhDox
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>1>#Items>2>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>1>#Items>5>#tag>#display>#Name
+CT: §aCursed Jacket
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>1>#Items>8>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>2>#Text4
+CT: {"extra":[{"text":"impossible."}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>2>#Text3
+CT: {"extra":[{"text":"Wool will be almost"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>2>#Text2
+CT: {"extra":[{"text":"obtaining Blue"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>2>#Text1
+CT: {"extra":[{"text":"Without this item,"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>3>#Text4
+CT: {"extra":[{"text":"impossible."}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>3>#Text3
+CT: {"extra":[{"text":"Wool will be almost"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>3>#Text2
+CT: {"extra":[{"text":"obtaining Blue"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>3>#Text1
+CT: {"extra":[{"text":"Without this item,"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>4>#tag>#display>#Lore
+CT: ["§8Displaces hot temperatures","§8such as Scalding Water."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>4>#tag>#display>#Name
+CT: §6Iridium Chestplate
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>11>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>12>#tag>#display>#Lore
+CT: ["§8Displaces hot temperatures","§8such as Scalding Water."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>12>#tag>#display>#Name
+CT: §6Iridium Chestplate
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>14>#tag>#display>#Lore
+CT: ["§8Displaces hot temperatures","§8such as Scalding Water."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>14>#tag>#display>#Name
+CT: §6Iridium Chestplate
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>15>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>22>#tag>#display>#Lore
+CT: ["§8Displaces hot temperatures","§8such as Scalding Water."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Items>22>#tag>#display>#Name
+CT: §6Iridium Chestplate
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>5>#Items>7>#tag>#display>#Name
+CT: §8§lBlack Wool
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>5>#Items>9>#tag>#display>#Name
+CT: §8§lBlack Wool
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>6>#Text4
+CT: {"extra":[{"text":"impossible."}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>6>#Text3
+CT: {"extra":[{"text":"Wool will be almost"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>6>#Text2
+CT: {"extra":[{"text":"obtaining Blue"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>6>#Text1
+CT: {"extra":[{"text":"Without this item,"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>7>#Items>1>#tag>#display>#Name
+CT: §eViolent Headgear
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>8>#SpawnData>#CustomName
+CT: §cThe Illusioner
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>8>#SpawnPotentials>0>#Entity>#CustomName
+CT: §cThe Illusioner
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>10>#SpawnData>#CustomName
+CT: Cloudspider
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>10>#SpawnPotentials>0>#Entity>#CustomName
+CT: Cloudspider
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>11>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>11>#Text3
+CT: {"text":"Breaker"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>11>#Text2
+CT: {"text":"Reserve Power"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>11>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>12>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>12>#Text3
+CT: {"extra":[{"text":"Broadsword"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>12>#Text2
+CT: {"extra":[{"text":"Quartz"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>12>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>14>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>14>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>14>#Text2
+CT: {"text":"Black Wool"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>14>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>19>#Text4
+CT: {"extra":[{"text":"so its broken..."}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>19>#Text3
+CT: {"extra":[{"text":"is missing pieces,"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>19>#Text2
+CT: {"extra":[{"text":"this magic altar"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>19>#Text1
+CT: {"extra":[{"text":"Unfortunately"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>20>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>20>#Text3
+CT: {"text":"\u003c---"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>20>#Text2
+CT: {"text":"Cliffsides"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>20>#Text1
+CT: {"text":"Overgrown"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>21>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>21>#Text3
+CT: {"text":"---\u003e"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>21>#Text2
+CT: {"text":"Prison"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>21>#Text1
+CT: {"text":"Woodland"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>22>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>22>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>1>#tag>#display>#Lore
+CT: ["§8It is quite badly fashioned...","§8Someone must have been rushed..."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>1>#tag>#display>#Name
+CT: §eDiorite Dagger
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>7>#tag>#pages
+CT: ["{\"text\":\"This world is an outlier. It rests outside the conventional dimensions. You could say it lies in the space between worlds. Yes, that will do quite nicely, for now.§0\\n§0\\n§0But why are you here?\"}","{\"text\":\"Well, this... place... you see has another monument to restore. The longer it rests empty, the more unstable the very fabric of reality gets. (Ironic, since the monument is restored with wool.)§0\\n§0\\n§0I know you do not fully understand why\"}","{\"text\":\"you are here, great adventurer, but you have a destiny to fufill, and it won\\u0027t fufill itself.§0\\n§0\\n§0So what are you waiting for? Go forth, great adventurer, and save the universe...§0\\n§0\\n§0Again...\"}"]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>7>#tag>#author
+CT: Elbrius the Sage
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>7>#tag>#title
+CT: §aYour Task
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>15>#tag>#display>#Lore
+CT: ["§8The shield is splintering...","§8It won't last long..."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Items>15>#tag>#display>#Name
+CT: §eSplintered Defender
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>24>#SpawnData>#CustomName
+CT: Vapor
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>24>#SpawnData>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>24>#SpawnData>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>24>#SpawnPotentials>0>#Entity>#CustomName
+CT: Vapor
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>24>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>24>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>26>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>26>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>26>#Text2
+CT: {"text":"Red Wool"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>26>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>27>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>27>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>27>#Text2
+CT: {"extra":[{"text":"Adamantite Dust"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>27>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>33>#SpawnData>#CustomName
+CT: Scalded Creeper
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>33>#SpawnPotentials>0>#Entity>#CustomName
+CT: Scalded Creeper
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>34>#Items>7>#tag>#display>#Name
+CT: §4§lRed Wool
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>34>#Items>9>#tag>#display>#Name
+CT: §4§lRed Wool
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>36>#Text4
+CT: {"text":"other functions."}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>36>#Text3
+CT: {"text":"to restore light \u0026"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>36>#Text2
+CT: {"text":"here and activate"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>36>#Text1
+CT: {"text":"Place the switch"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>38>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>38>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text2
+CT: {"extra":[{"text":"Cursed Jacket"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>44>#Items>0>#tag>#display>#Name
+CT: §eMythril Chestplate
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>44>#Items>8>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>45>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>45>#Text3
+CT: {"text":"---\u003e"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>45>#Text2
+CT: {"text":"Prison"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>45>#Text1
+CT: {"text":"Woodland"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>47>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>47>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>47>#Text2
+CT: {"extra":[{"text":"Leather (256)"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>47>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>49>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>49>#Text3
+CT: {"text":"\u003c---"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>49>#Text2
+CT: {"text":"Escape"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>49>#Text1
+CT: {"text":"Illusioner\u0027s"}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>50>#CustomName
+CT: @
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>55>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>55>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>56>#SpawnData>#CustomName
+CT: Sniper
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>56>#SpawnPotentials>0>#Entity>#CustomName
+CT: Sniper
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>57>#Items>9>#tag>#display>#Name
+CT: §aQuartz Broadsword
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>58>#SpawnData>#CustomName
+CT: Living Root
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>58>#SpawnPotentials>0>#Entity>#CustomName
+CT: Living Root
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>59>#SpawnData>#CustomName
+CT: Volatile Alchemy
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>59>#SpawnPotentials>0>#Entity>#CustomName
+CT: Volatile Alchemy
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>61>#Text4
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>61>#Text3
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>61>#Text2
+CT: {"extra":[{"text":"Combat Gear"}],"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#TileEntities>61>#Text1
+CT: {"text":""}
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>0>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>0>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>0>#sell>#tag>#display>#Name
+CT: §dAdamantite Headbucket
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>1>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>1>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>1>#sell>#tag>#display>#Name
+CT: §dAdamantite Breastplate
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>2>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>2>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>2>#sell>#tag>#display>#Name
+CT: §dAdamantite Greaves
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>3>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>3>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>3>#sell>#tag>#display>#Name
+CT: §dAdamantite Pathfinders
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>4>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>4>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>4>#sell>#tag>#display>#Name
+CT: §dZweihander
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>5>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>5>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>5>#sell>#tag>#display>#Name
+CT: §dEnduring Defender
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>6>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>6>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>6>#sell>#tag>#display>#Name
+CT: §dStrange Totem
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>7>#buy>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>7>#buy>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#Offers>#Recipes>7>#sell>#tag>#display>#Name
+CT: §dStrange Apple
+
+=== {'x': -1, 'z': -1} idx 1023
+PTR: >#>#Level>#Entities>2>#CustomName
+CT: §bThe Blacksmith
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>1>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>1>#Text3
+CT: {"extra":[{"text":"wool! ---\u003e"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>1>#Text2
+CT: {"extra":[{"text":"This way for"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>1>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>2>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>2>#Text3
+CT: {"text":"---\u003e"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>2>#Text2
+CT: {"text":"Conundrum"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>2>#Text1
+CT: {"text":"Quartzite"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>4>#Items>0>#tag>#display>#Name
+CT: §eSuper Rod
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>4>#Items>3>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>4>#Items>7>#tag>#display>#Name
+CT: §eMythril Boots
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>4>#Items>10>#tag>#display>#Name
+CT: §ePrismarine Cutter
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>5>#SpawnData>#CustomName
+CT: Sniper
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>5>#SpawnPotentials>0>#Entity>#CustomName
+CT: Sniper
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>6>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>6>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>6>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>6>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>7>#SpawnData>#CustomName
+CT: Volatile Alchemy
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>7>#SpawnPotentials>0>#Entity>#CustomName
+CT: Volatile Alchemy
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>8>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>8>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>8>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>8>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>9>#SpawnData>#CustomName
+CT: Scalded Creeper
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>9>#SpawnPotentials>0>#Entity>#CustomName
+CT: Scalded Creeper
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>10>#Items>0>#tag>#display>#Name
+CT: §aMystical Bow
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>13>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>13>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>13>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>13>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>16>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>16>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>16>#Text2
+CT: {"extra":[{"text":"World Sphere"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>16>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>17>#Items>1>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>17>#Items>6>#tag>#display>#Name
+CT: §eSuper Rod
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>17>#Items>7>#tag>#display>#Name
+CT: §eGlazed Treads
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>17>#Items>9>#tag>#display>#Name
+CT: §eMythril Leggings
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>19>#Items>6>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>19>#Items>8>#tag>#display>#Name
+CT: §eViolent Plating
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>20>#Items>0>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>20>#Items>1>#tag>#display>#Name
+CT: §aRiot Shield
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>20>#Items>2>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>21>#Items>4>#tag>#display>#Name
+CT: §eOfficer's Helmet
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>21>#Items>5>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>22>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>22>#Text3
+CT: {"text":"\u003c---"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>22>#Text2
+CT: {"text":"Caverns"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>22>#Text1
+CT: {"text":"Scalded"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>23>#Items>5>#tag>#display>#Lore
+CT: ["§7Whoever consumes these is","§7said to be able to create","§7their own unique worlds..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>23>#Items>5>#tag>#display>#Name
+CT: §b14er's Magic Superpowers
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>23>#Items>7>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>24>#Items>3>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>24>#Items>7>#tag>#display>#Name
+CT: §eLongbow
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>25>#Items>11>#tag>#display>#Name
+CT: §eQuartz Boots
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>27>#Items>0>#tag>#display>#Name
+CT: §aVindication
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>28>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>28>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>28>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>28>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>29>#Items>0>#tag>#display>#Lore
+CT: ["§9Glowing (0:08)","§7This tool is transmitting an unknown","§7frequency from a different realm.","§f§l§k B L A M"]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>29>#Items>0>#tag>#display>#Name
+CT: §bBlam's Polytool
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>31>#Items>0>#tag>#display>#Name
+CT: §dWorld Sphere
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>32>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>32>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>32>#Text2
+CT: {"extra":[{"text":"Ruby Slippers"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>32>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>33>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>33>#Text3
+CT: {"extra":[{"text":"Slippers"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>33>#Text2
+CT: {"extra":[{"text":"Icy"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>33>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>34>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>34>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>35>#SpawnData>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>35>#SpawnData>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>35>#SpawnData>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>35>#SpawnPotentials>0>#Entity>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>35>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>35>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>36>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>36>#Text3
+CT: {"text":"last..."}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>36>#Text2
+CT: {"text":"Sanctuary at"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>36>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>37>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>37>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>38>#SpawnData>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>38>#SpawnPotentials>0>#Entity>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>40>#Text4
+CT: {"text":"(Monument)"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>40>#Text3
+CT: {"text":"Conundrum"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>40>#Text2
+CT: {"text":"Quartzite"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>40>#Text1
+CT: {"text":"Area:"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>41>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>41>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>41>#Text2
+CT: {"extra":[{"text":"Vindication"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>41>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>44>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>44>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>45>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>45>#Text3
+CT: {"extra":[{"text":"Polytool"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>45>#Text2
+CT: {"extra":[{"text":"Blam\u0027s"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>45>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>47>#SpawnData>#CustomName
+CT: Living Root
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>47>#SpawnPotentials>0>#Entity>#CustomName
+CT: Living Root
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>48>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>48>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>48>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>48>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>50>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>50>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>50>#Text2
+CT: {"extra":[{"text":"Rising Tide"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>50>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>52>#Items>0>#tag>#display>#Name
+CT: §aIcy Slippers
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>53>#Items>13>#tag>#display>#Lore
+CT: ["§fAbility:","Homebound","§7Hold in offhand to return","§7to the monument.","§7This will weaken the boots."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>53>#Items>13>#tag>#display>#Name
+CT: §9Ruby Slippers
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>59>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>59>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>60>#Text4
+CT: {"text":"|"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>60>#Text3
+CT: {"text":"/\\"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>60>#Text2
+CT: {"text":"Conundrum"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>60>#Text1
+CT: {"text":"Quartzite"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>64>#Items>3>#tag>#display>#Name
+CT: §eOaken Chestplate
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>64>#Items>7>#tag>#display>#Name
+CT: §ePest Controller
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>64>#Items>8>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>65>#SpawnData>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>65>#SpawnPotentials>0>#Entity>#CustomName
+CT: Cloudspider
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>66>#SpawnData>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>66>#SpawnPotentials>0>#Entity>#CustomName
+CT: Quartz Construct
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>68>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>68>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>68>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>68>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>69>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>69>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>69>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>69>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>71>#Items>7>#tag>#display>#Name
+CT: §2§lGreen Wool
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>71>#Items>9>#tag>#display>#Name
+CT: §2§lGreen Wool
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>73>#Text4
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>73>#Text3
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>73>#Text2
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>73>#Text1
+CT: null
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>75>#SpawnData>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>75>#SpawnData>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>75>#SpawnData>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>75>#SpawnPotentials>0>#Entity>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>75>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>75>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>76>#Items>0>#tag>#display>#Name
+CT: §aRising Tide
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>77>#SpawnData>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>77>#SpawnData>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>77>#SpawnData>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>77>#SpawnPotentials>0>#Entity>#CustomName
+CT: Vapor
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>77>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Lore
+CT: ["Quite electrifying..."]
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>77>#SpawnPotentials>0>#Entity>#HandItems>0>#tag>#display>#Name
+CT: Shock
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>78>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>78>#Text3
+CT: {"text":"---\u003e"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>78>#Text2
+CT: {"text":"Caverns"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>78>#Text1
+CT: {"text":"Scalded"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>79>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>79>#Text3
+CT: {"text":"\u003c---"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>79>#Text2
+CT: {"text":"Outlook"}
+
+=== {'x': 0, 'z': 0} idx 0
+PTR: >#>#Level>#TileEntities>79>#Text1
+CT: {"text":"Abyssal"}
+
+=== {'x': 0, 'z': 0} idx 990
+PTR: >#>#Level>#TileEntities>0>#Items>0>#tag>#display>#Name
+CT: §eViolent Headgear
+
+=== {'x': 0, 'z': 0} idx 990
+PTR: >#>#Level>#TileEntities>0>#Items>1>#tag>#display>#Name
+CT: §eViolent Plating
+
+=== {'x': 0, 'z': 0} idx 990
+PTR: >#>#Level>#TileEntities>0>#Items>2>#tag>#display>#Name
+CT: §eViolent Greaves
+
+=== {'x': 0, 'z': 0} idx 990
+PTR: >#>#Level>#TileEntities>0>#Items>3>#tag>#display>#Name
+CT: §eViolent Pathwalkers
+
+=== {'x': 0, 'z': 0} idx 990
+PTR: >#>#Level>#TileEntities>0>#Items>4>#tag>#display>#Name
+CT: §aSword of the Blaze
+
+=== {'x': 0, 'z': 0} idx 990
+PTR: >#>#Level>#TileEntities>0>#Items>5>#tag>#display>#Name
+CT: §dHellfire
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>0>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>0>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>0>#Text2
+CT: {"extra":[{"text":"EASY"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>0>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>1>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>2>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>2>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>2>#Text2
+CT: {"extra":[{"text":"HARD"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>2>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>3>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>4>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>4>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>4>#Text2
+CT: {"extra":[{"text":"NORMAL"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>4>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>5>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>5>#Text3
+CT: {"extra":[{"text":"Select"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>5>#Text2
+CT: {"extra":[{"text":"Difficulty"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>5>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 991
+PTR: >#>#Level>#TileEntities>6>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>0>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>0>#Command
+CT: None
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>1>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>2>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>3>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>4>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>5>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>0>#tag>#display>#Lore
+CT: ["§8Displaces hot temperatures","§8such as Scalding Water."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>0>#tag>#display>#Name
+CT: §6Iridium Chestplate
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>1>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>1>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>2>#tag>#display>#Name
+CT: §dAdamantite Headbucket
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>3>#tag>#display>#Name
+CT: §dAdamantite Breastplate
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>4>#tag>#display>#Name
+CT: §dAdamantite Greaves
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>5>#tag>#display>#Name
+CT: §dAdamantite Pathfinders
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>6>#tag>#display>#Name
+CT: §dZweihander
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>7>#tag>#display>#Name
+CT: §dEnduring Defender
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>8>#tag>#display>#Name
+CT: §dStrange Totem
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>9>#tag>#display>#Lore
+CT: ["§7Place on the backup power","§7generator and flip to restore","§7power to the prison..."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>9>#tag>#display>#Name
+CT: §6Prison Power Switch
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>10>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>10>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>11>#tag>#display>#Name
+CT: §6Extinguisher
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>12>#tag>#display>#Name
+CT: §aPoison Antidote
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>13>#tag>#display>#Name
+CT: §bBottle of Wind
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>14>#tag>#display>#Lore
+CT: ["§7Whoever consumes these is","§7said to be able to create","§7their own unique worlds..."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>14>#tag>#display>#Name
+CT: §b14er's Magic Superpowers
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>15>#tag>#display>#Name
+CT: §dStrange Apple
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>16>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>16>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>17>#tag>#display>#Name
+CT: §eRusty Shield
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>18>#tag>#display>#Lore
+CT: ["§8A powerful metal that a rare few","§8can transmute into excellent gear."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>6>#Items>18>#tag>#display>#Name
+CT: §bAdamantite Dust
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>7>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>8>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>0>#tag>#display>#Lore
+CT: ["§8The shield is splintering...","§8It won't last long..."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>0>#tag>#display>#Name
+CT: §eSplintered Defender
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>1>#tag>#display>#Lore
+CT: ["§8It is quite badly fashioned...","§8Someone must have been rushed..."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>1>#tag>#display>#Name
+CT: §eDiorite Dagger
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>2>#tag>#display>#Name
+CT: §eQuartz Helmet
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>3>#tag>#display>#Name
+CT: §eQuartz Chestplate
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>4>#tag>#display>#Name
+CT: §eQuartz Leggings
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>5>#tag>#display>#Name
+CT: §eQuartz Boots
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>6>#tag>#display>#Name
+CT: §aQuartz Broadsword
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>7>#tag>#display>#Lore
+CT: ["§9Glowing (0:08)","§7This tool is transmitting an unknown","§7frequency from a different realm.","§f§l§k B L A M"]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>10>#Items>7>#tag>#display>#Name
+CT: §bBlam's Polytool
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>11>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>12>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>12>#Text3
+CT: {"text":"Power"}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>12>#Text2
+CT: {"text":"Prison"}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>12>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>0>#tag>#display>#Name
+CT: §eOaken Chestplate
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>1>#tag>#display>#Name
+CT: §eShortbow
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>2>#tag>#display>#Name
+CT: §eCrossbow
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>3>#tag>#display>#Name
+CT: §ePest Controller
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>4>#tag>#display>#Name
+CT: §aOaken Axe
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>5>#tag>#display>#Name
+CT: §aCursed Jacket
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>6>#tag>#display>#Name
+CT: §aCursed Jacket
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>7>#tag>#display>#Lore
+CT: ["§fAbility:","Roots","§7Standing on dirt builds a bark shield.","§7Bark Shield: §9Resistance II (0:07)"]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>7>#tag>#display>#Name
+CT: §9Bark Belt
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>8>#tag>#display>#Name
+CT: §aIcy Slippers
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>9>#tag>#display>#Name
+CT: §dWorld Sphere
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>13>#Items>10>#tag>#display>#Name
+CT: §dWorld Sphere
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>14>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>15>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>16>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>17>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>17>#Command
+CT: None
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>18>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>19>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>20>#Text4
+CT: {"extra":[{"text":"|"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>20>#Text3
+CT: {"extra":[{"text":"/\\"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>20>#Text2
+CT: {"extra":[{"text":"Press to begin"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>20>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>21>#Text4
+CT: {"extra":[{"text":"MAP!"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>21>#Text3
+CT: {"extra":[{"text":"BEGINNING THE"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>21>#Text2
+CT: {"extra":[{"text":"BOOKS BEFORE"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>21>#Text1
+CT: {"extra":[{"text":"PLEASE READ ALL"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>22>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>23>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>24>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>24>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>24>#Text2
+CT: {"text":"Reset Power"}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>24>#Text1
+CT: {"text":" "}
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>0>#tag>#display>#Name
+CT: §eGlittering Cutlass
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>1>#tag>#display>#Name
+CT: §eGlazed Helmet
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>2>#tag>#display>#Name
+CT: §eGlazed Treads
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>3>#tag>#display>#Name
+CT: §ePrismarine Cutter
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>4>#tag>#display>#Name
+CT: §ePrismarine Buckler
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>5>#tag>#display>#Name
+CT: §aRising Tide
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>25>#Items>6>#tag>#display>#Name
+CT: §aBiting Belt
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>0>#tag>#display>#Name
+CT: §eOfficer's Sword
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>1>#tag>#display>#Name
+CT: §eOfficer's Helmet
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>2>#tag>#display>#Name
+CT: §eOfficer's Leggings
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>3>#tag>#display>#Name
+CT: §eLongbow
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>4>#tag>#display>#Name
+CT: §aVindication
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>5>#tag>#display>#Name
+CT: §aRiot Shield
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>6>#tag>#display>#Lore
+CT: ["§fAbility:","Homebound","§7Hold in offhand to return","§7to the monument.","§7This will weaken the boots."]
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>26>#Items>6>#tag>#display>#Name
+CT: §9Ruby Slippers
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>27>#Items>0>#tag>#display>#Name
+CT: §aCap of Illusion
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>27>#Items>1>#tag>#display>#Name
+CT: §aMystical Bow
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>27>#Items>2>#tag>#display>#Name
+CT: §aTotem of Immortality
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>27>#Items>3>#tag>#display>#Name
+CT: §aGrandsword
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>28>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1022
+PTR: >#>#Level>#TileEntities>29>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>0>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>0>#Text3
+CT: {"text":"Boundary"}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>0>#Text2
+CT: {"text":"Anti Leave"}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>0>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>1>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>2>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>3>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Text3
+CT: {"text":"Mobs"}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Text2
+CT: {"text":"Potion Stack"}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>4>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>6>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>7>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>7>#Text3
+CT: {"text":"Water"}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>7>#Text2
+CT: {"text":"Scalding"}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>7>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>8>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>10>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>10>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>10>#Text2
+CT: {"extra":[{"text":"Check Orange"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>10>#Text1
+CT: {"extra":[{"text":"   "}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>11>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>12>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>13>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>14>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>16>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>16>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>16>#Text2
+CT: {"extra":[{"text":"Check Blue"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>16>#Text1
+CT: {"extra":[{"text":"  "}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>17>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>18>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>19>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>20>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>20>#Command
+CT: None
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>21>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>21>#Command
+CT: None
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>22>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Text2
+CT: {"extra":[{"text":"Check Green"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>23>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>24>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>25>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>26>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>26>#Command
+CT: None
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>27>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>28>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>28>#Text3
+CT: {"extra":[{"text":"Slippers"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>28>#Text2
+CT: {"extra":[{"text":"Ruby"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>28>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>29>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>30>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>32>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>33>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>35>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>35>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>35>#Text2
+CT: {"extra":[{"text":"Check Black"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>35>#Text1
+CT: {"extra":[{"text":"  "}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>36>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>37>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>39>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>39>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>39>#Text2
+CT: {"extra":[{"text":"Check Red"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>39>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>40>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>41>#CustomName
+CT: @
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>42>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>42>#Text3
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>42>#Text2
+CT: {"extra":[{"text":"I am a sign..."}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>42>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text4
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text3
+CT: {"extra":[{"text":"PearUhDox"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text2
+CT: {"extra":[{"text":"Map by"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>43>#Text1
+CT: {"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>44>#Text4
+CT: {"extra":[{"text":"on a plaque)"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>44>#Text3
+CT: {"extra":[{"text":"putting your head"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>44>#Text2
+CT: {"extra":[{"text":"ego more than"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#TileEntities>44>#Text1
+CT: {"extra":[{"text":"(Nothing screams"}],"text":""}
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#Entities>0>#Item>#tag>#pages
+CT: ["{\"text\":\"-------------------RULES§0\\n§0-------------------1. Complete the Unstable Monument.§0\\n§02. Do not craft any wool blocks for the Monument.§0\\n§03. Use at least Easy difficulty, never use Peaceful. The map is balanced around Normal difficulty.\"}","{\"text\":\"4. Do not attempt to leave the map boundaries. (The 25x25x256 column) There are already mechanics in place to prevent placing blocks outside the area, but do not try to cheat around these mechanics.\"}","{\"text\":\"5. You may use wool for non monument purposes, and can craft wool for those purposes as well.§0\\n§06. You may use enderchests provided in the map. You may not craft more enderchests or move existing ones. (Even though it shouldn\\u0027t be possible.)\"}","{\"text\":\"7. You may do anything to survive that does not break rules 1-6.§0\\n§08. Enjoy the map and have fun!\"}"]
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#Entities>0>#Item>#tag>#author
+CT: PearUhDox
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#Entities>0>#Item>#tag>#title
+CT: §bThe Rulebook
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#Entities>1>#Item>#tag>#pages
+CT: ["{\"text\":\"-------------------EXTRA INFO / NOTES§0\\n§0-------------------The map is designed in a 25 by 25 by 256 column. All areas take place in this column, and anything outside of this space is mostly decorative. (and a few spawners :P)\"}","{\"text\":\"The original idea for this map came when I was watching some older videos playing a Race for the Wool map called \\\"Vertigo\\\" by last_username. Each lane took place in a chunk sized space that was 256 blocks tall. I thought it would be an interesting idea\"}","{\"text\":\"for a CTM map, and here we are.§0\\n§0\\n§0Natural spawns and Fire Spread are disabled to better balance the map and avoid everything burning. The map has been balanced tested fairly well, but I\\u0027m not perfect, and if something needs\"}","{\"text\":\"changing, let me know in the CTM-Community discord. (Or you can PM me, but I\\u0027d prefer discussing the balance with a community to get feedback. :P)§0\\n§0\\n§0Special Thanks:§0\\n§0\\n§0Vechs: For inventing the genre.§0\\n\"}","{\"text\":\"14er: For fixing my instance of the mapping server to run on an Apple Laptop. (You are the best, thank you so much.)§0\\n§0\\n§0last_username: For inspiration via \\\"Vertigo\\\" (Go check it out, its a neat map!)\"}","{\"text\":\"Kaladun and LULZ: For teaching me World Edit in under 30 minutes. (XD)§0\\n§0\\n§0The CTM-C Discord: For being inviting and inspiring me to create maps.\"}"]
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#Entities>1>#Item>#tag>#author
+CT: PearUhDox
+
+=== {'x': 0, 'z': 0} idx 1023
+PTR: >#>#Level>#Entities>1>#Item>#tag>#title
+CT: §bInfo/Notes/Thanks
+
