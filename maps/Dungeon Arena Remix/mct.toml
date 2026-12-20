@@ -1,0 +1,57 @@
+name = "Dungeon Arena Remix"
+data_version = 512
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Dungeon Arena Remix"
+    description = '''
+Not working? Click here to download the map directly. Important Information You may record videos of this map for YouTube if you give proper credit. This includes an in-video acknowledgement that I (NateT_Bird) made the map and the following information in the video description: Map Name: Dungeon Arena Remix Author: NateT_Bird (https://www.youtube.com/user/NateTBird) Map Download: http://www.minecraftmaps.com/pve-maps/dungeon-arena-remix Map Trailer Choose a powerful class with a unique play style. Fight against waves of monsters in themed arenas. Gain gold by defeating enemies and beating arenas. Spend gold to upgrade your class, unlock perks and arenas, and buy items. Become as strong as you can to defeat the final arena. Randomized waves and bosses means that you can replay the map again and again, but have a new experience every time. You can repick your class at any time with no penalties. You can choose from 5 difficulties if you want more of a challenge. The map automatically makes enemies stronger when playing with more players. Estimated play time: 1 hour Recommended players: 1-8 Map Features 7 unique and powerful classes 11 themed dungeons custom enemies randomized waves bosses and bonuses class upgrades perks an item shop infinite upgrades 5 difficulties a custom resource pack and much more! Server Settings enable-command-block=true gamemode=2 Contact Me If you have any questions or feedback please email me: natetunderscorebird@gmail.com Help me make maps and receive awesome rewards for doing it: https://www.patreon.com/NateT_Bird Learn about map making and watch behind the scenes videos: https://www.youtube.com/user/NateTBird Stay up to date and see sneak peaks of upcoming projects: https://twitter.com/NateT_Bird
+'''
+    authors = ["NateT_Bird"]
+    source = "https://mapcraft.me/pve-maps/dungeon-arena-remix"
+    minecraft_version = "1.10.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
