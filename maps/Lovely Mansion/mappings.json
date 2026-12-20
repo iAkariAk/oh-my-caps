@@ -1,0 +1,16 @@
+{
+  "{\"text\":\"Test Subject\"}": "{\"text\":\"实验体\"}",
+  "{\"text\":\"Zoey\"}": "{\"text\":\"佐伊\"}",
+  "{\"text\":\"Joey\"}": "{\"text\":\"乔伊\"}",
+  "Curing Zombies": "治愈僵尸",
+  "[\"{\\\"text\\\":\\\"Ingredients: \\\\n\\\\n1 golden apple\\\\n1 splash potion of weakness\\\\n\\\\nMethod:\\\\n1. Throw splash potion of weakness at zombie villager.\\\\n\\\\n2. Right-click the zombie villager with the golden apple\\\"}\"]": "[\"{\\\"text\\\":\\\"材料：\\\\n\\\\n1 个金苹果\\\\n1 瓶喷溅型虚弱药水\\\\n\\\\n方法：\\\\n1. 向僵尸村民投掷喷溅型虚弱药水。\\\\n\\\\n2. 手持金苹果右键点击僵尸村民\\\"}\"]",
+  "K1ng_5hayaan135": null,
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"CAMERAS\"}": "{\"text\":\"摄像头\"}",
+  "{\"text\":\"SECURITY\"}": "{\"text\":\"安防\"}",
+  "{\"text\":\"PASS\"}": "{\"text\":\"通过\"}",
+  "{\"text\":\"YOU SHALL NOT\"}": "{\"text\":\"你绝不能\"}",
+  "{\"text\":\"SECURITY BREACH\"}": "{\"text\":\"安防入侵\"}",
+  "{\"text\":\"Golden Apple\"}": "{\"text\":\"金苹果\"}",
+  "{\"text\":\"Splash Potion of Weakness\"}": "{\"text\":\"喷溅型虚弱药水\"}"
+}
