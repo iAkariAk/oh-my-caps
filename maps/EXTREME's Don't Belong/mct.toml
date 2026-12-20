@@ -1,0 +1,57 @@
+name = "EXTREME's Don't Belong"
+data_version = 1963
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "EXTREME's Don't Belong"
+    description = '''
+Trivia maps are all the craze right now: t hey are cheap to make, easy to play and just the r ight amount of frustrating. Everyone loves them , from humble players to renowned cars owners . That's why I decided to make one myself: the chance to get my map pla y ed by famous multi-channels creators was an opportunity I couldn't miss; but even just seeing other people play my map will guaranteed a satisfac t ory boost of my ego. Still, I'm a seasoned map maker , I can't just make a simple trivia map: I have t o innovate the genre, create something never seen before in similar maps. That's why this map is EXTREME: the puzzles create d for this map are of a difficulty n e ver seen before; they will test your f ull knowledge of the game and only the b e st players will understand wh a t block is not like the others! But don't worry: if you are no t capable of a feat like this, you can still play it! Every puzzle has a hint at your disposal: thanks to them, you will be able to finish the m ap just in a matter of months! Be prepared for a map full of riveting trivia puzzles: there's definitely nothing more than that, just pure, innovative trivia. Nothing more ,y e s, just trivia. What are you waiting for? Play this definitely-just-trivia map now! Nothing to be afraid of, absolutely. Did I say this map it's just trivia? No, I wrote it; I'm not talking to you, you're just reading what I wrote. But did you understand it? It's a trivia map! Play it now! Especially if your career was founded on 3D parody videos...
+'''
+    authors = ["PmkExpert"]
+    source = "https://mapcraft.me/trivia-maps/extreme-s-don-t-belong"
+    minecraft_version = "1.14.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
