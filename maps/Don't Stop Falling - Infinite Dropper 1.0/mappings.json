@@ -1,0 +1,8 @@
+{
+  "{\"bold\":true,\"color\":\"black\",\"text\":\"Made by:\"}": "{\"bold\":true,\"color\":\"black\",\"text\":\"作者：\"}",
+  "{\"bold\":true,\"color\":\"aqua\",\"text\":\"Miles Playz\"}": null,
+  "{\"bold\":true,\"text\":\"START\"}": "{\"bold\":true,\"text\":\"开始\"}",
+  "{\"bold\":true,\"color\":\"green\",\"text\":\"Project Infinite\"}": "{\"bold\":true,\"color\":\"green\",\"text\":\"无限计划\"}",
+  "TBC_Miles": null,
+  "{\"text\":\"Score\",\"color\":\"red\",\"bold\":true}": "{\"text\":\"分数\",\"color\":\"red\",\"bold\":true}"
+}
