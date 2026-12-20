@@ -1,0 +1,56 @@
+name = "Fireball PvP 2 Vertical Warfare"
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Fireball PvP 2 Vertical Warfare"
+    description = '''
+It is the future. Warfare is now dramatically different then it used to be. Soldiers, just like you, now jump and run around the battlefield in powerful exo-skeletons. With a single bound, you have the ability to clear a whole floor. You can run extremely fast. This is vanilla minecraft combat like you've never seen it before. This is... I'm not going to spend 3 hours thinking of some snazzy cool description, so here are the cool features of the game: Awesome weapons Machine gun, that rapid-fire shoots non-explosive fireballs that are 100% accurate to the cursor! Rocket Launcher, Shoots a single explosive fireball, that explodes upon impact with a player or wall! throwable Frag Grenade, that explodes upon imact! Melee weapons, such as knife and (NEW) katana NEW: Airstrike, that summons several fireballs from the sky that explode with massive explosive power upon impact Most weapons and all armor have CUSTOM textures! ( Click here for link to the textures ) 5 Cool classes, And a CUSTOM CLASS! Medic: Machine gun and throwable healthpacks, as well as knife. Explosives Expert: Rocket Launcher and frag grenades. Armor resistant to explosives Mech: Both machine gun and rocket launcher, both with lots of ammo, and has more armor than normal. - But is allot slower and has less jump boost. Assault Trooper: Machine gun and frag grenades, as well as 2 emergency Airstrikes. Ninja: is much Faster and can jump much higher than all other classes, and has katana and a low-ammo machine gun, but has no armor Custom class: Lets you put together a balanced class that combines you're favorite aspects of all the classes, but is not overpowered! The Ability to reset the game in game (fixes lag problems)(I know that this can be misused if you have trolls playing, but if you do just switch to creative and remove this if you think trolls will be a huge problem. If it lags just re-download the map) And these awesome game features! 2 teams, Blue and Yellow, with colored nametags! NEW: The ability to set the number of lives per team to 5, 10, 15, or 20! Once all lives of a team are lost, the other team wins, and the game resets! Has tips and tricks in-game! Has a link to the textures in-game, so you don't have to send a link to your friends! The Ability to disable a class! NEW: Seperate Pre-game and during-game lobbies I Hope you enjoy my map! Make sure to check out the original Fireball PvP and my adventure map! This map has been tested on LAN and works perfectly (I have no idea if it will work on a server) Hope you enjoy it and have fun! Make sure to leave any feedback/bugs/things I should improve/useless praise/etc
+'''
+    authors = ["JRedstone_"]
+    source = "https://mapcraft.me/pvp-maps/fireball-pvp-2-vertical-warfare"
+    minecraft_version = "1.8.9"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
