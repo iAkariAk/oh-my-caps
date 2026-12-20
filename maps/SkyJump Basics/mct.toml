@@ -1,0 +1,57 @@
+name = "SkyJump Basics"
+data_version = 512
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "SkyJump Basics"
+    description = '''
+If you play this map, you're gonna jump blocks to blocks (yes you know it) all in a beautiful sky. This map is composed of 5 officials levels, a warmup, and a really weird end. Stages are separated by two. First step, classic jumps, at the end you can go back to Hub. The second part is a bit harder, not too much I swear, the purpose is getting a armor piece, this last one gonna help you at the end. Those second parts are not very important, but that's the idea of this map. You can play night or morning, I personally prefer the first choice, that's why in default you'll see the night. Level 1 is typical of a desert Level 2 more like ruins Level 3 all about rainbow road Level 4 take your coat, it's freezing Level 5 this one is weird, but oh wait, it looks like Bones ? Each level has a block that indicates the line to follow, this block is shown in the lobby. I'm not a huge fan of redstone and command blocks, basically this map is very simple, the average difficulty is medium i think, based on my personal opinion. It's the first one I made, be indulgents guys ! Hope you'll get fun !
+'''
+    authors = ["Pr0F"]
+    source = "https://mapcraft.me/parkour-maps/skyjump-basics"
+    minecraft_version = "1.10.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
