@@ -1,0 +1,10 @@
+{
+  "@": null,
+  "[\"\",{\"text\":\"Welcome\",\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\"}}]": "[\"\",{\"text\":\"欢迎\",\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\"}}]",
+  "[\"\",{\"text\":\"Athena\",\"color\":\"gold\",\"bold\":true}]": "[\"\",{\"text\":\"雅典娜\",\"color\":\"gold\",\"bold\":true}]",
+  "[\"\",{\"text\":\"to the Temple of\",\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\"}}]": "[\"\",{\"text\":\"来到神庙\",\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\"}}]",
+  "\"better statue:/\"": "\"更好的雕像:/\"",
+  "\"to build a \"": "\"建造出\"",
+  "\"Im not able\"": "\"我无法\"",
+  "null": null
+}
