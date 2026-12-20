@@ -1,0 +1,22 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"WC\"}": "{\"text\":\"厕所\"}",
+  "{\"text\":\"Staff\"}": "{\"text\":\"教职工\"}",
+  "{\"text\":\"Disabled\"}": "{\"text\":\"无障碍\"}",
+  "{\"text\":\"Pastoral Hub\"}": "{\"text\":\"学生关怀中心\"}",
+  "[\"{\\\"text\\\":\\\"Ezekiel 25:17\\\\nThe path of the righteous man is beset on all sides\\\\nBy the inequities of the selfish and the tyranny of evil men\\\\nBlessed is he who, in the name of charity and good will\\\\nShepards the weak through the valley of darkness\\\\nFor he is truly his\\\"}\",\"{\\\"text\\\":\\\"brother's keeper and finder of lost children\\\\nAnd I will strike down upon thee\\\\nWith great vengeance and furious anger\\\\nThose who attempt to poison and destroy my brothers\\\\nAnd you will know my name is the Lord\\\\nWhen I lay my vengeance upon thee\\\"}\"]": "[\"{\\\"text\\\":\\\"以西结书 25:17\\\\n义人的道路四面受敌\\\\n被自私者的不义与恶人的暴政所困\\\\n以仁爱与善意之名，引领弱者\\\\n穿越黑暗幽谷的人有福了\\\\n因为他真正是\\\"}\", \"{\\\"text\\\":\\\"弟兄的守护者，迷失孩童的寻回者\\\\n我必降罚于你\\\\n以极大的复仇与狂怒\\\\n降于那些企图毒害毁灭我弟兄的人\\\\n你就会知道我的名字是耶和华\\\\n当我将复仇施加于你之时\\\"}\"]",
+  "Ezekiel 25:17": "以西结书 25:17",
+  "BennyBob92": null,
+  "{\"text\":\"Mr Haycocks\"}": "{\"text\":\"海科克斯先生\"}",
+  "{\"text\":\"Room\"}": "{\"text\":\"室\"}",
+  "{\"text\":\"Girl's Changing\"}": "{\"text\":\"女生更衣\"}",
+  "{\"text\":\"Boy's Changing \"}": "{\"text\":\"男生更衣 \"}",
+  "{\"text\":\"goes here\"}": "{\"text\":\"该写什么\"}",
+  "{\"text\":\"i dont know what\"}": "{\"text\":\"我不知道这里\"}",
+  "{\"text\":\"Boy's Changing\"}": "{\"text\":\"男生更衣\"}",
+  "{\"text\":\"Toilets\"}": "{\"text\":\"厕所\"}",
+  "{\"text\":\"Year 7 Girl's\"}": "{\"text\":\"七年级女生\"}",
+  "{\"text\":\"Year 7 Boy's\"}": "{\"text\":\"七年级男生\"}",
+  "{\"text\":\"here\"}": "{\"text\":\"这里有什么\"}",
+  "{\"text\":\"i dont know whats\"}": "{\"text\":\"我不知道\"}"
+}
