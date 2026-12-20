@@ -1,0 +1,19 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Look back\"}": "{\"text\":\"回头看看\"}",
+  "{\"text\":\"@\"}": null,
+  "[\"\",{\"text\":\"DON'T CHEAT PLEASE\",\"color\":\"red\"}]": "[\"\",{\"text\":\"请不要作弊\",\"color\":\"red\"}]",
+  "{\"text\":\"Walk Backward\"}": "{\"text\":\"向后走\"}",
+  "[\"\",{\"text\":\"Thank for playing\",\"color\":\"green\"}]": "[\"\",{\"text\":\"感谢游玩\",\"color\":\"green\"}]",
+  "{\"text\":\"Nope\"}": "{\"text\":\"不行\"}",
+  "{\"text\":\"4.Have fun\"}": "{\"text\":\"4.玩得开心\"}",
+  "{\"text\":\"that true\"}": "{\"text\":\"确实如此\"}",
+  "{\"text\":\"3.All signs say\"}": "{\"text\":\"3.所有告示牌写着\"}",
+  "{\"text\":\"<------->\"}": null,
+  "{\"text\":\"Rule\"}": "{\"text\":\"规则\"}",
+  "{\"text\":\"player only\"}": "{\"text\":\"玩家游玩\"}",
+  "{\"text\":\"2.Play on single\"}": "{\"text\":\"2.仅限单人\"}",
+  "{\"text\":\"Clay box is magic\"}": "{\"text\":\"黏土盒很神奇\"}",
+  "{\"text\":\"1.Don't press F3\"}": "{\"text\":\"1.不要按F3\"}",
+  "{\"text\":\"Play\"}": "{\"text\":\"开始游戏\"}"
+}
