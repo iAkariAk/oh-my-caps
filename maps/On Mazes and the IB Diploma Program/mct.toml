@@ -1,0 +1,57 @@
+name = "On Mazes and the IB Diploma Program"
+data_version = 2584
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "On Mazes and the IB Diploma Program"
+    description = '''
+This map is serious. The story I tell within is 100% true. The message is one I wholeheartedly believe, and is one I would like to share. However, it does touch upon some rather serious topics. With all that aside, I can talk about the map itself! It is about my experience with the IB Diploma Program, and is a story told in map form. It is a direct message to all who may potentially take it in the future, and merely a good story for those who do not. Because I am a maker of mazes, it is a maze map. In this, I will take you through the past 2 years of my life, with a maze representative of each season from Spring of 2019 to Winter of 2021. I mentioned earlier that this map touches upon some serious topics. If you are sensitive to that kind of content, I would advise you not play this map. IB is a program that causes great distress in its students, and I address this in my map. At this point, I'm sure you are wondering what exactly IB is. Well, in the map, I explain this, and I also link to their website, but on the off-chance that those measures aren't enough, I shall inform you here as well: The IB Diploma Program is an optional program of studies for one's final two years of high school, offered around the globe. Upon completion, one will be awarded an extra diploma: the IB Diploma. Once you have made the decision to take IB, it will last from the Summer before junior year until Spring of your senior year. It is incredibly challenging and has many aspects that differentiate it from other Honors programs, such as AP or DE. This map is about my experience with IB, from the time before I joined to right now. My goal is not to convince you to take IB, but to avoid it. IB is not worth taking, and it will leave you worse than before. This map has a playtime of around 30 minutes in total, and supports as many players as you can imagine. The only real rules to this map are to ensure your render distance is set to 20, that your particles are on minimal, not to cheat, and to have fun.
+'''
+    authors = ["deuxiemecarlin"]
+    source = "https://mapcraft.me/maze-maps/on-mazes-and-the-ib-diploma-program"
+    minecraft_version = "1.16.5"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
