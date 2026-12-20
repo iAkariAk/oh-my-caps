@@ -1,0 +1,57 @@
+name = "Command Block Wipeout"
+data_version = 512
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Command Block Wipeout"
+    description = '''
+*UPDATED* Should play better and cause less lag but that will depend on you PC + bug fixes! Map Trailer PLEASE LIKE AND SUBSCRIBE! Hey guys! It's out!! I finally made a Wipeout map and it's awesome! (I think so anyways xD) I worked really hard on this and will be making YouTube vids on how to build some of the mechanics in the map. To check these out please sub to The Derpster Koder on YouTube . Please play it and give feedback! Playtime: about 5-10 min per round Level: Intermediate (it does have quads and head hitters in it) It has 100+ command blocks! A custom command block smooth elevator! Diagonal blocks!! Dedicated to the pack so if you are from there please play! Has an animated armorstand!!!! Please send me a tweet @YTDerpsterKoder if you record yourself playing it! If it does not work for multiplayer please tell me! I will fix it. WARNING!!!! MIGHT CAUSE SOME LAG! BUT IF YOU'RE USING OPTIFINE YOU SHOULD BE FINE. Also, please tell me how I should improve or send in your ideas for a future map!
+'''
+    authors = ["TheDerpsterKoder"]
+    source = "https://mapcraft.me/parkour-maps/command-block-wipeout"
+    minecraft_version = "1.10.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
