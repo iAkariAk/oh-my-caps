@@ -1,0 +1,57 @@
+name = "Confounding Obelisk"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Confounding Obelisk"
+    description = '''
+This is the world's tallest minecraft maze - and you can win a prize by beating it! That's right, you heard me! It's the world's tallest minecraft maze! at 50 floors tall, over 800 blocks in height, it'll give hours upon hours of challenge! But why would anyone put themselves through such torture? Why, the Super Secret Mystery Prize, of course! It will be given to the first 10, that's right, ten people, who beat this map legitimately! It's a grueling challenge, and one that I sincerely doubt many will be able to overcome- I dunno if those 10 slots are even gonna get filled! Many will participate, but few will succeed. Thing is- I'd really like those 10 slots to get filled, so could I ask a favor? If you try to reach the top, but you give up partly through, could you advertise? get someone to take your place? This is merely a favor, of course, you dont have to, but id appreciate it if you did! It takes two minutes to fly from the bottom all the way to the top, even without stopping, just to give you a scale of how massive this thing is! I included two different modes, one which links to a song, one I listened to while making that floor (to make it feel less monotonous :P), and one without that, in case you didnt want the bother :D You get disqualified, your run does, if at any point you leave adventure mode, if you go within range of the ending command blocks (so as to sneak a peek at the code i give to verify a legit run or whatnot, or if you bypass large regions of the map at once (ie: teleporting, or if you disable command blocks and go into creative). Don't do these things. Once your run is disqualified, that's it. youd have to reinstall the map to try again. You can join my [Discord Server] if you want to see how many of the top 10 slots have been filled, and whether or not you still have a chance to get that Super Secret Mystery Prize thats given at the end! Anyways, best of luck scaling this Confounding Obelisk! :D
+'''
+    authors = ["deuxiemecarlin"]
+    source = "https://mapcraft.me/maze-maps/confounding-obelisk"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
