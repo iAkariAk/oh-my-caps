@@ -1,0 +1,20 @@
+{
+  "@": null,
+  "{\"text\":\"\\n\\n\\n\\n\\u00A74        If You Enjoyed The Map\\n\\u00A74Please Subscibe My Youtube Channel\\n\\u00A7r\\u00A7l\\u00A76\\u00A7o               [CLICK HERE]\\n\\n\\n\\n\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/jurassic410channel?sub_confirmation=1\"}}": "{\"text\":\"\\n\\n\\n\\n§4        如果你喜欢这张地图\\n§4请订阅我的 YouTube 频道\\n§r§l§6§o               [点击这里]\\n\\n\\n\\n\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/jurassic410channel?sub_confirmation=1\"}}",
+  "{\"extra\":[{\"text\":\"---------------\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"CONTROL CONSOLE\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"控制台\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"POWER PLANT\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"发电厂\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"GENERATOR\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"发电机\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"MAIN POWER\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"主电源\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"OUT\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"输出\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"KEEP\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"保持\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"CONTROL\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"控制\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"A.L. MAIN\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"A.L. 主控\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"ROOM\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"房间\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"MAINTENACE\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"维护\"}],\"text\":\"\"}",
+  "{\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"---------\"}],\"text\":\"\"}": null,
+  "{\"extra\":[{\"text\":\"82 73 -24\"}],\"text\":\"\"}": null,
+  "{display:{Name:\"Low Distance Teleporting Device\",Lore:[Use This To Teleport You To The Last Checkpoint]}}": "{display:{Name:\"短距离传送装置\",Lore:[使用此装置传送至上一个检查点]}}",
+  "{\"extra\":[{\"text\":\"37 4 8\"}],\"text\":\"\"}": null
+}
