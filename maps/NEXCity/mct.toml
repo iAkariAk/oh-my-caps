@@ -1,0 +1,57 @@
+name = "NEXCity"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "NEXCity"
+    description = '''
+THIS IS NEXCity. An highly accurate map, refined in every little detail. Try it with mods and shaders to get the best from it. Visit NEX Channel on YT for the mods installation tutorial and the LIVE tour. This map will be updated every month, so stay tuned and... have fun! MODS you need to install to enjoy the map 100%: Personal Cars 1.4 DecoCraft 2 2.6.2 PRTLib 1.0.3 Thut's Elevators 6.1.5 ThutCore 5.19.9 MalisisCore 6.4.0 MalisisDoors 7.3.0 Creators: NEX Channel BLACKDIAMOND2005 Fabri 2.0 Christmas Edition Christmas Edition adds a lot of decoration into the houses and the roads... You can download it here .
+'''
+    authors = ["CougarNick24"]
+    source = "https://mapcraft.me/city-maps/nexcity"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
