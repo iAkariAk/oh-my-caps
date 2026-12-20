@@ -1,0 +1,57 @@
+name = "Makers Wars"
+data_version = 512
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Makers Wars"
+    description = '''
+Trailer This map is also available on Realms since the September, 16st 2016 In Makers Wars , you need to eliminate the opponent teams. You can kill your enemies by pushing them into the void, by burning them with lava buckets, by spawning mobs which will do the job for you or simply by using your sword. You can create your own equipment by consuming Power points (visible on TAB). With more than 90 items, you can choose your game style: from the guy who rushes the middle to take all the treasures to the player who prefer the long fights and, of course, passing by the troller. You can also change the Power limit (from 0 to 1000) to make your parties even more fun. Kits For those who couldn’t decide, there are 8 kits. The Fighter Kit , with all the equipment required to become a good warrior. The Engineer Kit , for the redstone lovers: dispensers, pistons, tnt! It’s all you need to make a great tnt cannon or some tricky traps. The Tamer Kit , for those who aren't afraid of monsters. What better way than a creeper to protect you? The Survivor Kit , with a nice collection of natural items! The Rusher Kit , which will be appreciated by air lovers and it’s for those who live fast. The Builder Kit , we never forget our builder friends who have, with this kit, the occasion to show the power of their fortified base. The Trolleur Kit , for your explosive or sticky parties, of course! The Spy Kit , for the people who prefer to stay in the dark and do sneaky attacks.
+'''
+    authors = ["MineMakers Team"]
+    source = "https://mapcraft.me/pvp-maps/makers-wars"
+    minecraft_version = "1.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
