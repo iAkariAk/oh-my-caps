@@ -1,0 +1,17 @@
+{
+  "TBC_Miles": null,
+  "{\"bold\":true,\"color\":\"red\",\"text\":\"Miles Playz\"}": null,
+  "{\"bold\":true,\"color\":\"aqua\",\"text\":\"@TBC_Miles\"}": null,
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"\"}": null,
+  "{\"bold\":true,\"color\":\"aqua\",\"text\":\"TBC_Miles\"}": null,
+  "{\"color\":\"gold\",\"text\":\"Made By:\"}": "{\"color\":\"gold\",\"text\":\"作者：\"}",
+  "{\"text\":\"Hint\"}": "{\"text\":\"提示\"}",
+  "{\"text\":\"A torch will light your way\",\"color\":\"gold\"}": "{\"text\":\"火把会照亮你的前路\",\"color\":\"gold\"}",
+  "{\"color\":\"gold\",\"text\":\"Slow Time!\"}": "{\"color\":\"gold\",\"text\":\"\"}",
+  "{\"color\":\"gold\",\"text\":\"You Fall To\"}": "{\"color\":\"gold\",\"text\":\"来减缓时间！\"}",
+  "{\"color\":\"gold\",\"text\":\"Grab These As\"}": "{\"color\":\"gold\",\"text\":\"下落时抓住这些\"}",
+  "{\"text\":\"Congratulations\",\"bold\":true,\"color\":\"gold\"}": "{\"text\":\"恭喜\",\"bold\":true,\"color\":\"gold\"}",
+  "{\"text\":\"Thanks for playing\"}": "{\"text\":\"感谢游玩\"}",
+  "{\"text\":\"Fails:\",\"color\":\"red\",\"bold\":true}": "{\"text\":\"失败次数：\",\"color\":\"red\",\"bold\":true}"
+}
