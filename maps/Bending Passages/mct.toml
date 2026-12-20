@@ -1,0 +1,57 @@
+name = "Bending Passages"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Bending Passages"
+    description = '''
+Welcome to Bending Passages, the World's Largest Minecraft Maze! It contains 64 unique "traditional" regions of the map, from the Alleys of the Blind to the Camo Corridors, they insure it won't get monotonous! It contains 34 vertical water mazes, too, each with their own unique name! Depending on the person, these might be easier, or more difficult! It contains 4 EXTRA maze sections for those who seek more of a challenge! They can be found at each of the four corners! There are 3 different possible endings to the map! -There's the regular ending, for those who solve the map -There's the cheater's ending, for those who cheat the system and -There's the Super Epic Ending For Super Epic People, which is for those who complete the main map AND all four extra mazes! In terms of rules, a copy can be found within the map itself, but in case you don't want to check there: Rule 1: No cheating, please! Creative mode is fine, but flying over large portions of the map will grant you the cheater's ending. Rule 2: Have fun! If you aren't having fun, then what's the point in playing? other than bragging rights, of course. Rule 3: Set your render distance to 20 or more. That way, you can see the four beacons at all times and helps you with coordination. Rule 4: If you record the map and put it on youtube, please credit me. In the description, specifically. I like to watch people suffer through solve my mazes and I can't do that without a keyword to search for! For the making of this map, I would like to thank all the beta testers who gave awesome advice! Thanks, bmooney, Blaidd_Golau, Godo_Plays, Azam, and DarkLavaWolf for making this possible! I would also like to thank my little brother, who was cheering on from the sidelines! Thanks, bro! "Oh but DeuxiemeCarlin," you might say, "isn't there a maze out there that was made by a guy named "heatborn" 5 years ago thats bigger?" Well, at first glance, it would seem so! Their map is 298 x 298, while mine is 256 x 256. However, the extra components of my maze, the vertical and overlapping bits, cause mine to be a total of 94912 cells large, while theirs only amounts to 88804 cells. I did, however, go and solve their maze, as a way of paying respects to the previous record. You should go check it out! Oh, and if I catch you making any of those "a-MAZE-ing" puns, i will come to your house and suck the marrow from your bones with a baguette. Good luck, and have fun!
+'''
+    authors = ["deuxiemecarlin"]
+    source = "https://mapcraft.me/maze-maps/bending-passages"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
