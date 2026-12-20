@@ -1,0 +1,13 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Challenge\"}": "{\"text\":\"挑战\"}",
+  "{\"text\":\"The Undermine\"}": "{\"text\":\"暗掘\"}",
+  "{\"text\":\"Map\"}": "{\"text\":\"地图\"}",
+  "{\"text\":\"Parkour + Maze\"}": "{\"text\":\"跑酷 + 迷宫\"}",
+  "{\"text\":\"-------\\u003e\"}": null,
+  "{\"text\":\"that house\"}": "{\"text\":\"那个洞\"}",
+  "{\"text\":\"at the roof of\"}": "{\"text\":\"屋顶上的\"}",
+  "{\"text\":\"Enter the hole\"}": "{\"text\":\"进入那栋房子\"}",
+  "@": null,
+  " [\"\",{\"text\":\"You have completed \",\"color\":\"blue\"},{\"text\":\"The Undermine Challenge\",\"color\":\"dark_red\"},{\"text\":\"!\",\"color\":\"blue\"}]": " [\"\",{\"text\":\"你已完成\",\"color\":\"blue\"},{\"text\":\"暗掘挑战\",\"color\":\"dark_red\"},{\"text\":\"！\",\"color\":\"blue\"}]"
+}
