@@ -1,0 +1,57 @@
+name = "HeroFair Amusement Park"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "HeroFair Amusement Park"
+    description = '''
+Welcome to the HeroFair Amusement Park! Home to many different rides and games! With never-seen-before content that took 8 months to make, you will not be disappointed in the amazing content! After you've tried the rides, play the games and earn credits, which then you can buy stuff at the shop, such as self-balancing scooters, toasters, toys, and more! Don't just sit there, download the thing! Map Trailer (Please link if you are a YouTuber) Since October 6th, 2017, this map has been on Minecraft Realms , so you can guarantee it's going to be good. This map can be played with any amount of players, but playing with your friends is going to add to the experience! Special Thanks to: Krissix (Building) lefserull (Building) CDFDMAN (Fountain Build) Razz (Horse Textures) Upon getting in the train in the map, if you are playing on a server, it will give you a link to download the map. Click that, then after installing the resourcepack, click the text again to move to the starting area. (If you cant click it again, try switching your language to one of the English languages.) Want to contact me? You can find me on twitter here .
+'''
+    authors = ["CommanderRedstone"]
+    source = "https://mapcraft.me/creation-maps/herofair-amusement-park"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
