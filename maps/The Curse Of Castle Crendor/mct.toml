@@ -1,0 +1,57 @@
+name = "The Curse Of Castle Crendor"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Curse Of Castle Crendor"
+    description = '''
+You are an adventurer that has heard of the legends of the once great King Crendor. He ruled towns, nay, an empire, and he ruled with the power of his massive army. That's just what you've been told... Until now, you were never certain that the stories were true, but now that you found the ancient king's abandoned castle, how can you resist investigating? Many have entered, but none have ever completed the ghost king's many deadly trials... Welcome to my new boss battle adventure map! Inspired by the Dark Souls game series, your adventurer traverses 6 areas with a unique boss at the end of each one. Collect drops and find emeralds to upgrade your player and make him/her a more efficient killing machine! Complete the trials of the king to get emerald rewards that will help you prepare for the final fight... This game is designed to be very difficult and assumes that you know how to handle yourself in a fight. Each boss has their own quirks that you need to overcome if you want to complete the game. Good luck! Features SINGLE PLAYER ONLY 7 Different Character Classes Market to spend emeralds on upgrades and consumables 9+ Weapon and Armor Upgrades 6 Areas with unique customized enemies 6 Unique Bosses Tips Use your starting emeralds to purchase a basic sword and a shield. Instantly heal by resting at a bonfire. However, all defeated enemies will respawn. Kite bosses to one side of an arena and run to the other side to heal. Be wary of particle effects as they may indicate imminent death... Scour each area for hidden emeralds. Some are easy to miss! Swords swing faster but deal less damage. Axes swing slower but deal more damage. Golden apples let you take large bursts of damage in a short amount of time. The ultipotion lets you take smaller bursts of damage over a longer period of time. Class Guide Mercenary - The mercenary has nothing special about him. He is just a normal player. Knight - The knight has 8 extra points of health that he can use to survive longer in combat. However, he moves slightly slower. Warrior - The warrior deals 3 extra points of damage at all times. However, he swings slightly slower and moves as slow as the knight. This makes the warrior more focused on doing the most damage in each swing as possible. Thief - The thief moves 20% faster than the normal player, but his light stature cases him to swing much more slowly, as he cannot lift heavier weapons as easily. The thief should adopt a "hit-and-run" strategy, attacking and then running away briefly to recover. Ranger - The ranger starts off with a power 3 longbow that deals double damage compared to a normal bow. However, the ranger deals 4 less damage per sword strike, making melee only viable as a last resort. Sorcerer - The sorcerer starts off with a bow with flame 2 that deals 5 extra damage over time. In addition, the sorcerer is given a "curse" potion that inflicts a powerful wither effect on its targets. The curse potion should not be spammed, or it may disappear until the player dies. The potion can be upgraded to last longer by reaching xp level 5 and 10. While the the sorcerer is effective at all ranges, much of his damage is inflicted over time, and the sorcerer deals 4 less damage per sword strike, making melee only viable as a last resort. Cleric - Like the ranger and sorcerer, the cleric deals 4 less damage per sword strike. However, he has no long range options (to start with) to compensate. Instead, the cleric is more efficient in other aspects of battle. The cleric constantly regenerates health and swings 10% faster than a normal player. This lessens the amount of time that you need to spend healing and waiting for your sword to recharge.
+'''
+    authors = ["Inventor N Gamer"]
+    source = "https://mapcraft.me/pve-maps/the-curse-of-castle-crendor"
+    minecraft_version = "1.12"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
