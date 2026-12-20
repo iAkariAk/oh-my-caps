@@ -1,0 +1,57 @@
+name = "Sorcerer's Demise"
+data_version = 1343
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Sorcerer's Demise"
+    description = '''
+[1.12.2 Minecraft only] [Optimized for Singleplayer] [Compatible for Multiplayer] The Sylvar region has been a quiet and peaceful place to stay. It has beautiful scenery and luscious green forests and groves that show the beauty of the world, and how it might look like when everything is all, well, and in peace. But this peacefulness was trembled by a mysterious undead force that reaped the land of its beautiful and valuable resources. The Sylvar region fought valiently but lost many, many lives because of it. But in the end, they were successful. It has been a good century for the Sylvar region as there was nothing that harmed them for quite a while, letting them rebuild and recoup with all the Sylvarian people, and bring back peace to their nation. But, a very mysterious, thunderous force has awakened the undead forces once more and are now terrorizing the lands of the Sylvarian people. The Sylvarian people cannot handle the ferocity of these new monsters, who became even stronger to overcome the one who stopped them once before. They need all the help they can get, and they ask YOU for help! Yes, YOU who is now reading this prologue. Their lives and futures are at stake, will you help the Sylvarian people, save their wonderful lands and stop this mysterious force? If so, welcome to Sorcerer's Demise... A mob-grinding Player vs Environment Mini-Adventure story, You must fight your way through the endless and strong monsters of the undead, with your trusty Iron Sword and Iron Armor, with the help of your special Health Burst, that heals you and your teammates with a regenerative substance, You must collect many Currency points to be able to purify the platforms from ever awakening the monsters that try to wreck havoc on the land once more. And once all of that has been dealt with, you must fortify yourself and your team with powerful upgrades to your gear and also obtain powerful buffs that may help you defeat this mysterious opponent and fully stop their siege on the beautiful land of Sylvar. Are you up for the challenge? Changelog v16: - Health Burst now heals ONLY players rather than healing all entities in a 4 block radius - Various additions to better experience the map - Various Bug fixes like: - Ability for the player to parkour on the trees and go out of bounds (thanks to Something's comment) - Reworking of zombie spawning - Reworked passive currency gain system Thank you for the 2000+ downloads! Thank you as well for the feedback! Always helps!
+'''
+    authors = ["CraftedCircuitry"]
+    source = "https://mapcraft.me/pve-maps/sorcerer-s-demise"
+    minecraft_version = "1.12.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
