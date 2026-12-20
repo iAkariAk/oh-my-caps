@@ -1,0 +1,20 @@
+{
+  "{\"text\":\"@\"}": null,
+  "[\"\",{\"text\":\"\\n\"},{\"text\":\"Other\\n---------------\",\"color\":\"#D300F1\"},{\"text\":\"\\n\"},{\"text\":\"[PMC Page]\",\"color\":\"#D300F1\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.planetminecraft.com/member/deuxiemecarlin/submissions/?morder=order_latest\"}},{\"text\":\"\\n\\n\"},{\"text\":\"[Discord Server]\",\"color\":\"#D300F1\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/zJpRATM\"}},{\"text\":\"\\n\\n\"},{\"text\":\"[McMaps Page]\",\"color\":\"#D300F1\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmaps.co.uk/map-maker/deuxiemecarlin\"}}]": "[\"\",{\"text\":\"\\n\"},{\"text\":\"其他\\n---------------\",\"color\":\"#D300F1\"},{\"text\":\"\\n\"},{\"text\":\"[PMC 页面]\",\"color\":\"#D300F1\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.planetminecraft.com/member/deuxiemecarlin/submissions/?morder=order_latest\"}},{\"text\":\"\\n\\n\"},{\"text\":\"[Discord 服务器]\",\"color\":\"#D300F1\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/zJpRATM\"}},{\"text\":\"\\n\\n\"},{\"text\":\"[McMaps 页面]\",\"color\":\"#D300F1\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmaps.co.uk/map-maker/deuxiemecarlin\"}}]",
+  "[\"\",{\"text\":\"\\n\"},{\"text\":\"Credits\\n---------------\\nBuilding - DeuxiemeCarlin\\nMaze Design - DeuxiemeCarlin\\nCommands - DeuxiemeCarlin\\nTesting - DeuxiemeCarlin\",\"color\":\"#F8E109\"}]": "[\"\",{\"text\":\"\\n\"},{\"text\":\"制作人员\\n---------------\\n建筑 - DeuxiemeCarlin\\n迷宫设计 - DeuxiemeCarlin\\n命令 - DeuxiemeCarlin\\n测试 - DeuxiemeCarlin\",\"color\":\"#F8E109\"}]",
+  "{\"text\":\"Best of luck!\",\"color\":\"#3F8BC1\"}": "{\"text\":\"祝你好运！\",\"color\":\"#3F8BC1\"}",
+  "[\"\",{\"text\":\"\\n\"},{\"text\":\"Rules\\n---------------\\n1) Please, no cheating. I mean, it's not a huge issue if you do, but still, yknow?\\n2) Set render distance to 20 or above!\\n3) Make sure the resource pack is working!\\n4) Have fun!!\",\"color\":\"#1423FF\"}]": "[\"\",{\"text\":\"\\n\"},{\"text\":\"规则\\n---------------\\n1) 请不要作弊。我是说，就算作弊了也不是什么大问题，但你还是懂的，对吧？\\n2) 请将渲染距离设置为 20 或更高！\\n3) 确保资源包正常工作！\\n4) 玩得开心！！\",\"color\":\"#1423FF\"}]",
+  "{\"text\":\"See ya next time! Thanks for playing!\",\"color\":\"#3F8BC1\"}": "{\"text\":\"下次再见！感谢游玩！\",\"color\":\"#3F8BC1\"}",
+  "{\"text\":\"\"}": null,
+  "{\"color\":\"#13E831\",\"text\":\"---------------\"}": null,
+  "{\"color\":\"#13E831\",\"text\":\"Start\"}": "{\"color\":\"#13E831\",\"text\":\"开始\"}",
+  "{\"color\":\"#EE09F8\",\"text\":\"---------------\"}": null,
+  "{\"color\":\"#EE09F8\",\"text\":\"Other\"}": "{\"color\":\"#EE09F8\",\"text\":\"其他\"}",
+  "{\"color\":\"#FFEF12\",\"text\":\"---------------\"}": null,
+  "{\"color\":\"#FFEF12\",\"text\":\"Credits\"}": "{\"color\":\"#FFEF12\",\"text\":\"制作人员\"}",
+  "{\"color\":\"#0B39DE\",\"text\":\"---------------\"}": null,
+  "{\"color\":\"#0B39DE\",\"text\":\"Rules\"}": "{\"color\":\"#0B39DE\",\"text\":\"规则\"}",
+  "{\"text\":\"Now go take a break, you've earned it!!\",\"color\":\"#3F8BC1\"}": "{\"text\":\"现在去休息一下吧，这是你应得的！！\",\"color\":\"#3F8BC1\"}",
+  "{\"text\":\"That's quite the feat! I'm proud of ya!\",\"color\":\"#3F8BC1\"}": "{\"text\":\"真是了不起的壮举！我为你骄傲！\",\"color\":\"#3F8BC1\"}",
+  "{\"text\":\"Oh awesome! You did it!\",\"color\":\"#3F8BC1\"}": "{\"text\":\"太棒了！你做到了！\",\"color\":\"#3F8BC1\"}"
+}
