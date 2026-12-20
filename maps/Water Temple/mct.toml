@@ -1,0 +1,57 @@
+name = "Water Temple"
+data_version = 922
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Water Temple"
+    description = '''
+This creation is a temple that hides many secrets. In the lower floor of the temple there is a huge room which served as a gathering point for all inhabitants of the ocean. Up to the present day, nobody knows what's up there. It is assumed that there is an antiperspirant there. This building was built on a rock sand island and on the island there is only the tower. Story of the Temple The Toporians had many peoples (all peoples with the Official Topo Map). Every people was known and they knew almost everything about them. The mainpeople "The Toporians" knew everything about every people ..... well, almost everything, there were 5 people who were very mysterious so much that the Toporians knew almost nothing about them. They only knew the following: These peoples called themselves pentagram pieces. Not only did they have a temple that was open so that anyone (including other peoples) could enter it, but also a second temple called the "pentacle piece of temples." There were 3 floors in this temple. The first floor (the entrance) was huge, so the whole people fit in. This floor had been built for ceremonies. On the second floor, only the priests could arrive, or the king / queen. On this floor were kept important papers and stone tablets telling their story. There was not much information on the third floor, but it is thought that there was a pentagram piece there. Since it was carved in the Toporian stone tablets. The peoples that should have these pentagram signs are ignis, aqua, terra, spiritus auras Links My other Projects on PlanetMinecraft Water Temple on PlanetMinecraft On my Planet Minecraft account you can find other stories but these are longer ^^
+'''
+    authors = ["jessy999"]
+    source = "https://mapcraft.me/creation-maps/water-temple"
+    minecraft_version = "1.11.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128

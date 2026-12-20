@@ -1,0 +1,16 @@
+{
+  "Book": "书",
+  "Stick": "木棍",
+  "Paper": "纸",
+  "{\"text\":\".............................................\"}": null,
+  "{\"text\":\"pentagram\"}": "{\"text\":\"五芒星\"}",
+  "{\"text\":\"the mighty\"}": "{\"text\":\"那强大的\"}",
+  "{\"text\":\"hero will need\"}": "{\"text\":\"英雄将需要\"}",
+  "{\"text\":\"One day the\"}": "{\"text\":\"终有一日，\"}",
+  "{\"text\":\"to........................................\"}": "{\"text\":\"来........................................\"}",
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"~~~~~~~~~~~~\"}": null,
+  "{\"text\":\"Legend: One\"}": "{\"text\":\"传说：一\"}",
+  "?": "？",
+  "[\"\",{\"text\":\"The pentagram sign in the water temple represents a drop there. It is the sign of Ukuphulukiswa. One day the hero will need the mighty pentagram to ..... (you can not read the rest anymore).\",\"color\":\"dark_blue\"}]": "[\"\",{\"text\":\"水之神殿中的五芒星标志代表着那里的一滴水。它是乌库普卢基斯瓦的印记。终有一日，英雄将需要那强大的五芒星来……（剩下的内容你已经看不清了）。\",\"color\":\"dark_blue\"}]"
+}
