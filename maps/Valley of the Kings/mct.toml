@@ -1,0 +1,57 @@
+name = "Valley of the Kings"
+data_version = 819
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Valley of the Kings"
+    description = '''
+Map Trailer Valley of the Kings is a capture-the-flag map set in the Egyptian desert. On one side, there is a team of Archaeologists. On the other, some ancient Egyptians who don't seem to know which millenia it is. Originally designed for large-scale team combat on playmindcrack, this map has been modified to work with smaller groups. Scarab Elytra! On the upper path, there are the elytra of a scarab beetle. They provide a fast way to get into the enemy base -- if you can avoid enemy arrows, that is! A shortcut is provided to the elytra from each spawnpoint, but bear in mind: The other team has a shortcut, too. Flag defense AIs! No big teams? No problem! The game comes with up to five AIs per team. These skeletons will keep a careful eye on your flag while you are off attacking the enemy base. They will switch to swords at close range. Do not underestimate them! It is advised that you raise the AI count if playing with fewer players, and lower it if playing with more players. It's fairly fun to try to get past the AI, so you can even play it singleplayer! Shields are important! This map takes full advantage of the new 1.9 mechanics: Shields are mandatory, and you will not win without using them properly. All of the weapons are set to deliver an instant kill if used correctly (that is, a fully drawn bow or a fully charged sword attack), but they can all be blocked with the shield. That's all you need to know! Good luck!
+'''
+    authors = ["TheBrokenButtons"]
+    source = "https://mapcraft.me/pvp-maps/valley-of-the-kings"
+    minecraft_version = "1.11"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
