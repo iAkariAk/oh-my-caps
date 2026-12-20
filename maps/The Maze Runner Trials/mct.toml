@@ -1,0 +1,57 @@
+name = "The Maze Runner Trials"
+data_version = 1519
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Maze Runner Trials"
+    description = '''
+Welcome to the Maze! “The Maze Runner Trials” Minecraft map is based on “The Maze Runner” novel by James Dashner. In this map, you wake up in an elevator moving upward. You have no memory of who you are or where you came from. The elevator brings you up to a square, grassy area surrounded by stone brick walls. This is the Glade, the Glade is the only safe place in the entire maze. That’s right, you are in a maze, how unexpected! There are four large doors on the walls surrounding the Glade. These doors lead out into the maze. During the day, these doors are open, and you must travel out into the maze and attempt to find a way out. Be careful though, the maze is a dangerous place, and you must return to the Glade before night or else. At night, the doors to the Glade close, and the Grievers come out in the maze. Grievers are extremely scary mobs, they are the reason you should always return to the Glade at dusk. If you encounter a Griever, run. If the griever catches you, it will likely sting you. When you are stung by a griever, you will go through a process called The Changing. In The Changing, you will constantly take damage until either The Changing goes away, or you drink Grief Serum, the only cure for The Changing. The maze is split into 8 sections, each section has its own secrets and challenges. Each section also has a map that you can find in order to help you navigate the maze. Other than exploring the maze, there are a number of other things to do in this map. You could gather food, go mining, chop down trees, or watch the sunset! This map is multiplayer compatible, in fact, we even encourage you to play this map with your friends. It is a lot more fun playing with friends than playing alone! Credits Here is a list of all of the map Creators (Be Sure to Check out All of Their Youtube Channels): Kyle10BC - Commands and Redstone, Models, Textures, Music, Building, and Voice Acting Wolfarle - Original Idea, Building, and Voice Acting Mythic_Skyrym - Models, Textures, Music, and Building DaBunnyQueen - Building and Voice Acting Bumblesattack - Building Ramate - Voice Acting Server Resource Pack Resource Pack Download (The Resource Pack is Included in the Map. This is only if you are playing on a server.)
+'''
+    authors = ["Kyle10BC"]
+    source = "https://mapcraft.me/maze-maps/the-maze-runner-trials"
+    minecraft_version = "1.13"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
