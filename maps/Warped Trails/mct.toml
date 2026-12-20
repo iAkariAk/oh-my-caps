@@ -1,0 +1,57 @@
+name = "Warped Trails"
+data_version = 2578
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Warped Trails"
+    description = '''
+Lets just say that Bending Passages is no longer the world's largest minecraft maze... I mean, this one isn't either, but it's the largest published one! That I could find, at least. I know there's at least one that exists that's 4 times the size of this one, but its unpublished and sitting on a broken ps4, so it would be rather difficult to play. I originally intended to make this map even bigger than that one, but I realized that in order to do that, I would have to sacrifice the fun part of the maze, and that's a bit too big of a sacrifice, don't you think? Just how big is this maze map, then? In total, it's 500 x 500 cells! I didn't do anything insane that involves several calculations to get the exact number this time, so the final number is a nice, even 250000 cells! That's 155088 more cells than the last one! Well over twice the size! That's pretty big! What all is special about this map? Well, I'm glad you asked! This map has exactly ONE HUNDRED unique regions to it! And unlike Bending Passages, once you've finished with a region, you won't ever have to go back! Gotta get that sense of accomplishment, yknow? Not only that, but each of them has a cool and unique name that's displayed at the bottom of the screen! Okay but is it multiplayer compatible? Can I record it? Yes and yes! It's very much multiplayer compatible, you can have as many players as you want! The only drawback is that only the person closest to 0,0 gets to see the title of the region. And you can absolutely record it, so long as you link the map in the description! Or put the name of the map somewhere idk. Are there any rules to follow? Yes, and it is imperative that you do. Failure in doing so could result in getting the Bad Ending to the map. Creative mode, Spectator mode, and teleportation ahead will all result in this, so don't do it. Also, the most important rule: Have fun!! Why play the map if you aren't having fun? Alright! Enjoy the map! Have a good time making your way up these winding trails!
+'''
+    authors = ["deuxiemecarlin"]
+    source = "https://mapcraft.me/maze-maps/warped-trails"
+    minecraft_version = "1.16.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
