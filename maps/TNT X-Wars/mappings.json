@@ -1,0 +1,23 @@
+{
+  "@": null,
+  "Powder": "火药",
+  "TNT Captain": "TNT 队长",
+  "[{\"text\":\"Blue Has Won!\",\"color\":\"blue\",\"bold\":true}]": "[{\"text\":\"蓝队获胜！\",\"color\":\"blue\",\"bold\":true}]",
+  "[{\"text\":\"Red Has Won!\",\"color\":\"red\",\"bold\":true}]": "[{\"text\":\"红队获胜！\",\"color\":\"red\",\"bold\":true}]",
+  "{\"text\":\"V\"}": null,
+  "{\"text\":\":\"}": null,
+  "{\"text\":\"Channel\"}": "{\"text\":\"频道\"}",
+  "{\"text\":\"---------------\"}": null,
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"OPEN IT!!!\"}": "{\"text\":\"打开它！！！\"}",
+  "{\"text\":\"YOU SHOULD\"}": "{\"text\":\"你应该\"}",
+  "{\"text\":\"ColourQuill\"}": null,
+  "{\"text\":\"Map Created By\"}": "{\"text\":\"地图作者\"}",
+  "[{\"text\":\"Youtube Channel\",\"color\":\"red\",\"bold\":true,\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/channel/UC8m-dkvMzCuHg1NmA1dOVlw\"}}]": "[{\"text\":\"YouTube 频道\",\"color\":\"red\",\"bold\":true,\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/channel/UC8m-dkvMzCuHg1NmA1dOVlw\"}}]",
+  "{\"text\":\"COOL THING\"}": "{\"text\":\"超酷的东西\"}",
+  "{\"text\":\"SOME REALLY\"}": "{\"text\":\"这里有些\"}",
+  "{\"text\":\"Wall\"}": "{\"text\":\"墙壁\"}",
+  "{\"text\":\"Reset\"}": "{\"text\":\"重置\"}",
+  "{\"text\":\"Island 2\"}": "{\"text\":\"2 号岛\"}",
+  "{\"text\":\"Island 1\"}": "{\"text\":\"1 号岛\"}"
+}
