@@ -1,0 +1,57 @@
+name = "GLOBE CROOK"
+data_version = 1976
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "GLOBE CROOK"
+    description = '''
+Hello! Welcome to GLOBE CROOK! This is a custom map, some kind of CTM, with adventures, puzzles, and parkours! You'll be spawned in a room, where you can click SETUP and this will make all the work for you! Then you're ready to go! Pass trought 10 LEVELS and go to the final one! Please SHOW Support commenting feedback! Please tell me if you find any bug/improvement or anything! Hope you enjoy! (I don't know what the name means, just came up with something RANDOM!) ALSO, THE MAP IS ON 1.14.4 :P You can contact me on DISCORD HERE ! You will spawn in a room where you can click the setup button , which will do all the work for you! Then, you're ready to go! FIRST LEVEL: First level is a boos fight! You'll need to select the difficulty and then fight until you kill the boss. EASY PEASY SECOND LEVEL: Parkour. Who doesn't love PARKOUR. Hope u no rage. THIRD LEVEL: GUESS THE SOUND: In this level you pass trough many rooms , you'll hear a sound, you'll have to guess it , or you're dead! FOURTH LEVEL: In this level, you'll have to pass trough a labyrinth! But it's not that easy , cuz you're being followed by Zomboss ! You need to reach the end of the maze without being killed by Zomboss, with a kit on you're choise. FIFTH LEVEL: In this level you're in a mine. It's a kind of find the button, but more like find the ores, once you've found 6 diamonds, you'' pass to the next level. SIXTH LEVEL: You'll spawn in a dark room. More like a mansion. You need to find the secret code and escape the masion! SEVENTH LEVEL: You'll spawn in a small village. There you need to trade with the villagers, and get the required items to get the EMERALD key and complete the level. EIGHTH LEVEL: You're in NETHER! Find all the hidden buttons and preapare for an EPIC battle! FINAL LEVEL: COMING SOON if YOU SHOW SUPPORT! Please tell me if you find any bugs/improvements! Hope you like the map!
+'''
+    authors = ["Seby689"]
+    source = "https://mapcraft.me/variety-maps/globe-crook"
+    minecraft_version = "1.14.4"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
