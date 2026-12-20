@@ -1,0 +1,7 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"color\":\"yellow\",\"text\":\"\\nWelcome to The Trolley Problem, a survey about moral philosophy and ethical dilemmas. Topics may include: Death. And lots of it, so please answer honestly, and Take. Your. Time.\\n\\nAlso, if you're playing this with multiple people, DO NOT LEAVE THIS ROOM UNTIL ALL PLAYERS HAVE JOINED THE SERVER.\\n\"}": "{\"color\":\"yellow\",\"text\":\"\\n欢迎来到《电车难题》，这是一份关于道德哲学与伦理困境的调查问卷。讨论话题可能包括：死亡。而且大量死亡，所以请诚实作答，并且请放慢节奏，细细思考。\\n\\n另外，如果你是和其他人一起游玩，在所有玩家都加入服务器之前，请勿离开这个房间。\\n\"}",
+  "[\"\",{\"text\":\"\\n\"},{\"text\":\"Thank you for your answers! Your final score is: \",\"color\":\"yellow\"},{\"score\":{\"name\":\"@p\",\"objective\":\"Number\"},\"color\":\"blue\"},{\"text\":\". \"},{\"text\":\"This score will be different for all users based on what their answers were, so see if anybody else had the same score as yours!\",\"color\":\"yellow\"},{\"text\":\"\\n \"}]": "[\"\",{\"text\":\"\\n\"},{\"text\":\"感谢你的回答！你的最终得分是： \",\"color\":\"yellow\"},{\"score\":{\"name\":\"@p\",\"objective\":\"Number\"},\"color\":\"blue\"},{\"text\":\"。 \"},{\"text\":\"每位玩家的得分都会因各自回答的不同而有所差异，所以看看有没有其他人和你得分相同吧！\",\"color\":\"yellow\"},{\"text\":\"\\n \"}]",
+  "{\"text\":\"Hot Dog Lover\"}": "{\"text\":\"热狗爱好者\"}",
+  "{\"text\":\"Sandwich Enjoyer\"}": "{\"text\":\"三明治爱好者\"}"
+}
