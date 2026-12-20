@@ -1,0 +1,22 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"redstone here.\"}": "{\"text\": \"这里有红石。\"}",
+  "{\"text\":\"Place first\"}": "{\"text\": \"先放置\"}",
+  "@": null,
+  "{\"text\":\"Night Time\"}": "{\"text\": \"夜晚\"}",
+  "[\"\",{\"text\":\"Thanks For Playing\",\"color\":\"gold\",\"bold\":true}]": "[\"\", {\"text\": \"感谢游玩\", \"color\": \"gold\", \"bold\": true}]",
+  "[\"Rules:\n1. Play in Adventure Mode\n2. You may place blocks in the designated area\n3. Always use Q when throwing an item out of your inventory\n4. If you have a block that can't be placed, trying tossing it on the ground\nContinue---->\",\"5. Only toss out 1 item from your inventory at a time. Any more than that and it could break the map.\n\n\n\n\n\n\n\n\nContinue ------>\",\"Be sure to check out my other maps.\n\n         Pazeour\n             &\n        Pazeour 2\n\n\n\n\n\n\nAnd have fun! =D\"]": "[\"规则：\\n1. 在冒险模式下游玩\\n2. 可以在指定区域内放置方块\\n3. 从物品栏丢弃物品时务必按 Q\\n4. 如果某个方块无法放置，试着把它丢到地上\\n继续---->\", \"5. 每次只能从物品栏丢弃 1 件物品。再多可能会破坏地图。\\n\\n\\n\\n\\n\\n\\n\\n\\n继续 ------>\", \"记得去看看我的其他地图。\\n\\n         Pazeour\\n             &\\n        Pazeour 2\\n\\n\\n\\n\\n\\n\\n祝你玩得开心！ =D\"]",
+  "{\"text\":\"Day Time\"}": "{\"text\": \"白天\"}",
+  "{\"text\":\"Rules\"}": "{\"text\": \"规则\"}",
+  "[\"{\\\"text\\\":\\\"Rules:\\\\n1. Play in Adventure Mode\\\\n2. You may place blocks in the designated area\\\\n3. Always use Q when throwing an item out of your inventory\\\\n4. If you have a block that can\\\\u0027t be placed, trying tossing it on the ground\\\\nContinue----\\\\u003e\\\"}\",\"{\\\"text\\\":\\\"5. Only toss out 1 item from your inventory at a time. Any more than that and it could break the map.\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\nContinue ------\\\\u003e\\\"}\",\"{\\\"text\\\":\\\"Be sure to check out my other maps.\\\\n\\\\n         Pazeour\\\\n             \\\\u0026\\\\n        Pazeour 2\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\nAnd have fun! \\\\u003dD\\\"}\"]": "[\"{\\\"text\\\": \\\"规则：\\\\n1. 在冒险模式下游玩\\\\n2. 可以在指定区域内放置方块\\\\n3. 从物品栏丢弃物品时务必按 Q\\\\n4. 如果某个方块无法放置，试着把它丢到地上\\\\n继续---->\\\"}\", \"{\\\"text\\\": \\\"5. 每次只能从物品栏丢弃 1 件物品。再多可能会破坏地图。\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n继续 ------>\\\"}\", \"{\\\"text\\\": \\\"记得去看看我的其他地图。\\\\n\\\\n         Pazeour\\\\n             &\\\\n        Pazeour 2\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n\\\\n祝你玩得开心！ =D\\\"}\"]",
+  "MeteorFreak": null,
+  "Rules": "规则",
+  "{\"text\":\"Settings\"}": "{\"text\": \"设置\"}",
+  "{\"text\":\"MeteorFreak\"}": null,
+  "{\"text\":\"Made by:\"}": "{\"text\": \"作者：\"}",
+  "{\"text\":\"Diamond\"}": "{\"text\": \"钻石\"}",
+  "{\"text\":\"place first\"}": "{\"text\": \"先放置\"}",
+  "{\"text\":\"Jump here and\"}": "{\"text\": \"跳到这里然后\"}",
+  "[\"{\\\"text\\\":\\\"Be careful with this.\\\\nRemember you can\\\\u0027t break it yet. \\\\u003dP\\\"}\"]": "[\"{\\\"text\\\": \\\"小心使用这个。\\\\n记住你现在还不能破坏它。 =P\\\"}\"]",
+  "Be Careful": "小心"
+}
