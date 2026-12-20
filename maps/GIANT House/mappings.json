@@ -1,0 +1,16 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"bats,\"}": "{\"text\":\"所有蝙蝠，\"}",
+  "{\"text\":\"ground, kills all\"}": "{\"text\":\"物品，杀死\"}",
+  "{\"text\":\"items on the\"}": "{\"text\":\"地面上所有\"}",
+  "{\"text\":\"forever, kills any\"}": "{\"text\":\"还能清除\"}",
+  "{\"text\":\"you night vision\"}": "{\"text\":\"你夜视效果，\"}",
+  "{\"text\":\"clock that gives\"}": "{\"text\":\"它会永久给予\"}",
+  "{\"text\":\"command block\"}": "{\"text\":\"命令方块时钟，\"}",
+  "{\"text\":\"Just a simple\"}": "{\"text\":\"只是个简单的\"}",
+  "{\"text\":\"\\\"5000\\\"\"}": "{\"text\":\"“5000”。\"}",
+  "{\"text\":\"keeps the time at\"}": "{\"text\":\"时间固定在\"}",
+  "{\"text\":\"weather and\"}": "{\"text\":\"放晴，并将\"}",
+  "{\"text\":\"clears the\"}": "{\"text\":\"还能让天气\"}"
+}
