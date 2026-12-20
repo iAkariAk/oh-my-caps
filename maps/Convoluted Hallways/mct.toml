@@ -1,0 +1,57 @@
+name = "Convoluted Hallways"
+data_version = 2567
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Convoluted Hallways"
+    description = '''
+Do you like mazes? If you do, then you've come to the right place! Over here, we've got 8 of em! Maybe even 9 if you're feeling up to it! They range in difficulty from easy to hard! Not too hard, though, because there have been complaints about my mazes being too difficult in past maps so I decided to tone it down a bit. How do I know which ones are hard? Well, I've attached a star-based rating to each of the mazes! One star means it's easier and five stars means it's harder! And if you still feel confused as to their difficulty, the color of the maze directly correlates to the difficulty! So green is harder than yellow, which is harder than orange, which is harder than red, so on and so forth. I'd recommend building your way up, so don't go for the hardest right away! Can I record with this map? Of course! Please at least credit me though, don't want another incident where I find out some big youtuber played my map a year after because they had neither my name nor the map name in the description. If I had a nickel for every time that happened, I'd have 10 cents. That's not a lot but it's unusual that it happened twice. How long will this map take me? Honestly that all depends on the person. Some people could take 20 minutes, others could take an hour. Either way, it's structured so that you don't have to do it all in one sitting if you don't want to! And you can always return to spawn if you need! How do I know if I've already completed a maze? The platform in front of the maze turns into gold blocks! That way, you know which ones you've done and you get a sense of accomplishment! It's a two-in-one deal! Are there any rules I need to follow? Well, I'd discourage cheating but it's fine if you need to. Also the aforementioned credit thing. Oh! And make sure your render distance is set to 20! Last but not least, have fun! Having fun is the goal of playing it! Is that everything? Yep! Now, good luck and have fun exploring these Convoluted Hallways!
+'''
+    authors = ["deuxiemecarlin"]
+    source = "https://mapcraft.me/maze-maps/convoluted-hallways"
+    minecraft_version = "1.16.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
