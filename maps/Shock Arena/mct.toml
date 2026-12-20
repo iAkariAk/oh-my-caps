@@ -1,0 +1,57 @@
+name = "Shock Arena"
+data_version = 1968
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Shock Arena"
+    description = '''
+What is Shock Arena? Shock Arena is a singleplayer/multiplayer map where you fight 50 waves of increasingly difficult monsters, using their drops to craft better weapons and armor. After each wave, you are allowed to enter a zone where you have access to a crafting table (with custom selected crafting recipes, even for chainmail armor!), a furnace (for smelting armor back into nuggets and ingots), a chest, an enchanting table, a brewing stand, and 2 shops, where you can sell and buy important items in exchange for coins. Each of the 30 enemies has a custom loot table, dropping mainly coins and rarer items if you're lucky. The map contains 26 custom advancements and challenges. There are 3 difficulties available to choose from, Easy, Medium and Hard, each making the gameplay more challenging and more fun. There are also 3 toggleable gameplay mechanics: Double Enemies , Half Health , and Insta-Spawn , that spike the difficulty a considerable amount. Finish a game on Hard difficulty with all of these active, and you will be remembered as a god among men. After you complete one normal game, you can enter Endless Mode, where you fight an unlimited amount of waves of increasingly difficult random enemies. Show your highscores to the world! Other information If you happen to find any bugs, whether in singleplayer of multiplayer, be sure to let me know on this map page. Otherwise, have fun!
+'''
+    authors = ["Arro3"]
+    source = "https://mapcraft.me/pve-maps/shock-arena"
+    minecraft_version = "1.14.3"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
