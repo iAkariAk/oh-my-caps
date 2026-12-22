@@ -1,0 +1,9 @@
+{
+  "{\"text\":\"\"}": null,
+  "[\"I have found the code for the jungle temple.\nThere it is, I hope my researches will help someone...\n\nX X X X O X O X X O O\n\nX = activated\"]": "[\"我找到了丛林神庙的密码。\n就是这个，希望我的研究能帮到别人……\n\nX X X X O X O X X O O\n\nX = 已激活\"]",
+  "{\"text\":\"I have found it\"}": "{\"text\":\"我找到了\"}",
+  "{\"text\":\"Subject 104\"}": "{\"text\":\"实验体 104\"}",
+  "{\"text\":\"Subject 021\"}": "{\"text\":\"实验体 021\"}",
+  "[\"Dear sister, I'm sending you this letter to tell you that our new laboratory will be in the densest part of the ice forest.\nWe have captured some new subjects for experiments too.\"]": "[\"亲爱的妹妹，我写这封信是想告诉你，我们的新实验室将建在冰森林最茂密的地方。\n我们还抓了一些新的实验体用于实验。\"]",
+  "{\"text\":\"Message for my sister\"}": "{\"text\":\"给妹妹的留言\"}"
+}
