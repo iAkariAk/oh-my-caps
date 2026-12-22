@@ -1,0 +1,57 @@
+name = "The Divine Jumps 2"
+data_version = 1631
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "The Divine Jumps 2"
+    description = '''
+After completing the tutorial and discovering the various features and special blocks, you will be confronted with the map and its 20 levels but you will face a constraint your score that will start at all levels at 10,000, decrease by 20 every second however the Wumpa fruits will give back 100 score and you will win 1,200 score if you manage to take them all. Each level will have a diamond block, it will be very difficult to access but will offer you 3,000 of score while the dead will penalize you by 500 and the jumps by 50, it is up to you to choose your path wisely to get the maximum score. Once a level is completed, your score on that level will be added to your final score, which will eventually give you your final score. Co-op As you may have noticed, this map is compatible with multiplayer, so you can cooperate to help you cross some difficult areas, note that the score will stop dropping by 20 every second as soon as a player has finished the level, however all other features infecting the score will still be active so be careful not to lower your teammate's incredible score by dying stupidly. Miscellaneous Some little extras have been added. As death will no longer show you the perfect "death screen" to avoid wasting time, a small interface displaying your number of deaths, jumps, the score on the current level and the total score and the current level, small visual markers will indicate the location of your last 10 deaths perfect so as not to make the same mistake again or why not serve as a visual reference? Various clickable objects will make your life easier, such as being able to start the map again if everyone wants, leaving the tutorial, so don't forget to check your inventory. Record The room is presented, simply with your heads and your score, the latter is filled with your videos shared on the internet that I would have found or that you would have sent me, you need all the levels recorded to prove that you did not cheat. The left side will only be for solo scores and the right side for duets, I haven't planned a place for now if you're testing at 3 or more but if I see an incredible performance I wouldn't hesitate to add it.
+'''
+    authors = ["MrBurdy"]
+    source = "https://mapcraft.me/parkour-maps/the-divine-jumps-2"
+    minecraft_version = "1.13.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
