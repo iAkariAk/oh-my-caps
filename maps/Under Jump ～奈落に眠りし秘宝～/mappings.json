@@ -1,0 +1,19 @@
+{
+  "{\"text\":\"jari\"}": null,
+  "{\"text\":\"lavas\"}": null,
+  "{\"text\":\"@\"}": null,
+  "jari": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[16:04:41] \"}": null,
+  "[\"{\\\"text\\\":\\\"Not here to somewhere\\\",\\\"color\\\":\\\"dark_red\\\",\\\"obfuscated\\\":true}\"]": "[\"{\\\"text\\\":\\\"不在此处，通往别处\\\",\\\"color\\\":\\\"dark_red\\\",\\\"obfuscated\\\":true}\"]",
+  "{\"text\":\"TELEPORT BLOCK\",\"color\":\"gold\",\"underlined\":true}": "{\"text\":\"传送方块\",\"color\":\"gold\",\"underlined\":true}",
+  "lavas": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.fill.failed\"}],\"text\":\"\"}],\"text\":\"[16:04:29] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[16:04:29] \"}": null,
+  "\"謎の小瓶\"": "\"谜之小瓶\"",
+  "[\"\\\"今にも割れそうな見た目をしている。ラベルには「落X速XX下」と書かれている。\\\"\"]": "[\"\\\"看起来随时都会碎裂。标签上写着「落X速XX下」。\\\"\"]",
+  "{\"text\":\"\\u5c01\\u5370\\u958b\\u653e\",\"color\":\"dark_purple\"}": "{\"text\":\"\\u5c01\\u5370\\u89e3\\u9664\",\"color\":\"dark_purple\"}",
+  "\"黒炎ノ弓\"": "\"黑炎之弓\"",
+  "[\"\\\"この弓から放たれた矢は岩盤さえも貫く\\\"\"]": "[\"\\\"从这把弓射出的箭连基岩都能贯穿\\\"\"]",
+  "\"古代の矢\"": "\"古代之箭\"",
+  "[\"\\\"はるか昔に謎の技術によって作られた矢\\\"\"]": "[\"\\\"远古时期由神秘技术制造而成的箭\\\"\"]"
+}
