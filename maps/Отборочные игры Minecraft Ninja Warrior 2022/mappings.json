@@ -1,0 +1,10 @@
+{
+  "{\"text\":\"@\"}": null,
+  "@p has completed the qualifiers course! we hope to seem them in the finals!": "@p 已完成资格赛赛道！希望我们能在决赛中见到他们！",
+  "@p is attempting to clear the qualifying course, wish him luck": "@p 正在尝试通关资格赛赛道，祝他好运",
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"Prankd_doggo\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Prankd_doggo \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"681d1633-efa4-437a-b756-c42979a3dbd2\",\"name\":{\"text\":\"Prankd_doggo\"}}},\"text\":\"Prankd_doggo\"},\"-5.500000\",\"-58.000000\",\"11.300000\"]}],\"text\":\"[22:36:16] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"6000\"]}],\"text\":\"[23:40:41] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"1000\"]}],\"text\":\"[23:40:42] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"18000\"]}],\"text\":\"[22:26:33] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"13000\"]}],\"text\":\"[22:19:05] \"}": null
+}
