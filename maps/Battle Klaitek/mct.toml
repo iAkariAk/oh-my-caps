@@ -1,0 +1,57 @@
+name = "Battle Klaitek"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Battle Klaitek"
+    description = '''
+Battle Klaitek is a pvp map that you can play both in a team (2v2) and alone. There are 3 large exciting arenas on the map, which will give you a true passion with your opponent. Also, each start of a new game is different in different arenas. 1 arena. Classic - at the beginning of the match you appear in a random place, your task after that is to collect things and equipment as quickly as possible then the zone is narrowed. Classic arena 2 arena. Jungle - at the beginning of the match, you appear on a platform that is located above the arena, thanks to this you can choose a landing site and build a strategy for the round from this. The gameplay in this arena is unusual in that you can climb very tall trees, taking up a very convenient position for long-range bow shooting, which makes the fight even more interesting! Jungle arena 3 arena. Second Moon - the gameplay in this arena is very similar to the well-known Deathmatch. Every 20 seconds you change weapons and your goal is to collect 12 points by killing the enemy. But do not forget that gravity is reduced in this arena (after all, you are on the moon!) Second Moon arena The map also has two training arenas, map customization rooms, training, and that's not all! Download to get a better look and understand that this is the best pvp map with friends! The map is fully translated into English.
+'''
+    authors = ["adasika"]
+    source = "https://mapcraft.me/pvp-maps/battle-klaitek"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
