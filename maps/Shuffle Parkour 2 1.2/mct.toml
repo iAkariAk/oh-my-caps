@@ -1,0 +1,57 @@
+name = "Shuffle Parkour 2 1.2"
+data_version = 3120
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Shuffle Parkour 2 1.2"
+    description = '''
+Shuffle Parkour 2 is a minigame parkour Minecraft map in which once you complete a stage, you are then teleported to a random other one, so there is no order in which stages you play in; you either play until the time runs out, or play until someone gets to 25 or 50 stages. This map is a sequel to the first Shuffle Parkour map, and more features are added; that does not mean you must play the first map to understand something. YouTubeR Error. For more information about error turn on debug mode in the plugin settings . New in Shuffle Parkour 2, the stage sizes were increased from 9x9x8 blocks in the first one, to 11x11x10 blocks in this one. In addition to the standard free-for-all mode in which you try to win yourself, there is also a new teamed mode, in which you can join Blue, Red, or Yellow team, and all players on each team contribute to an overall team score. When someone gains a point, the team they're on also gains one. If someone loses a point, that team will also lose one. This map is singleplayer and multiplayer compatible, and there is no limit to how many players can play. If you can somehow get 100 people to play this, by all means go for it. I will say that this map is mostly geared toward multiplayer, but singleplayer is certainly suitable. Currently, there are 340 stages in the game right now. In the first S.P., they were arranged as part of a 'wall.' In this one, they are arranged as 3 connected walls, some stages you can see in the thumbnail above. Most stages are parkour, however some are puzzles, mazes, and even a few quizzes thrown in there to keep it fresh. Another major addition, is a whole new mode: Every Level Mode. If you dare to play this mode, you will go through---and I mean this---EVERY SINGLE LEVEL in this map! There are 340 of them, HOWEVER there are some "shortcuts" some stages have, that allow you to skip over large chunks of them, so keep an eye out for them. If you skip a level, it may seem like you gain one, but at the end, all skipped levels or levels uncompleted will be deducted from the score. I HIGHLY suggest you visit the Extras Hallways, as you can turn on other modifiers that make the game even crazier. As like the first map, there are Items you can turn on, that give you Mario Kart-like items to mess with other players, or boost yourself. There is also a stage time limit you can enable, that limits every stage (with a few exceptions) to a 30 second time limit, or you lose a level and go on. There is also Monster Mode, where vexes, phantoms, or even ender dragons could spawn and mess with you! There is also anti-cheat, which prevents people from going into creative or spectator or survival. Stay up-to-date with updates incase it doesn't here Download the first Shuffle Parkour If you spot any bugs or glitches, please let me know. Thank you for playing and have fun! ~Chhistenn Youtube
+'''
+    authors = ["chhistenn"]
+    source = "https://mapcraft.me/parkour-maps/shuffle-parkour-2-1-2"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
