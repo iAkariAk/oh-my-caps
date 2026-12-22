@@ -1,0 +1,18 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"Checkpoint\"}": "{\"text\":\"检查点\"}",
+  "{\"text\":\"Slow Falling\"}": "{\"text\":\"缓降\"}",
+  "Checkpoint": "检查点",
+  "{\"text\":\"Speed\"}": "{\"text\":\"速度\"}",
+  "{\"text\":\"15 Chunk or more\"}": "{\"text\":\"15 区块或以上\"}",
+  "{\"text\":\"View Distance:\"}": "{\"text\":\"视距：\"}",
+  "\"Checkpoint\"": "\"检查点\"",
+  "{\"bold\":true,\"color\":\"gold\",\"text\":\"Blockception\"}": "{\"bold\":true,\"color\":\"gold\",\"text\":\"方块盗梦\"}",
+  "{\"bold\":true,\"color\":\"yellow\",\"text\":\"Parkour\"}": "{\"bold\":true,\"color\":\"yellow\",\"text\":\"跑酷\"}",
+  "{\"text\":\"Jump Boost\"}": "{\"text\":\"跳跃提升\"}",
+  "[\"\",{\"text\":\"My \",\"color\":\"yellow\"},{\"text\":\"You\",\"color\":\"red\"},{\"text\":\"Tube\",\"color\":\"white\"},{\"text\":\" Channel: \",\"color\":\"yellow\"},{\"text\":\"https://www.youtube.com/c/TheblueMan003\",\"color\":\"aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/c/TheblueMan003\"}}]": "[\"\",{\"text\":\"我的 \",\"color\":\"yellow\"},{\"text\":\"You\",\"color\":\"red\"},{\"text\":\"Tube\",\"color\":\"white\"},{\"text\":\" 频道：\",\"color\":\"yellow\"},{\"text\":\"https://www.youtube.com/c/TheblueMan003\",\"color\":\"aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/c/TheblueMan003\"}}]",
+  "{\"text\":\"TheblueMan003\"}": null,
+  "{\"text\":\"Thank you for playing!\"}": "{\"text\":\"感谢游玩！\"}",
+  "{\"text\":\"Congratulations! You completed the map!\"}": "{\"text\":\"恭喜！你完成了地图！\"}"
+}
