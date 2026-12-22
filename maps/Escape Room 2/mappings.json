@@ -1,0 +1,22 @@
+{
+  "{\"text\":\"MrPigman\"}": null,
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"2\"]}],\"text\":\"[17:59:08] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.kill.success.single\",\"with\":[{\"insertion\":\"1f37b71c-fdc0-44e3-89a6-885be746fce9\",\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:armor_stand\",\"id\":\"1f37b71c-fdc0-44e3-89a6-885be746fce9\",\"name\":{\"text\":\"MrPigman\"}}},\"text\":\"MrPigman\"}]}],\"text\":\"[17:44:01] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"17\"]}],\"text\":\"[17:44:01] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.summon.success\",\"with\":[{\"insertion\":\"d499c985-7db2-46a2-a4f0-19c4f80ebbdf\",\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:lightning_bolt\",\"id\":\"d499c985-7db2-46a2-a4f0-19c4f80ebbdf\",\"name\":{\"translate\":\"entity.minecraft.lightning_bolt\"}}},\"translate\":\"entity.minecraft.lightning_bolt\"}]}],\"text\":\"[17:44:01] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[17:44:04] \"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[19:26:41] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"2\"]}],\"text\":\"[17:59:10] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"2\"]}],\"text\":\"[17:45:39] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.fill.success\",\"with\":[\"2\"]}],\"text\":\"[17:45:37] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"PlasmaFox256\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell PlasmaFox256 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"a4e22718-9aea-4404-9459-ad38e7372b7f\",\"name\":{\"text\":\"PlasmaFox256\"}}},\"text\":\"PlasmaFox256\"},\"8.500000\",\"-60.000000\",\"16.600000\"]}],\"text\":\"[17:36:47] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.effect.give.success.single\",\"with\":[{\"translate\":\"effect.minecraft.saturation\"},{\"insertion\":\"PlasmaFox256\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell PlasmaFox256 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"a4e22718-9aea-4404-9459-ad38e7372b7f\",\"name\":{\"text\":\"PlasmaFox256\"}}},\"text\":\"PlasmaFox256\"},\"49999\"]}],\"text\":\"[17:36:47] \"}": null,
+  "{\"text\":\"Gold Dust\"}": "{\"text\":\"金粉\"}",
+  "{\"text\":\"Golden Arrow\"}": "{\"text\":\"金箭\"}",
+  "{\"text\":\"Protect The Egg\"}": "{\"text\":\"守护蛋\"}",
+  "Hints": "提示",
+  "[\"{\\\"text\\\":\\\"Goal: Escape through the bedrock hole to your left. \\\\n\\\\nTips:\\\\n1. Search EVERYTHING!\\\\n2. Remember all Minecraft mechanics that could help you escape.\\\\n3. Try to obtain/craft as much blocks as possible (you will need them to climb up)\\\"}\",\"{\\\"text\\\":\\\"4. Use your netherite pickaxe to pick things up otherwise you will lose blocks!\\\\n5. Have a copy of this world in case you wish to restart.\\\\n6. DO NOT destroy the campfire, you will need it to climb, use your wooden tools as fuel instead.\\\\n7. The glowstone is more useful as dust.\\\"}\",\"{\\\"text\\\":\\\"8. Regularly check your recipe book for new recipe hints.\\\\n9. Pay attention to your surrondings (secret doors might open)\\\\n10. If there is risk of losing a block - don't do it.\\\\n11. Think outside the box :)\\\"}\"]": "[\"{\\\"text\\\":\\\"目标：从左侧基岩洞逃出。\\\\n\\\\n提示：\\\\n1. 搜刮一切！\\\\n2. 记住所有助你逃脱的\\\\nMinecraft 机制。\\\\n3. 尽量多获取或合成方块\\\\n（攀爬时用得上）\\\"}\",\"{\\\"text\\\":\\\"4. 用下界合金镐拾取物品\\\\n否则会损失方块！\\\\n5. 备份一份此世界，\\\\n以便随时重新开始。\\\\n6. 不要破坏营火，\\\\n攀爬需要它；请改用\\\\n木制工具作燃料。\\\\n7. 把荧石当粉尘用更好。\\\"}\",\"{\\\"text\\\":\\\"8. 常看配方书里的新配方\\\\n提示。\\\\n9. 留意周围环境\\\\n（暗门可能会打开）\\\\n10. 可能失去方块时，\\\\n就别冒险。\\\\n11. 打破常规思考 :)\\\"}\"]",
+  "PlasmaFox256": null,
+  "{\"text\":\"Burn, wisely.\"}": "{\"text\":\"明智地燃烧。\"}"
+}
