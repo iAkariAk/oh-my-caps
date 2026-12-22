@@ -1,0 +1,11 @@
+{
+  "@": null,
+  "{extra:[{with:[{extra:[\"Tarnished_King\"],insertion:\"Tarnished_King\",text:\"\"},{translate:\"gameMode.adventure\"}],translate:\"commands.gamemode.success.other\"}],text:\"[16:36:06] \"}": null,
+  "{extra:[{with:[{\"\":\"3\"},{\"\":\"-58\"},{\"\":\"8\"},{\"\":\"0.0\"},{\"\":\"minecraft:overworld\"},{extra:[\"Tarnished_King\"],insertion:\"Tarnished_King\",text:\"\"}],translate:\"commands.spawnpoint.success.single\"}],text:\"[16:36:16] \"}": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"\",\"EASY\",\"\",\"\"]": "[\"\",\"简单\",\"\",\"\"]",
+  "[\"\",\"GG\",\"\",\"\"]": "[\"\",\"好局\",\"\",\"\"]",
+  "{extra:[{with:[{\"\":\"23\"},{\"\":\"-58\"},{\"\":\"8\"},{\"\":\"0.0\"},{\"\":\"minecraft:overworld\"},{insertion:\"fedikhalil\",text:\"fedikhalil\"}],translate:\"commands.spawnpoint.success.single\"}],text:\"[00:01:38] \"}": null,
+  "[\"\",\"NORMAL\",\"\",\"\"]": "[\"\",\"普通\",\"\",\"\"]",
+  "[\"\",\"game over\",\"\",\"\"]": "[\"\",\"游戏结束\",\"\",\"\"]"
+}
