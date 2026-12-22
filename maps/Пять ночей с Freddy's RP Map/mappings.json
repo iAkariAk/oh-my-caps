@@ -1,0 +1,20 @@
+{
+  "{\"text\":\"Marionette Mask\"}": "{\"text\": \"提线木偶面具\"}",
+  "{\"text\":\"Foxy\"}": "{\"text\": \"霍斯\"}",
+  "{\"text\":\"Bonnie\"}": "{\"text\": \"邦尼\"}",
+  "{\"text\":\"Golden Freddy\"}": "{\"text\": \"黄金弗莱迪\"}",
+  "{\"text\":\"Old Freddy\"}": "{\"text\": \"老弗莱迪\"}",
+  "{\"text\":\"Chica\"}": "{\"text\": \"奇卡\"}",
+  "{\"text\":\"Spring Bonnie\"}": "{\"text\": \"弹簧邦尼\"}",
+  "\"OP Juice\"": "\"超强果汁\"",
+  "[\"How to play:\n\nOne person gets to be the night guard while the others get to be the animatronics\n\nSet time to midnight (DoDayLightCycle is on, don't worry)\n\nAnimatronics get night vision (infinite time)\",\"The night guard has the ability to give everyone a glowing effect that lasts for 3 seconds as a camera system.\n\nNight guard wins the night when it actually turns day ingame\",\"The Night Guard is not allowed to keep the office doors closed and camp through the whole night. I don't have time to implement a power system, so in the event that the night guard keeps the doors closed, just kill them lol\",\"Red spots on the floor show where the animatronics would stand in the actual game. You are obviously allowed to move however you want.\n\nSpring Bonnie cannot move\"]": "[\"玩法说明：\\n\\n一人扮演夜间保安，其余人扮演机械玩偶\\n\\n将时间设为午夜（昼夜循环已开启，不用担心）\\n\\n机械玩偶获得夜视效果（无限时长）\",\"夜间保安可以通过摄像头系统，让所有人获得持续3秒的发光效果。\\n\\n当游戏内真正天亮时，夜间保安赢得这一夜\",\"夜间保安不得一直关着办公室的门、整晚死守。我没时间实现电力系统，所以如果夜间保安一直关门，直接把他们杀掉就行，哈哈\",\"地板上的红点表示机械玩偶在原作游戏中会站立的位置。当然，你们可以随意移动。\\n\\n弹簧邦尼无法移动\"]",
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Night 1 Phone Call\"}": "{\"text\": \"第1夜电话留言\"}",
+  "{\"text\":\"Night 2 Phone Call\"}": "{\"text\": \"第2夜电话留言\"}",
+  "{\"text\":\"Night 3 Phone Call\"}": "{\"text\": \"第3夜电话留言\"}",
+  "{\"text\":\"Night 4 Phone Call\"}": "{\"text\": \"第4夜电话留言\"}",
+  "{\"text\":\"Thgin 5 Enoph Llac\"}": "{\"text\": \"第5夜电话留言\"}",
+  "[\"{\\\"text\\\":\\\"Hey William, so after the Grand Reopening went bad, I decided to put the Puppet in here. It's not really usefull cause it didn't do it's job to keep the kids safe.\\\"}\"]": "[\"{\\\"text\\\": \\\"嘿，威廉，大重开业搞砸之后，我决定把傀儡放进来。其实没什么用，因为它没能履行保护孩子们的职责。\\\"}\"]",
+  "Hey William": "嘿，威廉",
+  "PennySaverYT": null
+}
