@@ -1,0 +1,22 @@
+{
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"TOILET\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"厕所\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"SHOWER\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"淋浴间\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"STORAGE\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"储藏室\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"PUMP\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"水泵\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"SECURITY\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"安保\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"CONTROL\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"控制室\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"ROADBLOCK\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"路障\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"IGFredMcWaffe\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"IGFredMcWaffe\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"BY:\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"作者：\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"CLIFFSIDE HOME\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"崖畔宅邸\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"WELCOME TO\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"欢迎来到\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"SEUS Ultra DOF\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"SEUS Ultra DOF\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"FLOWSHD 1.12\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"FLOWSHD 1.12\"}],\"text\":\"\"}",
+  "{\"extra\":[{\"text\":\"Looks better with\"}],\"text\":\"\"}": "{\"extra\":[{\"text\":\"搭配以下内容效果更佳\"}],\"text\":\"\"}",
+  "{\"text\":\"Neueburg 2017\"}": "{\"text\":\"新堡 2017\"}",
+  "{\"text\":\"Union Islands\"}": "{\"text\":\"联合群岛\"}",
+  "{\"text\":\"Republic of\"}": "{\"text\":\"共和国\"}",
+  "{\"text\":\"GT 9165\"}": "{\"text\":\"GT 9165\"}",
+  "null": null
+}
