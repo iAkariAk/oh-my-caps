@@ -1,0 +1,57 @@
+name = "Protectors of Myrunir 1.4.3"
+data_version = 3218
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Protectors of Myrunir 1.4.3"
+    description = '''
+፠---------------------------፠ ⋘ • ⋙ ፠---------------------------፠ "Hundreds at sight.. Thousands more to come.. There seems to be no end of them marching from the depths of the forest.. The nation's last refuge is under siege. Will its Protectors prevail, or will Myrunir be overrun by the Dead Legion?" Protectors of Myrunir is a PvE Objective Defense map where you use Fantasy RPG-Style skills, Turrets , and custom NPC allies to Defend Myrunir City from the imminent Dead Legion's siege. Though this map is meant to be played by 4 - 20 players, There is a Singleplayer Option that grants you a lot of help from the NPCs and reduce difficulty. ፠---------------------------፠ ⋘ • ⋙ ፠---------------------------፠ Post Bugs, Get information on next Updates, Participate in Community Events, and more! ፠---------------------------፠ ⋘ • ⋙ ፠---------------------------፠ ፠---------------------------፠ ⋘ • ⋙ ፠---------------------------፠ ፠ Over 50 visually amazing and powerful spells/skills to choose from, with their own unique upgrades that gives newfound powers. ፠ 3 different archetypes of custom armor that emphasizes on different roles. Or mix them up to serve you with the best combinations of bonus stats you desire.- 50+ Custom Challenges and Advancements! ፠ Fight Through 15 waves of 30+ unique types of monsters that have their own unique catches, and other hundreds of monsters that kept on coming for Myrunir. ፠ Powerful and unique ally NPCs and turrets that fight for you and their nation. They are also immaculately animated. ፠ No additional Texture Pack / Behavior Pack / Resource Packs required to be Downloaded. All required dependencies is automatically downloaded and loaded when the world is loaded. ፠---------------------------፠ ⋘ • ⋙ ፠---------------------------፠ Resource pack direct download link (for servers): https://www.dropbox.com/s/vtlkhn63d30f3pj/resources.zip?dl=1 If you are in an online server, please enable Command Blocks and Data Packs. Do not use plugins that may mess with vanilla datapacks. This map is heavy. If you are using Aternos, or any server hosting that has less than 3GB RAM, its GOING to be VERY laggy, especially if ur playing with a lot of ppl! General Rule : Get at least 3 GB if you're playing with 1 or 2 friends. Get an extra GB of RAM for every 2 Players (so that the game runs smoothly). If you think I deserve some support, you can buy me a coffee here. Credits ፠---------------------------፠ ⋘ • ⋙ ፠---------------------------፠ Buildings: Castle and Houses : Nevas Buildings - City of Iredale Inspired by : _BOBE's Defend Helm's Deep Tools used: World Edit mod Advancements Generator by thedestruc7i0n Heads are taken from https://minecraft-heads.com/custom-heads Particle generator ParticleConverter [ https://github.com/kemo14331/Particle... ] Animated Java Blockbench plugin https://www.blockbench.net/plugins/animated_java TextCraft : https://textcraft.net Texts: Dwarven Stonecraft Music: The following music are used in this map. If there are any one missing, please contact me! >> https://www.planetminecraft.com/member/jeknjok/ Yokovic Boss Theme Fight for your rights Music by Playsound from Pixabay https://pixabay.com/music/main-title-fight-for-your-rights-13529/ Wave Preparation epic travel on celtic roads https://pixabay.com/music/main-title-epic-travel-on-celtic-roads-background-music-for-videos-5799/ Songs of wolves and dragons https://pixabay.com/music/main-title-a-song-of-wolves-and-dragons-8034/ Battle Songs Kingdom Come https://pixabay.com/music/main-title-kingdom-come-draconis-battle-of-the-dragons-diferent-variant-8372/ Battle of the dragons https://pixabay.com/music/main-title-battle-of-the-dragons-8037/
+'''
+    authors = ["jeknjok"]
+    source = "https://mapcraft.me/pve-maps/protectors-of-myrunir-1-4-3"
+    minecraft_version = "1.19.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
