@@ -1,0 +1,17 @@
+{
+  "{\"text\":\"entity::despawned\"}": null,
+  "{\"text\":\"§kCorrupted\"}": "{\"text\":\"§k腐化\"}",
+  "{\"text\":\"§k§lI'm here.\"}": "{\"text\":\"§k§l我在这里。\"}",
+  "{\"text\":\"I'm inside your walls\"}": "{\"text\":\"我就在你的墙里\"}",
+  "{\"color\":\"gold\",\"translate\":\"block.minecraft.ominous_banner\"}": null,
+  "{\"text\":\"§4error: failed to get display_name\"}": "{\"text\":\"§4错误：无法获取 display_name\"}",
+  "[\"\\\"(+NBT)\\\"\"]": null,
+  "[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": null,
+  "[\"{\\\"text\\\":\\\"My house\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"我的家\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"Is this fun?\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"这好玩吗？\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"Can you help us?\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]": "[\"{\\\"text\\\":\\\"你能帮帮我们吗？\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"HELPHELPHELP\\\"}\",\"{\\\"text\\\":\\\"HELPHELPHELP\\\"}\",\"{\\\"text\\\":\\\"HELPHELPHELP\\\"}\",\"{\\\"text\\\":\\\"HELPHELPHELP\\\"}\"]": "[\"{\\\"text\\\":\\\"救命救命救命\\\"}\",\"{\\\"text\\\":\\\"救命救命救命\\\"}\",\"{\\\"text\\\":\\\"救命救命救命\\\"}\",\"{\\\"text\\\":\\\"救命救命救命\\\"}\"]",
+  "[\"{\\\"text\\\":\\\"This world used to be our home..\\\\n\\\\nand then they came. \\\\n\\\\nThey stalked us from the shadows, built strange altars in our world.\\\\n\\\\n \\\"}\",\"{\\\"text\\\":\\\"They made the animals go silent, and then took their place.\\\\n\\\\nYou can't trust anything here. The world itself seeks to decieve you.\\\"}\"]": "[\"{\\\"text\\\":\\\"这个世界曾是我们的家园……\\\\n\\\\n然后，它们来了。\\\\n\\\\n它们潜藏在暗影中跟踪我们，还在我们的世界里建造了奇异的祭坛。\\\"}\",\"{\\\"text\\\":\\\"它们让动物陷入沉默，随后取而代之。\\\\n\\\\n在这里，你不能相信任何东西。这个世界本身就在试图欺骗你。\\\"}\"]",
+  "a warning": "警告",
+  "Kyphxr": null
+}
