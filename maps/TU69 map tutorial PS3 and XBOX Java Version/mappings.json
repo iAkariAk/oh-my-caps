@@ -1,0 +1,6 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"Lethugdu70\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Lethugdu70 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"9c91697c-a9d5-11ee-9b08-f02f74958d22\",\"name\":{\"text\":\"Lethugdu70\"}}},\"extra\":[{\"text\":\"Lethugdu70\"}],\"text\":\"\"},\"-4.108000\",\"52.000000\",\"-349.178000\"]}],\"text\":\"[19:29:50] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"Lethugdu70\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Lethugdu70 \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"9c91697c-a9d5-11ee-9b08-f02f74958d22\",\"name\":{\"text\":\"Lethugdu70\"}}},\"extra\":[{\"text\":\"Lethugdu70\"}],\"text\":\"\"},\"-4.108000\",\"52.000000\",\"-345.440000\"]}],\"text\":\"[19:29:43] \"}": null,
+  "{\"text\":\"adjzdfhftgsfhukzerz\"}": null
+}
