@@ -1,0 +1,57 @@
+name = "Enhanced Duel PvP 1.0"
+data_version = 3117
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Enhanced Duel PvP 1.0"
+    description = '''
+Have you ever wanted to battle your friends on an even playing field? With this map, not only can you 1v1 each other completely vanilla, but you can select which team to join, and give yourself or your opponent buffs or debuffs! You can also choose to play with more and have teams as big as you can make them! Just set your team and click the labeled buttons in the main room, and battle away! This map includes varying terrain, such as mountains, a forest, a village, and a lava pit in the middle for a dynamic PvP experience! Instructions: When you spawn in choose a team by walking into whichever color team's room you'd like to join. Note that the yellow team is the team that is being debuffed and that brown team is the one being buffed. However, you don't have to choose to play with different buffs/debuffs, if you'd like you can join the same team and choose the same category and battle it out. Once you have choosen your team and the modifier its time to fight! There is no time limit in this game, once you die you just spawn back in your room and press the reset button which will teleport all players back to the lobby ready for the next round. Buffs Include: Level 1: 8 Extra Arrows Diamond Chestplate Invisibility Potion Ender Pearl Feather Falling (hold 6 slot) Level 2: 1 Enchantment (check behind paintings) Golden Apple Lava Bucket Absorption Totem of Undying Level 3: Full Diamond Armor Instant Damage Potion Regeneration Strength Diamond Tools/Weapons Debuffs Include: Level 1: Stone Tools/Weapons Play Without Audio Cake for Food Glowing No Water Bucket Level 2: Minus 1 Armor Piece Gravity Blocks Raw Chicken for Food Chain Armor Lose Random Tool/Weapon Level 3: Slowness Weakness Leather Armor No Food Blinded
+'''
+    authors = ["BananaMan963", "breadtastic"]
+    source = "https://mapcraft.me/pvp-maps/enhanced-duel-pvp-1-0"
+    minecraft_version = "1.19"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
