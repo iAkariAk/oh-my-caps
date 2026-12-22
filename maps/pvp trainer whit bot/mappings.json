@@ -1,0 +1,16 @@
+{
+  "[{\"text\":\"auto totem for bot dislabed\",\"color\":\"dark_red\"}]": "[{\"text\":\"机器人自动图腾已禁用\",\"color\":\"dark_red\"}]",
+  "[{\"text\":\"auto totem for bot enlabed\",\"color\":\"dark_green\"}]": "[{\"text\":\"机器人自动图腾已启用\",\"color\":\"dark_green\"}]",
+  "{extra:[{color:\"red\",extra:[{translate:\"argument.entity.notfound.entity\"}],text:\"\"}],text:\"[22:59:20] \"}": null,
+  "[{\"text\":\"auto totem enlabed\",\"color\":\"dark_green\"}]": "[{\"text\":\"自动图腾已启用\",\"color\":\"dark_green\"}]",
+  "[{\"text\":\"auto totem dislabed\",\"color\":\"dark_red\"}]": "[{\"text\":\"自动图腾已禁用\",\"color\":\"dark_red\"}]",
+  "[\"join arena\",\"\",\"\",\"\"]": "[\"加入竞技场\",\"\",\"\",\"\"]",
+  "[\"\",\"\",\"\",\"\"]": null,
+  "Admin": "管理员",
+  "Menu": "菜单",
+  "(you can click on button in the book)": "（你可以点击书中的按钮）",
+  "{extra:[{color:\"red\",extra:[{translate:\"argument.entity.notfound.entity\"}],text:\"\"}],text:\"[23:05:50] \"}": null,
+  "{extra:[{color:\"red\",extra:[{translate:\"commands.fill.failed\"}],text:\"\"}],text:\"[23:05:50] \"}": null,
+  "pvp bot": "PvP 机器人",
+  "{extra:[{color:\"red\",extra:[{translate:\"argument.entity.notfound.entity\"}],text:\"\"}],text:\"[22:59:09] \"}": null
+}
