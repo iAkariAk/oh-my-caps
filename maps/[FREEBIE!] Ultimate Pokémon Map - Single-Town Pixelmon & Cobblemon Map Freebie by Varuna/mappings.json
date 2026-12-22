@@ -1,0 +1,11 @@
+{
+  "[\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": null,
+  "[\"\\\"To\\\"\",\"\\\"Mining\\\"\",\"\\\"Metropolis\\\"\",\"\\\"<------\\\"\"]": "[\"\\\"前往\\\"\",\"\\\"采矿\\\"\",\"\\\"大都会\\\"\",\"\\\"<------\\\"\"]",
+  "[{\"text\":\"Hello Adventurer!\",\"color\":\"green\",\"bold\":true}]": "[{\"text\":\"你好，冒险者！\",\"color\":\"green\",\"bold\":true}]",
+  "\"Do you want to Explore ALL of Ultimate Pokémon Map?\"": "\"你想探索完整版《终极宝可梦地图》吗？\"",
+  "[{\"text\":\"Download the FULL map at \"},{\"text\":\"store.varunabuilds.com\",\"color\":\"green\",\"bold\":true,\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://store.varunabuilds.com\"}},{\"text\":\", today!\"}]": "[{\"text\":\"立即下载完整版地图：\"},{\"text\":\"store.varunabuilds.com\",\"color\":\"green\",\"bold\":true,\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://store.varunabuilds.com\"}},{\"text\":\"，就在今天！\"}]",
+  "[{\"text\":\"Hello Adventurer!\",\"color\":\"green\"}]": "[{\"text\":\"你好，冒险者！\",\"color\":\"green\"}]",
+  "\"Welcome to the UPM FREEBIE!\"": "\"欢迎来到 UPM 免费体验版！\"",
+  "\"Download the FULL map\"": "\"下载完整版地图\"",
+  "[{\"text\":\"at \"},{\"text\":\"store.varunabuilds.com\",\"color\":\"green\",\"bold\":true,\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://store.varunabuilds.com\"}},{\"text\":\", today!\"}]": "[{\"text\":\"前往\"},{\"text\":\"store.varunabuilds.com\",\"color\":\"green\",\"bold\":true,\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://store.varunabuilds.com\"}},{\"text\":\"，就在今天！\"}]"
+}
