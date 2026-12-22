@@ -1,0 +1,17 @@
+{
+  "[\"https://namemc.com/skin/4b54a3ef45d53d83\"]": null,
+  "[\"\",\"\",\"\",\"\"]": null,
+  "[\"\",\"Bloupard\",\"(et sa\",\"communauté)\"]": "[\"\",\"Bloupard\",\"（及其\",\"社区）\"]",
+  "[\"\",\"timtim_dufduf\",\"\",\"\"]": null,
+  "[\"\",\"dédiace à :\",\"\",\"\"]": "[\"\",\"谨献给：\",\"\",\"\"]",
+  "[\"pendant\",\"la création de la \",\"map \",\"\"]": "[\"在制作\",\"这张地图\",\"期间\",\"\"]",
+  "[\"\",\"EurocorpsFRA\",\"\",\"\"]": null,
+  "[\"merci a eux\",\"pour les bons\",\"moments que j'ai \",\"passé\"]": "[\"感谢他们\",\"陪我度过\",\"美好时光\",\"\"]",
+  "[\"\",\"Cannelle\",\"Enterprise\",\"\"]": null,
+  "[\"\",\"KuroniTheReal\",\"\",\"\"]": null,
+  "[\"\",\"map made by :\",\"\",\"\"]": "[\"\",\"地图作者：\",\"\",\"\"]",
+  "{extra:[{with:[{translate:\"effect.minecraft.night_vision\"},{click_event:{action:\"suggest_command\",command:\"/tell KuroniTheReal \"},insertion:\"KuroniTheReal\",text:\"KuroniTheReal\",hover_event:{name:\"KuroniTheReal\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;97853728,596262972,-1822379538,705428245]}},{\"\":0}],translate:\"commands.effect.give.success.single\"}],text:\"[16:13:29] \"}": null,
+  "[\"\",\"effect\",\"(night vision)\",\"\"]": "[\"\",\"效果\",\"（夜视）\",\"\"]",
+  "{extra:[{with:[{translate:\"effect.minecraft.night_vision\"},{click_event:{action:\"suggest_command\",command:\"/tell KuroniTheReal \"},insertion:\"KuroniTheReal\",text:\"KuroniTheReal\",hover_event:{name:\"KuroniTheReal\",action:\"show_entity\",id:\"minecraft:player\",uuid:[I;97853728,596262972,-1822379538,705428245]}}],translate:\"commands.effect.clear.specific.success.single\"}],text:\"[16:17:41] \"}": null,
+  "[\"\",\"clear effect\",\"(night vision)\",\"\"]": "[\"\",\"清除效果\",\"（夜视）\",\"\"]"
+}
