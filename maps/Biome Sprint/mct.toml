@@ -1,0 +1,57 @@
+name = "Biome Sprint"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Biome Sprint"
+    description = '''
+This map has 15 different levels that you need to pass, and each one represents a different biome. The levels don't necessarily progress in difficulty, but some are harder than others. This is my very first Minecraft map that I've made, so feel free to comment below and rate the map after you've played it. Some of the biomes include: Mushroom Swamp Jungle Flower Forest The End including End City Replicas of 1.16 nether biomes And more! IMPORTANT: If you somehow don’t spawn in the right place (you should be in a dark room with a button), open to LAN with cheats on and teleport to X=283, Y=22 & Z=193. You will come across a variety of jumps including slime, cactus, normal, ice, and timed jumps. The map will take about 20-40 minutes to complete depending on how good you are at parkour. Here are some rules & settings, which are also contained within the map: 1. Don't cheat unless you find a bug. 2. Don't use mods except for Optifine. 3. Do what the game tells you to do. 4. Have jukebox settings higher, but the others are your choice. 5. Have brightness on 100%. 6. Have particles on all & clouds off. 7. Play with at least 12 chunks render distance. 8. Have fun!! 9. Follow all rules including this one...and the map is SINGLEPLAYER ONLY.
+'''
+    authors = ["W1ndRunner64"]
+    source = "https://mapcraft.me/parkour-maps/biome-sprint"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
