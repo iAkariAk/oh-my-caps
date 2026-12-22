@@ -1,0 +1,21 @@
+{
+  "{\"color\":\"gold\",\"translate\":\"block.minecraft.ominous_banner\"}": null,
+  "{\"text\":\"Playground chest key\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}": "{\"text\":\"游乐场宝箱钥匙\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}",
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"@\"}": null,
+  "{\"text\":\"Safe Key\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}": "{\"text\":\"保险箱钥匙\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}",
+  "{\"text\":\"Screwdriver\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}": "{\"text\":\"螺丝刀\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}",
+  "[\"{\\\"text\\\":\\\"This is my fifth day in this house. She chases me wherever I go. I'm quite injured and my body hurts. The only thing I remember before I woke up in this house is that I was driving when my car suddenly broke down. I went out to see what the problem when someone suddenly hit me in the  \\\"}\",\"{\\\"text\\\":\\\"head. I have managed to open a pair of locks on the front door but that's all. Why does she do this? I hope no one will experience the same thing as I do. If I do not survive and if someone find this message I have noticed that she sometimes hides things inside fruits.\\\"}\"]": "[\"{\\\"text\\\":\\\"这是我在这座房子里的第五天。无论我走到哪里，她都会追着我。我伤得不轻，浑身都疼。我在这座房子里醒来之前唯一记得的事，就是我开着车时车子突然抛锚了。我下车查看出了什么问题时，突然有人打中了我的\\\"}\",\"{\\\"text\\\":\\\"头部。我设法打开了前门上的两把锁，但仅此而已。她为什么要这样做？我希望没有人会经历和我一样的事。如果我没能活下来，如果有人发现了这条消息，我注意到她有时会把东西藏在水果里。\\\"}\"]",
+  "help": "求助",
+  "criski07_YT": null,
+  "{\"text\":\"Weapon Key\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}": "{\"text\":\"武器钥匙\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}",
+  "{\"text\":\"shears\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}": "{\"text\":\"剪刀\",\"color\":\"dark_red\",\"bold\":true,\"italic\":false}",
+  "{\"text\":\"Teddy bear\"}": "{\"text\":\"泰迪熊\"}",
+  "{\"text\":\"leave this house\"}": "{\"text\":\"离开这座房子\"}",
+  "{\"text\":\"the survivor\"}": "{\"text\":\"幸存者\"}",
+  "{\"text\":\"become\"}": "{\"text\":\"成为\"}",
+  "{\"text\":\"become granny\"}": "{\"text\":\"变成老奶奶\"}",
+  "{\"text\":\"explore!\"}": "{\"text\":\"探索吧！\"}",
+  "{\"text\":\"feel free to \"}": "{\"text\":\"请随意\"}",
+  "{\"text\":\"gg\"}": "{\"text\":\"玩得开心\"}"
+}
