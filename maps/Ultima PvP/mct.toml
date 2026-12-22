@@ -1,0 +1,57 @@
+name = "Ultima PvP"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Ultima PvP"
+    description = '''
+(MinecraftMaps.com) Ultima is a PvP minigame designed for from 2 to around 8 players. It offers fast-paced, inclusive, and balanced fun for small groups of varying ability. Games are designed to be quick, and some game modes will attempt to put as many players in as possible so that everyone gets as much time to play as possible. Ultima was designed with play-time in mind. The Game Modes Ultima offers game modes for different sizes and playstyles of groups. Duels 2+ players A sequence of 1v1 battles between two players When multiple players are present, players will take turns participating in the duel Quick and seamless games, no delay times Royale 3 or 4 players Last man standing wins Similar to "Ultimate Tag", if the player who killed you gets killed themself, you get to respawn Not very play-time friendly, but more strategic and organized Brawl 3+ players First person to a certain score wins Points are earned by defeating your opponents, you earn more or less points for different types of kills You respawn whenever there is an open spot in the game (up to four players at once) Very chaotic, but keeps as many players in the game having fun as possible Content Ultima comes with a total of 16 maps, 8 default maps and 8 featured maps made by other players, with more to come. For now, I will not be accepting featured maps from people other than my close friends, but this may change in the future. Each map has its own unique items and mechanics, so the game never goes bland! The game has a robust settings menu where you can change the placement of items in your hotbar or check your game statistics. You can also have the game randomize the maps, cycle through them, or have players vote on their favorite!
+'''
+    authors = ["Adam Byle"]
+    source = "https://mapcraft.me/pvp-maps/ultima-pvp"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
