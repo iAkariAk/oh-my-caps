@@ -1,0 +1,57 @@
+name = "ホラーマップ『夕日の沈む、あの夜に。』【1.15.2】"
+data_version = 2230
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "ホラーマップ『夕日の沈む、あの夜に。』【1.15.2】"
+    description = '''
+ＰＶ紹介 No.5 【ホラー脱出】夕日の沈む、あの夜に。 ⇩Synopsis 巫女 、 この町 、そして 自身の命 の選択は、すべてあなた次第。 とある青年が、あまり楽しくない中学校生活からやっと抜け出した。なりたての高校生だ。 ずっと楽しみにしていた高校生の夏。やっとだ。 自由に楽しめる、 はずだった… 青年は最近色々な所で不幸に見舞われ、 ストレスが溜まっては、夜こっそり家を抜け出し、息抜きをしているのだった。 おかげでこの夏はあんまり楽しめていない。 毎日町に息抜きをする為に、電車に乗り、 いつもの駅に向かう。 ーいつもと違う何かを求めて。ー いつもの駅に着くと何かが違う。さっき乗った電車の中もやけに静かだった。 違う所と言えば、古い気がする。駅の改札は誰も居ない。階段を上って。外に出る。 そこにはいつもと違う暗闇が広がっていた… ⇧Pictures 完全【ホラー】×【ストーリー】マップ 謎解き＆隙間なしだから気軽に遊べます！ 概要 制作：MarksMen4616 , Nekomikan(Yama9) 脱出難易度：ハッピーエンド 簡単（★☆☆☆☆） バッドエンド やや簡単（★★☆☆☆） バージョン：1.15.2 推定時間：30分～2時間（あくまでも目安です。進む速度によって変わります。） リソースパック：あり 謎解き・隙間要素：なし ストーリー：あり エンド：ハッピーエンド／バッドエンド アスレチック：なし プレイ環境：シングルプレイ向け ※マルチプレイでも可能ですが、参加数が多くなるほどストーリー進行中にバグが起きる可能性が高くなります(2人以下なら可能性は低い)。（なお、このバグを修正する見込みはありませんのでご了承ください。） ホラー難易度：やや高い（★★★☆☆）※マップ内には星４と記載していますが、こちらが正しいです。 難易度（ディフィカルティ）：イージー ゲームモード：アドベンチャーモード 言語：日本語 おまけ要素：魔理…少女を探せ！／役に立たないアイテムを５個見つけろ！／町大爆破！ 推奨MOD：Optifine 【注意事項】 ・二次配布は厳禁です。加工して再配布することも含みます。 ・「驚かせ要素」、「音声」、「画像表示」、「追いかけ要素」のホラー要素を含みます。小さなお子様や高齢者の方、心臓の悪い方はご注意ください。 ・アカボウズに殺されるパターンはバッドエンドでは【ありません】。 ・わからない箇所が出てきた場合は作者プレイ動画を参考にしてください。 ・東方の二次創作物を使用しています。 ・バグがあれば、コメント欄やTwitter(@Nekomikan_game)のDMへご連絡お願いします。Twitterにご連絡していただければ解決策等も提示できます。 ・遊んでみた感想等をくださるとうれしいです！ 【動画投稿について】以下の内容の記入を概要欄（無理なら動画・ライブ放送内）にお願いいたします。記載例 ◆マップ名 夕日の沈む、あの夜に。[ねこみかん(Yama9) , MarksMen4616制作] ◆配布ページ [MineAdd管理人より>>URLの差し替えをお願いいたします。] [MineAdd管理人より>>URLの差し替えをお願いいたします。] ◆主な使用素材： 暗黒工房様（画像 http://www.ankokukoubou.com ） dairi 様（立ち絵） びたちー素材館 様（ホラー音声） 音々亭 様（音声） 【マルチプレイの際の、server.propertiesの変更事項】 ・gamemode=2(adventure) ・difficulty=1 ・pvp=false ・enable-command-block=true 作者プレイ動画
+'''
+    authors = ["Nekomikan_game"]
+    source = "https://mineadd.net/items/1613056591638x137374258712018940"
+    minecraft_version = "1.15.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
