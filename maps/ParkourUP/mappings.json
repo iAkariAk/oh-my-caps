@@ -1,0 +1,11 @@
+{
+  "@": null,
+  "[\"\",{\"text\":\"Ø\",\"color\":\"dark_red\"},{\"text\":\"You finished my map\",\"color\":\"yellow\"},{\"text\":\"\\u2691\",\"color\":\"dark_red\"}]": "[\"\",{\"text\":\"Ø\",\"color\":\"dark_red\"},{\"text\":\"你完成了我的地图\",\"color\":\"yellow\"},{\"text\":\"\\u2691\",\"color\":\"dark_red\"}]",
+  "[\"\",{\"text\":\"\\u2b23\\u2567\\u2650\",\"color\":\"dark_red\"},{\"text\":\"^_^\",\"color\":\"yellow\"},{\"text\":\"\\u2207\\u1360\\u264d\",\"color\":\"dark_red\"}]": null,
+  "§1§k(((§r §5Stand under §2Slime §7and you will stick §1§k(((§r": "§1§k(((§r §5站在 §2史莱姆 §7下方就会粘住 §1§k(((§r",
+  "{\"obfuscated\":true,\"color\":\"dark_blue\",\"text\":\"0000000000\"}": null,
+  "{\"color\":\"dark_green\",\"text\":\"For Stop Sound\"}": "{\"color\":\"dark_green\",\"text\":\"停止声音\"}",
+  "{\"color\":\"red\",\"text\":\"Click Me\"}": "{\"color\":\"red\",\"text\":\"点击我\"}",
+  "{\"obfuscated\":true,\"color\":\"dark_blue\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"stopsound @p master melody\"},\"text\":\"0000000000\"}": null,
+  "Easter Egg 2!": "彩蛋 2！"
+}
