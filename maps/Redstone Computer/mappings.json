@@ -1,0 +1,6 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"text\":\"\"}],\"text\":\"[22:05:13] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.execute.conditional.pass\"}],\"text\":\"[22:05:13] \"}": null,
+  "[\"§lCOLOR CODE§r\n§6§lSTO    §r1000\n§c§lLDA    §r0100\n§1§lADD    §r1100\n§d§lSUB    §r0010\n§a§lINP    §r1010\n\"]": "[\"§l颜色代码§r\n§6§lSTO    §r1000\n§c§lLDA    §r0100\n§1§lADD    §r1100\n§d§lSUB    §r0010\n§a§lINP    §r1010\n\"]"
+}
