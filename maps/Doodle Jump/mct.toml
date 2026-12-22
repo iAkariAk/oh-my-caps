@@ -1,0 +1,57 @@
+name = "Doodle Jump"
+data_version = 2724
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Doodle Jump"
+    description = '''
+Doodle Jump is a parkour/minigame Minecraft map that's based on the well-known arcade game Doodle Jump you may find at your nearest arcade. In it, each player starts at the bottom of the game, and parkour from platform to platform up a 2-Dimensional set to try and get to the top. At the very top of the game is a bell, and if you ring that bell, you win. However, the ground will crumble from the bottom, forcing players to have to keep moving upwards, or else they will fall and lose. You also have the ability to jump through every block in the game except for bedrock and obsidian, and stone if playing on the Underground stage. You can also jump on top of mobs as if they're blocks, however running into most mobs (e.g. slimes) will kill you. There are 5 available stages and 4 difficulties: Easy, Normal, Hard, and No-Void. In No-Void mode, the ground will not collapse, letting players move at their own pace. This map is both single-player and multiplayer compatible, and there is also a Personal Record (PR) system in the game (or, in other words, a high-score system) to try and beat your PR, and you can also try and speedrun stages. If playing multiplayer, there are two modes: Co-op and Versus. In Co-op, players are working together to try and get to the top, and they cannot punch or push each other, and multiple people can win in one game. In Versus, players can punch or push others off platforms, and only one person can win the game. If there are any bugs or glitches, please report them here, and feel free to email me with any questions or such. Thank you for playing and have fun! ~Chhistenn Youtube Email: chhistenn@gmail.com Changelog v1.3 --Fixed a fatal flaw found in v1.2. v1.2 --Removed a glitch in which you could have multiple "endings" at once in multiplayer --Added a line of text that tells you your time to win/lose at the end of each game v1.1 --Updated to 1.17 (still compatible with 1.16) --Fixed an issue where 2+ players may not spawn in the right spot --Fixed a jump that was literally impossible in the City stage --Removed a "dead end" in the Classic stage --Made the Underground stage simpler to understand
+'''
+    authors = ["chhistenn"]
+    source = "https://mapcraft.me/parkour-maps/doodle-jump"
+    minecraft_version = "1.17"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
