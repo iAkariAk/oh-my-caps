@@ -1,0 +1,57 @@
+name = "【JE1.18.2】TANGLE 【MOD使用パズルマップ】"
+data_version = 2975
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "【JE1.18.2】TANGLE 【MOD使用パズルマップ】"
+    description = '''
+Minecraft JE 1.18.2、基本シングル向けお散歩謎解きワールドです。 【現在最新版→ver1.3】 捩れた空間を当てもなく歩くワールドです。 推定プレイ時間：3~5時間 【※重要※】 本ワールドでは、qouteall氏製作のMOD「Immersive Portals(Fabric版)」を使用しております。プレイする前に以下のリンクからMOD本体・FabricおよびFabric APIをダウンロードし、正常に導入できてからプレイしてください。 マルチプレイの場合ではクライアント・サーバー両方に導入してください。 ・Immersive Portals DLページ(CurseForgeのページに飛びます) Immersive Portals - Mods - Minecraft - CurseForge ・Fabric DLページ(公式サイトへのリンクです) Installation for Minecraft Launcher | Fabric (fabricmc.net) ・Fabric API DLページ(CurseForgeのページに飛びます) Fabric API - Mods - Minecraft - CurseForge ・導入推奨バージョン Immersive Portals：1.3.5 以降 Fabric ：0.13.3以降 Fabric API ：0.48.0以降 【スクリーンショット】 【導入方法】 ・指定のMODを導入したのち、このページからダウンロードしたファイルを解凍し、中身の「TANGLE vX.X」というファイルを「saves」内に入れてください。 ・マルチプレイの場合はMODに加えて、以下のリンクから専用のリソースパックをダウンロードし、解凍せずに「resourcepacks」フォルダ内に入れ、適用してください。 マルチプレイ用専用リソースパックDLリンク ・MOD並びにFabicの導入方法についてはこの場では割愛させていただきます。 【攻略のヒント】 ・植木鉢の花は右クリックで回収でき、空の植木鉢に花を生けることもできます。 ・近づけない壁にはジャンプしてください。 【そのほか】 ・MODの都合上、お使いのPCに負荷をかける場合があります。ご了承ください。 ・画面酔いにご注意ください。 ・技術的都合で、床をすり抜けて落下してしまう不具合が確認されています。チートをONにしておりますので進行が不可能になった際は使用してください。 ・死亡時のアイテムドロップをオフにしておりますので、万が一不具合により死亡しても初期位置から問題なく再開可能です。 ・ゲーム開始時に「あなたは試験版のImmersive Portalsを使用しています」とのメッセージが表示されることがありますが、その場合でも支障なくプレイできます。 ・ワールド起動直後、一分間程度の間非常に動作が重くなることがあります。ご了承ください。 ・動画などで利用される際は、事後でも作者に知らせていただければ喜びます。 更新履歴 ・v1.3 仕掛けのミスを修正、光源バグ対処、ささやかな演出と技術自慢を追加 2022/06/12 ・v1.2 演出上意図していなかった点や、想定外の場所に行けてしまうことについて対応 2022/05/24 ・v1.1 寝室の天井に空いていた穴を補修 第２章にて金床用の経験値が取得できなかった不具合を修正 2022/05/01 ・v1.0 公開 2022/04/24
+'''
+    authors = ["Vein_vein_bomb"]
+    source = "https://mineadd.net/items/1650781300772x116455805659906050"
+    minecraft_version = "1.18.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
