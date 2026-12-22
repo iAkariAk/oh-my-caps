@@ -1,0 +1,15 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"[Creator]\"}": "{\"text\":\"[作者]\"}",
+  "{\"text\":\"[Start]\"}": "{\"text\":\"[起点]\"}",
+  "{\"text\":\"@\"}": null,
+  "{\"bold\":\"true\",\"text\":\"[Objective: Make your way up The Pillar and claim the Loot on the top of it!]\",\"color\":\"blue\"}": "{\"bold\":\"true\",\"text\":\"[目标：登上通天柱，夺取顶端的战利品！]\",\"color\":\"blue\"}",
+  "{\"text\":\"[Oh, The Rules? There aren't any because you can't break anything around here. I would just reccommend you to use Fullscreen and set your Render Distance to 10. Enjoy the Map.]\", \"bold\":true, \"color\":\"blue\"}": "{\"text\":\"[哦，规则？这里没有规则，因为你根本破坏不了周围的任何东西。我只是建议你使用全屏模式，并将渲染距离设为 10。祝你玩得开心。]\", \"bold\":true, \"color\":\"blue\"}",
+  "{\"text\":\"[Rules]\"}": "{\"text\":\"[规则]\"}",
+  "{\"text\":\"[Objective]\"}": "{\"text\":\"[目标]\"}",
+  "{\"text\":\"[The Pillar]\"}": "{\"text\":\"[通天柱]\"}",
+  "{\"text\":\"[Hello There! This is a short note from TheGreatJan, The Creator of this Parkour Map. Alright, you may know that your objective is to get to the top as fast as possible right? Well if you didn't know that...now you certainly do. There aren't any checkpoints because this map is a challenge. You won't take any fall damage. If you read all of this, good luck on reaching the top!]\", \"bold\":true, \"italic\":true, \"color\":\"red\"}": "{\"text\":\"[你好！这是这张跑酷地图的作者 TheGreatJan 写的一则简短留言。好吧，你可能已经知道目标是尽快到达顶端，对吧？如果你之前不知道……那现在肯定知道了。这里没有任何检查点，因为这张地图本身就是挑战。你不会受到任何摔落伤害。如果你把这全读了，那就祝你好运，成功登顶！]\", \"bold\":true, \"italic\":true, \"color\":\"red\"}",
+  "{\"text\":\"[Thank you so much for playing my map. Hope you didn't dislike it because of the lack of checkpoints. Remember: This map was supposed to be a challenge, furthermore, you did really well!]\", \"bold\":true, \"italic\":true, \"color\":\"red\"}": "{\"text\":\"[非常感谢你游玩我的地图。希望你不要因为没有检查点而不喜欢它。记住：这张地图本就该是一场挑战，而且，你做得真的很棒！]\", \"bold\":true, \"italic\":true, \"color\":\"red\"}",
+  "{\"text\":\"Creator: TheGreatJan\", \"color\":\"blue\"}": "{\"text\":\"作者：TheGreatJan\", \"color\":\"blue\"}",
+  "{\"text\":\"[Return to Spawn]\"}": "{\"text\":\"[返回出生点]\"}"
+}
