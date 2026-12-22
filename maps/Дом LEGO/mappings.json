@@ -1,0 +1,10 @@
+{
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"<--- \"}": null,
+  "{\"text\":\"Women\"}": "{\"text\":\"女性\"}",
+  "{\"text\":\" --->\"}": null,
+  "{\"text\":\"Men\"}": "{\"text\":\"男性\"}",
+  "{\"text\":\"my map!\"}": "{\"text\":\"我的地图！\"}",
+  "{\"text\":\"for downloading\"}": "{\"text\":\"下载\"}",
+  "{\"text\":\"Thanks so much\"}": "{\"text\":\"非常感谢\"}"
+}
