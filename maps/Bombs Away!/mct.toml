@@ -1,0 +1,57 @@
+name = "Bombs Away!"
+data_version = 1631
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "Bombs Away!"
+    description = '''
+BOMBS AWAY - ULTIMATE TNT WARS Welcome to the ONLY TNT Wars map where there are over 1 MILLION ways to set up the map! In this map, you can combine the islands and wall in whatever way you want. In addition, you can set how good the armor will be, whether the dispensers come PRE-LOADED with TNT, and more! BUT WAIT, THERE'S MORE! In this map, there are also MODIFIERS for the TNT! You can use Nukes to rain TNT on the other island, or Hellfire to burn your opponent, or even Frozen to freeze the enemy cannon's water and blow it up! There are seven modifiers you can use to troll your opponents: NUKES - Arrow Rain - Poison Gas - Hellfire - Frozen - Lightning Blast - Paratroopers. If they end up being too OP, you can flick one lever in the Configuration Plane to disable them. This map takes inspiration from Fire vs Ice Modified TNT Wars. HOW TO PLAY This game is for 2-4 players. Players will start in the Config Plane, where all the game settings are. Decide which of the four wall settings you want (Standard, Sand, Hellfire, or Aquatic), then go to your island settings pane. Right-click the "Join (X) Team" sign, create an island of your choice, and use the "Move Island Further" sign to move your island to an agreeable distance. Make sure your opponents do the same. 24 blocks (one press) is generally the correct distance. Then, click the "Go To Island" sign, count the game down, and start building! After the game is over, each player should either click "Back to Config Plane" in their supply house or jump off the edge. Press the "Comprehensive Map Destruction Sequence" button after every round, then the "Refresh Enderchests" button. RULES OF THE GAME Each player should build a TNT cannon to shoot the other player. If one decides to build over the wall, the other is allowed to /give themselves a bow and arrow, then shoot him/her off their bridge. That death will count. If a player dies to an enemy TNT explosion, burns to death from Hellfire TNT-produced lava, or is killed by an enemy Paratrooper, the death counts and the player is out of the game! If a player kills him or herself (too many nukes?), they get one suicide. Make sure to check out the Bombs Away Tutorial.
+'''
+    authors = ["EnderEyeGames"]
+    source = "https://mapcraft.me/pvp-maps/bombs-away"
+    minecraft_version = "1.13.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
