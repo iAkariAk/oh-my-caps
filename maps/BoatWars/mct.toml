@@ -1,0 +1,57 @@
+name = "BoatWars"
+data_version = 1631
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "BoatWars"
+    description = '''
+What is BoatWars? BoatWars is an Minecraft PvP minigame made for Minecraft 1.13.2 players. Game works properly when it is played by 2-4 people. It was made in 12 days by 5 people team. How to play it? Map is made from Blue Ice. In the first 3 minutes, you have to get the best items and hide from/attack other players. After 3 minutes all the ice changes into water, all chests are deleted and everything you have are your inventory items. Last person alive is winner. When you die, you can watch players from death lobby. Game map reset everytime when someone clicks start button again. That makes it useful if you want to play it many times without loading map again and again. Maps and modes Minigame actually contains 4 maps (Classic, Castle, Parkour and Sky) and 2 difficulty modes (Normal and Hardcore). Why is it even called "BoatWars"? When you're starting playing, there's chest full of boats. They're very fast on blue ice and helps in deathmatch. Minigame isn't working properly, what should I do? Please be sure that there have to be 2-4 people on world/server. You have to also use Minecraft 1.13.2 (not any older or newer version). I would also recommend to host it on server, not LAN world (but it works on LAN worlds too). If you still have problems or you found and glitch, please contact me at mazabizwpublic@gmail.com . Minigame Team Mazab IZW (Mazab_IZW) Map creator DoZizm (zioom2015) Helper AZ | Mindroma | Sticky (MCAnimationYT) Tester DLAppleGamez (OhSnapItzNiko) Tester Miłosz 1.1 (Milosz11PL) Tester Thank you for reading and I hope you'll enjoy BoatWars.
+'''
+    authors = ["Mazab IZW"]
+    source = "https://mapcraft.me/pvp-maps/boatwars"
+    minecraft_version = "1.13.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
