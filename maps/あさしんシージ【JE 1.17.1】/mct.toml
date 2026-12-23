@@ -1,0 +1,57 @@
+name = "あさしんシージ【JE 1.17.1】"
+data_version = 2730
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ ]
+    cext = [ ]
+
+[map_info]
+    name = "あさしんシージ【JE 1.17.1】"
+    description = '''
+「あさしんシージ」は、既存のゲーム「レインボーシックスシージ」を元に、マインクラフトで遊べるPVPゲームです。 MODなどは使用しておりません。最大10人まで同時に遊ぶことができます。是非遊んでみてください。 ＜基本ルール＞ ・攻撃側と防御側-プレイヤーは、 攻撃側 と 防衛側 に分かれます。 -攻撃側は壁や窓を壊して、防衛側のプレイヤーを全て倒すか、防衛拠点の占領を目指します。 それに合わせて、攻撃役職のアイテムは壁を壊すもの、敵位置を探索するもの等が用意されています。 -防衛側は拠点の入り口や重要な場所を補強して、敵の目標達成を阻まなければいけません。 防衛役職のアイテムは、味方を守るアイテムや、敵の侵入を妨害するアイテム等が用意されています。 ＜ゲームの流れ＞ ・ゲーム開始 -開始と同時にチーム分けが自動で行われます。（チームalpha、チームbravo） ↓ ・役職選択 -攻撃側、防衛側それぞれ 役職を30秒以内に選択 してください。何も選択しないと「新兵」が選択されます。 ↓ ・準備フェイズ - 防衛側 が拠点で準備をする時間 です。防衛側だけがステージにワープします。 拠点周りの白い「ネザー水晶」の壁や、入り口、窓を補強し、敵襲に備えましょう。 ↓ ・試合開始 -攻撃側もステージにワープします。 - 攻撃側は防衛側の拠点を見つけて、「防衛拠点の占領」、もしくは「防衛側のプレイヤー殲滅」すれば勝利です - 防衛側は制限時間の―分まで「拠点を守りきる」、もしくは「攻撃側プレイヤーを殲滅」すれば勝利です。 -試合の決着がついたら、攻撃側と防衛側が入れ替わります。 -役職選択から決着までを繰り返します。 先に3試合勝利したチームの勝利 です。 ＜ルール詳細＞ 配布zipファイル内のルール説明.htmlをご覧ください。 もしくは下記ページをご覧ください。 https://bit.ly/3G8jBWT ＜配信や二次利用に関する注意事項＞ 配布ワールドを使用したコンテンツ(動画等)を公開する行為を許可しております。 しかし、配布ワールドはシステムとステージが一体となっているため、システム及びワールドの改変、ワールドを別の目的で利用したコンテンツの公開を禁止します。 また、配布ワールドの二次配布を禁止します。 配布ワールドを使用したコンテンツ(動画等)を公開する際は下記のように制作者名(浅瀬の深海魚達)を記載してください。 =========================================== 制作：浅瀬の深海魚達 YouTube： https://www.youtube.com/channel/UCUCuexQd1H4ZfjjJiMikKng =========================================== 他、不明点や質問、報告等あればTwitter DMか配布ページにてコメントしてください。 ＜おわりに＞ 今回、配布します「あさしんシージ」は2018年に投稿した下記動画で使用しているシステムとなります。 【Minecraft×R6S】あさしんシージ —ASASHIN SIEGE— #1【3on3 PVP】 [video]https://www.youtube.com/embed/W47aL2knWq0[/video] 動画内のシステムはマイクラのバージョンも古く、配布したものとは多少異なります。 他にもいろんなゲーム実況動画を投稿しておりますので、是非見てみてください。 そしてよろしければいいねやフォローお願いします。 Twitter： https://twitter.com/asashin_kousiki YouTube： https://www.youtube.com/c/浅瀬の深海魚達 ニコニコ： https://www.nicovideo.jp/user/20226525
+'''
+    authors = ["asashin_kousiki"]
+    source = "https://mineadd.net/items/1643441499930x316562607512223740"
+    minecraft_version = "1.17.1"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = false
+    token_threshold = 20240
+    literature_style = '''
+- 简体中文，自然流畅，符合中文阅读习惯，避免翻译腔。
+- 对话与提示口语化、简洁；成书、告示牌、剧情文本保持文学性并沿用原分段。
+- 告示牌按整块语义重排为 4 行，单行不超过 10 个全角字符；成书保持原页数与行数，避免行首标点。
+- Minecraft/CTM 术语采用中文社区惯用译法（羊毛、刷怪笼、纪念碑、检查点、战利品）。
+- 专名全文统一：人名从简音译，地名与称号优先意译；§ 颜色码、占位符、命令与 ID 原样保留。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
+
+[translation]
+    concurrency = 8
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128
