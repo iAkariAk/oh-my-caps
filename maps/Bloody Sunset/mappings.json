@@ -1,0 +1,17 @@
+{
+  "ОНИ ИДУТ!": "它们来了！",
+  "@": null,
+  "panicstop": null,
+  "{\"text\" : \"ОНИ ИДУТ!\"}": "{\"text\" : \"它们来了！\"}",
+  "panicstart": null,
+  "[\"Зайди в \",{\"text\":\"тгк\",\"bold\":true,\"color\":\"dark_aqua\"},\" \",{\"text\":\"пежешка!\",\"italic\":true},\"\\nтам можно в \",{\"text\":\"карты\",\"color\":\"yellow\"},\" пораньше поиграть, узнать что у меня \",{\"text\":\"выходит\",\"color\":\"gold\"},\", да и в целом \",{\"text\":\"если тебе интересно моё творчество, то заходи!\",\"italic\":true},\" \",{\"text\":\"https://t.me/PlankvcMaps\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/PlankvcMaps\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"*тык*\"}}]": "[\"快加入 \",{\"text\":\"电报频道\",\"bold\":true,\"color\":\"dark_aqua\"},\" \",{\"text\":\"佩热什卡！\",\"italic\":true},\"\\n在那里可以提前玩到 \",{\"text\":\"地图\",\"color\":\"yellow\"},\"，了解我正在 \",{\"text\":\"推出\",\"color\":\"gold\"},\"的新作，总之 \",{\"text\":\"如果你对我的创作感兴趣，就来看看吧！\",\"italic\":true},\" \",{\"text\":\"https://t.me/PlankvcMaps\",\"underlined\":true,\"color\":\"dark_aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/PlankvcMaps\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"*戳*\"}}]",
+  "{\"text\":\"\"}": null,
+  "{\"text\":\"easy\"}": "{\"text\":\"简单\"}",
+  "{\"text\":\"start\"}": "{\"text\":\"开始\"}",
+  "{\"text\":\"(Связь со мной)\"}": "{\"text\":\"(联系我)\"}",
+  "{\"text\":\"Телеграмм канал\"}": "{\"text\":\"电报频道\"}",
+  "{\"text\":\"normal\"}": "{\"text\":\"普通\"}",
+  "{\"text\":\"hard\"}": "{\"text\":\"困难\"}",
+  "{\"text\":\"expert\"}": "{\"text\":\"专家\"}",
+  "{\"text\" : \"БЕГИТЕ В ФУРГОН!\"}": "{\"text\" : \"快跑进货车！\"}"
+}
