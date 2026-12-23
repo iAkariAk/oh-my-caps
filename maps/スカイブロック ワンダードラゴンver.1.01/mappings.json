@@ -1,0 +1,10 @@
+{
+  "\"@\"": null,
+  "{\"text\":\"[15:07:28] \",\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[9032]}]}": null,
+  "{\"text\":\"[19:41:47] \",\"extra\":[{\"text\":\"\",\"extra\":[{\"translate\":\"clear.failed.single\",\"with\":[\"OMIGAMES\"]}],\"color\":\"red\"}]}": null,
+  "{\"text\":\"[19:41:47] \",\"extra\":[{\"text\":\"\",\"extra\":[{\"translate\":\"commands.clone.overlap\"}],\"color\":\"red\"}]}": null,
+  "{\"text\":\"[15:01:48] \",\"extra\":[{\"text\":\"\",\"extra\":[{\"translate\":\"commands.execute.conditional.fail\"}],\"color\":\"red\"}]}": null,
+  "[\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": null,
+  "[\"\\\"ヒント:地下に宝があ\\\"\",\"\\\"るかも....?\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]": "[\"\\\"提示：地下或许\\\"\",\"\\\"藏有宝藏……？\\\"\",\"\\\"\\\"\",\"\\\"\\\"\"]",
+  "{\"text\":\"[19:44:41] \",\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[9896]}]}": null
+}
