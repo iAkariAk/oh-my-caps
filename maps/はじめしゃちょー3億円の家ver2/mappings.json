@@ -1,0 +1,4 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"Rxazorx\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell Rxazorx \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"e63ed7be-c900-4cae-a64d-14df2a2338b6\",\"name\":{\"text\":\"Rxazorx\"}}},\"extra\":[{\"text\":\"Rxazorx\"}],\"text\":\"\"},\"94.500000\",\"65.000000\",\"114.500000\"]}],\"text\":\"[10:33:56] \"}": null
+}
