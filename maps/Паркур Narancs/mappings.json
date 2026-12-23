@@ -1,0 +1,6 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"13000\"]}],\"text\":\"[22:58:35] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.gamerule.set\",\"with\":[\"commandBlockOutput\",\"false\"]}],\"text\":\"[22:54:10] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.time.set\",\"with\":[\"1000\"]}],\"text\":\"[22:58:29] \"}": null
+}
