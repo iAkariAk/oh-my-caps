@@ -1,0 +1,12 @@
+{
+  "{\"text\":\"@\"}": null,
+  "{\"extra\":[{\"color\":\"red\",\"extra\":[{\"translate\":\"argument.entity.notfound.entity\"}],\"text\":\"\"}],\"text\":\"[22:08:42] \"}": null,
+  "{\"text\":\"アスレチックスタート\"}": "{\"text\":\"障碍赛开始\"}",
+  "{\"extra\":[{\"translate\":\"commands.title.show.title.single\",\"with\":[{\"insertion\":\"MATOMONAKAGAMES\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell MATOMONAKAGAMES \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"c36c5b76-b5cb-48df-90c9-808afc2e18c4\",\"name\":{\"text\":\"MATOMONAKAGAMES\"}}},\"text\":\"MATOMONAKAGAMES\"}]}],\"text\":\"[12:44:23] \"}": null,
+  "{\"extra\":[{\"translate\":\"commands.spawnpoint.success.single\",\"with\":[\"-200\",\"4\",\"210\",\"0.0\",\"minecraft:overworld\",{\"insertion\":\"MATOMONAKAGAMES\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell MATOMONAKAGAMES \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"c36c5b76-b5cb-48df-90c9-808afc2e18c4\",\"name\":{\"text\":\"MATOMONAKAGAMES\"}}},\"text\":\"MATOMONAKAGAMES\"}]}],\"text\":\"[12:44:23] \"}": null,
+  "MATOMONAKA": null,
+  "MATOMONAKAGAMES": null,
+  "{\"extra\":[{\"translate\":\"commands.teleport.success.location.single\",\"with\":[{\"insertion\":\"MATOMONAKAGAMES\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell MATOMONAKAGAMES \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"c36c5b76-b5cb-48df-90c9-808afc2e18c4\",\"name\":{\"text\":\"MATOMONAKAGAMES\"}}},\"text\":\"MATOMONAKAGAMES\"},\"-199.500000\",\"4.000000\",\"208.500000\"]}],\"text\":\"[12:42:47] \"}": null,
+  "{\"text\":\"ゴール\"}": "{\"text\":\"终点\"}",
+  "{\"extra\":[{\"translate\":\"commands.title.show.title.single\",\"with\":[{\"insertion\":\"MATOMONAKAGAMES\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/tell MATOMONAKAGAMES \"},\"hoverEvent\":{\"action\":\"show_entity\",\"contents\":{\"type\":\"minecraft:player\",\"id\":\"c36c5b76-b5cb-48df-90c9-808afc2e18c4\",\"name\":{\"text\":\"MATOMONAKAGAMES\"}}},\"text\":\"MATOMONAKAGAMES\"}]}],\"text\":\"[12:42:47] \"}": null
+}
