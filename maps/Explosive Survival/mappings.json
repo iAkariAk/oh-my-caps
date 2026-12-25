@@ -1,0 +1,18 @@
+{
+  "{\"text\":\"\"}": "{\"text\":\"\"}",
+  "{\"text\":\"-MiroTech, 2016\"}": "{\"text\":\"-MiroTech, 2016\"}",
+  "{\"text\":\"\\\"magic, duh\\\"\"}": "{\"text\":\"\\\"魔法，当然啦\\\"\"}",
+  "{\"text\":\"You lasted... Umm... No waves? Not sure how... Okay then.\",\"color\":\"green\"}": "{\"text\":\"你坚持了……呃……一波都没有？不知道怎么做到的……好吧。\",\"color\":\"green\"}",
+  "@": "@",
+  "[\"\",{\"text\":\"Click \",\"color\":\"red\"},{\"text\":\"bit.ly/mirotech\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://bit.ly/mirotech\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":{\"text\":\"\",\"extra\":[{\"text\":\";)\"}]}}},{\"text\":\" to go to MiroTech Software's YouTube page\",\"color\":\"red\",\"underlined\":false}]": "[\"\",{\"text\":\"点击 \",\"color\":\"red\"},{\"text\":\"bit.ly/mirotech\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"http://bit.ly/mirotech\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":{\"text\":\"\",\"extra\":[{\"text\":\";)\"}]}}},{\"text\":\" 前往 MiroTech Software 的 YouTube 页面\",\"color\":\"red\",\"underlined\":false}]",
+  "[{\"text\":\"You lasted \",\"color\":\"green\"},{\"score\":{\"name\":\"Wave\",\"objective\":\"stat\"}},{\"text\":\" waves!\"}]": "[{\"text\":\"你坚持了 \",\"color\":\"green\"},{\"score\":{\"name\":\"Wave\",\"objective\":\"stat\"}},{\"text\":\" 波！\"}]",
+  "[{\"text\":\"You lasted \",\"color\":\"green\"},{\"score\":{\"name\":\"Wave\",\"objective\":\"stat\"}},{\"text\":\" wave!\"}]": "[{\"text\":\"你坚持了 \",\"color\":\"green\"},{\"score\":{\"name\":\"Wave\",\"objective\":\"stat\"}},{\"text\":\" 波！\"}]",
+  "glowline": "glowline",
+  "[{\"text\":\"Score: \",\"bold\":true,\"color\":\"dark_green\"},{\"score\":{\"name\":\"Score\",\"objective\":\"stat\"}}]": "[{\"text\":\"分数：\",\"bold\":true,\"color\":\"dark_green\"},{\"score\":{\"name\":\"Score\",\"objective\":\"stat\"}}]",
+  "[{\"text\":\"Wave \",\"bold\":true,\"color\":\"dark_green\"},{\"score\":{\"name\":\"Wave\",\"objective\":\"stat\"}}]": "[{\"text\":\"波次 \",\"bold\":true,\"color\":\"dark_green\"},{\"score\":{\"name\":\"Wave\",\"objective\":\"stat\"}}]",
+  "[{\"score\":{\"name\":\"mobs\",\"objective\":\"game\"},\"bold\":true,\"color\":\"green\"},{\"text\":\" creepers\"}]": "[{\"score\":{\"name\":\"mobs\",\"objective\":\"game\"},\"bold\":true,\"color\":\"green\"},{\"text\":\" 只苦力怕\"}]",
+  "{\"text\":\"Explosive Survival\",\"color\":\"dark_red\",\"bold\":true}": "{\"text\":\"爆炸生存\",\"color\":\"dark_red\",\"bold\":true}",
+  "{\"text\":\"MiroTech Software\",\"color\":\"red\",\"italic\":true}": "{\"text\":\"MiroTech Software\",\"color\":\"red\",\"italic\":true}",
+  "Knockback Stick": "击退棒",
+  "Creeper Shield": "苦力怕盾牌"
+}
