@@ -1,0 +1,178 @@
+[
+  {
+    "regex": "(?:if|unless) items(?:(?! run ).)*?(?<!\\|)(?:minecraft:)?custom_name=\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "\\|(?:minecraft:)?custom_name=\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "(?:if|unless) items(?:(?! run ).)*?(?<!\\|)lore=\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "\\|lore=\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "(?:if|unless) data(?:(?! run ).)*?CustomName\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "(?:if|unless) data(?:(?! run ).)*?\"minecraft:lore\"\\s*:\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "front_text\\s*:\\s*\\{messages\\s*:\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "back_text\\s*:\\s*\\{messages\\s*:\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "data modify(?:(?! run | set value ).)*?CustomName\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "data modify(?:(?! run | set value ).)*?\"minecraft:lore\"\\s*:\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "data remove(?:(?! run ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "give(?:(?! run ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "give(?:(?! run ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*(\"(?:[^\"\\\\]|\\\\.)*\")",
+    "groups": {
+      "1": {
+        "syntax": "DoubleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "give(?:(?! run ).)*?\"minecraft:lore\"\\s*:\\s*(\\[[^\\]]*\\])",
+    "groups": {
+      "1": {
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "if block(?:(?! run | if ).)*?CustomName\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "clear(?:(?! run ).)*?(?:minecraft:)?custom_name=\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "data modify(?:(?! run | set value ).)*?\"line\"\\s*:\\s*(\"(?:[^\"\\\\]|\\\\.)*\")",
+    "groups": {
+      "1": {
+        "syntax": "DoubleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "(?:if|unless) data(?:(?! run ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "(?:if|unless) data(?:(?! run ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*(\"(?:[^\"\\\\]|\\\\.)*\")",
+    "groups": {
+      "1": {
+        "syntax": "DoubleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "data modify(?:(?! run | set value ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*('\\{[^']*\\}')",
+    "groups": {
+      "1": {
+        "syntax": "SingleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "data modify(?:(?! run | set value ).)*?\"minecraft:(?:custom_name|item_name)\"\\s*:\\s*(\"(?:[^\"\\\\]|\\\\.)*\")",
+    "groups": {
+      "1": {
+        "syntax": "DoubleQuoteString"
+      }
+    }
+  },
+  {
+    "regex": "(?:if|unless) data(?:(?! run ).)*?(?:parsed|text)\\s*:\\s*(\"(?:[^\"\\\\]|\\\\.)*\")",
+    "groups": {
+      "1": {
+        "syntax": "DoubleQuoteString"
+      }
+    }
+  }
+]

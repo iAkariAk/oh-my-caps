@@ -7,10 +7,10 @@ pretty_json = true
 [patterns]
     nbt = { patterns = [ ], has_builtin = true }
     mcjson = { patterns = [ ], has_builtin = true }
-    command = { patterns = [ ], has_builtin = true }
-    command_data = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ "patterns/command.json" ], has_builtin = true }
+    command_data = { patterns = [ "patterns/command_data.json" ], has_builtin = true }
     command_component = { patterns = [ ], has_builtin = true }
-    command_regex = [ ]
+    command_regex = [ "patterns/command_regex.json" ]
     cext = [ ]
 
 [map_info]

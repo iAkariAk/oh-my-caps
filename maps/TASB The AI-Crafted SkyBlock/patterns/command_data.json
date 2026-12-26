@@ -1,0 +1,30 @@
+[
+  {
+    "type": "right",
+    "right": ">#minecraft:custom_name"
+  },
+  {
+    "type": "right",
+    "right": ">#minecraft:item_name"
+  },
+  {
+    "type": "right",
+    "right": ">#minecraft:lore"
+  },
+  {
+    "type": "regex",
+    "regex": "#CustomName$"
+  },
+  {
+    "type": "regex",
+    "regex": "#minecraft:custom_name$"
+  },
+  {
+    "type": "regex",
+    "regex": "#minecraft:item_name$"
+  },
+  {
+    "type": "regex",
+    "regex": "#minecraft:lore$"
+  }
+]

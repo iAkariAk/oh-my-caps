@@ -1,0 +1,30 @@
+[
+  {
+    "command": "data",
+    "pre": {
+      "type": "and",
+      "conditions": [
+        {
+          "type": "with_size",
+          "size": 4
+        },
+        {
+          "type": "regex",
+          "regex": "set value"
+        }
+      ]
+    },
+    "selector": {
+      "type": "non_greedy",
+      "positions": {
+        "-1": {
+          "type": "snbt_entire"
+        }
+      }
+    },
+    "post": {
+      "type": "regex",
+      "regex": "components|custom_name|CustomName"
+    }
+  }
+]
