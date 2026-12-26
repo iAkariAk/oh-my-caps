@@ -41,7 +41,6 @@ Time Capsule is a map series that focuses on fast paced potion gameplay using th
     handle_gradient = false
     http_logging = false
     thinking_output = false
-    extra_prompts = "译文必须自然通顺、符合中文表达习惯，避免直译腔；同一实体在不同条目中保持译名一致；歌曲名、书名、专有名词按中文习惯处理，不得无故保留英文。"
 
 [translation]
     concurrency = 8
