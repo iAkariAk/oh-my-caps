@@ -1,0 +1,20 @@
+[
+  {
+    "regex": "if items [^\\n]*?custom_name=(\\[\\{[^\\n]*?\\}\\])",
+    "groups": {
+      "1": {
+        "syntax": "List",
+        "format": "snbt_str"
+      }
+    }
+  },
+  {
+    "regex": "if items [^\\n]*?lore=(\\[\\[[^\\n]*?\\]\\])",
+    "groups": {
+      "1": {
+        "syntax": "List",
+        "format": "snbt_str"
+      }
+    }
+  }
+]

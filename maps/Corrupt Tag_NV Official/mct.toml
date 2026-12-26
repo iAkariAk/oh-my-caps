@@ -1,0 +1,58 @@
+name = "Corrupt Tag_NV Official"
+data_version = 4790
+mappings = "mappings.json"
+terms = "terms.json"
+pretty_json = true
+
+[patterns]
+    nbt = { patterns = [ ], has_builtin = true }
+    mcjson = { patterns = [ ], has_builtin = true }
+    command = { patterns = [ "patterns/command_predicates.json" ], has_builtin = true }
+    command_data = { patterns = [ ], has_builtin = true }
+    command_component = { patterns = [ ], has_builtin = true }
+    command_regex = [ "patterns/command_predicates_regex.json" ]
+    cext = [ ]
+
+[map_info]
+    name = "Corrupt Tag_NV Official"
+    description = '''
+Corrupt Tag:New Virus is the official sequel to the famous Corrupt Tag minigame. Pick your favorite class and hunt, survive, tag, or die! One player is randomly selected to be Corrupted; all players have a corruption meter, and upon reaching 100% they are eliminated from the round. Runners try to escape the chaser, while the Corrupted chase and tag them.
+'''
+    authors = ["ImSqeker", "MajesticTurtleJ", "TinklePalinkle"]
+    source = "https://www.planetminecraft.com/project/corrupt-tag-new-virus/"
+    minecraft_version = "26.1.2"
+
+[ai]
+    api_url = "@mct_api_url"
+    token = "@mct_token"
+    model = "@mct_model"
+    use_stream_api = true
+    token_threshold = 20480
+    literature_style = '''
+- 目标语言为简体中文，面向 Minecraft 小游戏玩家：短句、口语化、有冲击力，读起来像中文玩家写的，而不是翻译腔。
+- 职业、道具、技能说明用 “- ” 条目，动词或名词短语开头，不写 “获得一件……的物品” 这类冗长定语。
+- 保留原文的黑色幽默、脏话、网络梗和阴阳怪气，不净化、不说教、不补充原文没有的信息。
+- 职业名固定为：医疗兵、弓箭手、重装者、刺客、眩晕者、渔夫、商人、农夫、矿工、诡术师、太空人、海盗、腐化者、追猎者、工匠、掠食者、暗星、幽灵、骑士、权威者、神射手、炼金术士、碎裂者、奇点。
+- 角色定位：Runner=跑者，Corrupted=腐化者，Corruption=腐化，腐化计量条=腐化值。
+- Minecraft 术语用简体中文官方译名；技能名、专有梗名优先保留梗，必要时意译。
+- 标点用中文全角；数字与中文之间不加空格；冷却、百分比等数值用阿拉伯数字。
+'''
+    target_language = "简体中文"
+    static_check = false
+    temperature = 1.0
+    handle_gradient = false
+    http_logging = false
+    thinking_output = false
+
+[translation]
+    concurrency = 1
+    concurrent_by_kind = false
+    [translation.engine]
+        type = "ai"
+        [translation.engine.value]
+
+[patch]
+    kind = "immediate"
+
+[mct]
+    parallelism = 128

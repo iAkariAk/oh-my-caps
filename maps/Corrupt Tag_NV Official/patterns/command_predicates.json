@@ -1,0 +1,24 @@
+[
+  {
+    "command": "clear",
+    "pre": {
+      "type": "with_size_in",
+      "range": [
+        2,
+        3
+      ]
+    },
+    "selector": {
+      "type": "non_greedy",
+      "positions": {
+        "2": {
+          "type": "item_stack"
+        }
+      }
+    },
+    "post": {
+      "type": "regex",
+      "regex": "custom_name=|lore="
+    }
+  }
+]
